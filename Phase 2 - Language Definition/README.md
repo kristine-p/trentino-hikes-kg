@@ -94,9 +94,7 @@ Counts (29 Nov 2026, after the UKC lookup):
 | Data properties | 54 | 19 | 1 | 34 |
 | **Total** | **90** | **31** | **2** | **57** |
 
-Custom IDs: `THKG26-01` … `THKG26-43` were assigned to purpose-specific terms before the lookup;
-`THKG26-44` … `THKG26-58` to the terms not found in UKC or a reference vocabulary
-(`THKG26-46` is unused: `start_point` was found in UKC afterwards).
+Custom IDs `THKG26-01` … `THKG26-57` are numbered in table order (entity types, object properties, data properties).
 `has_municipality` reuses the UKC concept of the entity type Municipality (named after its range, N3).
 
 Alignment procedure (Lecture 17), followed for every everyday word:
@@ -107,8 +105,9 @@ Alignment procedure (Lecture 17), followed for every everyday word:
 4. Write down every term that could not be aligned and why; the report needs this for the
    qualitative evaluation (how many terms could be aligned).
 
-Custom IDs are numbered in table order; if a `custom` term is later found in UKC, keep its row
-and replace the ID (the numbers left free are not reused). The glosses and lemma suggestions were
+Custom IDs are numbered in table order. Until the language teleontology is published they may be
+renumbered; after that an ID is never changed or reused (a term found in UKC later keeps its row and
+takes the UKC ID, and its custom number stays free). The glosses and lemma suggestions were
 drafted with an LLM from the Phase 1 model and must be checked by the team.
 
 ## Changes made in Phase 1 files
