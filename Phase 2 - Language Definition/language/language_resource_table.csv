@@ -19,7 +19,7 @@ THKG26-05,HikingCondition,etype,thkg:HikingCondition,,"A rule that turns recent 
 THKG26-06,difficulty_level,object property,thkg:has_difficulty_level,Trail,Links a trail to its CAI difficulty grade.,custom,,,
 THKG26-07,incline_category,object property,thkg:has_incline_category,Trail,Links a trail to its steepness class.,custom,,,
 THKG26-08,suitable_difficulty_level,object property,thkg:has_suitable_difficulty_level,ExperienceLevel,Links an experience level to a difficulty grade that a hiker with that experience can manage.,custom,,,
-THKG26-46,start_point,object property,thkg:has_start_point,Trail,Links a trail to the trailhead where it begins.,custom,"No matching UKC sense found (end_point aligned to UKC-45283); search ""starting point"" once more before finalising.",starting point,
+UKC-73579,start_point,object property,thkg:has_start_point,Trail,Links a trail to the trailhead where it begins.,UKC,"UKC sense: starting point, terminus a quo (""earliest limiting point""). Counterpart of end_point. Custom ID THKG26-46 left unused.",starting point,
 UKC-45283,end_point,object property,thkg:has_end_point,Trail,Links a trail to the trailhead where it ends.,UKC,,end point; endpoint,
 THKG26-09,nearby_point_of_interest,object property,thkg:has_nearby_point_of_interest,Trail,Links a trail to a point of interest within walking distance of its path (200 m).,custom,,,
 THKG26-10,nearest_weather_station,object property,thkg:has_nearest_weather_station,Trail,Links a trail to the closest station that measures precipitation and temperature.,custom,,,

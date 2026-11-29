@@ -90,12 +90,13 @@ Counts (29 Nov 2026, after the UKC lookup):
 | Kind | Terms | UKC | External | Custom |
 |---|---|---|---|---|
 | Entity types | 17 | 9 | 1 | 7 |
-| Object properties | 19 | 2 | 0 | 17 |
+| Object properties | 19 | 3 | 0 | 16 |
 | Data properties | 54 | 19 | 1 | 34 |
-| **Total** | **90** | **30** | **2** | **58** |
+| **Total** | **90** | **31** | **2** | **57** |
 
 Custom IDs: `THKG26-01` … `THKG26-43` were assigned to purpose-specific terms before the lookup;
-`THKG26-44` … `THKG26-58` to the terms not found in UKC or a reference vocabulary.
+`THKG26-44` … `THKG26-58` to the terms not found in UKC or a reference vocabulary
+(`THKG26-46` is unused: `start_point` was found in UKC afterwards).
 `has_municipality` reuses the UKC concept of the entity type Municipality (named after its range, N3).
 
 Alignment procedure (Lecture 17), followed for every everyday word:
