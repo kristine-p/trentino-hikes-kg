@@ -11,8 +11,8 @@ The spatial scope is \textbf{Trentino}, i.e.\ the Autonomous Province of Trento,
 All time-dependent information is computed relative to a \textbf{reference date}, which plays the role of ``today''.
 \begin{itemize}
     \item \textbf{Recent conditions}: the daily weather and snow measurements of the seven days preceding the reference date. Seven days are enough to tell whether a trail is likely to be muddy, wet or covered in snow.
-    \item \textbf{Forecast}: the weather forecast for the day of the hike, which can be the reference date itself or one of the following days. The aim is to cover up to seven days ahead, so that a hike can be planned a week in advance; how many days the official forecast actually covers is verified during information gathering.
-    \item \textbf{Trails, points of interest, lifts and car parks}: downloaded from OpenStreetMap once, on a fixed date, and the KG is built from that copy. This keeps the results stable during the project and allows the report to state exactly which version of the data was used; these entities change very little over a few months.
+    \item \textbf{Forecast}: the weather forecast for the day of the hike, which can be the reference date itself or one of the following days. The official open forecast covers six days ahead, so a hike can be planned up to six days in advance.
+    \item \textbf{Data snapshot}: all datasets (trails, points of interest, lifts, car parks, public transport, weather observations and forecasts) are downloaded together on a fixed date, and the KG is built from that copy. The download script records the source, query and time of every file. This keeps the results stable during the project and allows the report to state exactly which version of the data was used.
 \end{itemize}
 
 \noindent The same build process is executed in two modes (Table~\ref{tab:modes}).
@@ -23,8 +23,8 @@ All time-dependent information is computed relative to a \textbf{reference date}
 \begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
 \hline
 \textbf{Mode} & \textbf{Reference date} & \textbf{Weather used} & \textbf{Purpose} \\ \hline
-Live mode & The current date (November--December 2026) & Measurements and forecast published by Meteotrentino & Shows that the KG works on current data. \\ \hline
-Presentation scenario & A Saturday in late June 2026 & Historical measurements; the weather observed on the following days is used in place of the forecast, since past forecasts are not published. Synthetic data is used only where a dataset has gaps, and is labelled as such. & The project runs outside the hiking season, when most lifts and huts are closed; a summer date makes every competency question meaningful. The resulting KG is frozen so that the reported results can be reproduced. \\ \hline
+Live mode & The date of the data snapshot (25 November 2026) & Measurements of the seven preceding days and the forecast published on that date & Shows that the KG works on current data; it is built first. \\ \hline
+Presentation scenario & A date in the 2026 summer hiking season, chosen once the KG runs in live mode & Historical measurements; the weather observed on the following days is used in place of the forecast, since past forecasts are not published. Archived public transport timetables valid in summer 2026 are available; only an extract of one to two weeks would be kept, in a separate demo folder. Synthetic data is used only where a dataset has gaps, and is labelled as such. & The project runs outside the hiking season, when most lifts and huts are closed; a summer date makes every competency question meaningful. The resulting KG is frozen so that the reported results can be reproduced. \\ \hline
 \end{tabularx}
 \captionof{table}{Run modes of the KG.}
 \label{tab:modes}

@@ -8,7 +8,7 @@ digraph ER {
 
   Trail [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>Trail</b></font></td></tr>
-    <tr><td align="left">trailId (SAT ref)<br align="left"/>name<br align="left"/>lengthKm<br align="left"/>durationMin<br align="left"/>ascentM<br align="left"/>descentM<br align="left"/>maxAltitudeM<br align="left"/>isLoop<br align="left"/>outAndBackDurationMin<br align="left"/>osmRelationId<br align="left"/></td></tr></table>>];
+    <tr><td align="left">trailId (SAT ref)<br align="left"/>name<br align="left"/>lengthKm<br align="left"/>durationMin<br align="left"/>ascentM<br align="left"/>descentM<br align="left"/>maxAltitudeM<br align="left"/>viaFerrataGrade (EEA only)<br align="left"/>isLoop<br align="left"/>outAndBackDurationMin<br align="left"/>osmRelationId<br align="left"/></td></tr></table>>];
 
   Trailhead [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>Trailhead</b></font></td></tr>
@@ -64,7 +64,11 @@ digraph ER {
 
   WeatherForecast [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>WeatherForecast</b></font></td></tr>
-    <tr><td align="left">forecastDate<br align="left"/>issueDate<br align="left"/>tempMinC<br align="left"/>tempMaxC<br align="left"/>precipProbability<br align="left"/>description<br align="left"/></td></tr></table>>];
+    <tr><td align="left">forecastDate<br align="left"/>issueDate<br align="left"/>altitudeLevelM (mountain areas)<br align="left"/>tempMinC<br align="left"/>tempMaxC<br align="left"/>precipitationMm<br align="left"/>precipProbability<br align="left"/>freshSnowCm<br align="left"/>snowLevelM<br align="left"/>freezingLevelM<br align="left"/>windGust<br align="left"/>skyCondition<br align="left"/></td></tr></table>>];
+
+  ForecastLocation [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
+    <tr><td bgcolor="#2E8B57"><font color="white"><b>ForecastLocation</b></font></td></tr>
+    <tr><td align="left">locationId<br align="left"/>name<br align="left"/>locationType (municipality/mountain area)<br align="left"/>latitude<br align="left"/>longitude<br align="left"/></td></tr></table>>];
 
   HikingCondition [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>HikingCondition</b></font></td></tr>
@@ -87,7 +91,9 @@ digraph ER {
   Lift -> CarPark            [label="bottomStationNear"];
   TransportStop -> Municipality [label="locatedIn"];
   DailyObservation -> WeatherStation [label="observedAt"];
-  WeatherForecast -> Municipality    [label="forecastFor"];
+  WeatherForecast -> ForecastLocation [label="forecastFor"];
+  ForecastLocation -> Municipality    [label="refersTo"];
+  Trail -> ForecastLocation           [label="inMountainArea"];
   DifficultyLevel -> Equipment [label="requiresEquipment"];
   HikingCondition -> Equipment [label="recommendsEquipment"];
 
