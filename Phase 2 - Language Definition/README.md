@@ -9,7 +9,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 | Path | What it is | Status |
 |---|---|---|
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
-| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment candidates | draft (29 Nov 2026): UKC lookups to do |
+| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), to review |
 | `language/` | Language Teleontology (OWL, built in Protégé) | to do |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | to do |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | to do |
@@ -68,7 +68,7 @@ Decisions taken with the term list (29 Nov 2026):
   see https://archivio.meteotrentino.it/share/#/info). Codes 151 and 255 mean "missing": the archive
   stores them as 0.0, the cleaning leaves the value empty.
 
-## `language/language_resource_table.csv` (draft)
+## `language/language_resource_table.csv`
 
 One row per distinct final term of `terms.csv` (17 entity types, 19 object properties, 54 data
 properties = 90 terms), in the format of the Language Resource Table of Lecture 17
@@ -80,14 +80,25 @@ properties = 90 terms), in the format of the Language Resource Table of Lecture 
 | `word` | The final term (plain word, as in `terms.csv`) |
 | `kind`, `iri_local_name`, `used_by` | From `terms.csv` (`used_by` = the domains of a property) |
 | `gloss_en` | English definition of the concept, in our own words |
-| `status` | `UKC lookup`: an everyday word, to be searched in UKC first; `custom`: purpose-specific, custom ID assigned |
+| `status` | `UKC`: aligned to a UKC concept; `external`: aligned to a reference vocabulary term (full URI); `custom`: no match, custom ID assigned |
+| `note` | The UKC sense chosen where the word has several, or why a term could not be aligned |
 | `ukc_lemma_to_search` | Lemma(s) to search in UKC, with the sense to pick where it is ambiguous |
 | `fallback_vocabulary_term` | Reference vocabulary term to use if UKC has no matching concept (schema.org, GTFS ontology, SOSA, OWL-Time, Dublin Core) |
 
-Draft counts: 47 terms to look up in UKC (12 etypes, 3 object properties, 32 data properties);
-43 custom IDs `THKG26-01` … `THKG26-43` (5 etypes, 16 object properties, 22 data properties).
+Counts (29 Nov 2026, after the UKC lookup):
 
-Alignment procedure (Lecture 17), for every row with status `UKC lookup`:
+| Kind | Terms | UKC | External | Custom |
+|---|---|---|---|---|
+| Entity types | 17 | 9 | 1 | 7 |
+| Object properties | 19 | 2 | 0 | 17 |
+| Data properties | 54 | 19 | 1 | 34 |
+| **Total** | **90** | **30** | **2** | **58** |
+
+Custom IDs: `THKG26-01` … `THKG26-43` were assigned to purpose-specific terms before the lookup;
+`THKG26-44` … `THKG26-58` to the terms not found in UKC or a reference vocabulary.
+`has_municipality` reuses the UKC concept of the entity type Municipality (named after its range, N3).
+
+Alignment procedure (Lecture 17), followed for every everyday word:
 1. Search `ukc_lemma_to_search` in UKC and choose the sense whose gloss matches `gloss_en`.
    Found → write the UKC concept ID in `concept_id`.
 2. Not in UKC → use `fallback_vocabulary_term` (full URI in `concept_id`) if it means the same thing.
