@@ -1,0 +1,91 @@
+concept_id,word,kind,iri_local_name,used_by,gloss_en,status,ukc_lemma_to_search,fallback_vocabulary_term
+,Trail,etype,thkg:Trail,,"A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot.",UKC lookup,trail; footpath,
+,Trailhead,etype,thkg:Trailhead,,"A point where a trail begins or ends and can be reached from a road, a car park or a public transport stop.",UKC lookup,trailhead,
+THKG26-01,DifficultyLevel,etype,thkg:DifficultyLevel,,"A grade of the CAI hiking difficulty scale (T, E, EE, EEA) that tells how demanding a trail is.",custom,difficulty; grade,
+THKG26-02,ExperienceLevel,etype,thkg:ExperienceLevel,,"How much hiking experience a person has (beginner or experienced), used to choose the difficulty levels that suit them.",custom,experience,
+THKG26-03,InclineCategory,etype,thkg:InclineCategory,,"A class of trail steepness (gentle, moderate, steep), defined by thresholds on the metres climbed per kilometre.",custom,incline; gradient,
+,Equipment,etype,thkg:Equipment,,An item of gear or clothing a hiker should bring or wear.,UKC lookup,equipment,
+,Municipality,etype,thkg:Municipality,,"A comune of the Autonomous Province of Trento, the smallest administrative area.",UKC lookup,municipality,schema:AdministrativeArea
+,CarPark,etype,thkg:CarPark,,An area open to the public where cars can be left.,UKC lookup,car park; parking lot,schema:ParkingFacility
+,TransportStop,etype,thkg:TransportStop,,A place where a public transport line stops to let passengers on and off.,UKC lookup,stop; bus stop,schema:BusStop (bus only); GTFS ontology: Stop
+,TransitLine,etype,thkg:TransitLine,,"A public transport service with a number and a fixed route, run by Trentino Trasporti.",UKC lookup,line; transit line,GTFS ontology: Route
+,PointOfInterest,etype,thkg:PointOfInterest,,"A place a hiker may want to reach or stop at along the way, such as a hut, a restaurant, a peak or a lake.",UKC lookup,point of interest; place,schema:TouristAttraction; schema:Place
+,Lift,etype,thkg:Lift,,"A transport system that carries people up a mountain in chairs or cabins hanging from a cable (chair lift, gondola, cable car). Not an elevator.",UKC lookup,ski lift; aerial lift (NOT lift = elevator),
+,WeatherStation,etype,thkg:WeatherStation,,A site where weather or snow measurements are taken every day; covers both weather stations and snow fields.,UKC lookup,weather station,sosa:Platform
+,DailyObservation,etype,thkg:DailyObservation,,"The values measured at one station on one day: precipitation, temperatures, snow depth and fresh snow.",UKC lookup,observation,sosa:Observation
+,WeatherForecast,etype,thkg:WeatherForecast,,"The expected weather for one location, day and altitude level, as published by the weather service.",UKC lookup,weather forecast,
+THKG26-04,ForecastLocation,etype,thkg:ForecastLocation,,"A place for which forecasts are published: a municipality, or a mountain area with forecasts at several altitudes.",custom,,schema:Place (parent)
+THKG26-05,HikingCondition,etype,thkg:HikingCondition,,"A rule that turns recent or forecast weather near a trail into a warning and recommended equipment, e.g. heavy rain in the last three days.",custom,condition,
+THKG26-06,difficulty_level,object property,thkg:has_difficulty_level,Trail,Links a trail to its CAI difficulty grade.,custom,,
+THKG26-07,incline_category,object property,thkg:has_incline_category,Trail,Links a trail to its steepness class.,custom,,
+THKG26-08,suitable_difficulty_level,object property,thkg:has_suitable_difficulty_level,ExperienceLevel,Links an experience level to a difficulty grade that a hiker with that experience can manage.,custom,,
+,start_point,object property,thkg:has_start_point,Trail,Links a trail to the trailhead where it begins.,UKC lookup,starting point,
+,end_point,object property,thkg:has_end_point,Trail,Links a trail to the trailhead where it ends.,UKC lookup,end point; endpoint,
+THKG26-09,nearby_point_of_interest,object property,thkg:has_nearby_point_of_interest,Trail,Links a trail to a point of interest within walking distance of its path (200 m).,custom,,
+THKG26-10,nearest_weather_station,object property,thkg:has_nearest_weather_station,Trail,Links a trail to the closest station that measures precipitation and temperature.,custom,,
+THKG26-11,nearest_snow_station,object property,thkg:has_nearest_snow_station,Trail,Links a trail to the closest snow field.,custom,,
+THKG26-12,mountain_area,object property,thkg:has_mountain_area,Trail,Links a trail to the mountain-area forecast location that covers it.,custom,,
+,municipality,object property,thkg:has_municipality,"Trailhead, TransportStop, ForecastLocation","Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to.",UKC lookup,municipality,schema:containedInPlace
+THKG26-13,nearby_car_park,object property,thkg:has_nearby_car_park,Trailhead,Links a trailhead to a car park within walking distance (500 m).,custom,,
+THKG26-14,nearby_transport_stop,object property,thkg:has_nearby_transport_stop,Trailhead,Links a trailhead to a public transport stop within walking distance (500 m).,custom,,
+THKG26-15,transit_line,object property,thkg:has_transit_line,TransportStop,Links a stop to a line that stops there.,custom,,GTFS ontology: Route (via trips)
+THKG26-16,trailhead_at_top,object property,thkg:has_trailhead_at_top,Lift,Links a lift to a trailhead close to its top station (300 m).,custom,,
+THKG26-17,car_park_at_bottom,object property,thkg:has_car_park_at_bottom,Lift,Links a lift to a car park close to its bottom station.,custom,,
+THKG26-18,weather_station,object property,thkg:has_weather_station,DailyObservation,Links an observation to the station where it was measured.,custom,,sosa:madeBySensor (approximate)
+THKG26-19,forecast_location,object property,thkg:has_forecast_location,WeatherForecast,Links a forecast to the location it describes.,custom,,
+THKG26-20,required_equipment,object property,thkg:has_required_equipment,DifficultyLevel,Links a difficulty grade to the equipment a hiker needs for it.,custom,,
+THKG26-21,recommended_equipment,object property,thkg:has_recommended_equipment,HikingCondition,Links a hiking condition rule to the equipment it recommends.,custom,,
+THKG26-22,sat_ref,data property,thkg:has_sat_ref,Trail,"The SAT number of a trail, e.g. 420A.",custom,,
+THKG26-23,osm_id,data property,thkg:has_osm_id,"Trail, CarPark, PointOfInterest, Lift","The identifier of the element in OpenStreetMap, with its element type, e.g. way/123.",custom,,schema:identifier
+,name,data property,thkg:has_name,"Trail, Trailhead, DifficultyLevel, ExperienceLevel, InclineCategory, Equipment, Municipality, CarPark, TransportStop, PointOfInterest, Lift, WeatherStation, ForecastLocation, HikingCondition","The name of an entity, as shown to the user.",UKC lookup,name,schema:name
+,length,data property,thkg:has_length,Trail,"Length of a trail, in km.",UKC lookup,length,schema:distance
+,duration,data property,thkg:has_duration,Trail,"Walking time from the start to the end of a trail, in minutes.",UKC lookup,duration,schema:duration
+THKG26-24,return_duration,data property,thkg:has_return_duration,Trail,"Walking time from the end back to the start of a trail, in minutes.",custom,,
+,ascent,data property,thkg:has_ascent,Trail,"Total height climbed from the start to the end of a trail, in m.",UKC lookup,ascent,
+,descent,data property,thkg:has_descent,Trail,"Total height descended from the start to the end of a trail, in m.",UKC lookup,descent,
+THKG26-25,max_altitude,data property,thkg:has_max_altitude,Trail,"Altitude of the highest point of a trail, in m.",custom,,
+THKG26-26,via_ferrata_grade,data property,thkg:has_via_ferrata_grade,Trail,"Grade of a via ferrata (F, PD, D, MD); only for EEA trails.",custom,via ferrata,
+,round_trip,data property,thkg:has_round_trip,Trail,True if a trail ends where it starts.,UKC lookup,round trip; loop,
+,identifier,data property,thkg:has_identifier,Trailhead,An identifier generated by the project for an entity that has no external code.,UKC lookup,identifier,schema:identifier
+,latitude,data property,thkg:has_latitude,"Trailhead, CarPark, TransportStop, PointOfInterest, WeatherStation, ForecastLocation","Latitude of a point, in WGS84 decimal degrees.",UKC lookup,latitude,schema:latitude
+,longitude,data property,thkg:has_longitude,"Trailhead, CarPark, TransportStop, PointOfInterest, WeatherStation, ForecastLocation","Longitude of a point, in WGS84 decimal degrees.",UKC lookup,longitude,schema:longitude
+,altitude,data property,thkg:has_altitude,"Trailhead, Municipality, PointOfInterest, WeatherStation","Height above sea level, in m.",UKC lookup,altitude; elevation,schema:elevation
+THKG26-27,cai_code,data property,thkg:has_cai_code,DifficultyLevel,"The CAI code of a difficulty level: T, E, EE or EEA.",custom,,
+,description,data property,thkg:has_description,"DifficultyLevel, ExperienceLevel, Equipment",A plain-language explanation of the entity.,UKC lookup,description,schema:description
+THKG26-28,max_ascent,data property,thkg:has_max_ascent,InclineCategory,"Upper limit of the total ascent of an incline category, in m.",custom,,
+,max_gradient,data property,thkg:has_max_gradient,InclineCategory,Upper limit of the metres climbed per kilometre of an incline category.,UKC lookup,gradient,
+,type,data property,thkg:has_type,"Equipment, TransitLine, PointOfInterest, Lift, WeatherStation, ForecastLocation","The kind of an entity within its entity type, from a fixed list of values (e.g. alpine_hut, chair_lift, snow).",UKC lookup,type; kind,schema:additionalType
+,source,data property,thkg:has_source,Equipment,"The guideline a recommendation comes from (CAI, SAT, mountain rescue, ...).",UKC lookup,source,dcterms:source
+THKG26-29,istat_code,data property,thkg:has_istat_code,Municipality,The ISTAT code of a municipality.,custom,,
+,capacity,data property,thkg:has_capacity,CarPark,Number of car spaces of a car park.,UKC lookup,capacity,
+,fee,data property,thkg:has_fee,CarPark,True if parking has to be paid for.,UKC lookup,fee,schema:isAccessibleForFree (inverse)
+THKG26-30,gtfs_id,data property,thkg:has_gtfs_id,"TransportStop, TransitLine",The identifier of a stop or line in the Trentino Trasporti GTFS feeds.,custom,,schema:identifier
+THKG26-31,short_name,data property,thkg:has_short_name,TransitLine,"The short number of a line, e.g. B101.",custom,,
+THKG26-32,long_name,data property,thkg:has_long_name,TransitLine,"The full name of a line, listing its main places.",custom,,
+,opening_hours,data property,thkg:has_opening_hours,PointOfInterest,"Opening hours, in OpenStreetMap opening_hours syntax.",UKC lookup,opening hours,schema:openingHours
+THKG26-33,bottom_altitude,data property,thkg:has_bottom_altitude,Lift,"Altitude of the bottom station of a lift, in m.",custom,,
+THKG26-34,top_altitude,data property,thkg:has_top_altitude,Lift,"Altitude of the top station of a lift, in m.",custom,,
+THKG26-35,bottom_latitude,data property,thkg:has_bottom_latitude,Lift,"Latitude of the bottom station of a lift, in WGS84 decimal degrees.",custom,,
+THKG26-36,bottom_longitude,data property,thkg:has_bottom_longitude,Lift,"Longitude of the bottom station of a lift, in WGS84 decimal degrees.",custom,,
+THKG26-37,top_latitude,data property,thkg:has_top_latitude,Lift,"Latitude of the top station of a lift, in WGS84 decimal degrees.",custom,,
+THKG26-38,top_longitude,data property,thkg:has_top_longitude,Lift,"Longitude of the top station of a lift, in WGS84 decimal degrees.",custom,,
+THKG26-39,station_code,data property,thkg:has_station_code,WeatherStation,"The Meteotrentino code of a station or snow field, e.g. T0129 or 8PAN.",custom,,
+,date,data property,thkg:has_date,"DailyObservation, WeatherForecast",The day an observation or forecast refers to.,UKC lookup,date,time:Instant; sosa:phenomenonTime
+,precipitation,data property,thkg:has_precipitation,"DailyObservation, WeatherForecast","Total rain and melted snow over a day, in mm.",UKC lookup,precipitation,
+,min_temperature,data property,thkg:has_min_temperature,"DailyObservation, WeatherForecast","Lowest air temperature of a day, in °C.",UKC lookup,minimum temperature,
+,max_temperature,data property,thkg:has_max_temperature,"DailyObservation, WeatherForecast","Highest air temperature of a day, in °C.",UKC lookup,maximum temperature,
+,snow_depth,data property,thkg:has_snow_depth,DailyObservation,"Depth of the snow on the ground, in cm.",UKC lookup,snow depth,
+,fresh_snow,data property,thkg:has_fresh_snow,"DailyObservation, WeatherForecast","Snow fallen in the last 24 hours, in cm.",UKC lookup,fresh snow; new snow,
+,data_quality,data property,thkg:has_data_quality,DailyObservation,"The least reliable quality category of the values of an observation (validated, plausible, not_validated, uncertain, estimated).",UKC lookup,data quality,
+THKG26-40,issue_date,data property,thkg:has_issue_date,WeatherForecast,When a forecast was obtained (download time).,custom,,dcterms:issued
+THKG26-41,altitude_level,data property,thkg:has_altitude_level,WeatherForecast,"The altitude a mountain-area forecast refers to, in m.",custom,,
+,precipitation_probability,data property,thkg:has_precipitation_probability,WeatherForecast,"Probability of precipitation on the day, in %.",UKC lookup,probability of precipitation,
+,snow_level,data property,thkg:has_snow_level,WeatherForecast,"Altitude above which precipitation falls as snow, in m.",UKC lookup,snow line,
+,freezing_level,data property,thkg:has_freezing_level,WeatherForecast,"Altitude of the 0 °C level in the air, in m.",UKC lookup,freezing level,
+,wind_gust,data property,thkg:has_wind_gust,WeatherForecast,"Strongest expected wind gust of the day, in km/h (to verify).",UKC lookup,gust,
+,sky_condition,data property,thkg:has_sky_condition,WeatherForecast,"Expected sky cover of the day (e.g. sunny, cloudy).",UKC lookup,sky; cloud cover,
+THKG26-42,meteo_report_id,data property,thkg:has_meteo_report_id,ForecastLocation,The identifier of a forecast location in the meteo.report service.,custom,,
+,variable,data property,thkg:has_variable,HikingCondition,"The data property a condition rule tests, e.g. precipitation.",UKC lookup,variable,
+THKG26-43,operator,data property,thkg:has_operator,HikingCondition,"The comparison a condition rule applies: >, >=, <, <=.",custom,,
+,threshold,data property,thkg:has_threshold,HikingCondition,"The value the variable of a condition rule is compared with, in the unit of the variable.",UKC lookup,threshold,
+,time_window,data property,thkg:has_time_window,HikingCondition,How many past days a condition rule looks at.,UKC lookup,time window,
