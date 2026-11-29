@@ -8,15 +8,15 @@ digraph ER {
 
   Trail [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>Trail</b></font></td></tr>
-    <tr><td align="left">trailId (SAT ref)<br align="left"/>name<br align="left"/>lengthKm<br align="left"/>durationMin<br align="left"/>ascentM<br align="left"/>descentM<br align="left"/>maxAltitudeM<br align="left"/>viaFerrataGrade (EEA only)<br align="left"/>isLoop<br align="left"/>outAndBackDurationMin<br align="left"/>osmRelationId<br align="left"/></td></tr></table>>];
+    <tr><td align="left">sat_ref<br align="left"/>osm_id<br align="left"/>name<br align="left"/>length (km)<br align="left"/>duration (min)<br align="left"/>ascent (m)<br align="left"/>descent (m)<br align="left"/>max_altitude (m)<br align="left"/>via_ferrata_grade (EEA only: F, PD, D, MD)<br align="left"/>round_trip<br align="left"/>return_duration (min)<br align="left"/></td></tr></table>>];
 
   Trailhead [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>Trailhead</b></font></td></tr>
-    <tr><td align="left">trailheadId<br align="left"/>name<br align="left"/>latitude<br align="left"/>longitude<br align="left"/>altitudeM<br align="left"/></td></tr></table>>];
+    <tr><td align="left">identifier<br align="left"/>name<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/>altitude (m)<br align="left"/></td></tr></table>>];
 
   DifficultyLevel [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>DifficultyLevel</b></font></td></tr>
-    <tr><td align="left">code (T/E/EE/EEA)<br align="left"/>name<br align="left"/>description<br align="left"/></td></tr></table>>];
+    <tr><td align="left">cai_code (T, E, EE, EEA)<br align="left"/>name<br align="left"/>description<br align="left"/></td></tr></table>>];
 
   ExperienceLevel [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>ExperienceLevel</b></font></td></tr>
@@ -24,80 +24,80 @@ digraph ER {
 
   InclineCategory [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>InclineCategory</b></font></td></tr>
-    <tr><td align="left">name (gentle/moderate/steep)<br align="left"/>maxAscentM<br align="left"/>maxAscentPerKm<br align="left"/></td></tr></table>>];
+    <tr><td align="left">name (gentle, moderate, steep)<br align="left"/>max_ascent (m)<br align="left"/>max_gradient (m per km)<br align="left"/></td></tr></table>>];
 
   Equipment [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#3B6FB6"><font color="white"><b>Equipment</b></font></td></tr>
-    <tr><td align="left">name<br align="left"/>category (gear/clothing)<br align="left"/>description<br align="left"/>source<br align="left"/></td></tr></table>>];
+    <tr><td align="left">name<br align="left"/>type (gear, clothing)<br align="left"/>description<br align="left"/>source<br align="left"/></td></tr></table>>];
 
   Municipality [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>Municipality</b></font></td></tr>
-    <tr><td align="left">name<br align="left"/>istatCode<br align="left"/>altitudeM<br align="left"/></td></tr></table>>];
+    <tr><td align="left">istat_code<br align="left"/>name<br align="left"/>altitude (m)<br align="left"/></td></tr></table>>];
 
   CarPark [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>CarPark</b></font></td></tr>
-    <tr><td align="left">carParkId<br align="left"/>name<br align="left"/>latitude<br align="left"/>longitude<br align="left"/>capacity<br align="left"/>fee<br align="left"/></td></tr></table>>];
+    <tr><td align="left">osm_id<br align="left"/>name<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/>capacity (parking spaces)<br align="left"/>fee<br align="left"/></td></tr></table>>];
 
   TransportStop [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>TransportStop</b></font></td></tr>
-    <tr><td align="left">stopId<br align="left"/>name<br align="left"/>latitude<br align="left"/>longitude<br align="left"/></td></tr></table>>];
+    <tr><td align="left">gtfs_id<br align="left"/>name<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/></td></tr></table>>];
 
   TransitLine [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>TransitLine</b></font></td></tr>
-    <tr><td align="left">routeId<br align="left"/>shortName<br align="left"/>longName<br align="left"/>mode (bus/rail)<br align="left"/></td></tr></table>>];
+    <tr><td align="left">gtfs_id<br align="left"/>short_name<br align="left"/>long_name<br align="left"/>type (bus, rail, cable_car)<br align="left"/></td></tr></table>>];
 
   PointOfInterest [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>PointOfInterest</b></font></td></tr>
-    <tr><td align="left">poiId<br align="left"/>name<br align="left"/>poiType (hut/restaurant/lake/peak/...)<br align="left"/>latitude<br align="left"/>longitude<br align="left"/>altitudeM<br align="left"/>openingHours<br align="left"/></td></tr></table>>];
+    <tr><td align="left">osm_id<br align="left"/>name<br align="left"/>type (alpine_hut, restaurant, peak, …)<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/>altitude (m)<br align="left"/>opening_hours<br align="left"/></td></tr></table>>];
 
   Lift [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>Lift</b></font></td></tr>
-    <tr><td align="left">liftId<br align="left"/>name<br align="left"/>liftType (cable car/gondola/chair)<br align="left"/>bottomAltitudeM<br align="left"/>topAltitudeM<br align="left"/>bottomLatitude<br align="left"/>bottomLongitude<br align="left"/>topLatitude<br align="left"/>topLongitude<br align="left"/></td></tr></table>>];
+    <tr><td align="left">osm_id<br align="left"/>name<br align="left"/>type (cable_car, gondola, chair_lift)<br align="left"/>bottom_altitude (m)<br align="left"/>top_altitude (m)<br align="left"/>bottom_latitude (WGS84)<br align="left"/>bottom_longitude (WGS84)<br align="left"/>top_latitude (WGS84)<br align="left"/>top_longitude (WGS84)<br align="left"/></td></tr></table>>];
 
   WeatherStation [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>WeatherStation</b></font></td></tr>
-    <tr><td align="left">stationCode<br align="left"/>name<br align="left"/>stationType (weather/snow)<br align="left"/>latitude<br align="left"/>longitude<br align="left"/>altitudeM<br align="left"/></td></tr></table>>];
+    <tr><td align="left">station_code<br align="left"/>name<br align="left"/>type (weather, snow)<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/>altitude (m)<br align="left"/></td></tr></table>>];
 
   DailyObservation [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>DailyObservation</b></font></td></tr>
-    <tr><td align="left">date<br align="left"/>precipitationMm<br align="left"/>tempMinC<br align="left"/>tempMaxC<br align="left"/>snowDepthCm<br align="left"/>freshSnowCm<br align="left"/></td></tr></table>>];
+    <tr><td align="left">date (with has_weather_station)<br align="left"/>precipitation (mm)<br align="left"/>min_temperature (°C)<br align="left"/>max_temperature (°C)<br align="left"/>snow_depth (cm)<br align="left"/>fresh_snow (cm)<br align="left"/>data_quality<br align="left"/></td></tr></table>>];
 
   WeatherForecast [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>WeatherForecast</b></font></td></tr>
-    <tr><td align="left">forecastDate<br align="left"/>issueDate<br align="left"/>altitudeLevelM (mountain areas)<br align="left"/>tempMinC<br align="left"/>tempMaxC<br align="left"/>precipitationMm<br align="left"/>precipProbability<br align="left"/>freshSnowCm<br align="left"/>snowLevelM<br align="left"/>freezingLevelM<br align="left"/>windGust<br align="left"/>skyCondition<br align="left"/></td></tr></table>>];
+    <tr><td align="left">date (with has_forecast_location, altitude_level)<br align="left"/>issue_date<br align="left"/>altitude_level (m; mountain areas only)<br align="left"/>min_temperature (°C)<br align="left"/>max_temperature (°C)<br align="left"/>precipitation (mm)<br align="left"/>precipitation_probability (%)<br align="left"/>fresh_snow (cm)<br align="left"/>snow_level (m)<br align="left"/>freezing_level (m)<br align="left"/>wind_gust<br align="left"/>sky_condition<br align="left"/></td></tr></table>>];
 
   ForecastLocation [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>ForecastLocation</b></font></td></tr>
-    <tr><td align="left">locationId<br align="left"/>name<br align="left"/>locationType (municipality/mountain area)<br align="left"/>latitude<br align="left"/>longitude<br align="left"/></td></tr></table>>];
+    <tr><td align="left">meteo_report_id<br align="left"/>name<br align="left"/>type (municipality, mountain_area)<br align="left"/>latitude (WGS84)<br align="left"/>longitude (WGS84)<br align="left"/></td></tr></table>>];
 
   HikingCondition [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>HikingCondition</b></font></td></tr>
-    <tr><td align="left">name (e.g. recent heavy rain)<br align="left"/>variable<br align="left"/>operator<br align="left"/>threshold<br align="left"/>windowDays<br align="left"/></td></tr></table>>];
+    <tr><td align="left">name (e.g. recent_heavy_rain)<br align="left"/>variable<br align="left"/>operator<br align="left"/>threshold (unit of the variable)<br align="left"/>time_window (days)<br align="left"/></td></tr></table>>];
 
   // ---------- relationships ----------
-  Trail -> DifficultyLevel   [label="hasDifficulty"];
-  Trail -> InclineCategory   [label="hasInclineCategory"];
-  ExperienceLevel -> DifficultyLevel [label="suitableFor"];
-  Trail -> Trailhead         [label="startsAt"];
-  Trail -> Trailhead         [label="endsAt"];
-  Trail -> PointOfInterest   [label="passesNear"];
-  Trail -> WeatherStation    [label="nearestWeatherStation"];
-  Trail -> WeatherStation    [label="nearestSnowStation"];
-  Trailhead -> Municipality  [label="locatedIn"];
-  Trailhead -> CarPark       [label="nearCarPark"];
-  Trailhead -> TransportStop [label="nearStop"];
-  TransportStop -> TransitLine [label="servedBy"];
-  Lift -> Trailhead          [label="topStationNear"];
-  Lift -> CarPark            [label="bottomStationNear"];
-  TransportStop -> Municipality [label="locatedIn"];
-  DailyObservation -> WeatherStation [label="observedAt"];
-  WeatherForecast -> ForecastLocation [label="forecastFor"];
-  ForecastLocation -> Municipality    [label="refersTo"];
-  Trail -> ForecastLocation           [label="inMountainArea"];
-  DifficultyLevel -> Equipment [label="requiresEquipment"];
-  HikingCondition -> Equipment [label="recommendsEquipment"];
+  Trail -> DifficultyLevel [label="has_difficulty_level"];
+  Trail -> InclineCategory [label="has_incline_category"];
+  ExperienceLevel -> DifficultyLevel [label="has_suitable_difficulty_level"];
+  Trail -> Trailhead [label="has_start_point"];
+  Trail -> Trailhead [label="has_end_point"];
+  Trail -> PointOfInterest [label="has_nearby_point_of_interest"];
+  Trail -> WeatherStation [label="has_nearest_weather_station"];
+  Trail -> WeatherStation [label="has_nearest_snow_station"];
+  Trailhead -> Municipality [label="has_municipality"];
+  Trailhead -> CarPark [label="has_nearby_car_park"];
+  Trailhead -> TransportStop [label="has_nearby_transport_stop"];
+  TransportStop -> TransitLine [label="has_transit_line"];
+  Lift -> Trailhead [label="has_trailhead_at_top"];
+  Lift -> CarPark [label="has_car_park_at_bottom"];
+  TransportStop -> Municipality [label="has_municipality"];
+  DailyObservation -> WeatherStation [label="has_weather_station"];
+  WeatherForecast -> ForecastLocation [label="has_forecast_location"];
+  ForecastLocation -> Municipality [label="has_municipality"];
+  Trail -> ForecastLocation [label="has_mountain_area"];
+  DifficultyLevel -> Equipment [label="has_required_equipment"];
+  HikingCondition -> Equipment [label="has_recommended_equipment"];
 
   // ---------- legend ----------
   legend [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
-    <tr><td bgcolor="#3B6FB6"><font color="white">Core</font></td><td bgcolor="#C0392B"><font color="white">Common</font></td><td bgcolor="#2E8B57"><font color="white">Contextual</font></td></tr></table>>];
+    <tr><td bgcolor="#3B6FB6"><font color="white">Core</font></td><td bgcolor="#C0392B"><font color="white">Common</font></td><td bgcolor="#2E8B57"><font color="white">Contextual</font></td></tr><tr><td colspan="3" align="left">Attributes: data property has_&lt;word&gt;, unit in brackets</td></tr></table>>];
 }

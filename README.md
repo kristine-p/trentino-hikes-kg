@@ -92,6 +92,8 @@ with `(.venv)` and the command is `python` on both systems.
   result on Windows and macOS.
 - Every script that downloads or transforms data is documented in the README of its folder:
   input files, output files and how to run it.
+- Names of entity types, properties and data columns follow the naming conventions in
+  `Phase 2 - Language Definition/README.md` (e.g. `has_length`, no units in names).
 
 ## Building the report
 

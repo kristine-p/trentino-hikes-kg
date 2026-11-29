@@ -131,3 +131,11 @@ Applied on 18 Nov 2026 to S2.tex, S3.tex, er_diagram (now 19 relationships) and 
 - Personas: 4 → 5 (Jonas, no car, added; Sofia is the main persona)
 - CQs: 15 technical CQs → 12 user-phrased CQs; translation from user language moved into the KG
 - Time scope: presentation scenario in the summer season added
+
+## Update of 29 Nov 2026 (Language Definition)
+- `PFsheet.xlsx` and `er_diagram.dot` (PDF, PNG) now use the final terms of Phase 2: properties named
+  `has_<word>`, no units in names, one term per concept. Initial vs final terms with the reason for each
+  change: `Phase 2 - Language Definition/language/terms.csv`; conventions in that folder's README.
+- Model changes: `refersTo` merged into `has_municipality`; classification attributes merged into `type`;
+  `return_duration` and `data_quality` added; `outAndBackDurationMin` removed (derived).
+- The ER figure of report Section 3 (`Documentation/report/images/er_diagram.pdf`) still shows the Phase 1 model.

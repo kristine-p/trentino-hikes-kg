@@ -1,0 +1,136 @@
+kind,domain,initial_term,final_term,iri_local_name,range,unit,change,reason
+etype,Trail,Trail,Trail,Trail,,,kept,"UpperCamelCase, singular (N2)"
+etype,Trailhead,Trailhead,Trailhead,Trailhead,,,kept,"UpperCamelCase, singular (N2)"
+etype,DifficultyLevel,DifficultyLevel,DifficultyLevel,DifficultyLevel,,,kept,"UpperCamelCase, singular (N2)"
+etype,ExperienceLevel,ExperienceLevel,ExperienceLevel,ExperienceLevel,,,kept,"UpperCamelCase, singular (N2)"
+etype,InclineCategory,InclineCategory,InclineCategory,InclineCategory,,,kept,"UpperCamelCase, singular (N2)"
+etype,Equipment,Equipment,Equipment,Equipment,,,kept,"UpperCamelCase, singular (N2)"
+etype,Municipality,Municipality,Municipality,Municipality,,,kept,"UpperCamelCase, singular (N2)"
+etype,CarPark,CarPark,CarPark,CarPark,,,kept,"UpperCamelCase, singular (N2)"
+etype,TransportStop,TransportStop,TransportStop,TransportStop,,,kept,"UpperCamelCase, singular (N2)"
+etype,TransitLine,TransitLine,TransitLine,TransitLine,,,kept,"UpperCamelCase, singular (N2)"
+etype,PointOfInterest,PointOfInterest,PointOfInterest,PointOfInterest,,,kept,"UpperCamelCase, singular (N2)"
+etype,Lift,Lift,Lift,Lift,,,kept,"UpperCamelCase, singular (N2)"
+etype,WeatherStation,WeatherStation,WeatherStation,WeatherStation,,,kept,"UpperCamelCase, singular (N2)"
+etype,DailyObservation,DailyObservation,DailyObservation,DailyObservation,,,kept,"UpperCamelCase, singular (N2)"
+etype,WeatherForecast,WeatherForecast,WeatherForecast,WeatherForecast,,,kept,"UpperCamelCase, singular (N2)"
+etype,ForecastLocation,ForecastLocation,ForecastLocation,ForecastLocation,,,kept,"UpperCamelCase, singular (N2)"
+etype,HikingCondition,HikingCondition,HikingCondition,HikingCondition,,,kept,"UpperCamelCase, singular (N2)"
+object property,Trail,hasDifficulty,difficulty_level,has_difficulty_level,DifficultyLevel,,renamed,has_ + range (N3)
+object property,Trail,hasInclineCategory,incline_category,has_incline_category,InclineCategory,,kept,has_ + range (N3)
+object property,ExperienceLevel,suitableFor,suitable_difficulty_level,has_suitable_difficulty_level,DifficultyLevel,,renamed,"has_ + role: the levels this experience level can walk, not the level of a trail"
+object property,Trail,startsAt,start_point,has_start_point,Trailhead,,renamed,"named by role, not by range: two properties share this domain and range"
+object property,Trail,endsAt,end_point,has_end_point,Trailhead,,renamed,"named by role, not by range: two properties share this domain and range"
+object property,Trail,passesNear,nearby_point_of_interest,has_nearby_point_of_interest,PointOfInterest,,renamed,"computed proximity link, marked with ""nearby"""
+object property,Trail,nearestWeatherStation,nearest_weather_station,has_nearest_weather_station,WeatherStation,,kept,"named by role, not by range: two properties share this domain and range"
+object property,Trail,nearestSnowStation,nearest_snow_station,has_nearest_snow_station,WeatherStation,,kept,"named by role, not by range: two properties share this domain and range"
+object property,Trail,inMountainArea,mountain_area,has_mountain_area,ForecastLocation,,renamed,role: has_forecast_location is used by WeatherForecast with another meaning
+object property,Trailhead,locatedIn,municipality,has_municipality,Municipality,,renamed,"one term, several domains (N6); as has_municipality in the L17 Territory example"
+object property,TransportStop,locatedIn,municipality,has_municipality,Municipality,,renamed,"one term, several domains (N6)"
+object property,ForecastLocation,refersTo,municipality,has_municipality,Municipality,,merged,"same meaning (the municipality the location covers), merged into has_municipality (N6)"
+object property,Trailhead,nearCarPark,nearby_car_park,has_nearby_car_park,CarPark,,renamed,"computed proximity link, marked with ""nearby"""
+object property,Trailhead,nearStop,nearby_transport_stop,has_nearby_transport_stop,TransportStop,,renamed,"computed proximity link, marked with ""nearby"""
+object property,TransportStop,servedBy,transit_line,has_transit_line,TransitLine,,renamed,has_ + range (N3)
+object property,Lift,topStationNear,trailhead_at_top,has_trailhead_at_top,Trailhead,,renamed,has_ + range + role
+object property,Lift,bottomStationNear,car_park_at_bottom,has_car_park_at_bottom,CarPark,,renamed,has_ + range + role
+object property,DailyObservation,observedAt,weather_station,has_weather_station,WeatherStation,,renamed,has_ + range (N3)
+object property,WeatherForecast,forecastFor,forecast_location,has_forecast_location,ForecastLocation,,renamed,has_ + range (N3)
+object property,DifficultyLevel,requiresEquipment,required_equipment,has_required_equipment,Equipment,,renamed,has_ + range + role
+object property,HikingCondition,recommendsEquipment,recommended_equipment,has_recommended_equipment,Equipment,,renamed,has_ + range + role
+data property,Trail,trailId,sat_ref,has_sat_ref,xsd:string,,renamed,"external code named after its code system (N5): SAT trail number, e.g. 420A"
+data property,Trail,osmRelationId,osm_id,has_osm_id,xsd:string,,merged,"merged into shared osm_id (N5); value ""node/123"", ""way/123"" or ""relation/123"", because OSM numbers are unique only per element type"
+data property,Trail,name,name,has_name,xsd:string,,kept,"display name built from sat_ref, from and to (decision 2)"
+data property,Trail,lengthKm,length,has_length,xsd:decimal,km,renamed,unit out of the name (N4)
+data property,Trail,durationMin,duration,has_duration,xsd:integer,min,renamed,unit out of the name (N4); walking time from start to end (OSM duration:forward)
+data property,Trail,,return_duration,has_return_duration,xsd:integer,min,added,"walking time from end to start (OSM duration:backward, 94%); out and back = duration + return_duration"
+data property,Trail,ascentM,ascent,has_ascent,xsd:integer,m,renamed,unit out of the name (N4)
+data property,Trail,descentM,descent,has_descent,xsd:integer,m,renamed,unit out of the name (N4)
+data property,Trail,maxAltitudeM,max_altitude,has_max_altitude,xsd:integer,m,renamed,unit out of the name (N4); from the elevation service (decision 3)
+data property,Trail,viaFerrataGrade,via_ferrata_grade,has_via_ferrata_grade,xsd:string,,kept,"EEA trails only (decision 4); values F, PD, D, MD"
+data property,Trail,isLoop,round_trip,has_round_trip,xsd:boolean,,renamed,"Visit Trentino term (""round trip"") and OSM tag roundtrip; computed from the geometry when the tag is missing"
+data property,Trail,outAndBackDurationMin,,,xsd:integer,min,removed,"derived value: duration + return_duration (2 x duration if return_duration is missing), computed when needed"
+data property,Trailhead,trailheadId,identifier,has_identifier,xsd:string,,renamed,"generated identifier, one generic term (N5)"
+data property,Trailhead,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,Trailhead,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,Trailhead,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,Trailhead,altitudeM,altitude,has_altitude,xsd:integer,m,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,DifficultyLevel,code,cai_code,has_cai_code,xsd:string,,renamed,"external code named after its code system (N5): T, E, EE, EEA"
+data property,DifficultyLevel,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,DifficultyLevel,description,description,has_description,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,ExperienceLevel,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,ExperienceLevel,description,description,has_description,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,InclineCategory,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5); values gentle, moderate, steep"
+data property,InclineCategory,maxAscentM,max_ascent,has_max_ascent,xsd:integer,m,renamed,unit out of the name (N4)
+data property,InclineCategory,maxAscentPerKm,max_gradient,has_max_gradient,xsd:integer,m per km,renamed,"unit out of the name (N4); ""gradient"" = ascent per distance"
+data property,Equipment,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,Equipment,category,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values gear, clothing"
+data property,Equipment,description,description,has_description,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,Equipment,source,source,has_source,xsd:string,,kept,citation or URL of the guidance
+data property,Municipality,istatCode,istat_code,has_istat_code,xsd:string,,kept,external code (ISTAT); kept as text to keep leading zeros
+data property,Municipality,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,Municipality,altitudeM,altitude,has_altitude,xsd:integer,m,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,CarPark,carParkId,osm_id,has_osm_id,xsd:string,,merged,"merged into shared osm_id (N5); value ""node/123"", ""way/123"" or ""relation/123"", because OSM numbers are unique only per element type"
+data property,CarPark,name,name,has_name,xsd:string,,kept,display name generated when missing (decision 9)
+data property,CarPark,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,CarPark,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,CarPark,capacity,capacity,has_capacity,xsd:integer,parking spaces,kept,
+data property,CarPark,fee,fee,has_fee,xsd:boolean,,kept,true if parking must be paid
+data property,TransportStop,stopId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5); uniqueness across the urban and extra-urban feeds to be checked in cleaning"
+data property,TransportStop,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,TransportStop,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,TransportStop,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,TransitLine,routeId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5)"
+data property,TransitLine,shortName,short_name,has_short_name,xsd:string,,kept,GTFS route_short_name
+data property,TransitLine,longName,long_name,has_long_name,xsd:string,,kept,GTFS route_long_name
+data property,TransitLine,mode,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values bus, rail, cable_car"
+data property,PointOfInterest,poiId,osm_id,has_osm_id,xsd:string,,merged,"merged into shared osm_id (N5); value ""node/123"", ""way/123"" or ""relation/123"", because OSM numbers are unique only per element type"
+data property,PointOfInterest,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,PointOfInterest,poiType,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values alpine_hut, bivouac, restaurant, bar, cafe, peak, viewpoint, lake, attraction, ..."
+data property,PointOfInterest,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,PointOfInterest,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,PointOfInterest,altitudeM,altitude,has_altitude,xsd:integer,m,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,PointOfInterest,openingHours,opening_hours,has_opening_hours,xsd:string,,kept,OSM opening_hours syntax
+data property,Lift,liftId,osm_id,has_osm_id,xsd:string,,merged,"merged into shared osm_id (N5); value ""node/123"", ""way/123"" or ""relation/123"", because OSM numbers are unique only per element type"
+data property,Lift,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,Lift,liftType,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values cable_car, gondola, chair_lift"
+data property,Lift,bottomAltitudeM,bottom_altitude,has_bottom_altitude,xsd:integer,m,renamed,unit out of the name (N4)
+data property,Lift,topAltitudeM,top_altitude,has_top_altitude,xsd:integer,m,renamed,unit out of the name (N4)
+data property,Lift,bottomLatitude,bottom_latitude,has_bottom_latitude,xsd:decimal,decimal degrees (WGS84),kept,
+data property,Lift,bottomLongitude,bottom_longitude,has_bottom_longitude,xsd:decimal,decimal degrees (WGS84),kept,
+data property,Lift,topLatitude,top_latitude,has_top_latitude,xsd:decimal,decimal degrees (WGS84),kept,
+data property,Lift,topLongitude,top_longitude,has_top_longitude,xsd:decimal,decimal degrees (WGS84),kept,
+data property,WeatherStation,stationCode,station_code,has_station_code,xsd:string,,kept,Meteotrentino code (e.g. T0008) or snow field code (e.g. 8PAN)
+data property,WeatherStation,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,WeatherStation,stationType,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values weather, snow"
+data property,WeatherStation,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,WeatherStation,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,WeatherStation,altitudeM,altitude,has_altitude,xsd:integer,m,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,DailyObservation,station + date,date,has_date,xsd:date,,renamed,identifying set = has_weather_station + date; only date is a term of its own; shared with WeatherForecast (N5)
+data property,DailyObservation,precipitationMm,precipitation,has_precipitation,xsd:decimal,mm,renamed,"unit out of the name (N4); daily total from 09:00 of the previous day to 09:00 of the date, solar time (archive series 10.75, column sum)"
+data property,DailyObservation,tempMinC,min_temperature,has_min_temperature,xsd:decimal,°C,renamed,"unit out of the name (N4); shared term, one per concept (N5); civil day 00-24 solar time (series 400.75)"
+data property,DailyObservation,tempMaxC,max_temperature,has_max_temperature,xsd:decimal,°C,renamed,"unit out of the name (N4); shared term, one per concept (N5); civil day 00-24 solar time (series 400.76)"
+data property,DailyObservation,snowDepthCm,snow_depth,has_snow_depth,xsd:integer,cm,renamed,unit out of the name (N4)
+data property,DailyObservation,freshSnowCm,fresh_snow,has_fresh_snow,xsd:integer,cm,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,DailyObservation,,data_quality,has_data_quality,xsd:string,,added,"reliability of the observation (decision 6): the least reliable of the categories of its precipitation, min and max temperature codes in the Meteotrentino archive, in the order validated, plausible, not_validated, uncertain, estimated (codes 1-3 validated; 7 plausible; 145 not_validated; 6, 85, 90, 140 uncertain; 5, 8, 70-82 estimated); codes 151 and 255 mean missing and the value is left empty"
+data property,WeatherForecast,forecastLocation + forecastDate + altitudeLevelM,date,has_date,xsd:date,,renamed,identifying set = has_forecast_location + date + altitude_level; forecastDate becomes the shared term date (N5)
+data property,WeatherForecast,issueDate,issue_date,has_issue_date,xsd:dateTime,,kept,download time of the snapshot (decision 5)
+data property,WeatherForecast,altitudeLevelM,altitude_level,has_altitude_level,xsd:integer,m,renamed,"unit out of the name (N4); mountain areas only (1500, 2000, 2500, 3000)"
+data property,WeatherForecast,tempMinC,min_temperature,has_min_temperature,xsd:decimal,°C,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,WeatherForecast,tempMaxC,max_temperature,has_max_temperature,xsd:decimal,°C,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,WeatherForecast,precipitationMm,precipitation,has_precipitation,xsd:decimal,mm,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,WeatherForecast,precipProbability,precipitation_probability,has_precipitation_probability,xsd:integer,%,renamed,abbreviation written out
+data property,WeatherForecast,freshSnowCm,fresh_snow,has_fresh_snow,xsd:integer,cm,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,WeatherForecast,snowLevelM,snow_level,has_snow_level,xsd:integer,m,renamed,unit out of the name (N4)
+data property,WeatherForecast,freezingLevelM,freezing_level,has_freezing_level,xsd:integer,m,renamed,unit out of the name (N4)
+data property,WeatherForecast,windGust,wind_gust,has_wind_gust,xsd:integer,km/h (to verify),kept,
+data property,WeatherForecast,skyCondition,sky_condition,has_sky_condition,xsd:string,,kept,values translated to English (N7)
+data property,ForecastLocation,locationId,meteo_report_id,has_meteo_report_id,xsd:string,,renamed,external code named after its code system (N5): meteo.report location UUID
+data property,ForecastLocation,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
+data property,ForecastLocation,locationType,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values municipality, mountain_area"
+data property,ForecastLocation,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,ForecastLocation,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
+data property,HikingCondition,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5); e.g. recent_heavy_rain"
+data property,HikingCondition,variable,variable,has_variable,xsd:string,,kept,the weather or trail value the rule tests
+data property,HikingCondition,operator,operator,has_operator,xsd:string,,kept,"comparison: <, <=, >, >="
+data property,HikingCondition,threshold,threshold,has_threshold,xsd:decimal,unit of the variable,kept,
+data property,HikingCondition,windowDays,time_window,has_time_window,xsd:integer,days,renamed,unit out of the name (N4)
