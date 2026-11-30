@@ -9,7 +9,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 | Path | What it is | Status |
 |---|---|---|
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
-| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), to review |
+| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov 2026) |
 | `language/` | Language Teleontology (OWL, built in Protégé) | to do |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | to do |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | to do |
@@ -78,23 +78,23 @@ properties = 90 terms), in the format of the Language Resource Table of Lecture 
 |---|---|
 | `concept_id` | UKC concept ID (e.g. `UKC-12345`), external URI, or custom ID `THKG26-nn` (N8) |
 | `word` | The final term (plain word, as in `terms.csv`) |
-| `kind`, `iri_local_name`, `used_by` | From `terms.csv` (`used_by` = the domains of a property) |
+| `kind`, `iri_local_name`, `used_by` | From `terms.csv` (`iri_local_name` without the `thkg:` prefix; `used_by` = the domains of a property) |
 | `gloss_en` | English definition of the concept, in our own words |
 | `status` | `UKC`: aligned to a UKC concept; `external`: aligned to a reference vocabulary term (full URI); `custom`: no match, custom ID assigned |
 | `note` | The UKC sense chosen where the word has several, or why a term could not be aligned |
 | `ukc_lemma_to_search` | Lemma(s) to search in UKC, with the sense to pick where it is ambiguous |
 | `fallback_vocabulary_term` | Reference vocabulary term to use if UKC has no matching concept (schema.org, GTFS ontology, SOSA, OWL-Time, Dublin Core) |
 
-Counts (29 Nov 2026, after the UKC lookup):
+Counts (30 Nov 2026, after the check of the UKC lookup):
 
 | Kind | Terms | UKC | External | Custom |
 |---|---|---|---|---|
 | Entity types | 17 | 9 | 1 | 7 |
 | Object properties | 19 | 3 | 0 | 16 |
-| Data properties | 54 | 19 | 1 | 34 |
-| **Total** | **90** | **31** | **2** | **57** |
+| Data properties | 54 | 16 | 1 | 37 |
+| **Total** | **90** | **28** | **2** | **60** |
 
-Custom IDs `THKG26-01` … `THKG26-57` are numbered in table order (entity types, object properties, data properties).
+Custom IDs `THKG26-01` … `THKG26-60` are numbered in table order (entity types, object properties, data properties).
 `has_municipality` reuses the UKC concept of the entity type Municipality (named after its range, N3).
 
 Alignment procedure (Lecture 17), followed for every everyday word:
@@ -109,6 +109,20 @@ Custom IDs are numbered in table order. Until the language teleontology is publi
 renumbered; after that an ID is never changed or reused (a term found in UKC later keeps its row and
 takes the UKC ID, and its custom number stays free). The glosses and lemma suggestions were
 drafted with an LLM from the Phase 1 model and must be checked by the team.
+
+Check of 30 Nov 2026 (on the UKC site):
+- Spot check of the lookup: name (UKC-2), description (UKC-3), trailhead (UKC-45365), municipality
+  (UKC-45537, meaning 1: the district, not its people) and starting point (UKC-73579) all match.
+- Alignment is accepted only if the UKC meaning is the same concept as our gloss, not just the same word:
+  - `start_point`: UKC-73579 "terminus a quo" (earliest limiting point) is abstract; aligned instead to
+    UKC-45068 "beginning" (the place where something begins), the counterpart of `end_point` UKC-45283
+    (a place where something ends).
+  - `ascent`, `descent`: UKC has only a slope or the act of going up/down, not the total height in m;
+    rise, climb, fall and drop give no better meaning → custom IDs.
+  - `threshold`: no meaning of threshold, cutoff or limit is a numeric value a rule compares with →
+    custom ID.
+- The walking distances of the proximity links (200 m, 500 m, 300 m in Phase 1) are still drafts, so they
+  are not part of the glosses; they are fixed when the links are computed.
 
 ## Changes made in Phase 1 files
 
