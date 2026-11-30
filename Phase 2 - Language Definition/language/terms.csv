@@ -75,11 +75,11 @@ data property,CarPark,latitude,latitude,has_latitude,xsd:decimal,decimal degrees
 data property,CarPark,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
 data property,CarPark,capacity,capacity,has_capacity,xsd:integer,parking spaces,kept,
 data property,CarPark,fee,fee,has_fee,xsd:boolean,,kept,true if parking must be paid
-data property,TransportStop,stopId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5); uniqueness across the urban and extra-urban feeds to be checked in cleaning"
+data property,TransportStop,stopId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5); value prefixed with the feed, ""urban:123"" or ""extra_urban:123"", because the urban and extra-urban feeds number their ids independently"
 data property,TransportStop,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
 data property,TransportStop,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
 data property,TransportStop,longitude,longitude,has_longitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"
-data property,TransitLine,routeId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5)"
+data property,TransitLine,routeId,gtfs_id,has_gtfs_id,xsd:string,,merged,"external code (GTFS), one term for stops and lines (N5); value prefixed with the feed, ""urban:123"" or ""extra_urban:123"", because the urban and extra-urban feeds number their ids independently"
 data property,TransitLine,shortName,short_name,has_short_name,xsd:string,,kept,GTFS route_short_name
 data property,TransitLine,longName,long_name,has_long_name,xsd:string,,kept,GTFS route_long_name
 data property,TransitLine,mode,type,has_type,xsd:string,,merged,"merged into one ""type"" term for all classification attributes (N5); values in English snake_case (N7); values bus, rail, cable_car"
