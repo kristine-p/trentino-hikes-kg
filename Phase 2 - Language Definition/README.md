@@ -9,7 +9,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 | Path | What it is | Status |
 |---|---|---|
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
-| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov 2026) |
+| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov, 6 Dec 2026) |
 | `language/` | Language Teleontology (OWL, built in Protégé) | to do |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | to do |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | to do |
@@ -80,22 +80,27 @@ properties = 90 terms), in the format of the Language Resource Table of Lecture 
 | `word` | The final term (plain word, as in `terms.csv`) |
 | `kind`, `iri_local_name`, `used_by` | From `terms.csv` (`iri_local_name` without the `thkg:` prefix; `used_by` = the domains of a property) |
 | `gloss_en` | English definition of the concept, in our own words |
+| `broader_concept_id` | For a custom term: the existing concept it is a kind of (its place in the hierarchy, Lecture 17), e.g. DifficultyLevel is a kind of UKC-69022 (level, grade, tier) |
 | `status` | `UKC`: aligned to a UKC concept; `external`: aligned to a reference vocabulary term (full URI); `custom`: no match, custom ID assigned |
-| `note` | The UKC sense chosen where the word has several, or why a term could not be aligned |
+| `note` | The UKC sense chosen where the word has several, or why a term could not be aligned (every custom term has one) |
 | `ukc_lemma_to_search` | Lemma(s) to search in UKC, with the sense to pick where it is ambiguous |
 | `fallback_vocabulary_term` | Reference vocabulary term to use if UKC has no matching concept (schema.org, GTFS ontology, SOSA, OWL-Time, Dublin Core) |
 
-Counts (30 Nov 2026, after the check of the UKC lookup):
+Counts (6 Dec 2026):
 
 | Kind | Terms | UKC | External | Custom |
 |---|---|---|---|---|
 | Entity types | 17 | 9 | 1 | 7 |
-| Object properties | 19 | 3 | 0 | 16 |
+| Object properties | 19 | 5 | 0 | 14 |
 | Data properties | 54 | 16 | 1 | 37 |
-| **Total** | **90** | **28** | **2** | **60** |
+| **Total** | **90** | **30** | **2** | **58** |
 
-Custom IDs `THKG26-01` … `THKG26-60` are numbered in table order (entity types, object properties, data properties).
-`has_municipality` reuses the UKC concept of the entity type Municipality (named after its range, N3).
+Custom IDs `THKG26-01` … `THKG26-55` are numbered in table order (entity types, object properties, data properties).
+An object property named after its range entity type (N3) has the same concept and ID as that entity type:
+`has_municipality` (UKC-45537), `has_transit_line` (UKC-24387), `has_weather_station` (UKC-45443),
+`has_difficulty_level` (THKG26-01), `has_incline_category` (THKG26-03), `has_forecast_location` (THKG26-06).
+So the 58 custom terms have 55 distinct custom IDs, and the 90 terms have 84 distinct concept IDs.
+26 custom terms are placed under an existing concept in `broader_concept_id`.
 
 Alignment procedure (Lecture 17), followed for every everyday word:
 1. Search `ukc_lemma_to_search` in UKC and choose the sense whose gloss matches `gloss_en`.
@@ -123,6 +128,20 @@ Check of 30 Nov 2026 (on the UKC site):
     custom ID.
 - The walking distances of the proximity links (200 m, 500 m, 300 m in Phase 1) are still drafts, so they
   are not part of the glosses; they are fixed when the links are computed.
+
+Check of 6 Dec 2026 (on the UKC site):
+- Every custom term now has a note saying why it could not be aligned.
+- Searched for the terms not looked up before: DifficultyLevel, ExperienceLevel and InclineCategory have
+  no exact match and are kinds of UKC-69022 (level, grade, tier: a relative position in a graded group);
+  so is via_ferrata_grade ("via ferrata" is not in UKC, also not in Italian). HikingCondition is a kind
+  of UKC-31279 (consideration, condition, circumstance), ForecastLocation a kind of UKC-50 (location).
+  operator stays custom: UKC-65600 (mathematics: a function from functions to functions) is a different
+  concept from a comparison sign.
+- Combinations of an aligned word (max_altitude, bottom_latitude, short_name, issue_date, …) and codes of
+  an external system (sat_ref, osm_id, istat_code, …) are custom, with the aligned word as their broader
+  concept (e.g. UKC-27800 altitude, UKC-38423 identifier).
+- Properties named after their range reuse the concept of that entity type (see above), as
+  has_municipality already did.
 
 ## Changes made in Phase 1 files
 
