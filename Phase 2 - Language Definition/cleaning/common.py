@@ -77,8 +77,8 @@ def fmt(v):
     return str(v)
 
 
-def write_csv(out_dir, domain, columns, rows, key):
-    """Write <domain in snake_case>.csv.
+def write_csv(out_dir, domain, columns, rows, key, name=None):
+    """Write <domain in snake_case>.csv (or `name`, e.g. a link file of two terms of domain).
 
     Every column must be a final term of the entity type in terms.csv, so the
     files cannot drift from the language. Rows with a duplicate key are an error.
@@ -90,7 +90,7 @@ def write_csv(out_dir, domain, columns, rows, key):
     dup = [k for k, n in seen.items() if n > 1]
     if dup:
         sys.exit(f"{domain}: {len(dup)} duplicate keys {key}, e.g. {dup[:3]}")
-    name = re.sub(r"(?<!^)(?=[A-Z])", "_", domain).lower() + ".csv"
+    name = name or re.sub(r"(?<!^)(?=[A-Z])", "_", domain).lower() + ".csv"
     path = out_dir / name
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)

@@ -55,7 +55,7 @@ python "Phase 2 - Language Definition/cleaning/clean_elevation.py"
 | `clean_municipalities.py` | 2 OSM | `osm_municipalities.json` | `municipality.csv` |
 | `clean_car_parks.py` | 2 OSM | `osm_parking.json`, `osm_municipalities.json` | `car_park.csv` |
 | `clean_lifts.py` | 2 OSM | `osm_lifts.json`, `osm_lift_stations.json` | `lift.csv` |
-| `clean_transport.py` | 3 Public transport | `gtfs_extraurbano.zip`, `gtfs_urbano.zip` | `transport_stop.csv`, `transit_line.csv` |
+| `clean_transport.py` | 3 Public transport | `gtfs_extraurbano.zip`, `gtfs_urbano.zip` | `transport_stop.csv`, `transport_stop_transit_line.csv`, `transit_line.csv` |
 | `clean_weather.py` | 4 Weather stations, 5 Snow fields | `meteo_stations.json`, `meteo_daily_10.75.parquet`, `meteo_daily_400.75.parquet`, `meteo_daily_400.76.parquet`, `snow_fields.xml`, `snow_last7days.xml` | `weather_station.csv`, `daily_observation.csv` |
 | `clean_forecasts.py` | 6 Forecasts | `forecast/venues.json`, `forecast/*/*.json`, `download_log.json` (+ `municipality.csv`) | `forecast_location.csv`, `weather_forecast.csv` |
 | `clean_elevation.py` | 8 Trail altitude | `dem/Copernicus_DSM_COG_10_*_DEM.tif`; `trail.geojson`, `trail.csv`, `trailhead.csv`, `lift.csv`, `point_of_interest.csv` | `trail.csv`, `trailhead.csv`, `lift.csv`, `point_of_interest.csv` (altitudes added) |
@@ -69,8 +69,12 @@ compiled by the team in `rules/`, not cleaned here.
 ### clean_trails.py (Trail, Trailhead)
 - Tags and geometry are joined on the relation id. A trail without geometry (e.g. a route made
   of other routes) has no start or end point and is dropped.
-- All SAT trails are kept, junction-to-junction segments included; decision 1 (a hike has at
-  least one end not at a junction) is applied when querying, from the trailhead names.
+- Junction-to-junction segments are dropped (decision 1: a hike has at least one end not at a
+  junction; decided with the team on 7 Dec 2026). A trail is dropped when both its `from` and
+  `to` name a junction ("bivio" or "incrocio", case ignored, as `profile_data.py` counts them).
+  This is done after the direction check, so their names still count as evidence for the other
+  trails, and the trailheads are then merged again from the ends of the kept trails only.
+  Trails without `from`/`to` cannot be judged and are kept (46).
 - The ways of a relation are chained into one line (flipped where needed; a gap starts a new
   line, written as a MultiLineString). Its first and last point are the start and end point.
 - Trail ends of different trails closer than 50 m are one Trailhead, with identifier
@@ -89,7 +93,10 @@ compiled by the team in `rules/`, not cleaned here.
   altitude: when both exist and disagree, the name decision is kept and counted. The trailhead
   names are taken from the corrected ends after all flips. Trails whose altitudes still disagree
   with their tags are counted by reason.
-- name: "SAT <ref>: <from> – <to>" (decision 2); the OSM name when from or to is missing.
+- name: "SAT <ref>: <from> – <to>" (decision 2), leaving out every "( … )" part of `from` and
+  `to` (e.g. "SAT 630: Aldeno – Cima Verde" for to = "Cima Verde (bivio 636)"); the OSM name
+  when from or to is missing. Trailhead names keep the "(bivio …)" part, which says which trails
+  meet there.
 - `cai_scale` gives difficulty_level (T, E, EE, EEA) and, for EEA, via_ferrata_grade
   (F, PD, D, MD; decision 4). Other values are left empty and printed.
 - length from the tag `distance` (km), else from the geometry; duration and return_duration
@@ -135,9 +142,11 @@ compiled by the team in `rules/`, not cleaned here.
   feeds number their ids independently.
 - type from GTFS `route_type`: 3 → bus, 2 → rail, 5/6/7 → cable_car (the Trento–Sardagna cable
   car is route_type 5).
-- transit_line of a stop: the lines whose trips stop there (stop_times → trips → routes),
-  several values separated by `;` in one cell. Stops served by no trip are kept with an empty
-  transit_line and counted.
+- transit_line of a stop: the lines whose trips stop there (stop_times → trips → routes), in
+  `transport_stop_transit_line.csv`, one row per stop and line (decided with the team on
+  7 Dec 2026): `gtfs_id` of the stop, `transit_line` = `gtfs_id` of the line. Only lines in
+  `routes.txt` are linked. `transport_stop.csv` has one row per stop (gtfs_id, name, latitude,
+  longitude); a stop served by no trip has no link row and is counted.
 - Station entries (location_type 1), if present, are dropped.
 
 ### clean_weather.py (WeatherStation, DailyObservation)
@@ -159,7 +168,9 @@ compiled by the team in `rules/`, not cleaned here.
   `899` = trace with rain → 0; `8//` = more than 98 cm with rain, not coded → empty; `//` or
   `///` = measurement not possible → empty. The script prints a count per code class.
   One row per snow field and day (the latest survey of the day, by `oraDB`).
-  The snow service gives its own last 7 days, so these rows may include the download day.
+  The snow service gives its own last 7 days (here 29 Nov – 6 Dec), so only surveys in the
+  weather observation window are kept (decided with the team on 7 Dec 2026); the others are
+  dropped and counted.
   Snow observations have no data_quality.
 
 ### clean_forecasts.py (ForecastLocation, WeatherForecast)
@@ -167,10 +178,11 @@ compiled by the team in `rules/`, not cleaned here.
   has no ISTAT field, so a venue is matched to `municipality.csv` by its normalised name (lower
   case, no accents, letters and digits only; Italian, Ladin, German and English name against each
   part of the OSM name). municipality = the ISTAT code. Type-2 venues matching no municipality
-  (passes, resort villages such as Madonna di Campiglio) are dropped.
+  (14 passes, Madonna di Campiglio, San Martino di Castrozza, "Trento - collina" and
+  "Trento - Monte Bondone") are dropped, as decided with the team on 7 Dec 2026.
 - Venue type 5: one venue per mountain area and altitude level ("<area> - 1500 m"). The levels
   of one area are one location (type mountain_area, municipality empty); its meteo_report_id is
-  the UUID of the venue of the lowest level, its name the Italian name without the level
+  the UUID of the venue of the lowest level (1500 m; confirmed with the team on 7 Dec 2026), its name the Italian name without the level
   (e.g. "Dolomiti di Brenta"; the English name if there is no Italian one).
 - Venue type 8 (hamlets) shares its municipality's file and is dropped.
 - Forecasts: one row per location, day and altitude level, from the daily steps (`1440`; the
@@ -203,6 +215,23 @@ compiled by the team in `rules/`, not cleaned here.
   European Union and ESA; all rights reserved (free licence with attribution,
   https://registry.opendata.aws/copernicus-dem/).
 
+## Known limitations
+
+- **Trails whose altitudes still disagree with their tags:** 12 trails keep the direction they
+  are drawn in, although the DEM altitude of their ends goes the other way to ascent − descent:
+  6 because |ascent − descent| < 100 m (loops, ridges: the tags hardly say which way is up),
+  3 because their ends are less than 50 m apart in height (DEM noise or the trailhead merge
+  could decide the sign), and 3 because the trailhead names say they are drawn the right way
+  (names win). Accepted by the team on 7 Dec 2026.
+- **DEM altitudes of summits are too low:** for the peaks that OSM tags with `ele`, the DEM
+  reads a median of about 20 m lower, 1 in 10 more than 95 m lower (narrow summits and towers,
+  where a 30 m cell averages the top with the slopes, or an OSM point slightly off the top).
+  The OSM `ele` is kept where it exists; the DEM fills only the missing values.
+- **Generated car park names** use the municipality whose OSM centre is nearest, which is not
+  always the municipality the car park is in, or the place hikers know it by.
+- **Trails below 1,500 m** use the municipality forecast as published, without a height
+  correction (Phase 2 README, decision of 7 Dec 2026).
+
 ## Links computed later
 
 These links are not in the raw data. They are computed from the cleaned files when the KG is
@@ -215,17 +244,18 @@ required_equipment, recommended_equipment.
 
 | Script | Entity type | Before | After | Main reasons dropped |
 |---|---|---|---|---|
-| `clean_trails.py` | Trail | 1,135 | 1,129 | 6 without geometry (relations without ways; 5 of them already reported by download_data.py); direction: 1,076 checked, 17 flipped by names, 51 by altitude, 4 name/altitude conflicts (names kept); 32 still disagree with ascent/descent, below the thresholds |
-| `clean_trails.py` | Trailhead | 2,258 trail ends | 1,898 | ends of different trails closer than 50 m merged |
+| `clean_trails.py` | Trail | 1,135 | 625 | 504 junction-to-junction segments (decision 1); 6 without geometry (relations without ways; 5 of them already reported by download_data.py); 46 without from/to kept. Direction (on all 1,129 trails before the junction drop): 1,076 checked, 17 flipped by names, 51 by altitude, 4 name/altitude conflicts (names kept); 12 kept trails still disagree with ascent/descent (see Known limitations) |
+| `clean_trails.py` | Trailhead | 1,250 ends of the kept trails | 1,106 | ends of different trails closer than 50 m merged |
 | `clean_points_of_interest.py` | PointOfInterest | 6,658 | 6,658 | none (peak 1,974, restaurant 1,511, viewpoint 939, bar 718, cafe 619, attraction 297, lake 252, alpine_hut 187, bivouac 161) |
 | `clean_municipalities.py` | Municipality | 166 | 166 | none |
 | `clean_car_parks.py` | CarPark | 10,882 | 7,043 | closed to the public (decision 9): private 1,929, customers 1,769, no 84, permit 56, residents 1; 308 OSM names, 6,735 generated |
 | `clean_lifts.py` | Lift | 207 | 207 | none (chair_lift 136, gondola 56, cable_car 15); 75 of 414 station altitudes from OSM |
 | `clean_transport.py` | TransportStop | 3,973 | 3,973 | none; every stop is served by a line |
+| `clean_transport.py` | TransportStop – TransitLine (`transport_stop_transit_line.csv`) | 8,103 stop–line pairs | 8,103 | none (every line is in `routes.txt`) |
 | `clean_transport.py` | TransitLine | 165 | 165 | none (bus 163, rail 1, cable_car 1) |
 | `clean_weather.py` | WeatherStation | 262 (207 weather + 55 snow) | 172 (117 weather + 55 snow) | 90 inactive stations without observations in the window |
 | `clean_weather.py` | DailyObservation (weather) | 7,206,439 series rows | 770 | rows outside the window 29 Nov – 5 Dec 2026; the three series are merged into one row per station and day; data_quality plausible 702, estimated 68 |
-| `clean_weather.py` | DailyObservation (snow) | 108 surveys | 108 | none; hs: 108 plain cm; hn: 95 plain cm, 5 × 999 trace → 0, 1 × 800 rain → 0, 7 × `///` → empty |
+| `clean_weather.py` | DailyObservation (snow) | 108 surveys | 92 | 16 outside the observation window 29 Nov – 5 Dec 2026; hs: 92 plain cm; hn: 80 plain cm, 5 × 999 trace → 0, 1 × 8xx with rain, 6 × `//`/`///` → empty |
 | `clean_forecasts.py` | ForecastLocation | 320 venues | 173 (166 municipality + 7 mountain_area) | 108 hamlets; 18 type-2 venues that are not municipalities (passes, resort villages); 28 mountain-area venues = 7 areas × 4 levels |
 | `clean_forecasts.py` | WeatherForecast | 1,164 daily steps | 1,164 | none; 6 days, 6 – 11 Dec 2026 |
-| `clean_elevation.py` | Trail, Trailhead, Lift, PointOfInterest | 1,129 / 1,898 / 207 / 6,658 | same | none dropped; max_altitude 1,129 of 1,129, trailhead altitude 1,898 of 1,898; lift stations 75 from OSM + 339 from the DEM, 5 lifts swapped; POI altitude 2,248 from OSM + 4,410 from the DEM |
+| `clean_elevation.py` | Trail, Trailhead, Lift, PointOfInterest | 625 / 1,106 / 207 / 6,658 | same | none dropped; max_altitude 625 of 625, trailhead altitude 1,106 of 1,106; lift stations 75 from OSM + 339 from the DEM, 5 lifts swapped; POI altitude 2,248 from OSM + 4,410 from the DEM |

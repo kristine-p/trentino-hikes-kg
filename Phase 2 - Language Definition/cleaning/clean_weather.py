@@ -30,7 +30,9 @@ https://aineva.it/wp-content/uploads/Area_istituzionale/DPC/DocumentoF.pdf):
 - HN: plain cm (000 -> 0); 999 = trace (< 0.5 cm) -> 0; 8xx (800-898) = xx cm with rain on the
   fresh snow -> xx (800 = rain, no fresh snow -> 0); 899 = trace with rain -> 0; "8//" = more
   than 98 cm with rain, not coded -> empty; "//" or "///" = measurement not possible -> empty.
-One row per snow field and day (the latest survey of the day, by oraDB).
+One row per snow field and day (the latest survey of the day, by oraDB). Only surveys in the
+weather observation window are kept (the snow service gives its own last 7 days; Kristine's
+review, 7 Dec 2026), the others are dropped and counted.
 """
 import json
 import xml.etree.ElementTree as ET
@@ -184,6 +186,9 @@ def main():
             d = datetime.strptime(s["dataMis"][:10], "%d/%m/%Y").date()
         except (KeyError, ValueError):
             dropped_sv["no valid date"] += 1
+            continue
+        if not start <= d <= end:
+            dropped_sv[f"outside the observation window {start} to {end}"] += 1
             continue
         when = (s.get("dataMis", ""), integer(s.get("oraDB")) or 0)  # oraDB is HMM, e.g. 930
         if (code, d) in latest and latest[(code, d)][0] >= when:

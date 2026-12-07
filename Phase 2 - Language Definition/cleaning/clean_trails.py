@@ -27,7 +27,16 @@ Output  trail.csv, trailhead.csv, trail.geojson
   |DEM(end) - DEM(start)| >= ALT_DIFF_M, it is flipped the same way. Name evidence wins over
   altitude: when both exist and disagree, the name decision is kept and counted.
   The trailhead names are recomputed from the corrected ends after all flips.
-- name: "SAT <ref>: <from> – <to>" (decision 2); the OSM name when from/to are missing.
+- Junction-to-junction segments are dropped (decision 1: a hike has at least one end not at a
+  junction; Kristine's review, 7 Dec 2026). A trail is dropped when BOTH its from and to name a
+  junction ("bivio" or "incrocio", case ignored, as profile_data.py counts them). This is done
+  after the direction check, so their names still count as evidence for the other trails; the
+  trailheads are then merged again from the ends of the kept trails only. Trails without
+  from/to cannot be judged and are kept (counted).
+- name: "SAT <ref>: <from> – <to>" (decision 2), with every "( ... )" part of from and to left
+  out, e.g. "SAT 420A: Le Laste – Trincee" for from "Le Laste (bivio 420)"; the OSM name when
+  from/to are missing. The trailhead names keep the "(bivio ...)" part (it says which trails
+  meet there).
 - cai_scale gives difficulty_level (T, E, EE, EEA) and, for EEA, via_ferrata_grade
   (F, PD, D, MD; decision 4).
 - length from the tag distance (km), else from the geometry; durations to minutes
@@ -51,6 +60,37 @@ TRAILHEAD_MERGE_M = 50  # trail ends closer than this are the same trailhead
 NET_CLIMB_M = 100
 ALT_DIFF_M = 50
 CAI = {"T", "E", "EE", "EEA"}
+JUNCTION = re.compile(r"bivio|incrocio", re.I)
+
+
+def plain(x):
+    """from/to without its "( ... )" parts (also an unclosed one at the end, and a stray ")")."""
+    y = re.sub(r"\s*\([^)]*(\)|$)", " ", x).replace(")", " ")
+    return " ".join(y.split()) or x
+
+
+def merge_ends(ends):
+    """Trailheads from trail ends: an end closer than TRAILHEAD_MERGE_M to an existing
+    trailhead joins the closest one (grid lookup). Returns the points and, per end, its index."""
+    cell = TRAILHEAD_MERGE_M / 111_000 * 2  # degrees, larger than the merge distance
+    grid = defaultdict(list)
+    points, which = [], []
+    for p in ends:
+        gx, gy = int(p[0] / cell), int(p[1] / cell)
+        best = None
+        for dx in (-1, 0, 1):
+            for dy in (-1, 0, 1):
+                for h in grid[(gx + dx, gy + dy)]:
+                    d = haversine(p, points[h])
+                    if d < TRAILHEAD_MERGE_M and (best is None or d < best[0]):
+                        best = (d, h)
+        if best is None:
+            points.append(p)
+            grid[(gx, gy)].append(len(points) - 1)
+            which.append(len(points) - 1)
+        else:
+            which.append(best[1])
+    return points, which
 VF_GRADES = {"F", "PD", "D", "MD"}
 
 
@@ -118,7 +158,7 @@ def main():
         ref = (t.get("ref") or "").strip()
         frm, to = (t.get("from") or "").strip(), (t.get("to") or "").strip()
         if frm and to:
-            name = f"SAT {ref}: {frm} – {to}" if ref else f"{frm} – {to}"
+            name = f"SAT {ref}: {plain(frm)} – {plain(to)}" if ref else f"{plain(frm)} – {plain(to)}"
         else:
             name = t.get("name") or (f"SAT {ref}" if ref else None)
 
@@ -171,26 +211,13 @@ def main():
                           "coordinates": [[[lon, lat] for lat, lon in ln] for ln in lines]}),
         })
 
-    # ---- trailheads: merge trail ends closer than TRAILHEAD_MERGE_M (grid lookup)
-    cell = TRAILHEAD_MERGE_M / 111_000 * 2  # degrees, larger than the merge distance
-    grid = defaultdict(list)
-    heads = []  # {"point": (lat, lon)}
-    for i, role, p, nm in ends:
-        gx, gy = int(p[0] / cell), int(p[1] / cell)
-        best = None
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                for h in grid[(gx + dx, gy + dy)]:
-                    d = haversine(p, heads[h]["point"])
-                    if d < TRAILHEAD_MERGE_M and (best is None or d < best[0]):
-                        best = (d, h)
-        if best is None:
-            heads.append({"point": p})
-            h = len(heads) - 1
-            grid[(gx, gy)].append(h)
-        else:
-            h = best[1]
+    # ---- trailheads of all trails (for the direction check): merge ends closer than TRAILHEAD_MERGE_M
+    points, which = merge_ends([p for _, _, p, _ in ends])
+    heads = [{"point": p} for p in points]
+    coords = {}  # (trail index, role) -> end point as drawn
+    for (i, role, p, nm), h in zip(ends, which):
         trails[i][role] = h
+        coords[(i, role)] = p
 
     # ---- direction: does the trail run from `from` to `to` as drawn?
     def same(x):
@@ -254,8 +281,8 @@ def main():
             by_alt.append(i)
     # trails still contradicting their tags after the check, by reason
     for i, (frm, to) in enumerate(from_to):
-        if i in flipped or i in by_alt:
-            continue
+        if i in flipped or i in by_alt or (JUNCTION.search(frm) and JUNCTION.search(to)):
+            continue  # flipped, or dropped below as a junction-to-junction segment
         asc, desc = trails[i]["ascent"], trails[i]["descent"]
         if asc is None or desc is None or asc == desc:
             continue
@@ -272,11 +299,26 @@ def main():
     for i in flipped + by_alt:
         t = trails[i]
         t["start_point"], t["end_point"] = t["end_point"], t["start_point"]
+        coords[(i, "start_point")], coords[(i, "end_point")] = coords[(i, "end_point")], coords[(i, "start_point")]
         g = features[i]["geometry"]
         if g["type"] == "LineString":
             g["coordinates"].reverse()
         else:
             g["coordinates"] = [part[::-1] for part in reversed(g["coordinates"])]
+    # ---- decision 1: drop junction-to-junction segments, then merge the kept ends again
+    n_all = len(trails)
+    no_from_to = sum(not (frm and to) for frm, to in from_to)
+    keep = [i for i, (frm, to) in enumerate(from_to)
+            if not (JUNCTION.search(frm) and JUNCTION.search(to))]
+    dropped["junction-to-junction segment (from and to both a junction, decision 1)"] = n_all - len(keep)
+    trails = [trails[i] for i in keep]
+    features = [features[i] for i in keep]
+    kept_ends = [coords[(i, r)] for i in keep for r in ("start_point", "end_point")]
+    from_to = [from_to[i] for i in keep]
+    points, which = merge_ends(kept_ends)
+    heads = [{"point": p} for p in points]
+    for k, t in enumerate(trails):
+        t["start_point"], t["end_point"] = which[2 * k], which[2 * k + 1]
     for hd in heads:
         hd["names"] = Counter()
     for i, (frm, to) in enumerate(from_to):
@@ -302,8 +344,9 @@ def main():
     trailheads.sort(key=lambda r: r["identifier"])
 
     report("Trail", len(tags), len(trails), dropped)
-    print(f"Trailhead: {len(ends)} trail ends before cleaning, {len(trailheads)} trailheads after "
-          f"(ends closer than {TRAILHEAD_MERGE_M} m merged)")
+    print(f"   kept without from/to (cannot be judged): {no_from_to}")
+    print(f"Trailhead: {len(kept_ends)} ends of the kept trails before cleaning, {len(trailheads)} "
+          f"trailheads after (ends closer than {TRAILHEAD_MERGE_M} m merged)")
     print(f"   direction: {checked} trails checked (from and to, different ends); flipped by names "
           f"{len(flipped)}, by altitude {len(by_alt)}; name/altitude conflicts (names kept) {conflicts}; "
           f"name tie {ambiguous}, no name evidence {no_evidence}")
