@@ -1,5 +1,13 @@
 # Information gathering – findings
 
+> **Note (7 Dec 2026):** the cleaned data of Phase 2 uses a new download of 6 Dec 2026, so record
+> counts differ slightly from those below (e.g. 1,135 trails instead of 1,128). Changes since:
+> altitudes from the Copernicus DEM GLO-30 tiles (decision 3); decision 1 applied in the cleaning
+> (junction-to-junction segments dropped); altitude removed from Municipality; POI type: alpine huts
+> before amenity, so huts that also serve food stay huts. Current figures and rules:
+> `Phase 2 - Language Definition/cleaning/README.md`. The profile of 25 Nov is
+> `profile_report.md` at commit 4277ab3.
+
 Snapshot: downloaded on **25 Nov 2026** with `download_data.py`; every file with its source, query,
 server and time is listed in `raw/download_log.json`, and `profile_report.md` gives the record counts
 and fill rates. All figures below come from that snapshot (OpenStreetMap is edited daily, so a new
