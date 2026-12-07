@@ -1,0 +1,166 @@
+gtfs_id,short_name,long_name,type
+extra_urban:1,B101,Cavalese-Predazzo-Moena-Canazei-Penia,bus
+extra_urban:102,B501,S.Martino di Castrozza-Fiera di Primiero-Feltre,bus
+extra_urban:106,B504,Canal S.Bovo - Ronco Fosse - Ronco Chiesa,bus
+extra_urban:108,B512,Trento-Borgo Valsugana-Arten-Feltre,bus
+extra_urban:110,B301,Trento-Besenello-Calliano-Rovereto,bus
+extra_urban:116,B506,Fiera di Primiero-Imer-Canal S.Bovo-Caoria,bus
+extra_urban:117,B112,Cavalese - Daiano - Varena,bus
+extra_urban:120,B103,Trento - Civezzano - Sover - Cavalese,bus
+extra_urban:123,B514,Trento-Borgo V.-Arten-Fiera di P.-S. Martino C.,bus
+extra_urban:130,B122,Predazzo-P.sso Rolle-Fiera di P.,bus
+extra_urban:132,B409,Borgo Valsugana -Roncegno Terme -Ronchi,bus
+extra_urban:134,B205,Trento-Vezzano-Sarche-Dro-Arco-Riva,bus
+extra_urban:136,B113,Cavalese - Daiano - Carano - Tesero - Cavalese,bus
+extra_urban:138,B404,Baselga di Pinè - Faida,bus
+extra_urban:151,B116,Trento - Civezzano - S.Agnese - Bosco,bus
+extra_urban:153,B211,Riva del Garda-Tenno-Fiave'-Ponte Arche,bus
+extra_urban:155,B210,Ponte Arche-S.Croce-Cavrasto-Bivedo,bus
+extra_urban:157,B215,Tione-Pieve di Bono-Storo-Baitoni-Ponte Caffaro,bus
+extra_urban:159,B209,Ponte Arche-Lundo,bus
+extra_urban:161,B208,Ponte Arche-S.Lorenzo in B.-Molveno,bus
+extra_urban:164,B213,Pieve di Bono-Castel Condino-Por,bus
+extra_urban:167,B212,Pieve di Bono-Praso-Daone,bus
+extra_urban:169,B406,Borgo Valsugana -Carzano -Strigno -Samone,bus
+extra_urban:171,B214,Riva-Pregasina-Bezzecca-Storo-Pieve di Bono,bus
+extra_urban:175,B204,Trento-Vezzano Apt-Vigo Cavedine-Riva del Garda,bus
+extra_urban:177,B418,Pergine-Kamauz-Frassilongo-S.Felice F.-Hacleri,bus
+extra_urban:179,B417,Pergine -Canezza -Viarago -S.Orsola -Palù,bus
+extra_urban:181,B302,Trento -Ravina -Mattarello -Aldeno -Garniga Terme,bus
+extra_urban:184,B407,Borgo Valsugana - Telve - Torcegno,bus
+extra_urban:186,B303,Trento-V.Vattaro-Centa-Carbonare-Lavarone-Luserna,bus
+extra_urban:188,B423,Pergine Vals.-Ischia-Tenna-Levico Terme,bus
+extra_urban:194,B311,Rovereto-Villa-Nomi-Aldeno,bus
+extra_urban:196,B306,Rovereto-Calliano-Folgaria-Lavarone,bus
+extra_urban:198,B315,Rovereto-Terragnolo-Serrada-Folgaria,bus
+extra_urban:200,B307,Rovereto-Mori-Chizzola-Cornè-Ala-Avio,bus
+extra_urban:203,B314,Rovereto-Riva-Obra di Vallarsa-Ometto,bus
+extra_urban:215,B312,Rovereto-Pozzacchio-Raossi-P.Vallarsa-P.Fugazze,bus
+extra_urban:220,B310,Rovereto-Mori-S.Felice-Ronzo Chienis,bus
+extra_urban:227,B507,Caoria-Canal S.Bovo-Feltre,bus
+extra_urban:229,B230,Trento-Ciago-Monte Terlago-Ranzo-Margone,bus
+extra_urban:231,B305,Rovereto-Mori-Brentonico-Saccone,bus
+extra_urban:233,B319,Besagno-Crosano-Cornè-Saccone,bus
+extra_urban:235,B318,Valle S.Felice-Manzano-Nomesino,bus
+extra_urban:248,B503,Caoria-Fiera P.-Passo Cereda-Sagron-Agordo,bus
+extra_urban:3,B102,Trento -  Cembra - Capriana - Cavalese,bus
+extra_urban:300,B115,Pergine - Civezzano,bus
+extra_urban:309,B425,Pergine Vals.-Masetti-Assizzi-Vignola-Falesina,bus
+extra_urban:311,B511,Siror - Fiera di Primiero - Imer - Masi Imer,bus
+extra_urban:316,B123,Moena-Passo  S.Pellegrino-Falcade,bus
+extra_urban:322,B218,Vigo Cavedine - Masi di Vigo Cavedine,bus
+extra_urban:324,B640,Malè - Rabbi Bagni - Somrabbi,bus
+extra_urban:326,B642,Malè - Folgarida - Madonna di Campiglio,bus
+extra_urban:328,B644,Pellizzano - Menas,bus
+extra_urban:330,B641,Malè - Bolentina,bus
+extra_urban:332,B646,Malè-Mezzana-Fucine-Vermiglio-Passo Tonale,bus
+extra_urban:334,B643,Malè - Mezzana - Marilleva 1400,bus
+extra_urban:336,B645,Mezzana-Fucine-Cogolo-Peio,bus
+extra_urban:340,B107,Mezzolombardo - Roverè della Luna,bus
+extra_urban:343,B106,Mezzocorona Ferrovia - S.Michele - Faedo Pineta,bus
+extra_urban:345,B611,Trento-Mezzocorona-Fai d/Paganella-Andalo-Molveno,bus
+extra_urban:352,R35,FERROVIA TRENTO - MALE' - MEZZANA,rail
+extra_urban:354,B624,Cles - Mechel,bus
+extra_urban:357,B634,Cles - Livo - Bresimo - Lanza di Rumo,bus
+extra_urban:364,B632,Cles - Revò - Castelfondo - Fondo,bus
+extra_urban:366,B620,Mezzolombardo-Campodenno-Denno-Cles,bus
+extra_urban:368,B627,Cles - Dermulo - Coredo - Smarano - Sfruz,bus
+extra_urban:371,B631,Fondo - Tret,bus
+extra_urban:375,B630,Cles -Dermulo -Dambel -Don -Fondo -P.Mendola,bus
+extra_urban:378,B633,Cles - Mostizzolo - Cis,bus
+extra_urban:395,B615,Mezzolombardo - Vigo di Ton -  Toss,bus
+extra_urban:397,B623,Cles - Pavillo - Tuenno - Nanno - Portolo,bus
+extra_urban:401,B625,Mollaro - Priò - Vervò - Tres,bus
+extra_urban:417,B863,Linea 3 integrata:Nago-Torbole-Riva-Arco-Bolognano,bus
+extra_urban:420,B861,Linea 1: Riva -Varone -Arco -S.Giorgio-Brione-Riva,bus
+extra_urban:423,B862,Linea 2: Riva-Brione-S.Giorgio-Arco-Varone-Riva,bus
+extra_urban:494,B403,Trento - Pergine - Baselga di Pinè - Montesover,bus
+extra_urban:503,B335,Rovereto-Ala-Masi d'Avio-Avio-Rovereto,bus
+extra_urban:507,B334,Rovereto-Ala-Sabbionara-Avio-Masi-Rovereto,bus
+extra_urban:520,B401,Trento-Pergine V.-Levico T.-Borgo V.,bus
+extra_urban:522,B405,Borgo V.- Strigno - Castello Tesino,bus
+extra_urban:526,B329,Pergine-Calceranica-Bosentino-V.Vattaro,bus
+extra_urban:549,B461,Linea 1 Pergine Valsugana - Madrano - Nogarè,bus
+extra_urban:55,B104,Trento-S.Michele a/A-Salorno-Egna-Ora-Cavalese,bus
+extra_urban:551,B462,Linea 2 Pergine-Zivignago-Canezza-Viarago-Serso,bus
+extra_urban:552,B466,Linea 6 Pergine Valsugana-Costasavina-Roncogno,bus
+extra_urban:554,B464,Linea 4 Pergine Valsugana - Ischia,bus
+extra_urban:556,B463,Linea 3 Pergine Valsugana-Masetti-Assizzi-Zava,bus
+extra_urban:562,B465,Linea 5 Pergine V-Susà-S.Vito-Canale-S.Caterina,bus
+extra_urban:567,B328,Trento-Pergine-Caldonazzo-Monterovere-Luserna,bus
+extra_urban:580,B336,Ala-Ronchi di Ala-Ponzolotti,bus
+extra_urban:60,B105,Verla - Valternigo - Palu' di Giovo,bus
+extra_urban:604,B120,Cavalese Autostazione - Ospedale,bus
+extra_urban:618,B503,Caoria-Imer-Fiera di Primiero-Voltago-Agordo,bus
+extra_urban:63,B121,Montesover - Sover,bus
+extra_urban:634,B332,Rovereto-Mori-Riva-Arco-Bolognano,bus
+extra_urban:636,B231,Tione-Pinzolo-Madonna di C.-C.C.Magno,bus
+extra_urban:638,B140,AAM: Ora-S.Lugano-Castello di Fiemme-Cavalese,bus
+extra_urban:640,B468,Linea 8: Pergine I.-Ospedale Villa Rosa-Zivignago,bus
+extra_urban:647,B511,Siror - Fiera  P. - Imer - Canal S.B.,bus
+extra_urban:65,B109,Cavalese - Masi di Cavalese,bus
+extra_urban:665,B221,Riva del Garda-Deva-Pranzo-Campi,bus
+extra_urban:67,B111,Cavalese - Carano - Villaggio Veronza,bus
+extra_urban:672,B869,Riva del Garda-Deva-Pranzo-Campi,bus
+extra_urban:687,B261,SU Vallelaghi: Terlago-M.Terlago-Ciago-Lon-Vezzano,bus
+extra_urban:69,B402,Trento - Nogarè - Baselga di Pinè -Montesover,bus
+extra_urban:7,B114,Casatta di Valfloriana - Palu' - Sicina,bus
+extra_urban:703,B621,Trento-Lavis-Zambana-Nave S.Rocco-Mezzolombardo,bus
+extra_urban:71,B201,Trento-Vezzano-Sarche-Tione,bus
+extra_urban:713,B601,Trento-Dermulo-Cles-Malè,bus
+extra_urban:717,B450,Servizio sostitutivo treno-Andata,bus
+extra_urban:73,B216,Tione-Bolbeno-Ragoli-Montagne,bus
+extra_urban:76,B202,Trento-Sardagna-Candriai-Vaneze-Vason-Viote,bus
+extra_urban:78,B203,Vezzano-Ciago-Ranzo-Margone,bus
+extra_urban:80,B206,Trento-Cadine-Sopramonte-Terlago-MTerlago,bus
+extra_urban:84,B429,Centrale - Regnana,bus
+extra_urban:86,B408,Borgo Valsugana - Olle,bus
+extra_urban:90,B415,Levico Terme - Barco - S.Giuliana - Lochere,bus
+extra_urban:92,B431,Baselga di Pinè - S.Mauro,bus
+extra_urban:94,B413,Brusago-Valcava,bus
+extra_urban:96,B428,Bedollo-Svaldi,bus
+extra_urban:98,B410,Borgo Valsugana - Tezze - Primolano,bus
+urban:396,3,Cortesano Gardolo P.Dante Villazzano 3,bus
+urban:400,5,Piazza Dante P.Fiera Povo Oltrecastello,bus
+urban:402,7,Canova Melta Piazza Dante Gocciadoro,bus
+urban:404,8,Centochiavi Piazza Dante Mattarello,bus
+urban:406,9,P.Dante S.Donà Cognola Villamontagna,bus
+urban:408,10,P.Dante Martignano Cognola / Montevaccino,bus
+urban:425,11,Dogana Ftm Via Brennero Gardolo Spini,bus
+urban:466,13,P.Dante Rosmini S.Rocco Povo Polo Soc.,bus
+urban:478,15,Dogana Ftm Interporto Spini Di Gardolo,bus
+urban:484,16,Centochiavi Martignano Cognola Povo,bus
+urban:512,7,Moietto Rosmini Campana Dei Caduti,bus
+urban:531,Fu,Funivia Trento Sardagna,cable_car
+urban:533,C,"Rsa ""S.Bart."" ""Angeli Custodi"" Laste",bus
+urban:535,5/,P.Dante P.Fiera Università Mesiano Povo,bus
+urban:536,1,Ospedale P.Dante Sopramonte,bus
+urban:538,2,Piedic. Stazione Osp.S.Chiara Regione Piedic.,bus
+urban:539,4,Gardolo Roncafort Stazione V.Deg. Mad.Bianca,bus
+urban:541,6,Vela P.Dante Villazzano Grotta,bus
+urban:562,A,Brione Cesari Ospedale Podesta' Brione,bus
+urban:563,B,Ossario Osp. S.Giorgio Osp. Ossario,bus
+urban:566,AB,Via Magazol S.Giorgio Cornacalda,bus
+urban:568,G,Gardolo Gardolo Di Mezzo E Spini,bus
+urban:570,CM,Povo Borino Celva Passo Cimirlo,bus
+urban:578,1,(Volano) Bettini Staz. Lizzana Marco,bus
+urban:580,6,Costa Corso Rosmini S.Giorgio/Ospedale,bus
+urban:582,2,Nomi Villa Lagarina Stazione Mori,bus
+urban:590,3,03 Peders. Brione Stazione Isera (Lenzima),bus
+urban:592,4,Villa Lag. Brione Staz. Isera Lenzima,bus
+urban:594,5,Ospedale Stazione Isera Villa Lagar.,bus
+urban:598,V,Volano Besen. Call. Nomi Pomarolo,bus
+urban:601,P,Castellano Molini Villa Lagarina,bus
+urban:602,S,Savignano Pomarolo,bus
+urban:607,L1,01 Lavis Pressano Nave S.Felice Sorni,bus
+urban:610,L3,03 Lavis Stazione Fs,bus
+urban:612,L4,04 Lavis Zona Industriale Lavis,bus
+urban:613,L2,02 Lavis Pressano Masi Sp.131 Sorni,bus
+urban:615,M,P.Dante V.Cervara Montevaccino,bus
+urban:621,N,Zuffo Via Rosmini Italcementi,bus
+urban:623,19,Stazione Buc M.Baldo Muse Regione,bus
+urban:624,12,P.Dante V.Ghiaie Ravina Romagnano,bus
+urban:626,14,P.Dante Via Sanseverino Belvedere,bus
+urban:629,17,Dogana Ftm V.Bolzano Lavis Lavis Ftm,bus
+urban:634,18,P.Dante Ospedale V.Fersina Lidorno,bus
+urban:636,C,Stazione Fs Clinica Solatrix,bus

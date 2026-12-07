@@ -11,8 +11,8 @@ custom IDs), and cleans the datasets so that their column names and values match
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
 | `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov, 6 Dec 2026) |
 | `language/` | Language Teleontology (OWL, built in Protégé) | to do |
-| `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | to do |
-| `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | to do |
+| `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | done (6 Dec 2026) |
+| `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | done (6 Dec 2026) |
 | `rules/` | Clothing, equipment and warning rules (Equipment, HikingCondition) with their sources | to do |
 
 ## Naming conventions (decided 29 Nov 2026)
@@ -52,9 +52,9 @@ evaluation of the report (initial vs final terms) is counted from this file.
 | `change` | `kept` (same word, at most the spelling changed to N2/N3), `renamed`, `merged` (into a term used elsewhere), `added`, `removed` |
 | `reason` | Why, with the convention or decision it follows |
 
-Counts: entity types 17 → 17; object properties 20 distinct (21 uses) → 19; data properties
-63 distinct (95 uses) → 54 distinct (95 uses: return_duration and data_quality added,
-outAndBackDurationMin and the altitude of Municipality removed).
+Counts: entity types 17 → 17; object properties 20 distinct (21 uses) → 19 distinct (21 uses);
+data properties 63 distinct (95 uses) → 54 distinct (95 uses: return_duration and data_quality
+added, outAndBackDurationMin and the altitude of Municipality removed).
 
 Decisions taken with the term list (29 Nov 2026):
 - `refersTo` (ForecastLocation → Municipality) is merged into `has_municipality`.
