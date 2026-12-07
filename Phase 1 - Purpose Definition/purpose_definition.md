@@ -139,3 +139,8 @@ Applied on 18 Nov 2026 to S2.tex, S3.tex, er_diagram (now 19 relationships) and 
 - Model changes: `refersTo` merged into `has_municipality`; classification attributes merged into `type`;
   `return_duration` and `data_quality` added; `outAndBackDurationMin` removed (derived).
 - The ER figure of report Section 3 (`Documentation/report/images/er_diagram.pdf`) still shows the Phase 1 model.
+
+## Update of 7 Dec 2026 (Language Definition)
+- Municipality loses `altitude` (PFsheet, ER diagram, `terms.csv`): no source (0% in OSM) and no longer
+  needed since the mountain-area forecasts give the temperature at the trail's altitude. Reason in
+  `Phase 2 - Language Definition/README.md`.

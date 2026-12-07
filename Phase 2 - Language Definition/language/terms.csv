@@ -68,7 +68,7 @@ data property,Equipment,description,description,has_description,xsd:string,,kept
 data property,Equipment,source,source,has_source,xsd:string,,kept,citation or URL of the guidance
 data property,Municipality,istatCode,istat_code,has_istat_code,xsd:string,,kept,external code (ISTAT); kept as text to keep leading zeros
 data property,Municipality,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"
-data property,Municipality,altitudeM,altitude,has_altitude,xsd:integer,m,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
+data property,Municipality,altitudeM,,,xsd:integer,m,removed,"no source: OpenStreetMap has no altitude for any of the 166 municipalities (0%); added in Phase 1 to correct a municipality forecast to the trail's height, no longer needed since the mountain-area forecasts (1,500-3,000 m) give the temperature at the trail's altitude (decision 5) (7 Dec 2026)"
 data property,CarPark,carParkId,osm_id,has_osm_id,xsd:string,,merged,"merged into shared osm_id (N5); value ""node/123"", ""way/123"" or ""relation/123"", because OSM numbers are unique only per element type"
 data property,CarPark,name,name,has_name,xsd:string,,kept,display name generated when missing (decision 9)
 data property,CarPark,latitude,latitude,has_latitude,xsd:decimal,decimal degrees (WGS84),kept,"shared term, one per concept (N5)"

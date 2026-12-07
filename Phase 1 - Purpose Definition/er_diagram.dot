@@ -32,7 +32,7 @@ digraph ER {
 
   Municipality [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>Municipality</b></font></td></tr>
-    <tr><td align="left">istat_code<br align="left"/>name<br align="left"/>altitude (m)<br align="left"/></td></tr></table>>];
+    <tr><td align="left">istat_code<br align="left"/>name<br align="left"/></td></tr></table>>];
 
   CarPark [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#C0392B"><font color="white"><b>CarPark</b></font></td></tr>

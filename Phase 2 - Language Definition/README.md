@@ -53,7 +53,8 @@ evaluation of the report (initial vs final terms) is counted from this file.
 | `reason` | Why, with the convention or decision it follows |
 
 Counts: entity types 17 → 17; object properties 20 distinct (21 uses) → 19; data properties
-63 distinct (95 uses) → 54.
+63 distinct (95 uses) → 54 distinct (95 uses: return_duration and data_quality added,
+outAndBackDurationMin and the altitude of Municipality removed).
 
 Decisions taken with the term list (29 Nov 2026):
 - `refersTo` (ForecastLocation → Municipality) is merged into `has_municipality`.
@@ -67,6 +68,16 @@ Decisions taken with the term list (29 Nov 2026):
   its values in the Meteotrentino archive (validated, plausible, not_validated, uncertain, estimated;
   see https://archivio.meteotrentino.it/share/#/info). Codes 151 and 255 mean "missing": the archive
   stores them as 0.0, the cleaning leaves the value empty.
+
+Decision of 7 Dec 2026:
+- `altitude` is removed from Municipality (the term stays for Trailhead, PointOfInterest and
+  WeatherStation). It was added in Phase 1, when the forecasts were assumed to exist only for
+  municipalities, to correct the town temperature to the height of the trail. Since information
+  gathering the mountain-area forecasts (1,500–3,000 m) give the temperature at the trail's altitude
+  (decision 5), and OpenStreetMap has no altitude for any municipality (0%). Clothing advice uses the
+  trail's highest point against the forecast freezing level and snow level, and the mountain-area
+  forecast at the closest altitude level; for trails below 1,500 m the municipality forecast is used
+  as published, without a height correction (a known limitation).
 
 ## `language/language_resource_table.csv`
 
