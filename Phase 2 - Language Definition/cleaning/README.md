@@ -106,9 +106,11 @@ compiled by the team in `rules/`, not cleaned here.
   (decision 3).
 
 ### clean_points_of_interest.py (PointOfInterest)
-- type: `amenity` (restaurant, bar, cafe) is read before `tourism`, so restaurants inside hotels
-  are not lost; then `tourism` (alpine_hut, wilderness_hut → bivouac, viewpoint, attraction),
-  `natural=peak`, `water=lake`. Multi-values such as `restaurant;cafe` take their first known
+- type, in this order (Kristine's correction of the cleaning note, 7 Dec 2026): `tourism`
+  alpine_hut and wilderness_hut → bivouac first, so a hut that also serves food stays a hut; then
+  `amenity` (restaurant, bar, cafe), so restaurants inside hotels are not lost; then the other
+  `tourism` values (viewpoint, attraction); then `natural=peak`, `water=lake`. A hut mapped only
+  as `amenity=restaurant` (no `tourism` tag) stays a restaurant. Multi-values such as `restaurant;cafe` take their first known
   value; odd values fall through to the next tag. Elements without a known type are dropped.
 - osm_id `node/123`, `way/123`, `relation/123` (N5); ways and relations use their center.
 - altitude from the tag `ele` (m, rounded); where it is missing, `clean_elevation.py` fills it
@@ -246,7 +248,7 @@ required_equipment, recommended_equipment.
 |---|---|---|---|---|
 | `clean_trails.py` | Trail | 1,135 | 625 | 504 junction-to-junction segments (decision 1); 6 without geometry (relations without ways; 5 of them already reported by download_data.py); 46 without from/to kept. Direction (on all 1,129 trails before the junction drop): 1,076 checked, 17 flipped by names, 51 by altitude, 4 name/altitude conflicts (names kept); 12 kept trails still disagree with ascent/descent (see Known limitations) |
 | `clean_trails.py` | Trailhead | 1,250 ends of the kept trails | 1,106 | ends of different trails closer than 50 m merged |
-| `clean_points_of_interest.py` | PointOfInterest | 6,658 | 6,658 | none (peak 1,974, restaurant 1,511, viewpoint 939, bar 718, cafe 619, attraction 297, lake 252, alpine_hut 187, bivouac 161) |
+| `clean_points_of_interest.py` | PointOfInterest | 6,658 | 6,658 | none (peak 1,974, restaurant 1,463, viewpoint 939, bar 717, cafe 619, attraction 297, lake 252, alpine_hut 235, bivouac 162) |
 | `clean_municipalities.py` | Municipality | 166 | 166 | none |
 | `clean_car_parks.py` | CarPark | 10,882 | 7,043 | closed to the public (decision 9): private 1,929, customers 1,769, no 84, permit 56, residents 1; 308 OSM names, 6,735 generated |
 | `clean_lifts.py` | Lift | 207 | 207 | none (chair_lift 136, gondola 56, cable_car 15); 75 of 414 station altitudes from OSM |

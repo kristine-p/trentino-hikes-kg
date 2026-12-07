@@ -6,11 +6,15 @@
 Input   raw/osm_poi.json
 Output  point_of_interest.csv
 
-- type: amenity (restaurant, bar, cafe) is read before tourism, so restaurants inside
-  hotels are not lost; then tourism (alpine_hut, wilderness_hut -> bivouac, viewpoint,
-  attraction), natural=peak, water=lake. Multi-values such as "restaurant;cafe" take
-  their first known value; odd values (e.g. "yes", "Apres_Ski,_Caffe") fall through to
-  the next tag. Elements without a known type are dropped.
+- type, in this order:
+  1. tourism alpine_hut, wilderness_hut -> bivouac: a mountain hut that also serves food
+     (amenity=restaurant) stays a hut (Kristine's review, 7 Dec 2026; e.g. Rifugio Viote);
+  2. amenity (restaurant, bar, cafe), so restaurants inside hotels are not lost;
+  3. the other tourism values (viewpoint, attraction);
+  4. natural=peak, water=lake.
+  Multi-values such as "restaurant;cafe" take their first known value; odd values (e.g.
+  "yes", "Apres_Ski,_Caffe") fall through to the next tag. Elements without a known type
+  are dropped.
 - osm_id "node/123", "way/123", "relation/123" (N5); ways and relations use their center.
 - altitude from the tag ele (m, rounded); opening_hours as in OSM.
 """
@@ -20,8 +24,8 @@ from collections import Counter
 from common import args, coord, integer, load_osm, osm_id, osm_point, report, write_csv
 
 AMENITY = {"restaurant": "restaurant", "bar": "bar", "cafe": "cafe"}
-TOURISM = {"alpine_hut": "alpine_hut", "wilderness_hut": "bivouac",
-           "viewpoint": "viewpoint", "attraction": "attraction"}
+HUT = {"alpine_hut": "alpine_hut", "wilderness_hut": "bivouac"}
+TOURISM = {"viewpoint": "viewpoint", "attraction": "attraction"}
 
 
 def first_known(value, mapping):
@@ -33,7 +37,8 @@ def first_known(value, mapping):
 
 
 def poi_type(t):
-    return (first_known(t.get("amenity"), AMENITY)
+    return (first_known(t.get("tourism"), HUT)
+            or first_known(t.get("amenity"), AMENITY)
             or first_known(t.get("tourism"), TOURISM)
             or ("peak" if t.get("natural") == "peak" else None)
             or ("lake" if t.get("water") == "lake" else None))
