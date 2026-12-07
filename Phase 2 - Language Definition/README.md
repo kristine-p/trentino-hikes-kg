@@ -53,8 +53,9 @@ evaluation of the report (initial vs final terms) is counted from this file.
 | `reason` | Why, with the convention or decision it follows |
 
 Counts: entity types 17 → 17; object properties 20 distinct (21 uses) → 19 distinct (21 uses);
-data properties 63 distinct (95 uses) → 54 distinct (95 uses: return_duration and data_quality
-added, outAndBackDurationMin and the altitude of Municipality removed).
+data properties 63 distinct (95 uses) → 55 distinct (98 uses: return_duration, data_quality and
+season added, description and source also used by HikingCondition, outAndBackDurationMin and the
+altitude of Municipality removed).
 
 Decisions taken with the term list (29 Nov 2026):
 - `refersTo` (ForecastLocation → Municipality) is merged into `has_municipality`.
@@ -70,6 +71,13 @@ Decisions taken with the term list (29 Nov 2026):
   stores them as 0.0, the cleaning leaves the value empty.
 
 Decisions of 7 Dec 2026:
+- Rules data (the clothing, equipment and warning rules sheet): `season` is added to HikingCondition
+  (summer, winter, spring_autumn, any; aligned to UKC-73428); the season rules are conditions with a
+  season and no variable. The message to the hiker goes into `description` and the source of a rule
+  into `source`, both shared terms now also used by HikingCondition. The difficulty filter of the ice
+  rule (EE, EEA only) is dropped: ice matters on every trail. The sheet's type, data source and status
+  columns and the avalanche rule (future improvement) stay out of the KG and are documented with the
+  rules data. Agreed with the team on 7 Dec 2026.
 - Trailhead covers both ends of every hike: the access points and, for hikes with one junction
   end, the junction where an out-and-back hike turns around (377 of the 1,106 trailheads in the
   6 Dec 2026 data). The gloss in the Language Resource Table says so; the UKC alignment stays.
@@ -84,8 +92,8 @@ Decisions of 7 Dec 2026:
 
 ## `language/language_resource_table.csv`
 
-One row per distinct final term of `terms.csv` (17 entity types, 19 object properties, 54 data
-properties = 90 terms), in the format of the Language Resource Table of Lecture 17
+One row per distinct final term of `terms.csv` (17 entity types, 19 object properties, 55 data
+properties = 91 terms), in the format of the Language Resource Table of Lecture 17
 (concept ID, word, gloss).
 
 | Column | Meaning |
@@ -106,14 +114,14 @@ Counts (6 Dec 2026):
 |---|---|---|---|---|
 | Entity types | 17 | 9 | 1 | 7 |
 | Object properties | 19 | 5 | 0 | 14 |
-| Data properties | 54 | 16 | 1 | 37 |
-| **Total** | **90** | **30** | **2** | **58** |
+| Data properties | 55 | 17 | 1 | 37 |
+| **Total** | **91** | **31** | **2** | **58** |
 
 Custom IDs `THKG26-01` … `THKG26-55` are numbered in table order (entity types, object properties, data properties).
 An object property named after its range entity type (N3) has the same concept and ID as that entity type:
 `has_municipality` (UKC-45537), `has_transit_line` (UKC-24387), `has_weather_station` (UKC-45443),
 `has_difficulty_level` (THKG26-01), `has_incline_category` (THKG26-03), `has_forecast_location` (THKG26-06).
-So the 58 custom terms have 55 distinct custom IDs, and the 90 terms have 84 distinct concept IDs.
+So the 58 custom terms have 55 distinct custom IDs, and the 91 terms have 85 distinct concept IDs.
 26 custom terms are placed under an existing concept in `broader_concept_id`.
 
 Alignment procedure (Lecture 17), followed for every everyday word:

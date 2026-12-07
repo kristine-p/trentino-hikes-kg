@@ -134,3 +134,6 @@ data property,HikingCondition,variable,variable,has_variable,xsd:string,,kept,th
 data property,HikingCondition,operator,operator,has_operator,xsd:string,,kept,"comparison: <, <=, >, >="
 data property,HikingCondition,threshold,threshold,has_threshold,xsd:decimal,unit of the variable,kept,
 data property,HikingCondition,windowDays,time_window,has_time_window,xsd:integer,days,renamed,unit out of the name (N4)
+data property,HikingCondition,,season,has_season,xsd:string,,added,"rules sheet column Season (decided 7 Dec 2026): the season in which a condition applies; values summer, winter, spring_autumn, any; the season rules S1–S3 are conditions with a season and no variable"
+data property,HikingCondition,,description,has_description,xsd:string,,added,"shared term (N5): the message shown to the hiker (rules sheet column ""Message to the user""; decided 7 Dec 2026)"
+data property,HikingCondition,,source,has_source,xsd:string,,added,shared term (N5): the source of the rule (rules sheet column Source; decided 7 Dec 2026)

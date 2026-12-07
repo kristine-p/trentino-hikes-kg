@@ -144,3 +144,4 @@ Applied on 18 Nov 2026 to S2.tex, S3.tex, er_diagram (now 19 relationships) and 
 - Municipality loses `altitude` (PFsheet, ER diagram, `terms.csv`): no source (0% in OSM) and no longer
   needed since the mountain-area forecasts give the temperature at the trail's altitude. Reason in
   `Phase 2 - Language Definition/README.md`.
+- HikingCondition gets `season`, `description` and `source` (rules data, agreed 7 Dec 2026).

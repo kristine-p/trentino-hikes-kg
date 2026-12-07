@@ -72,7 +72,7 @@ digraph ER {
 
   HikingCondition [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3">
     <tr><td bgcolor="#2E8B57"><font color="white"><b>HikingCondition</b></font></td></tr>
-    <tr><td align="left">name (e.g. recent_heavy_rain)<br align="left"/>variable<br align="left"/>operator<br align="left"/>threshold (unit of the variable)<br align="left"/>time_window (days)<br align="left"/></td></tr></table>>];
+    <tr><td align="left">name (e.g. recent_heavy_rain)<br align="left"/>variable<br align="left"/>operator<br align="left"/>threshold (unit of the variable)<br align="left"/>time_window (days)<br align="left"/>season (summer, winter, spring_autumn, any)<br align="left"/>description<br align="left"/>source<br align="left"/></td></tr></table>>];
 
   // ---------- relationships ----------
   Trail -> DifficultyLevel [label="has_difficulty_level"];
