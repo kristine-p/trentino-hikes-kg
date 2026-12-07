@@ -1,7 +1,9 @@
 # Information gathering
 
 - `findings.md` – what each data source contains, coverage of the CQs, open decisions
-- `download_data.py` – downloads all raw datasets into `raw/` (Python standard library only)
+- `download_data.py` – downloads all raw datasets into `raw/` (Python standard library only);
+  groups `osm`, `gtfs`, `meteo`, `forecast`, `dem` (Copernicus DEM GLO-30 tiles of the province,
+  ~175 MB, into `raw/dem/`, used by the Phase 2 script `clean_elevation.py`)
 - `profile_data.py` – writes `profile_report.md` with record counts and fill rates
   (needs pandas and pyarrow from the root `requirements.txt` for the Parquet weather files)
 
@@ -9,7 +11,7 @@
 First set up and activate the project environment (root README, "Setup"). Then, from the
 repository root:
 ```
-python "Phase 1 - Purpose Definition/information_gathering/download_data.py"          # all: osm gtfs meteo forecast (~10-20 min)
+python "Phase 1 - Purpose Definition/information_gathering/download_data.py"          # all: osm gtfs meteo forecast dem (~10-20 min)
 python "Phase 1 - Purpose Definition/information_gathering/download_data.py" meteo    # one group only
 python "Phase 1 - Purpose Definition/information_gathering/profile_data.py"
 ```

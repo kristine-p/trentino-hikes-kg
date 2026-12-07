@@ -4,3 +4,6 @@
 # Phase 1 – information gathering: read the Parquet weather files (profile_data.py)
 pandas>=2.0
 pyarrow>=14.0
+
+# Phase 2 – cleaning: read the Copernicus DEM tiles (clean_elevation.py)
+rasterio>=1.3

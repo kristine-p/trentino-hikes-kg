@@ -38,6 +38,7 @@ The project follows the **iTelos** methodology. This repository is based on the 
 | Weather stations, daily rain and temperature | [Meteotrentino archive](https://archivio.meteotrentino.it) | CC BY 4.0 |
 | Snow fields | [Meteotrentino open data](https://dati.trentino.it/dataset/dati-recenti-dei-campi-neve) | CC BY 4.0 |
 | Weather forecasts | [meteo.report open data](https://meteo.report/open_data/forecasts/trentino.json) | CC BY 4.0 |
+| Altitudes (trails, trailheads, lifts, points of interest) | [Copernicus DEM GLO-30](https://registry.opendata.aws/copernicus-dem/) | free, attribution required |
 
 Details, coverage of the competency questions and open decisions:
 `Phase 1 - Purpose Definition/information_gathering/findings.md`.
@@ -56,6 +57,9 @@ Details, coverage of the competency questions and open decisions:
   - Weather, snow and station data: Provincia Autonoma di Trento – Meteotrentino, CC BY 4.0.
   - Forecasts: meteo.report open data (Euregio weather services), CC BY 4.0.
   - Public transport: Trentino Trasporti S.p.A., CC BY 4.0.
+  - Altitudes: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014
+    and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union
+    and ESA; all rights reserved.
 
 ## Setup
 

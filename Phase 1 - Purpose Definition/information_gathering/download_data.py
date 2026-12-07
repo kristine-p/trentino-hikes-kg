@@ -17,8 +17,14 @@ Groups
   meteo   Meteotrentino: station catalogue, daily rain / min / max temperature
           (archivio.meteotrentino.it), snow fields (list + last 7 days)
   forecast  meteo.report local forecasts (list of venues + one file per venue)
+  dem     Copernicus DEM GLO-30 elevation tiles (Cloud Optimized GeoTIFF, 1x1 degree,
+          ~40 MB each) covering the Province of Trento, into raw/dem/ (used by
+          Phase 2 clean_elevation.py)
 
-All sources are CC BY 4.0 (Meteotrentino, Trentino Trasporti) or ODbL (OSM).
+All sources are CC BY 4.0 (Meteotrentino, Trentino Trasporti, meteo.report) or ODbL (OSM);
+the Copernicus DEM is free with attribution ("Copernicus DEM GLO-30, produced using
+Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+provided under COPERNICUS by the European Union and ESA; all rights reserved").
 """
 import json
 import sys
@@ -90,6 +96,13 @@ SNOW = {
     "snow_last7days.xml": "https://dati.meteotrentino.it/service.asmx/tuttiUltimiRilieviNeve",
 }
 FORECAST_INDEX = "https://meteo.report/open_data/forecasts/trentino.json"
+# Copernicus DEM GLO-30 on AWS Open Data (https://registry.opendata.aws/copernicus-dem/)
+DEM_URL = ("https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N{lat:02d}_00_E{lon:03d}_00_DEM/"
+           "Copernicus_DSM_COG_10_N{lat:02d}_00_E{lon:03d}_00_DEM.tif")
+# Bounding box of the Province of Trento (south, west, north, east) in degrees, rounded
+# outwards from the OSM boundary (lat 45.67-46.54, lon 10.38-11.97) with a margin, so that
+# lift and trail points just outside the border are covered too.
+TRENTINO_BBOX = (45.6, 10.3, 46.6, 12.0)
 
 
 def now():
@@ -255,7 +268,23 @@ def get_forecast(log):
         time.sleep(0.2)
 
 
-GROUPS = {"osm": get_osm, "gtfs": get_gtfs, "meteo": get_meteo, "forecast": get_forecast}
+def dem_tiles(bbox=TRENTINO_BBOX):
+    """(lat, lon) of the south-west corners of the 1x1 degree tiles that cover the bbox."""
+    import math
+    s, w, n, e = bbox
+    return [(lat, lon) for lat in range(math.floor(s), math.ceil(n))
+            for lon in range(math.floor(w), math.ceil(e))]
+
+
+def get_dem(log):
+    for lat, lon in dem_tiles():
+        url = DEM_URL.format(lat=lat, lon=lon)
+        name = f"dem/{url.rsplit('/', 1)[-1]}"
+        print(f"-> DEM {name}")
+        save(name, fetch(url), url, log, note="Copernicus DEM GLO-30, 1 arc-second (~30 m), EGM2008 heights")
+
+
+GROUPS = {"osm": get_osm, "gtfs": get_gtfs, "meteo": get_meteo, "forecast": get_forecast, "dem": get_dem}
 
 if __name__ == "__main__":
     args = sys.argv[1:]
