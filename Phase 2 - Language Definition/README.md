@@ -69,7 +69,10 @@ Decisions taken with the term list (29 Nov 2026):
   see https://archivio.meteotrentino.it/share/#/info). Codes 151 and 255 mean "missing": the archive
   stores them as 0.0, the cleaning leaves the value empty.
 
-Decision of 7 Dec 2026:
+Decisions of 7 Dec 2026:
+- Trailhead covers both ends of every hike: the access points and, for hikes with one junction
+  end, the junction where an out-and-back hike turns around (377 of the 1,106 trailheads in the
+  6 Dec 2026 data). The gloss in the Language Resource Table says so; the UKC alignment stays.
 - `altitude` is removed from Municipality (the term stays for Trailhead, PointOfInterest and
   WeatherStation). It was added in Phase 1, when the forecasts were assumed to exist only for
   municipalities, to correct the town temperature to the height of the trail. Since information
