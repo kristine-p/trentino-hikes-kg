@@ -1,0 +1,8 @@
+Source ID,Source,Used for,Link
+SRC1,Visit Trentino – Caution in the mountains (winter FAQs),Layered clothing; check the forecast 48 h before; match the hike to the least experienced member,https://www.visittrentino.info/en/articles/ski-and-fun/caution-in-the-mountains-winter-faqs
+SRC2,"CAI difficulty scale (T, E, EE, EEA)",Equipment per difficulty,to add
+SRC3,SAT / mountain rescue safety guidance,"Clothing, equipment and weather rules",to add
+SRC4,Meteotrentino archive,Daily rain and temperature,https://archivio.meteotrentino.it
+SRC5,meteo.report forecasts (Euregio),"Rain probability, temperatures, freezing level, snow line, wind",https://meteo.report/open_data/forecasts/trentino.json
+SRC6,Euregio avalanche report,Avalanche danger (future improvement),https://avalanche.report
+SRC7,Team decision,Draft thresholds until verified with a source,–

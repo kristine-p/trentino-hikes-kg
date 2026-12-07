@@ -1,0 +1,12 @@
+Variable,Meaning,Unit,Data source,Status
+season,Season of the reference date,–,derived from the reference date,Season dates to define
+difficulty,"Trail difficulty: T, E, EE, EEA",–,OSM SAT trails (cai_scale),OK
+daily_precip_mm,"Daily precipitation at the nearest station (09–09, solar time)",mm,"Meteotrentino archive, series 10.75",OK
+forecast_rain_probability,Probability of rain on the day of the hike,%,meteo.report (rain_probability),OK
+forecast_temperature_max_c,Maximum temperature on the day of the hike,°C,meteo.report (temperature_maximum),OK
+forecast_freezing_level_m,Altitude of the 0 °C level,m,meteo.report (freezing_level),OK
+forecast_snow_level_m,Snow line,m,meteo.report (snow_level),OK
+forecast_wind_gust,Strongest wind gust on the day of the hike,to check,meteo.report (wind_gust),Unit to check
+trail_max_altitude_m,Highest point of the trail,m,to compute (elevation source not decided),Open decision
+fresh_snow_last_7_days_cm,Fresh snow at the nearest snow field,cm,Meteotrentino snow fields (hn),Winter only
+avalanche_danger_level,Euregio danger level for the trail's region and altitude band,1–5,Euregio avalanche bulletin (CAAMLv6 JSON),Future improvement
