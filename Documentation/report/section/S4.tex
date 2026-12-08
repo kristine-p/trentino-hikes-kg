@@ -204,7 +204,19 @@ The Language Resource Table is formalized as the language teleontology \texttt{t
 
 \noindent The file is not edited by hand: the script \texttt{build\_language\_teleontology.py} generates it from \texttt{language\_resource\_table.csv}, so that the OWL file and the table cannot drift apart, and it stops if a term of \texttt{terms.csv} has no row in the table or if the etypes that use a term differ between the two files. Following Lecture~19, the language teleontology has no domains and ranges: they are added in the knowledge teleontology of Phase~3. A first version of the script that already wrote them from \texttt{terms.csv} was kept as the starting point of Phase~3. Following Lecture~13, the teleontology was built on UKC rather than on one of the reference teleontologies of the course.
 
-\noindent \textcolor{red}{[To add: the Prot\'eg\'e screenshots of the classes, object properties and data properties, with the element counts shown by Prot\'eg\'e.]}
+\noindent Figure~\ref{fig:ltlo-protege} shows the teleontology opened in Prot\'eg\'e. Its ontology metrics list 17 classes, 19 object properties, 55 data properties and 4 annotation properties, the counts of the Language Resource Table.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{ltlo_classes}\\
+\small (a) Classes, with the annotations of Trail\\[8pt]
+\includegraphics[width=\linewidth]{ltlo_object_properties}\\
+\small (b) Object properties, with the annotations of \texttt{has\_municipality}\\[8pt]
+\includegraphics[width=\linewidth]{ltlo_data_properties}\\
+\small (c) Data properties (the list continues with \texttt{has\_via\_ferrata\_grade} and \texttt{has\_wind\_gust}), with the annotations of \texttt{has\_ascent}
+\caption{The language teleontology in Prot\'eg\'e: each element has its word as label, its gloss and concept ID as comment, and the alignment status, concept ID and, for custom terms and same-concept properties, the alignment note as annotations.}
+\label{fig:ltlo-protege}
+\end{figure}
 
 \subsection{Data Layer}
 \label{sec:data-layer}
@@ -261,7 +273,7 @@ The rules data is the only dataset compiled by the team rather than downloaded: 
     \item \textbf{Two values compared}: the ice and snow rules compare the forecast freezing level and snow level with the highest point of each trail, which differs from trail to trail. Since \texttt{threshold} is a number, the variable is the difference, compared with 0: \texttt{freezing\_level - max\_altitude} $<$ 0. Because the forecast gives a snow level also on dry days, the snow rule counts it only on days with forecast precipitation.
     \item \textbf{Rain}: a single rule, a total of at least 30\,mm in the last 3 days, replaces ``at least 10\,mm on each day'', so that a single heavy downpour also gives the warning.
     \item \textbf{New and changed rules}: a frost rule for the valleys (minimum temperature of the municipality forecast below 0\,\textdegree C), which covers temperature inversions that the freezing level misses; the wind rule received its threshold (gusts of at least 50\,km/h, Beaufort level 7, at which walking on exposed ridges becomes unsafe); the ice rule applies in every season and on every trail, not only in summer on EE and EEA trails; a new rule warns about snow already on the ground (snow depth above 0\,cm at the trail's nearest snow station, which may lie lower or higher than the trail); the avalanche rule is left as a future improvement.
-    \item \textbf{Variables} are named after the properties of the KG they test (\texttt{precipitation\_probability}, \texttt{wind\_gust}), without units.
+    \item \textbf{Variables} are named after the properties of the KG they test (\texttt{precipitation\_probability}, \texttt{wind\_gust}), without units. A variable computed from several values is named after the properties it combines: a total over the time window (\texttt{precipitation\_total}) or a difference (\texttt{snow\_level - max\_altitude}). The file \texttt{variables.csv} gives, for each variable, its meaning, unit and the properties it is taken from.
 \end{itemize}
 
 \noindent The incline categories had no limits in Phase~1. They were set from two Trentino route descriptions (an 8\% route described as ``easy for the trained hiker'', an 18\% route described as having ``very steep slopes''), from a published trail grading scheme with the same gradient bands, and from the gradients of our trails (Table~\ref{tab:incline}). The clothing and equipment items are based mainly on the Visit Trentino guide ``Caution in the mountains'', made with SAT and the Trentino Alpine Rescue. The difficulty levels and their equipment follow the official classification of the Club Alpino Italiano (2021). Three thresholds (rain 30\,mm, rain probability 50\%, heat 28\,\textdegree C) still lack a source and are marked as such in the files. Table~\ref{tab:conditions} lists the resulting hiking conditions.
