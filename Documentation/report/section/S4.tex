@@ -258,9 +258,9 @@ The rules data is the only dataset compiled by the team rather than downloaded: 
 \noindent The free-text recommendations were split into 24 equipment items, each of type gear or clothing, and references such as ``as E, plus trekking poles'' were written out. Where a rule's columns did not fit the model, the team decided as follows (on 7 and 8 December 2026):
 \begin{itemize}
     \item \textbf{Season}: the term \texttt{season} was added to HikingCondition (summer, winter, spring\_autumn or any, by meteorological season). The three season rules are conditions with a season and no variable: they hold for the whole season.
-    \item \textbf{Two values compared}: the ice and snow rules compare the forecast freezing level and snow level with the highest point of each trail, which differs from trail to trail. Since \texttt{threshold} is a number, the variable is the difference, compared with 0: \texttt{freezing\_level - max\_altitude} $<$ 0.
+    \item \textbf{Two values compared}: the ice and snow rules compare the forecast freezing level and snow level with the highest point of each trail, which differs from trail to trail. Since \texttt{threshold} is a number, the variable is the difference, compared with 0: \texttt{freezing\_level - max\_altitude} $<$ 0. Because the forecast gives a snow level also on dry days, the snow rule counts it only on days with forecast precipitation.
     \item \textbf{Rain}: a single rule, a total of at least 30\,mm in the last 3 days, replaces ``at least 10\,mm on each day'', so that a single heavy downpour also gives the warning.
-    \item \textbf{New and changed rules}: a frost rule for the valleys (minimum temperature of the municipality forecast below 0\,\textdegree C), which covers temperature inversions that the freezing level misses; the wind rule received its threshold (gusts of at least 50\,km/h, Beaufort level 7, at which walking on exposed ridges becomes unsafe); the ice rule applies in every season and on every trail, not only in summer on EE and EEA trails; the avalanche rule is left as a future improvement.
+    \item \textbf{New and changed rules}: a frost rule for the valleys (minimum temperature of the municipality forecast below 0\,\textdegree C), which covers temperature inversions that the freezing level misses; the wind rule received its threshold (gusts of at least 50\,km/h, Beaufort level 7, at which walking on exposed ridges becomes unsafe); the ice rule applies in every season and on every trail, not only in summer on EE and EEA trails; a new rule warns about snow already on the ground (snow depth above 0\,cm at the trail's nearest snow station, which may lie lower or higher than the trail); the avalanche rule is left as a future improvement.
     \item \textbf{Variables} are named after the properties of the KG they test (\texttt{precipitation\_probability}, \texttt{wind\_gust}), without units.
 \end{itemize}
 
@@ -298,10 +298,11 @@ spring\_autumn\_clothing & spring\_autumn & -- & Mornings and evenings are cold 
 recent\_heavy\_rain & any & precipitation\_total >= 30 (last 3 days) & It has rained a lot in the last 3 days: the trail may be muddy and slippery. & Hiking boots, Gaiters, Spare socks, Waterproof and windproof jacket \\ \hline
 rain\_likely & any & precipitation\_probability >= 50 & Rain is likely on the day of the hike. & Waterproof and windproof jacket, Backpack cover \\ \hline
 freezing\_on\_trail & any & freezing\_level - max\_altitude < 0 & Freezing temperatures are forecast on the highest part of the trail: watch out for ice. & Warm mid-layer, Gloves, Warm hat \\ \hline
-snow\_on\_trail & any & snow\_level - max\_altitude < 0 & Snow is possible on the high section of the trail: bring microspikes if it may be icy. & Trekking poles, Microspikes \\ \hline
+snow\_on\_trail & any & snow\_level - max\_altitude < 0 (days with precipitation) & Snowfall is forecast down to below the top of the trail: bring microspikes if it may be icy. & Trekking poles, Microspikes \\ \hline
 hot\_day & summer & max\_temperature >= 28 & Hot day: bring extra water and start early. & Water, Sun hat \\ \hline
 strong\_wind & any & wind\_gust >= 50 & Strong gusts are forecast: be careful on ridges and exposed sections. & Waterproof and windproof jacket \\ \hline
 valley\_frost & any & min\_temperature < 0 & Frost is forecast in the valley: low parts of the trail may be icy in the morning. & Warm mid-layer, Gloves \\ \hline
+snow\_on\_ground & any & snow\_depth > 0 (nearest snow station) & There is snow on the ground near this trail: expect snow or ice on the path. & Hiking boots, Gaiters, Trekking poles, Microspikes \\ \hline
 \end{longtable}
 }
 

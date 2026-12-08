@@ -11,7 +11,7 @@ team's own data, not downloaded: they are edited by hand here, in the repository
 | `experience_levels.csv` | beginner, experienced, and the difficulty levels that suit each |
 | `incline_categories.csv` | gentle, moderate, steep: maximum gradient and maximum ascent |
 | `equipment.csv` | One row per item, type `gear` or `clothing`, with its source |
-| `rules.csv` | Season rules S1–S3 and weather rules W1–W7 (HikingCondition), avalanche rule A1 (future improvement) |
+| `rules.csv` | Season rules S1–S3 and weather rules W1–W8 (HikingCondition), avalanche rule A1 (future improvement) |
 | `variables.csv` | The variables the rules test: meaning, unit, which entity and property they come from, Phase 1 name |
 | `sources.csv` | Where the rules and limits come from (SRC1–SRC12) |
 
@@ -25,6 +25,11 @@ exist in `equipment.csv` (or be a CAI code / source ID): `clean_rules.py` stops 
   The threshold has the unit of the variable (`variables.csv`).
 - **Two values compared** (ice W3, snow W4): the variable is a difference, e.g.
   `freezing_level - max_altitude < 0` = the freezing level is below the trail's highest point.
+- **Computed variables** (W1, W3, W4) are defined in `variables.csv`. W4's variable has a value
+  only on days with forecast precipitation > 0, since the forecast gives a snow level on dry days too
+  (on dry days the rule does not fire).
+- **Snow on the ground** (W8): `snow_depth` of the latest observation at the trail's nearest snow
+  station, so W8 covers snow that is already lying and W4 snow that is falling.
 - **time_window** (only W1): `precipitation_total` is the total over the last `time_window` days.
 - **season**: meteorological seasons of the hike date: winter December–February, summer
   June–August, spring_autumn March–May and September–November; `any` = all year.
@@ -42,7 +47,7 @@ Decided on 8 Dec 2026:
 
 | Topic | Decision | Reason |
 |---|---|---|
-| Incline limits | gentle: up to 100 m/km and 500 m ascent; moderate: up to 150 m/km and 1,000 m; steep: above | Phase 1 gave no numbers. Calibrated on Trentino examples (SRC10: Val Gola, about 18 %, "very steep"; SRC11: about 8 %, "easy for the trained hiker") and a grading scheme with the same bands (SRC12); our 545 trails with ascent and length split into about 175 / 160 / 210 |
+| Incline limits | gentle: up to 100 m/km and 500 m ascent; moderate: up to 150 m/km and 1,000 m; steep: above | Phase 1 gave no numbers. Calibrated on Trentino examples (SRC10: Val Gola, about 18 %, "very steep"; SRC11: about 8 %, "easy for the trained hiker") and a grading scheme with the same bands (SRC12); our 545 trails with ascent and length split into 102 / 155 / 288 (both limits apply; length and duration stay separate filters in the queries) |
 | W1 rain | one rule: total precipitation ≥ 30 mm over the last 3 days | catches both several rainy days and a single downpour; replaces "≥ 10 mm on each day" |
 | W3, W4 | variable = difference with the trail's highest point, compared with 0 | `threshold` must be a number, the comparison value differs per trail |
 | W3 season | `any` (was `summer` in Phase 1) | ice on the high parts of a trail matters in spring and autumn too |
@@ -50,6 +55,9 @@ Decided on 8 Dec 2026:
 | W7 (new) | valley minimum temperature < 0 °C → frost warning | covers frost in valleys during temperature inversions, which the freezing level misses |
 | Variable names | the property names of the KG (`precipitation_probability`, …), no units in names | each rule points at the property it tests; old names kept in `variables.csv` |
 | Equipment | the sheet's recommendation texts split into 24 items; "As E, plus …" written out | one item per row, linked to levels and rules |
+| W4 snow | the snow level counts only on days with forecast precipitation > 0 | the forecast gives a snow level on dry days too (866 of 1,164 rows), so W4 warned about snow when none was falling |
+| W8 (new) | snow depth > 0 cm at the trail's nearest snow station → snow on the ground | CQ11 asks about snow already lying, which W4 (falling snow) does not cover; the station may lie lower or higher than the trail |
+| Experienced hikers | suitable levels T, E, EE, EEA (were EE, EEA) | "suitable" means a level the hiker can manage (gloss of `suitable_difficulty_level`); CQ2 can still sort or filter on EE, EEA |
 | Sources | SRC2: the official CAI classification of difficulty (2021). SRC3 and SRC8 (Visit Trentino "Caution in the mountains", made with SAT and the Trentino Alpine Rescue) fill the former gap "SAT / mountain rescue guidance" | official Trentino guidance |
 
 History: copied from the team's working sheet (Phase 1, revision 4) on 7 Dec 2026, restructured

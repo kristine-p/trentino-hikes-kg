@@ -13,7 +13,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 | `language/trentino_hikes_kg_language_teleontology.owl` | Language Teleontology (OWL, RDF/XML, opens in Protégé), generated from the two CSV files by `language/build_language_teleontology.py` | done (8 Dec 2026) |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | done (6 Dec 2026) |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | done (6 Dec 2026) |
-| `rules/` | Clothing, equipment and warning rules (Equipment, HikingCondition) with their sources | to do |
+| `rules/` | Clothing, equipment and warning rules (Equipment, HikingCondition) with their sources | done (8 Dec 2026) |
 
 ## Naming conventions (decided 29 Nov 2026)
 
@@ -94,6 +94,9 @@ Decisions of 8 Dec 2026 (rules data, details in `rules/README.md`): incline limi
 100 m/km and 500 m, moderate up to 150 m/km and 1,000 m, steep above); one rain rule (≥ 30 mm
 in 3 days); ice and snow rules compare the difference with the trail's highest point; wind gusts
 ≥ 50 km/h; a new valley frost rule; rule variables use the property names of the KG. No new terms.
+After the review of the rules data (8 Dec 2026): the snow rule W4 counts only on days with
+precipitation, a new rule W8 warns about snow on the ground (snow depth at the nearest snow station),
+and experienced hikers suit all four difficulty levels. No new terms.
 Glosses widened in the Language Resource Table (same UKC concepts): `variable` is "the quantity a
 condition rule tests: a data property, or a value computed from data properties" (with its note),
 since some variables are computed (e.g. `snow_level - max_altitude`); `source` is "the guideline or

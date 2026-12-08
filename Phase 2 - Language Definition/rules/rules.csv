@@ -5,8 +5,9 @@ S3,spring_autumn_clothing,spring_autumn,,,,,,Base layer; Warm mid-layer; Gloves;
 W1,recent_heavy_rain,any,precipitation_total,>=,30,mm,3,Hiking boots; Gaiters; Spare socks; Waterproof and windproof jacket,It has rained a lot in the last 3 days: the trail may be muddy and slippery.,SRC7,Threshold to verify
 W2,rain_likely,any,precipitation_probability,>=,50,%,,Waterproof and windproof jacket; Backpack cover,Rain is likely on the day of the hike.,SRC7; SRC3,Threshold to verify
 W3,freezing_on_trail,any,freezing_level - max_altitude,<,0,m,,Warm mid-layer; Gloves; Warm hat,Freezing temperatures are forecast on the highest part of the trail: watch out for ice.,SRC7,Agreed
-W4,snow_on_trail,any,snow_level - max_altitude,<,0,m,,Trekking poles; Microspikes,Snow is possible on the high section of the trail: bring microspikes if it may be icy.,SRC7,Agreed
+W4,snow_on_trail,any,snow_level - max_altitude,<,0,m,,Trekking poles; Microspikes,Snowfall is forecast down to below the top of the trail: bring microspikes if it may be icy.,SRC7,Agreed
 W5,hot_day,summer,max_temperature,>=,28,°C,,Water; Sun hat,Hot day: bring extra water and start early.,SRC7,Threshold to verify
 W6,strong_wind,any,wind_gust,>=,50,km/h,,Waterproof and windproof jacket,Strong gusts are forecast: be careful on ridges and exposed sections.,SRC9,Agreed
 W7,valley_frost,any,min_temperature,<,0,°C,,Warm mid-layer; Gloves,Frost is forecast in the valley: low parts of the trail may be icy in the morning.,SRC7,Agreed
+W8,snow_on_ground,any,snow_depth,>,0,cm,,Hiking boots; Gaiters; Trekking poles; Microspikes,There is snow on the ground near this trail: expect snow or ice on the path.,SRC7,Agreed
 A1,avalanche_danger,winter,avalanche_danger_level,>=,3,level 1–5,7,,Avalanche danger is considerable or higher near this trail after recent snowfall: avoid the trail or ask local experts.,SRC6,Future improvement

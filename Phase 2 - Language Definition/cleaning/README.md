@@ -271,6 +271,6 @@ required_equipment, recommended_equipment.
 | `clean_forecasts.py` | ForecastLocation | 320 venues | 173 (166 municipality + 7 mountain_area) | 108 hamlets; 18 type-2 venues that are not municipalities (passes, resort villages); 28 mountain-area venues = 7 areas × 4 levels |
 | `clean_forecasts.py` | WeatherForecast | 1,164 daily steps | 1,164 | none; 6 days, 6 – 11 Dec 2026 |
 | `clean_rules.py` | Equipment / DifficultyLevel / ExperienceLevel / InclineCategory | 24 / 4 / 2 / 3 | same | none (team data) |
-| `clean_rules.py` | HikingCondition | 11 rules | 10 | 1 future improvement (avalanches) |
-| `clean_rules.py` | links: required / recommended equipment, suitable difficulty | 30 / 34 / 4 | same | none |
+| `clean_rules.py` | HikingCondition | 12 rules | 11 | 1 future improvement (avalanches) |
+| `clean_rules.py` | links: required / recommended equipment, suitable difficulty | 30 / 38 / 6 | same | none |
 | `clean_elevation.py` | Trail, Trailhead, Lift, PointOfInterest | 625 / 1,106 / 207 / 6,658 | same | none dropped; max_altitude 625 of 625, trailhead altitude 1,106 of 1,106; lift stations 75 from OSM + 339 from the DEM, 5 lifts swapped; POI altitude 2,248 from OSM + 4,410 from the DEM |
