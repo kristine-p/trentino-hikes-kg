@@ -18,6 +18,51 @@ This section is dedicated to the description of the Knowledge Definition phase. 
 
 \noindent The report of the work done during this phase of the methodology, has to includes also the description of the  different choices made, with their strong and weak points. In other words the report should provide to the reader, a clear description of the reasoning conducted by all the different team members.
 
+\subsection{Data Layer}
+\label{sec:knowledge-data-layer}
+
+\subsubsection{Computed Links}
+\label{sec:computed-links}
+
+Eleven of the 21 uses of object properties are not given by any dataset: they link entities of different sources by their position, such as a trailhead and the car parks around it, or classify an entity with data of the KG, such as the incline category of a trail. Ayush computed them with the linking scripts in the folder \texttt{Phase 3 - Knowledge Definition/linking/}. The scripts only read the cleaned data of Phase~2 and write one link file per object property to \texttt{data/linked/}, with one pair of keys per row as in N9 (Table~\ref{tab:conventions}); no Phase~2 file is changed, and the column names are checked against \texttt{terms.csv} by the same function as in Phase~2. The scripts use only the Python standard library: distances are computed in metres on a plane around 46\textdegree{}\,N, whose error over the size of Trentino is well below 1\,\%, far less than the precision the distance limits need. Run on the same data, they give the same files, and every run prints the number of links and the distances found, so the limits can be checked again on every new download. ForecastLocation $\rightarrow$ \texttt{municipality} needed no computation: meteo.report names the municipality of each forecast, and the link was made in Phase~2.
+
+\noindent The distance limits are the drafts of Phase~1, checked on the data before they were fixed. Table~\ref{tab:linked} gives the rule and the result of each link; the alternatives measured are in the README of the folder. For the points of interest, for instance, 100\,m would still reach 244 of the 262 alpine huts near a trail, but would miss restaurants and lakes just off the path, while 300\,m would add mostly restaurants in the villages the trails cross (4,034 links instead of 2,968).
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{6.6cm}|>{\raggedright\arraybackslash}p{5.7cm}|}
+\caption{Computed links (data of 6 December 2026).}\label{tab:linked}\\
+\hline
+\textbf{Link} & \textbf{Rule} & \textbf{Result} \\ \hline
+\endfirsthead
+\hline
+\textbf{Link} & \textbf{Rule} & \textbf{Result} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+Trail $\rightarrow$ \texttt{nearby\_point\_of\_interest} & every point of interest within 200\,m of the trail line & 2,968 links; 523 of 625 trails have at least one, 262 of them reach an alpine hut \\ \hline
+Trail $\rightarrow$ \texttt{nearest\_weather\_station} & the weather station closest to the trail line among those with precipitation in the downloaded period & 625 trails, 105 different stations (107 of 117 have data); median distance 2.1\,km \\ \hline
+Trail $\rightarrow$ \texttt{nearest\_snow\_station} & the snow field closest to the trail line among those with snow depth in the downloaded period & 625 trails, 23 snow fields (of 55); median distance 8.5\,km \\ \hline
+Trail $\rightarrow$ \texttt{mountain\_area} & the mountain area whose point is closest to the centre of the trail & 625 trails in the 7 areas \\ \hline
+Trail $\rightarrow$ \texttt{incline\_category} & the first category of Table~\ref{tab:incline} whose limits the trail meets in its steeper direction (the larger of ascent and descent, per km and in total) & 545 trails: 89 gentle, 154 moderate, 302 steep; 80 trails have no ascent \\ \hline
+Trailhead $\rightarrow$ \texttt{nearby\_car\_park} & every car park within 500\,m & 2,756 links; 488 of 1,106 trailheads \\ \hline
+Trailhead $\rightarrow$ \texttt{nearby\_transport\_stop} & every stop within 500\,m & 974 links; 308 of 1,106 trailheads \\ \hline
+Trailhead $\rightarrow$ \texttt{municipality} & the municipality whose boundary contains the trailhead & 1,071 of 1,106 trailheads; 35 lie outside the province \\ \hline
+TransportStop $\rightarrow$ \texttt{municipality} & the municipality whose boundary contains the stop & 3,871 of 3,973 stops; 102 lie outside the province \\ \hline
+Lift $\rightarrow$ \texttt{trailhead\_at\_top} & every trailhead within 300\,m of the top station & 40 links; 39 of 207 lifts \\ \hline
+Lift $\rightarrow$ \texttt{car\_park\_at\_bottom} & every car park within 300\,m of the bottom station & 350 links; 94 of 207 lifts \\ \hline
+\end{longtable}
+}
+
+\noindent The following choices were made, the last two by the team on 8 December 2026:
+\begin{itemize}
+    \item \textbf{Distance to the trail line, not to its ends.} A point of interest or a station is compared with every segment of the trail, taken from the trail geometry kept in Phase~2 (\texttt{trail.geojson}), so that a hut in the middle of a trail is found. \emph{Weak point}: the geometry has to be searched segment by segment; a grid index keeps this to seconds.
+    \item \textbf{Municipality boundaries.} The municipality of a point is the one whose OpenStreetMap boundary (admin level~8) contains it. The Phase~1 download kept only the tags of the municipalities, so the script downloads their boundaries once, with the same Overpass helper and download log as all other raw files. The points left without a municipality are trailheads of trails that end across the provincial border and stops of extra-urban lines in the neighbouring provinces.
+    \item \textbf{Mountain area.} meteo.report publishes one point per mountain area and no borders, so a trail gets the area whose point is closest to its centre. \emph{Weak point}: near the limit between two areas, a trail may get the forecast of the neighbouring area (the median distance to the area point is 13\,km).
+    \item \textbf{Nearest station with measurements.} A station is linked only if it measured precipitation (weather stations) or snow depth (snow fields) in the downloaded period, because a station without data would leave the rain and snow rules of Table~\ref{tab:conditions} without a value: with the plain nearest snow field, the snow warning could never be given for 428 of the 625 trails, since only 23 of the 55 snow fields were surveyed. \emph{Weak point}: these two links depend on the download and must be computed again with every new weather download. No altitude condition was added: the nearest weather station lies, in the median, about 670\,m below the highest point of the trail, but the stations give only the observed rain and snow, while everything that depends on altitude comes from the forecasts at altitude levels. This replaces the ``nearest station at a similar altitude'' of Phase~1.
+    \item \textbf{Incline in the steeper direction.} A trail can be walked either way, so its category uses the larger of its ascent and descent, for both the gradient and the ascent limit; 45 trails descend more than they climb.
+\end{itemize}
+
 \noindent \textbf{Qualitative Evaluation:} A detailed description of the Knowledge layer evaluation over the knowledge layer of the KG -
 \begin{itemize}
     \item How many etypes initially considered? How many etypes finally considered? How many etypes composed from the provided reference ontology fragments for modelling the Teleology? How many etypes could be aligned to the  knowledge teleontology? report each etype level details in a table.
