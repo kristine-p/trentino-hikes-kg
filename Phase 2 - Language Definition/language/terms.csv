@@ -122,7 +122,7 @@ data property,WeatherForecast,precipProbability,precipitation_probability,has_pr
 data property,WeatherForecast,freshSnowCm,fresh_snow,has_fresh_snow,xsd:integer,cm,renamed,"unit out of the name (N4); shared term, one per concept (N5)"
 data property,WeatherForecast,snowLevelM,snow_level,has_snow_level,xsd:integer,m,renamed,unit out of the name (N4)
 data property,WeatherForecast,freezingLevelM,freezing_level,has_freezing_level,xsd:integer,m,renamed,unit out of the name (N4)
-data property,WeatherForecast,windGust,wind_gust,has_wind_gust,xsd:integer,km/h (to verify),kept,
+data property,WeatherForecast,windGust,wind_gust,has_wind_gust,xsd:integer,km/h,kept,
 data property,WeatherForecast,skyCondition,sky_condition,has_sky_condition,xsd:string,,kept,values translated to English (N7)
 data property,ForecastLocation,locationId,meteo_report_id,has_meteo_report_id,xsd:string,,renamed,external code named after its code system (N5): meteo.report location UUID
 data property,ForecastLocation,name,name,has_name,xsd:string,,kept,"shared term, one per concept (N5)"

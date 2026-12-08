@@ -10,7 +10,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 |---|---|---|
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
 | `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov, 6 Dec 2026) |
-| `language/` | Language Teleontology (OWL, built in Protégé) | to do |
+| `language/trentino_hikes_kg_language_teleontology.owl` | Language Teleontology (OWL, RDF/XML, opens in Protégé), generated from the two CSV files by `language/build_language_teleontology.py` | done (8 Dec 2026), checked in Protégé |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | done (6 Dec 2026) |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | done (6 Dec 2026) |
 | `rules/` | Clothing, equipment and warning rules (Equipment, HikingCondition) with their sources | to do |
@@ -32,7 +32,7 @@ custom IDs), and cleans the datasets so that their column names and values match
 
 Units: m for altitude, ascent, descent, altitude level, snow level and freezing level; km for length;
 minutes for durations; °C for temperatures; mm for precipitation; cm for snow depth and fresh snow;
-% for precipitation probability; km/h for wind (to verify against the forecast data).
+% for precipitation probability; km/h for wind gusts (checked against the forecast data, see `cleaning/README.md`).
 
 ## `language/terms.csv`
 
@@ -169,6 +169,43 @@ Check of 6 Dec 2026 (on the UKC site):
   concept (e.g. UKC-27800 altitude, UKC-38423 identifier).
 - Properties named after their range reuse the concept of that entity type (see above), as
   has_municipality already did.
+
+## `language/trentino_hikes_kg_language_teleontology.owl`
+
+The Language Teleontology (LTLO) of Lecture 17: the 91 terms of the Language Resource Table as an OWL
+file (17 classes, 19 object properties, 55 data properties), namespace `http://knowdive.disi.unitn.it/etype#`,
+prefix `thkg:` (N1).
+
+| OWL | From |
+|---|---|
+| IRI local name | `iri_local_name` (entity type name, or `has_` + word, N2/N3) |
+| `rdfs:label` (en) | `word` |
+| `rdfs:comment` (en) | `gloss_en` |
+| `thkg:concept_id` | `concept_id` (UKC-n, full URI or THKG26-nn) |
+| `thkg:alignment_status`, `thkg:broader_concept_id`, `thkg:alignment_note` | `status`, `broader_concept_id`, `note` |
+| `rdfs:seeAlso` | the reference vocabulary term, for the 2 external alignments |
+| `rdfs:domain` | `domain` in `terms.csv`; a term with several domains (N6) has the union of them (`owl:unionOf`), not one `rdfs:domain` per entity type, which would mean their intersection |
+| `rdfs:range` | `range` in `terms.csv`: an entity type, or an XML Schema datatype |
+| `thkg:unit` | `unit` in `terms.csv` (N4) |
+
+The five `thkg:` annotation properties carry the columns of the Language Resource Table; they are
+not terms of the KG. The broader concepts of custom terms are UKC concepts outside this file, so they
+are recorded as annotations, not as `rdfs:subClassOf`.
+
+The file is generated so that it always matches the two CSV files; after a change to them, rebuild it:
+
+```
+python "Phase 2 - Language Definition/language/build_language_teleontology.py" \
+  "Phase 2 - Language Definition/language" \
+  "Phase 2 - Language Definition/language/trentino_hikes_kg_language_teleontology.owl"
+```
+
+The script stops if a term of `terms.csv` has no row in the table, if the domains differ between the
+two files, or if a term has more than one range. Checked on 7 Dec 2026: parses as RDF/XML, 91 terms,
+consistent with HermiT. HermiT does not accept `xsd:date` (the range of `date`), which is not in the
+OWL 2 datatype map; the check was run with that one range read as `xsd:dateTime`. `xsd:date` is
+kept on purpose (decided 8 Dec 2026): it matches the data (N9, `YYYY-MM-DD`). Known limitation: in
+Protégé, use the Pellet reasoner, which accepts it, or check the file without a reasoner.
 
 ## Changes made in Phase 1 files
 
