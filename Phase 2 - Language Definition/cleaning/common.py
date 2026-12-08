@@ -93,7 +93,7 @@ def write_csv(out_dir, domain, columns, rows, key, name=None):
     name = name or re.sub(r"(?<!^)(?=[A-Z])", "_", domain).lower() + ".csv"
     path = out_dir / name
     with open(path, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")  # LF on every system
         w.writerow(columns)
         for r in rows:
             w.writerow([fmt(r.get(c)) for c in columns])
