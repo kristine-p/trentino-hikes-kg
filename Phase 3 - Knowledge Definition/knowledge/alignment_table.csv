@@ -1,0 +1,92 @@
+kind,term,parent,relation,domain,range,functional,status,reason
+etype,Trail,ktlo:Paths_unsuitable_for_cars,subClassOf,,,,decided,SAT trails are OSM ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars
+etype,Trailhead,ktlo:openstreetmap_place,subClassOf,,,,decided,"A start/end point of a trail; no specific KTLO class (not a stop, not a POI)"
+etype,DifficultyLevel,,free,,,,decided,"Own: CAI difficulty scale (T, E, EE, EEA); no reference class"
+etype,ExperienceLevel,,free,,,,decided,"Own: hiker experience (beginner, experienced); no reference class"
+etype,InclineCategory,,free,,,,decided,Own: gentle/moderate/steep categories defined by us; no reference class
+etype,Equipment,,free,,,,decided,Own: hiking equipment items; no reference class
+etype,Municipality,geospatial:administrativeDivision,subClassOf,,,,decided,"A comune is an administrative unit; KTLO places are settlements (city, village …) and have no administrative class"
+etype,CarPark,ktlo:fuel_and_parking,subClassOf,,,,decided,"OSM amenity=parking of several kinds (surface, multi-storey, underground), so the group class rather than one leaf"
+etype,TransportStop,ktlo:transport,subClassOf,,,,decided,"Bus/train/tram stops of Trentino Trasporti; KTLO transport groups bus_stop, railway_station, tram_stop …"
+etype,TransitLine,gtfs:route,subClassOf,,,,decided,A public transport line from GTFS routes.txt = GTFS ontology route
+etype,PointOfInterest,ktlo:openstreetmap_place,subClassOf,,,,decided,"Our POIs mix several KTLO layers (pois: alpine_hut, viewpoint …; natural: peak, spring), so their common root"
+etype,Lift,ktlo:railways,subClassOf,,,,decided,"KTLO puts aerialways (cable_car, chair_lift, gondola …) under railways"
+etype,WeatherStation,ktlo:openstreetmap_place,subClassOf,,,,decided,KTLO has no monitoring/weather station class; it is a place with coordinates
+etype,DailyObservation,sosa:Observation,subClassOf,,,,decided,"A station's measured daily values = an observation in SOSA (W3C standard, not a course fragment)"
+etype,WeatherForecast,gtfs:weatherForecast,subClassOf,,,,decided,The GTFS ontology has a weatherForecast class
+etype,ForecastLocation,ktlo:openstreetmap_place,subClassOf,,,,decided,A municipality centre or mountain area point that forecasts refer to; no specific KTLO class
+etype,HikingCondition,,free,,,,decided,"Own: rule-based hiking conditions (season, weather); no reference class"
+object_property,has_difficulty_level,,free,Trail,DifficultyLevel,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_incline_category,,free,Trail,InclineCategory,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_suitable_difficulty_level,,free,ExperienceLevel,DifficultyLevel,no,decided,No matching property in the references. Not functional: several values per entity
+object_property,has_start_point,,free,Trail,Trailhead,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_end_point,,free,Trail,Trailhead,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_nearby_point_of_interest,,free,Trail,PointOfInterest,no,decided,No matching property in the references. Not functional: several values per entity
+object_property,has_nearest_weather_station,,free,Trail,WeatherStation,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_nearest_snow_station,,free,Trail,WeatherStation,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_mountain_area,,free,Trail,ForecastLocation,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_municipality,,free,ktlo:openstreetmap_place,Municipality,yes,decided,"No safe parent: Geospatial locatedIn has domain structure (would make trailheads and stops structures); related only. Domain = common KTLO parent of all its users (shared property lifted to the superclass, as KTLO does with name and osm_id); the teleology lists the etypes. Functional: one value per entity"
+object_property,has_nearby_car_park,,free,Trailhead,CarPark,no,decided,No matching property in the references. Not functional: several values per entity
+object_property,has_nearby_transport_stop,,free,Trailhead,TransportStop,no,decided,No matching property in the references. Not functional: several values per entity
+object_property,has_transit_line,,free,TransportStop,TransitLine,no,decided,"No safe parent: GTFS stopOf is close, but its direction is not documented. Not functional: several values per entity"
+object_property,has_trailhead_at_top,,free,Lift,Trailhead,no,decided,No matching property in the references. Not functional: several values per entity (Ayush's data: up to 2 trailheads / 25 car parks per lift)
+object_property,has_car_park_at_bottom,,free,Lift,CarPark,no,decided,No matching property in the references. Not functional: several values per entity (Ayush's data: up to 2 trailheads / 25 car parks per lift)
+object_property,has_weather_station,gtfs:observedFrom,subPropertyOf,DailyObservation,WeatherStation,yes,decided,GTFS observedFrom (no domain or range). Functional: one value per entity
+object_property,has_forecast_location,,free,WeatherForecast,ForecastLocation,yes,decided,No matching property in the references. Functional: one value per entity
+object_property,has_required_equipment,,free,DifficultyLevel,Equipment,no,decided,No matching property in the references. Not functional: several values per entity
+object_property,has_recommended_equipment,,free,HikingCondition,Equipment,no,decided,No matching property in the references. Not functional: several values per entity
+data_property,has_sat_ref,,free,Trail,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_osm_id,ktlo:osm_id,annotation,ktlo:openstreetmap_place,xsd:string,yes,decided,"Same meaning as KTLO osm_id, but not a sub-property: KTLO osm_id is xsd:int, ours is a string like ""way/123"". Domain = common KTLO parent of all its users (shared property lifted to the superclass, as KTLO does with name and osm_id); the teleology lists the etypes. Functional: one value per entity in the cleaned data"
+data_property,has_name,ktlo:name,annotation,Trail|Trailhead|DifficultyLevel|ExperienceLevel|InclineCategory|Equipment|Municipality|CarPark|TransportStop|PointOfInterest|Lift|WeatherStation|ForecastLocation|HikingCondition,xsd:string,yes,decided,"Same meaning as KTLO name, but not a sub-property: KTLO name has domain openstreetmap_place, which would make Equipment, DifficultyLevel … OSM places. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data"
+data_property,has_length,,free,Trail,xsd:decimal,yes,decided,"Geospatial/GTFS length are xsd:float; ours is xsd:decimal (km), would clash. Functional: one value per entity in the cleaned data"
+data_property,has_duration,,free,Trail,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_return_duration,,free,Trail,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_ascent,,free,Trail,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_descent,,free,Trail,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_max_altitude,,free,Trail,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_via_ferrata_grade,,free,Trail,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_round_trip,,free,Trail,xsd:boolean,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_identifier,,free,Trailhead,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_latitude,ktlo:st_astext,annotation,ktlo:openstreetmap_place,xsd:decimal,yes,decided,"Related to KTLO coordinates, but not a sub-property: KTLO stores one WKT string, ours are two decimals. Domain = common KTLO parent of all its users (shared property lifted to the superclass, as KTLO does with name and osm_id); the teleology lists the etypes. Functional: one value per entity in the cleaned data"
+data_property,has_longitude,ktlo:st_astext,annotation,ktlo:openstreetmap_place,xsd:decimal,yes,decided,"As has_latitude. Domain = common KTLO parent of all its users (shared property lifted to the superclass, as KTLO does with name and osm_id); the teleology lists the etypes. Functional: one value per entity in the cleaned data"
+data_property,has_altitude,geospatial:altitude,subPropertyOf,ktlo:openstreetmap_place,xsd:integer,yes,decided,"Geospatial altitude has no domain or datatype, so no unwanted inference (GTFS altitude is xsd:float and would clash). Domain = common KTLO parent of all its users (shared property lifted to the superclass, as KTLO does with name and osm_id); the teleology lists the etypes. Functional: one value per entity in the cleaned data"
+data_property,has_cai_code,,free,DifficultyLevel,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_description,gtfs:description,subPropertyOf,DifficultyLevel|ExperienceLevel|Equipment|HikingCondition,xsd:string,yes,decided,"GTFS description (xsd:string, no domain). Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data"
+data_property,has_max_ascent,,free,InclineCategory,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_max_gradient,,free,InclineCategory,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_type,,free,Equipment|TransitLine|PointOfInterest|Lift|WeatherStation|ForecastLocation,xsd:string,yes,decided,"KTLO type is only for buildings; ours classifies equipment, POIs, lifts, stations, lines, forecast locations. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data"
+data_property,has_source,,free,Equipment|HikingCondition,xsd:string,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_istat_code,,free,Municipality,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_capacity,gtfs:capacity,subPropertyOf,CarPark,xsd:integer,yes,decided,GTFS capacity (no domain or datatype). Functional: one value per entity in the cleaned data
+data_property,has_fee,,free,CarPark,xsd:boolean,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_gtfs_id,,free,TransportStop|TransitLine,xsd:string,yes,decided,"No single parent: ours is shared by stops and lines, GTFS has separate stopId and routeId. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data"
+data_property,has_short_name,gtfs:routeShortName,subPropertyOf,TransitLine,xsd:string,yes,decided,"GTFS routeShortName (xsd:string, no domain). Functional: one value per entity in the cleaned data"
+data_property,has_long_name,gtfs:routeLongName,subPropertyOf,TransitLine,xsd:string,yes,decided,"GTFS routeLongName (domain route = parent of TransitLine, xsd:string). Functional: one value per entity in the cleaned data"
+data_property,has_opening_hours,gtfs:openingHours,subPropertyOf,PointOfInterest,xsd:string,yes,decided,"GTFS openingHours (rdfs:Literal, no domain). Functional: one value per entity in the cleaned data"
+data_property,has_bottom_altitude,,free,Lift,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_top_altitude,,free,Lift,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_bottom_latitude,,free,Lift,xsd:decimal,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_bottom_longitude,,free,Lift,xsd:decimal,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_top_latitude,,free,Lift,xsd:decimal,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_top_longitude,,free,Lift,xsd:decimal,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_station_code,,free,WeatherStation,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_date,,free,DailyObservation|WeatherForecast,xsd:date,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_precipitation,,free,DailyObservation|WeatherForecast,xsd:decimal,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_min_temperature,,free,DailyObservation|WeatherForecast,xsd:decimal,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_max_temperature,,free,DailyObservation|WeatherForecast,xsd:decimal,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_snow_depth,,free,DailyObservation,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_fresh_snow,,free,DailyObservation|WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Domain = union (not all users are OSM places). Functional: one value per entity in the cleaned data
+data_property,has_data_quality,,free,DailyObservation,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_issue_date,,free,WeatherForecast,xsd:dateTime,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_altitude_level,,free,WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_precipitation_probability,,free,WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_snow_level,,free,WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_freezing_level,,free,WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_wind_gust,,free,WeatherForecast,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_sky_condition,,free,WeatherForecast,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_meteo_report_id,,free,ForecastLocation,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_variable,,free,HikingCondition,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_operator,,free,HikingCondition,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_threshold,,free,HikingCondition,xsd:decimal,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_time_window,,free,HikingCondition,xsd:integer,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
+data_property,has_season,,free,HikingCondition,xsd:string,yes,decided,No matching property in the references. Functional: one value per entity in the cleaned data
