@@ -109,8 +109,8 @@ suitable\_difficulty\_level & suitableFor (ExperienceLevel) & THKG26-08 & Links 
 start\_point & startsAt (Trail) & UKC-45068 & Links a trail to the trailhead where it begins. \\ \hline
 end\_point & endsAt (Trail) & UKC-45283 & Links a trail to the trailhead where it ends. \\ \hline
 nearby\_point\_of\_interest & passesNear (Trail) & THKG26-09 & Links a trail to a point of interest within a short walking distance of its path (distance fixed when the links are computed). \\ \hline
-nearest\_weather\_station & nearestWeatherStation (Trail) & THKG26-10 & Links a trail to the closest station that measures precipitation and temperature. \\ \hline
-nearest\_snow\_station & nearestSnowStation (Trail) & THKG26-11 & Links a trail to the closest snow field. \\ \hline
+nearest\_weather\_station & nearestWeatherStation (Trail) & THKG26-10 & Links a trail to the nearest weather station with precipitation measurements in the period. \\ \hline
+nearest\_snow\_station & nearestSnowStation (Trail) & THKG26-11 & Links a trail to the nearest snow field with snow depth measurements in the period. \\ \hline
 mountain\_area & inMountainArea (Trail) & THKG26-12 & Links a trail to the mountain-area forecast location that covers it. \\ \hline
 municipality & locatedIn (Trailhead), locatedIn (TransportStop), refersTo (ForecastLocation) & UKC-45537 & Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to. \\ \hline
 nearby\_car\_park & nearCarPark (Trailhead) & THKG26-13 & Links a trailhead to a car park within walking distance (distance fixed when the links are computed). \\ \hline
@@ -288,7 +288,7 @@ gentle & 100 m/km (10\%) & 500 m \\ \hline
 moderate & 150 m/km (15\%) & 1,000 m \\ \hline
 steep & -- & -- \\ \hline
 \end{tabular}
-\caption{Incline categories: a trail is in the first category whose limits it meets for both its gradient (metres climbed per kilometre in its steeper direction) and its total ascent.}
+\caption{Incline categories: a trail is in the first category whose limits it meets in its steeper direction (the larger of its ascent and descent, since an out-and-back hike climbs the descent on the way back), for both the gradient (metres climbed per kilometre) and the total climb.}
 \label{tab:incline}
 \end{table}
 

@@ -159,20 +159,20 @@
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearest_snow_station">
         <rdfs:label xml:lang="en">nearest_snow_station</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the closest snow field. (THKG26-11)</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the nearest snow field with snow depth measurements in the period. (THKG26-11)</rdfs:comment>
         <thkg:concept_id>THKG26-11</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
-        <thkg:alignment_note xml:lang="en">Link computed from distance: the closest snow field, a weather station (UKC-45443) of type snow; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
+        <thkg:alignment_note xml:lang="en">Link computed from distance: the nearest snow field, a weather station (UKC-45443) of type snow, with snow depth measurements in the downloaded period, recomputed with each download; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
     </owl:ObjectProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_nearest_weather_station -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearest_weather_station">
         <rdfs:label xml:lang="en">nearest_weather_station</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the closest station that measures precipitation and temperature. (THKG26-10)</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the nearest weather station with precipitation measurements in the period. (THKG26-10)</rdfs:comment>
         <thkg:concept_id>THKG26-10</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
-        <thkg:alignment_note xml:lang="en">Link computed from distance: the closest weather station (UKC-45443) measuring rain and temperature; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
+        <thkg:alignment_note xml:lang="en">Link computed from distance: the nearest weather station (UKC-45443) with precipitation measurements in the downloaded period, recomputed with each download; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
     </owl:ObjectProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_recommended_equipment -->
