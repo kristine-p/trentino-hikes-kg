@@ -31,6 +31,7 @@ python "Phase 2 - Language Definition/cleaning/clean_transport.py"
 python "Phase 2 - Language Definition/cleaning/clean_weather.py"
 python "Phase 2 - Language Definition/cleaning/clean_forecasts.py"
 python "Phase 2 - Language Definition/cleaning/clean_elevation.py"
+python "Phase 2 - Language Definition/cleaning/clean_rules.py"
 ```
 
 - `clean_trails.py` and `clean_elevation.py` read the Copernicus DEM tiles in `raw/dem/`: run
@@ -57,6 +58,7 @@ python "Phase 2 - Language Definition/cleaning/clean_elevation.py"
 | `clean_lifts.py` | 2 OSM | `osm_lifts.json`, `osm_lift_stations.json` | `lift.csv` |
 | `clean_transport.py` | 3 Public transport | `gtfs_extraurbano.zip`, `gtfs_urbano.zip` | `transport_stop.csv`, `transport_stop_transit_line.csv`, `transit_line.csv` |
 | `clean_weather.py` | 4 Weather stations, 5 Snow fields | `meteo_stations.json`, `meteo_daily_10.75.parquet`, `meteo_daily_400.75.parquet`, `meteo_daily_400.76.parquet`, `snow_fields.xml`, `snow_last7days.xml` | `weather_station.csv`, `daily_observation.csv` |
+| `clean_rules.py` | 7 Rules (team) | `../rules/*.csv` (hand-edited, see `../rules/README.md`; option `--rules <folder>`) | `difficulty_level.csv`, `difficulty_level_required_equipment.csv`, `experience_level.csv`, `experience_level_suitable_difficulty_level.csv`, `incline_category.csv`, `equipment.csv`, `hiking_condition.csv`, `hiking_condition_recommended_equipment.csv` |
 | `clean_forecasts.py` | 6 Forecasts | `forecast/venues.json`, `forecast/*/*.json`, `download_log.json` (+ `municipality.csv`) | `forecast_location.csv`, `weather_forecast.csv` |
 | `clean_elevation.py` | 8 Trail altitude | `dem/Copernicus_DSM_COG_10_*_DEM.tif`; `trail.geojson`, `trail.csv`, `trailhead.csv`, `lift.csv`, `point_of_interest.csv` | `trail.csv`, `trailhead.csv`, `lift.csv`, `point_of_interest.csv` (altitudes added) |
 
@@ -217,6 +219,14 @@ compiled by the team in `rules/`, not cleaned here.
   European Union and ESA; all rights reserved (free licence with attribution,
   https://registry.opendata.aws/copernicus-dem/).
 
+### clean_rules.py
+
+Reads the team's hand-edited rules files instead of `raw/` (they are not downloaded). Lists in those
+files ("Hiking boots; Water") become link files with one pair per row. Every equipment item,
+difficulty code, season, operator and source ID they refer to must exist, otherwise the script
+stops. Source IDs are replaced by the source titles. The avalanche rule (status "Future
+improvement") is not written. Added on 8 Dec 2026.
+
 ## Known limitations
 
 - **Trails whose altitudes still disagree with their tags:** 12 trails keep the direction they
@@ -260,4 +270,7 @@ required_equipment, recommended_equipment.
 | `clean_weather.py` | DailyObservation (snow) | 108 surveys | 92 | 16 outside the observation window 29 Nov – 5 Dec 2026; hs: 92 plain cm; hn: 80 plain cm, 5 × 999 trace → 0, 1 × 8xx with rain, 6 × `//`/`///` → empty |
 | `clean_forecasts.py` | ForecastLocation | 320 venues | 173 (166 municipality + 7 mountain_area) | 108 hamlets; 18 type-2 venues that are not municipalities (passes, resort villages); 28 mountain-area venues = 7 areas × 4 levels |
 | `clean_forecasts.py` | WeatherForecast | 1,164 daily steps | 1,164 | none; 6 days, 6 – 11 Dec 2026 |
+| `clean_rules.py` | Equipment / DifficultyLevel / ExperienceLevel / InclineCategory | 24 / 4 / 2 / 3 | same | none (team data) |
+| `clean_rules.py` | HikingCondition | 11 rules | 10 | 1 future improvement (avalanches) |
+| `clean_rules.py` | links: required / recommended equipment, suitable difficulty | 30 / 34 / 4 | same | none |
 | `clean_elevation.py` | Trail, Trailhead, Lift, PointOfInterest | 625 / 1,106 / 207 / 6,658 | same | none dropped; max_altitude 625 of 625, trailhead altitude 1,106 of 1,106; lift stations 75 from OSM + 339 from the DEM, 5 lifts swapped; POI altitude 2,248 from OSM + 4,410 from the DEM |

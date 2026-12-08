@@ -1,0 +1,5 @@
+CAI code,Name,Description,Required equipment,Source
+T,Tourist trail,Easy path: sturdy shoes with good grip are enough.,Sturdy shoes with good grip; Small backpack; Water,SRC2; SRC7
+E,Hiking trail,Mountain trail: wear hiking boots and carry rain protection.,Hiking boots; Waterproof and windproof jacket; Small backpack; Water; Food; First aid kit; Map or charged phone,SRC2; SRC3; SRC8
+EE,Expert hiking trail,"Expert trail: steep or exposed sections, you need to be sure-footed. A helmet is advised on exposed or rocky sections.",Hiking boots; Waterproof and windproof jacket; Small backpack; Water; Food; First aid kit; Map or charged phone; Trekking poles,SRC2; SRC8
+EEA,Expert hiking trail with equipment (via ferrata),"Via ferrata: helmet, harness and via ferrata set are required.",Hiking boots; Waterproof and windproof jacket; Small backpack; Water; Food; First aid kit; Map or charged phone; Trekking poles; Helmet; Harness; Via ferrata set; Gloves,SRC2; SRC8

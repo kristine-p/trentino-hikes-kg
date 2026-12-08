@@ -1,0 +1,35 @@
+name,recommended_equipment
+summer_clothing,Base layer
+summer_clothing,Warm mid-layer
+summer_clothing,Waterproof and windproof jacket
+summer_clothing,Sun hat
+summer_clothing,Sunglasses
+summer_clothing,Sun cream
+winter_clothing,Base layer
+winter_clothing,Warm mid-layer
+winter_clothing,Waterproof and windproof jacket
+winter_clothing,Gloves
+winter_clothing,Warm hat
+winter_clothing,Sunglasses
+winter_clothing,Sun cream
+spring_autumn_clothing,Base layer
+spring_autumn_clothing,Warm mid-layer
+spring_autumn_clothing,Gloves
+spring_autumn_clothing,Warm hat
+spring_autumn_clothing,Head torch
+recent_heavy_rain,Hiking boots
+recent_heavy_rain,Gaiters
+recent_heavy_rain,Spare socks
+recent_heavy_rain,Waterproof and windproof jacket
+rain_likely,Waterproof and windproof jacket
+rain_likely,Backpack cover
+freezing_on_trail,Warm mid-layer
+freezing_on_trail,Gloves
+freezing_on_trail,Warm hat
+snow_on_trail,Trekking poles
+snow_on_trail,Microspikes
+hot_day,Water
+hot_day,Sun hat
+strong_wind,Waterproof and windproof jacket
+valley_frost,Warm mid-layer
+valley_frost,Gloves

@@ -1,0 +1,25 @@
+Equipment,Type,Description,Source
+Sturdy shoes with good grip,clothing,"Closed shoes with a grippy sole, enough on easy paths.",SRC7
+Hiking boots,clothing,Boots with ankle support and a grippy sole; waterproof ones after rain.,SRC3
+Waterproof and windproof jacket,clothing,"Protection from rain and wind, carried even when the sun shines.",SRC8
+Base layer,clothing,"Breathable layer next to the skin, the first of several layers.",SRC8
+Warm mid-layer,clothing,Fleece or light insulating jacket.,SRC8
+Gloves,clothing,"Warm gloves in the cold; on via ferratas, gloves for the cables.",SRC8
+Warm hat,clothing,,SRC8
+Sun hat,clothing,,SRC8
+Gaiters,clothing,Keep mud and water out of the boots.,SRC7
+Spare socks,clothing,,SRC7
+Small backpack,gear,"For water, food and spare layers.",SRC7
+Water,gear,A water bottle; extra water on hot days.,SRC3
+Food,gear,,SRC3
+First aid kit,gear,,SRC3
+Map or charged phone,gear,"Topographic map, or a phone with offline maps and a power bank.",SRC8
+Trekking poles,gear,"Help on steep, slippery or snowy ground.",SRC8
+Helmet,gear,Against falling rocks on via ferratas and exposed rocky sections.,SRC8
+Harness,gear,,SRC8
+Via ferrata set,gear,Certified kit with shock-absorbing lanyards and carabiners.,SRC8
+Sunglasses,gear,,SRC8
+Sun cream,gear,High-protection sunscreen.,SRC8
+Head torch,gear,"With a spare battery, for short days or delays.",SRC3
+Backpack cover,gear,,SRC7
+Microspikes,gear,Light crampons for icy or snowy paths.,SRC7

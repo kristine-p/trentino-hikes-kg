@@ -1,0 +1,4 @@
+Incline category,Max gradient (m per km),Max ascent (m),Meaning,Source
+gentle,100,500,"Climbs gradually (up to about 10 %), no long climbs.",SRC7; SRC11; SRC12
+moderate,150,1000,"Real climbing (up to about 15 %), not exhausting for a normally fit hiker.",SRC7; SRC12
+steep,,,"Everything above: about 15 % or more, or more than 1,000 m of ascent.",SRC7; SRC10; SRC12

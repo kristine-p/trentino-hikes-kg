@@ -1,12 +1,10 @@
-Variable,Meaning,Unit,Data source,Status
-season,Season of the reference date,–,derived from the reference date,Season dates to define
-difficulty,"Trail difficulty: T, E, EE, EEA",–,OSM SAT trails (cai_scale),OK
-daily_precip_mm,"Daily precipitation at the nearest station (09–09, solar time)",mm,"Meteotrentino archive, series 10.75",OK
-forecast_rain_probability,Probability of rain on the day of the hike,%,meteo.report (rain_probability),OK
-forecast_temperature_max_c,Maximum temperature on the day of the hike,°C,meteo.report (temperature_maximum),OK
-forecast_freezing_level_m,Altitude of the 0 °C level,m,meteo.report (freezing_level),OK
-forecast_snow_level_m,Snow line,m,meteo.report (snow_level),OK
-forecast_wind_gust,Strongest wind gust on the day of the hike,to check,meteo.report (wind_gust),Unit to check
-trail_max_altitude_m,Highest point of the trail,m,to compute (elevation source not decided),Open decision
-fresh_snow_last_7_days_cm,Fresh snow at the nearest snow field,cm,Meteotrentino snow fields (hn),Winter only
-avalanche_danger_level,Euregio danger level for the trail's region and altitude band,1–5,Euregio avalanche bulletin (CAAMLv6 JSON),Future improvement
+Variable,Phase 1 name,Meaning,Unit,Taken from,Status
+season,season,"Meteorological season of the hike date: winter December–February, summer June–August, spring_autumn March–May and September–November; any = all year",–,the date of the hike,OK
+precipitation_total,daily_precip_mm,"Total precipitation over the last time_window days at the trail's nearest weather station (days from 09:00 to 09:00, solar time)",mm,"DailyObservation precipitation, summed",OK
+precipitation_probability,forecast_rain_probability,Probability of rain on the day of the hike,%,WeatherForecast precipitation_probability,OK
+freezing_level - max_altitude,"forecast_freezing_level_m, trail_max_altitude_m","Forecast freezing level minus the trail's highest point; below 0, the top of the trail is in freezing air",m,"WeatherForecast freezing_level (mountain area, closest altitude level), Trail max_altitude",OK
+snow_level - max_altitude,"forecast_snow_level_m, trail_max_altitude_m","Forecast snow level minus the trail's highest point; below 0, snow is possible on the top of the trail",m,"WeatherForecast snow_level (mountain area, closest altitude level), Trail max_altitude",OK
+max_temperature,forecast_temperature_max_c,Maximum temperature on the day of the hike,°C,WeatherForecast max_temperature,OK
+wind_gust,forecast_wind_gust,Strongest wind gust on the day of the hike,km/h,WeatherForecast wind_gust,OK
+min_temperature,"– (new, 8 Dec 2026)",Minimum temperature in the valley on the day of the hike (catches frost in valleys during temperature inversions),°C,WeatherForecast min_temperature of the trail's municipality,OK
+avalanche_danger_level,avalanche_danger_level,Euregio danger level for the trail's region and altitude band,1–5,Euregio avalanche bulletin (CAAMLv6 JSON),Future improvement

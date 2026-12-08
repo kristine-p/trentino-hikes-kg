@@ -90,6 +90,11 @@ Decisions of 7 Dec 2026:
   forecast at the closest altitude level; for trails below 1,500 m the municipality forecast is used
   as published, without a height correction (a known limitation).
 
+Decisions of 8 Dec 2026 (rules data, details in `rules/README.md`): incline limits (gentle up to
+100 m/km and 500 m, moderate up to 150 m/km and 1,000 m, steep above); one rain rule (≥ 30 mm
+in 3 days); ice and snow rules compare the difference with the trail's highest point; wind gusts
+≥ 50 km/h; a new valley frost rule; rule variables use the property names of the KG. No new terms.
+
 ## `language/language_resource_table.csv`
 
 One row per distinct final term of `terms.csv` (17 entity types, 19 object properties, 55 data

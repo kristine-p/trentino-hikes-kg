@@ -1,0 +1,4 @@
+name,max_ascent,max_gradient
+gentle,500,100
+moderate,1000,150
+steep,,

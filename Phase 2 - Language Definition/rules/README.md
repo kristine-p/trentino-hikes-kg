@@ -1,33 +1,62 @@
 # Rules data (clothing, equipment and warning rules)
 
-Source data for the entity types DifficultyLevel, Equipment, HikingCondition, ExperienceLevel and
-InclineCategory (information gathering, dataset 7: compiled by the team). These files are the
-team's own data, not downloaded: they are edited by hand here, in the repository.
+Source data for the entity types DifficultyLevel, ExperienceLevel, InclineCategory, Equipment and
+HikingCondition (information gathering, dataset 7: compiled by the team). These files are the
+team's own data, not downloaded: they are edited by hand here, in the repository, and
+`cleaning/clean_rules.py` turns them into the cleaned files in `data/cleaned/`.
 
 | File | What it holds |
 |---|---|
-| `rules.csv` | One row per rule: difficulty rules D1–D4 (equipment per CAI level), season rules S1–S3 (clothing per season), weather rules W1–W6 (advice triggered by observed or forecast weather), avalanche rule A1 |
-| `variables.csv` | The variables the rules test, with meaning, unit and data source |
-| `sources.csv` | Where the rules come from (SRC1–SRC7), with links |
+| `difficulty_levels.csv` | The CAI levels T, E, EE, EEA: plain-language name, message to the hiker, required equipment |
+| `experience_levels.csv` | beginner, experienced, and the difficulty levels that suit each |
+| `incline_categories.csv` | gentle, moderate, steep: maximum gradient and maximum ascent |
+| `equipment.csv` | One row per item, type `gear` or `clothing`, with its source |
+| `rules.csv` | Season rules S1–S3 and weather rules W1–W7 (HikingCondition), avalanche rule A1 (future improvement) |
+| `variables.csv` | The variables the rules test: meaning, unit, which entity and property they come from, Phase 1 name |
+| `sources.csv` | Where the rules and limits come from (SRC1–SRC12) |
 
-Status (7 Dec 2026): **draft**. Copied unchanged from the team's working sheet (revision 4, last
-edited in Phase 1); from now on the files here are the master copy. Still open:
+Lists inside a cell are separated by `; ` (e.g. `Hiking boots; Water`). Every item in a list must
+exist in `equipment.csv` (or be a CAI code / source ID): `clean_rules.py` stops otherwise.
 
-- sources SRC2 (CAI difficulty scale) and SRC3 (SAT / mountain rescue guidance) are "to add";
-- thresholds marked "Threshold to verify" (W1, W2, W5, W6) need a source; W6 has no threshold yet;
-- the variables `trail_max_altitude_m` (now: `max_altitude` of Trail, from the Copernicus DEM) and
-  `forecast_wind_gust` (unit: km/h, see the cleaning README) are settled but not yet updated here.
+## How a rule is read
 
-How the columns map to the model (agreed with the team on 7 Dec 2026, see the Phase 2 README):
+- **Season rules** (S1–S3) have a `season` and no variable: they hold for the whole season.
+- **Weather rules** compare `variable` with `threshold` using `operator` (`<`, `<=`, `>`, `>=`).
+  The threshold has the unit of the variable (`variables.csv`).
+- **Two values compared** (ice W3, snow W4): the variable is a difference, e.g.
+  `freezing_level - max_altitude < 0` = the freezing level is below the trail's highest point.
+- **time_window** (only W1): `precipitation_total` is the total over the last `time_window` days.
+- **season**: meteorological seasons of the hike date: winter December–February, summer
+  June–August, spring_autumn March–May and September–November; `any` = all year.
+- Forecast variables are taken for the day of the hike, from the trail's mountain area at the
+  altitude level closest to its highest point, or from its municipality (W7: always the
+  municipality, i.e. the valley).
 
-- Variable, Operator, Threshold, Window → HikingCondition `variable`, `operator`, `threshold`,
-  `time_window`; Season → `season` (summer, winter, spring_autumn, any); the season rules S1–S3 are
-  conditions with a season and no variable.
-- Recommendation → Equipment items (one per item, type gear or clothing), linked by
-  `has_required_equipment` (D1–D4) or `has_recommended_equipment` (season and weather rules).
-- Message to the user → `description`; Source → `source`.
-- The difficulty filter of W3 (EE, EEA) is dropped: ice matters on every trail.
-- Type, Data source and Status are working notes and stay out of the KG; A1 (avalanches) is a
-  future improvement and stays out.
+## Decisions
 
-The script that turns these files into the cleaned entity files (`data/cleaned/`) is still to do.
+Agreed with the team on 7 Dec 2026 (see the Phase 2 README): `season` added to HikingCondition;
+message to the hiker → `description`; source → `source`; the difficulty filter of the ice rule
+(EE, EEA only) dropped; the sheet's type, data source and status columns stay out of the KG.
+
+Decided on 8 Dec 2026:
+
+| Topic | Decision | Reason |
+|---|---|---|
+| Incline limits | gentle: up to 100 m/km and 500 m ascent; moderate: up to 150 m/km and 1,000 m; steep: above | Phase 1 gave no numbers. Calibrated on Trentino examples (SRC10: Val Gola, about 18 %, "very steep"; SRC11: about 8 %, "easy for the trained hiker") and a grading scheme with the same bands (SRC12); our 545 trails with ascent and length split into about 175 / 160 / 210 |
+| W1 rain | one rule: total precipitation ≥ 30 mm over the last 3 days | catches both several rainy days and a single downpour; replaces "≥ 10 mm on each day" |
+| W3, W4 | variable = difference with the trail's highest point, compared with 0 | `threshold` must be a number, the comparison value differs per trail |
+| W3 season | `any` (was `summer` in Phase 1) | ice on the high parts of a trail matters in spring and autumn too |
+| W6 wind | gusts ≥ 50 km/h | Beaufort 7 (about 50–61 km/h) affects balance; avoid exposed ridges (SRC9) |
+| W7 (new) | valley minimum temperature < 0 °C → frost warning | covers frost in valleys during temperature inversions, which the freezing level misses |
+| Variable names | the property names of the KG (`precipitation_probability`, …), no units in names | each rule points at the property it tests; old names kept in `variables.csv` |
+| Equipment | the sheet's recommendation texts split into 24 items; "As E, plus …" written out | one item per row, linked to levels and rules |
+| Sources | SRC3 and SRC8 (Visit Trentino "Caution in the mountains", made with SAT and the Trentino Alpine Rescue) fill the former gap "SAT / mountain rescue guidance" | official Trentino guidance |
+
+History: copied from the team's working sheet (Phase 1, revision 4) on 7 Dec 2026, restructured
+on 8 Dec 2026. The earlier layout is in the git history (commit 2c0c0ec).
+
+## Still open
+
+- SRC2: the official CAI definitions of T, E, EE, EEA (names and equipment per level);
+- an official source for the Beaufort scale (SRC9 is a hiker's blog);
+- thresholds still marked "Threshold to verify": W1 (30 mm / 3 days), W2 (50 %), W5 (28 °C).
