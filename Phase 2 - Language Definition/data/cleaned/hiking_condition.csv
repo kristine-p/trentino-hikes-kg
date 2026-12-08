@@ -7,5 +7,5 @@ rain_likely,precipitation_probability,>=,50,,any,Rain is likely on the day of th
 freezing_on_trail,freezing_level - max_altitude,<,0,,any,Freezing temperatures are forecast on the highest part of the trail: watch out for ice.,Team decision
 snow_on_trail,snow_level - max_altitude,<,0,,any,Snow is possible on the high section of the trail: bring microspikes if it may be icy.,Team decision
 hot_day,max_temperature,>=,28,,summer,Hot day: bring extra water and start early.,Team decision
-strong_wind,wind_gust,>=,50,,any,Strong gusts are forecast: be careful on ridges and exposed sections.,"Beaufort wind scale, as read for hikers by Mountain-Hiking.com"
+strong_wind,wind_gust,>=,50,,any,Strong gusts are forecast: be careful on ridges and exposed sections.,ARPAE Emilia-Romagna – Scala Beaufort della forza del vento
 valley_frost,min_temperature,<,0,,any,Frost is forecast in the valley: low parts of the trail may be icy in the morning.,Team decision
