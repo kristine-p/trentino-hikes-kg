@@ -9,7 +9,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
     <owl:Ontology rdf:about="http://knowdive.disi.unitn.it/etype">
         <rdfs:label xml:lang="en">Trentino Hikes KG - Language Teleontology</rdfs:label>
-        <rdfs:comment xml:lang="en">Language teleontology (LTLO) of the Trentino Hikes KG (iTelos Phase 2, Language Definition): the words used for the entity types, object properties and data properties, each with its concept ID (UKC, reference vocabulary or custom THKG26-nn) and gloss. Generated from language/terms.csv and language/language_resource_table.csv.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Language teleontology (LTLO) of the Trentino Hikes KG (iTelos Phase 2, Language Definition): the words used for the entity types, object properties and data properties, each with its gloss and concept ID (UKC, reference vocabulary or custom THKG26-nn). Generated from language/language_resource_table.csv.</rdfs:comment>
         <owl:versionInfo>2026-12-08</owl:versionInfo>
     </owl:Ontology>
 
@@ -48,13 +48,6 @@
         <rdfs:comment xml:lang="en">The UKC sense chosen where the word has several, or why the term could not be aligned.</rdfs:comment>
     </owl:AnnotationProperty>
 
-    <!-- http://knowdive.disi.unitn.it/etype#unit -->
-
-    <owl:AnnotationProperty rdf:about="http://knowdive.disi.unitn.it/etype#unit">
-        <rdfs:label xml:lang="en">unit</rdfs:label>
-        <rdfs:comment xml:lang="en">The one fixed unit of the values of a data property (N4).</rdfs:comment>
-    </owl:AnnotationProperty>
-
 
     <!-- //////////////////////////////////////////////////////////////////////////////////////////
     //
@@ -65,10 +58,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_car_park_at_bottom -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_car_park_at_bottom">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#CarPark"/>
         <rdfs:label xml:lang="en">car_park_at_bottom</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a lift to a car park close to its bottom station.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a lift to a car park close to its bottom station. (THKG26-16)</rdfs:comment>
         <thkg:concept_id>THKG26-16</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: a car park (UKC-45481) near the bottom station of a lift. UKC has no concept for this relation.</thkg:alignment_note>
@@ -77,10 +68,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_difficulty_level -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_difficulty_level">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
         <rdfs:label xml:lang="en">difficulty_level</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to its CAI difficulty grade.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to its CAI difficulty grade. (THKG26-01)</rdfs:comment>
         <thkg:concept_id>THKG26-01</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named after its range DifficultyLevel (N3): same concept and ID as the entity type, as has_municipality.</thkg:alignment_note>
@@ -89,10 +78,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_end_point -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_end_point">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
         <rdfs:label xml:lang="en">end_point</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the trailhead where it ends.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the trailhead where it ends. (UKC-45283)</rdfs:comment>
         <thkg:concept_id>UKC-45283</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense "end point" (meaning 1): a place where something ends or is complete. Counterpart of start_point.</thkg:alignment_note>
@@ -101,10 +88,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_forecast_location -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_forecast_location">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
         <rdfs:label xml:lang="en">forecast_location</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a forecast to the location it describes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a forecast to the location it describes. (THKG26-06)</rdfs:comment>
         <thkg:concept_id>THKG26-06</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named after its range ForecastLocation (N3): same concept and ID as the entity type, as has_municipality.</thkg:alignment_note>
@@ -113,10 +98,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_incline_category -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_incline_category">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#InclineCategory"/>
         <rdfs:label xml:lang="en">incline_category</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to its steepness class.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to its steepness class. (THKG26-03)</rdfs:comment>
         <thkg:concept_id>THKG26-03</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named after its range InclineCategory (N3): same concept and ID as the entity type, as has_municipality.</thkg:alignment_note>
@@ -125,10 +108,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_mountain_area -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_mountain_area">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
         <rdfs:label xml:lang="en">mountain_area</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the mountain-area forecast location that covers it.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the mountain-area forecast location that covers it. (THKG26-12)</rdfs:comment>
         <thkg:concept_id>THKG26-12</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named by role: the forecast location (THKG26-06) of type mountain_area that covers the trail; has_forecast_location already means the location of a forecast. UKC has no concept for this relation.</thkg:alignment_note>
@@ -137,18 +118,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_municipality -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_municipality">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Municipality"/>
         <rdfs:label xml:lang="en">municipality</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to. (UKC-45537)</rdfs:comment>
         <thkg:concept_id>UKC-45537</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Same concept as the etype Municipality: the property is named after its range (N3).</thkg:alignment_note>
@@ -157,10 +128,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_nearby_car_park -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearby_car_park">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#CarPark"/>
         <rdfs:label xml:lang="en">nearby_car_park</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trailhead to a car park within walking distance (distance fixed when the links are computed).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trailhead to a car park within walking distance (distance fixed when the links are computed). (THKG26-13)</rdfs:comment>
         <thkg:concept_id>THKG26-13</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: nearby + car park (UKC-45481). UKC has no concept for this relation.</thkg:alignment_note>
@@ -169,10 +138,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_nearby_point_of_interest -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearby_point_of_interest">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
         <rdfs:label xml:lang="en">nearby_point_of_interest</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to a point of interest within a short walking distance of its path (distance fixed when the links are computed).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to a point of interest within a short walking distance of its path (distance fixed when the links are computed). (THKG26-09)</rdfs:comment>
         <thkg:concept_id>THKG26-09</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: nearby + point of interest (THKG26-05). UKC has no concept for this relation.</thkg:alignment_note>
@@ -181,10 +148,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_nearby_transport_stop -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearby_transport_stop">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TransportStop"/>
         <rdfs:label xml:lang="en">nearby_transport_stop</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trailhead to a public transport stop within walking distance (distance fixed when the links are computed).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trailhead to a public transport stop within walking distance (distance fixed when the links are computed). (THKG26-14)</rdfs:comment>
         <thkg:concept_id>THKG26-14</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: nearby + transport stop (THKG26-04). UKC has no concept for this relation.</thkg:alignment_note>
@@ -193,10 +158,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_nearest_snow_station -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearest_snow_station">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
         <rdfs:label xml:lang="en">nearest_snow_station</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the closest snow field.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the closest snow field. (THKG26-11)</rdfs:comment>
         <thkg:concept_id>THKG26-11</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: the closest snow field, a weather station (UKC-45443) of type snow; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
@@ -205,10 +168,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_nearest_weather_station -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_nearest_weather_station">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
         <rdfs:label xml:lang="en">nearest_weather_station</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the closest station that measures precipitation and temperature.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the closest station that measures precipitation and temperature. (THKG26-10)</rdfs:comment>
         <thkg:concept_id>THKG26-10</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: the closest weather station (UKC-45443) measuring rain and temperature; named by role because a trail has two links to WeatherStation. UKC has no concept for this relation.</thkg:alignment_note>
@@ -217,10 +178,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_recommended_equipment -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_recommended_equipment">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Equipment"/>
         <rdfs:label xml:lang="en">recommended_equipment</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a hiking condition rule to the equipment it recommends.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a hiking condition rule to the equipment it recommends. (THKG26-18)</rdfs:comment>
         <thkg:concept_id>THKG26-18</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named by role: equipment (UKC-17519) recommended by a hiking condition, as opposed to required_equipment (needed for a difficulty level). UKC has no concept for this relation.</thkg:alignment_note>
@@ -229,10 +188,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_required_equipment -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_required_equipment">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Equipment"/>
         <rdfs:label xml:lang="en">required_equipment</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a difficulty grade to the equipment a hiker needs for it.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a difficulty grade to the equipment a hiker needs for it. (THKG26-17)</rdfs:comment>
         <thkg:concept_id>THKG26-17</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named by role: equipment (UKC-17519) needed for a difficulty level, as opposed to recommended_equipment (needed because of the weather). UKC has no concept for this relation.</thkg:alignment_note>
@@ -241,10 +198,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_start_point -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_start_point">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
         <rdfs:label xml:lang="en">start_point</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a trail to the trailhead where it begins.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a trail to the trailhead where it begins. (UKC-45068)</rdfs:comment>
         <thkg:concept_id>UKC-45068</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense "beginning" (meaning 5): the place where something begins. Not UKC-73579 "terminus a quo, starting point" (earliest limiting point): abstract, not a place. Counterpart of end_point.</thkg:alignment_note>
@@ -253,10 +208,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_suitable_difficulty_level -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_suitable_difficulty_level">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ExperienceLevel"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
         <rdfs:label xml:lang="en">suitable_difficulty_level</rdfs:label>
-        <rdfs:comment xml:lang="en">Links an experience level to a difficulty grade that a hiker with that experience can manage.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links an experience level to a difficulty grade that a hiker with that experience can manage. (THKG26-08)</rdfs:comment>
         <thkg:concept_id>THKG26-08</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named by role: a difficulty level (THKG26-01) that a hiker with this experience level can manage. UKC has no concept for this relation.</thkg:alignment_note>
@@ -265,10 +218,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_trailhead_at_top -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_trailhead_at_top">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
         <rdfs:label xml:lang="en">trailhead_at_top</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a lift to a trailhead close to its top station (distance fixed when the links are computed).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a lift to a trailhead close to its top station (distance fixed when the links are computed). (THKG26-15)</rdfs:comment>
         <thkg:concept_id>THKG26-15</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Link computed from distance: a trailhead (UKC-45365) near the top station of a lift. UKC has no concept for this relation.</thkg:alignment_note>
@@ -277,10 +228,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_transit_line -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_transit_line">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#TransitLine"/>
         <rdfs:label xml:lang="en">transit_line</rdfs:label>
-        <rdfs:comment xml:lang="en">Links a stop to a line that stops there.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links a stop to a line that stops there. (UKC-24387)</rdfs:comment>
         <thkg:concept_id>UKC-24387</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named after its range TransitLine (N3): same concept and ID as the entity type, as has_municipality. GTFS Route is not used: it is linked to stops only through trips.</thkg:alignment_note>
@@ -289,10 +238,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_weather_station -->
 
     <owl:ObjectProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_weather_station">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-        <rdfs:range rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
         <rdfs:label xml:lang="en">weather_station</rdfs:label>
-        <rdfs:comment xml:lang="en">Links an observation to the station where it was measured.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Links an observation to the station where it was measured. (UKC-45443)</rdfs:comment>
         <thkg:concept_id>UKC-45443</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Named after its range WeatherStation (N3): same concept and ID as the entity type, as has_municipality. sosa:madeBySensor is not used: it links to a sensor, not to a station.</thkg:alignment_note>
@@ -308,99 +255,71 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_altitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_altitude">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">altitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Height above sea level, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Height above sea level, in m. (UKC-27800)</rdfs:comment>
         <thkg:concept_id>UKC-27800</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_altitude_level -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_altitude_level">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">altitude_level</rdfs:label>
-        <rdfs:comment xml:lang="en">The altitude a mountain-area forecast refers to, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The altitude a mountain-area forecast refers to, in m. (THKG26-46)</rdfs:comment>
         <thkg:concept_id>THKG26-46</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-27800</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-27800 (altitude): the fixed altitude a mountain-area forecast is given for. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_ascent -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_ascent">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">ascent</rdfs:label>
-        <rdfs:comment xml:lang="en">Total height climbed from the start to the end of a trail, in m (sum of all uphill sections).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Total height climbed from the start to the end of a trail, in m (sum of all uphill sections). (THKG26-22)</rdfs:comment>
         <thkg:concept_id>THKG26-22</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for the total height climbed: UKC has ascent only as an upward slope (meaning 1) or as a movement or act of going up (meanings 2, 3); rise and climb give the same senses.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_bottom_altitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bottom_altitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">bottom_altitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Altitude of the bottom station of a lift, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Altitude of the bottom station of a lift, in m. (THKG26-33)</rdfs:comment>
         <thkg:concept_id>THKG26-33</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-27800</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-27800 (altitude): altitude of the bottom station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_bottom_latitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bottom_latitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">bottom_latitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Latitude of the bottom station of a lift, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Latitude of the bottom station of a lift, in WGS84 decimal degrees. (THKG26-35)</rdfs:comment>
         <thkg:concept_id>THKG26-35</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-45423</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-45423 (latitude): latitude of the bottom station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_bottom_longitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_bottom_longitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">bottom_longitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Longitude of the bottom station of a lift, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Longitude of the bottom station of a lift, in WGS84 decimal degrees. (THKG26-36)</rdfs:comment>
         <thkg:concept_id>THKG26-36</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-45429</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-45429 (longitude): longitude of the bottom station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_cai_code -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_cai_code">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">cai_code</rdfs:label>
-        <rdfs:comment xml:lang="en">The CAI code of a difficulty level: T, E, EE or EEA.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The CAI code of a difficulty level: T, E, EE or EEA. (THKG26-26)</rdfs:comment>
         <thkg:concept_id>THKG26-26</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -410,23 +329,18 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_capacity -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_capacity">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#CarPark"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">capacity</rdfs:label>
-        <rdfs:comment xml:lang="en">Number of car spaces of a car park.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Number of car spaces of a car park. (UKC-65568)</rdfs:comment>
         <thkg:concept_id>UKC-65568</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: the amount that can be contained; counted in parking spaces.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">parking spaces</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_data_quality -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_data_quality">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">data_quality</rdfs:label>
-        <rdfs:comment xml:lang="en">The least reliable quality category of the values of an observation (validated, plausible, not_validated, uncertain, estimated).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The least reliable quality category of the values of an observation (validated, plausible, not_validated, uncertain, estimated). (THKG26-44)</rdfs:comment>
         <thkg:concept_id>THKG26-44</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Purpose-specific: summary of Meteotrentino quality codes.</thkg:alignment_note>
@@ -435,17 +349,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_date -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_date">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
         <rdfs:label xml:lang="en">date</rdfs:label>
-        <rdfs:comment xml:lang="en">The day an observation or forecast refers to.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The day an observation or forecast refers to. (UKC-73013)</rdfs:comment>
         <thkg:concept_id>UKC-73013</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -453,32 +358,18 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_descent -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_descent">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">descent</rdfs:label>
-        <rdfs:comment xml:lang="en">Total height descended from the start to the end of a trail, in m (sum of all downhill sections).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Total height descended from the start to the end of a trail, in m (sum of all downhill sections). (THKG26-23)</rdfs:comment>
         <thkg:concept_id>THKG26-23</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for the total height descended: UKC has descent only as a downward slope (meaning 5), a movement or act of going down (meanings 1, 3) or ancestry; fall and drop give no better sense.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_description -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_description">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ExperienceLevel"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Equipment"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">description</rdfs:label>
-        <rdfs:comment xml:lang="en">A plain-language explanation of the entity.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A plain-language explanation of the entity. (UKC-3)</rdfs:comment>
         <thkg:concept_id>UKC-3</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: a statement that represents something in words.</thkg:alignment_note>
@@ -487,23 +378,18 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_duration -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_duration">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">duration</rdfs:label>
-        <rdfs:comment xml:lang="en">Walking time from the start to the end of a trail, in minutes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Walking time from the start to the end of a trail, in minutes. (UKC-72859)</rdfs:comment>
         <thkg:concept_id>UKC-72859</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: the period of time during which something continues.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">min</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_fee -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_fee">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#CarPark"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:label xml:lang="en">fee</rdfs:label>
-        <rdfs:comment xml:lang="en">True if parking has to be paid for.</rdfs:comment>
+        <rdfs:comment xml:lang="en">True if parking has to be paid for. (UKC-62983)</rdfs:comment>
         <thkg:concept_id>UKC-62983</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -511,50 +397,28 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_freezing_level -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_freezing_level">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">freezing_level</rdfs:label>
-        <rdfs:comment xml:lang="en">Altitude of the 0 °C level in the air, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Altitude of the 0 °C level in the air, in m. (THKG26-49)</rdfs:comment>
         <thkg:concept_id>THKG26-49</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for freezing level.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_fresh_snow -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_fresh_snow">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">fresh_snow</rdfs:label>
-        <rdfs:comment xml:lang="en">Snow fallen in the last 24 hours, in cm.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Snow fallen in the last 24 hours, in cm. (THKG26-43)</rdfs:comment>
         <thkg:concept_id>THKG26-43</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for fresh snow over 24 h (AINEVA hn).</thkg:alignment_note>
-        <thkg:unit xml:lang="en">cm</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_gtfs_id -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_gtfs_id">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransitLine"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">gtfs_id</rdfs:label>
-        <rdfs:comment xml:lang="en">The identifier of a stop or line in the Trentino Trasporti GTFS feeds.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The identifier of a stop or line in the Trentino Trasporti GTFS feeds. (THKG26-30)</rdfs:comment>
         <thkg:concept_id>THKG26-30</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -564,10 +428,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_identifier -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_identifier">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">identifier</rdfs:label>
-        <rdfs:comment xml:lang="en">An identifier generated by the project for an entity that has no external code.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An identifier generated by the project for an entity that has no external code. (UKC-38423)</rdfs:comment>
         <thkg:concept_id>UKC-38423</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -575,10 +437,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_issue_date -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_issue_date">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
         <rdfs:label xml:lang="en">issue_date</rdfs:label>
-        <rdfs:comment xml:lang="en">When a forecast was obtained (download time).</rdfs:comment>
+        <rdfs:comment xml:lang="en">When a forecast was obtained (download time). (THKG26-45)</rdfs:comment>
         <thkg:concept_id>THKG26-45</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-73013</thkg:broader_concept_id>
@@ -588,10 +448,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_istat_code -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_istat_code">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Municipality"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">istat_code</rdfs:label>
-        <rdfs:comment xml:lang="en">The ISTAT code of a municipality.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The ISTAT code of a municipality. (THKG26-29)</rdfs:comment>
         <thkg:concept_id>THKG26-29</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -601,46 +459,27 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_latitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_latitude">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CarPark"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">latitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Latitude of a point, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Latitude of a point, in WGS84 decimal degrees. (UKC-45423)</rdfs:comment>
         <thkg:concept_id>UKC-45423</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_length -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_length">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">length</rdfs:label>
-        <rdfs:comment xml:lang="en">Length of a trail, in km.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Length of a trail, in km. (UKC-27809)</rdfs:comment>
         <thkg:concept_id>UKC-27809</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: the extent of something from beginning to end; measured along the trail, not in a straight line.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">km</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_long_name -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_long_name">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransitLine"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">long_name</rdfs:label>
-        <rdfs:comment xml:lang="en">The full name of a line, listing its main places.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The full name of a line, listing its main places. (THKG26-32)</rdfs:comment>
         <thkg:concept_id>THKG26-32</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-2</thkg:broader_concept_id>
@@ -650,94 +489,59 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_longitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_longitude">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CarPark"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">longitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Longitude of a point, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Longitude of a point, in WGS84 decimal degrees. (UKC-45429)</rdfs:comment>
         <thkg:concept_id>UKC-45429</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_max_altitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_max_altitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">max_altitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Altitude of the highest point of a trail, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Altitude of the highest point of a trail, in m. (THKG26-24)</rdfs:comment>
         <thkg:concept_id>THKG26-24</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-27800</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-27800 (altitude): the highest altitude reached along a trail. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_max_ascent -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_max_ascent">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#InclineCategory"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">max_ascent</rdfs:label>
-        <rdfs:comment xml:lang="en">Upper limit of the total ascent of an incline category, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Upper limit of the total ascent of an incline category, in m. (THKG26-27)</rdfs:comment>
         <thkg:concept_id>THKG26-27</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>THKG26-22</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of ascent (THKG26-22): the upper limit of the total ascent of an incline category; ascent itself is custom (see its note). UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_max_gradient -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_max_gradient">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#InclineCategory"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">max_gradient</rdfs:label>
-        <rdfs:comment xml:lang="en">Upper limit of the metres climbed per kilometre of an incline category.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Upper limit of the metres climbed per kilometre of an incline category. (THKG26-28)</rdfs:comment>
         <thkg:concept_id>THKG26-28</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC "gradient" is the slope itself; ours is a numeric upper limit (m per km) of a category.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m per km</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_max_temperature -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_max_temperature">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">max_temperature</rdfs:label>
-        <rdfs:comment xml:lang="en">Highest air temperature of a day, in °C.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Highest air temperature of a day, in °C. (THKG26-41)</rdfs:comment>
         <thkg:concept_id>THKG26-41</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Compound term, no UKC concept; built from temperature + maximum.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">°C</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_meteo_report_id -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_meteo_report_id">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">meteo_report_id</rdfs:label>
-        <rdfs:comment xml:lang="en">The identifier of a forecast location in the meteo.report service.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The identifier of a forecast location in the meteo.report service. (THKG26-52)</rdfs:comment>
         <thkg:concept_id>THKG26-52</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -747,49 +551,18 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_min_temperature -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_min_temperature">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">min_temperature</rdfs:label>
-        <rdfs:comment xml:lang="en">Lowest air temperature of a day, in °C.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Lowest air temperature of a day, in °C. (THKG26-40)</rdfs:comment>
         <thkg:concept_id>THKG26-40</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Compound term, no UKC concept; built from temperature + minimum.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">°C</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_name -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_name">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trail"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DifficultyLevel"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ExperienceLevel"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#InclineCategory"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Equipment"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Municipality"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CarPark"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Lift"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">name</rdfs:label>
-        <rdfs:comment xml:lang="en">The name of an entity, as shown to the user.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The name of an entity, as shown to the user. (UKC-2)</rdfs:comment>
         <thkg:concept_id>UKC-2</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -797,10 +570,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_opening_hours -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_opening_hours">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">opening_hours</rdfs:label>
-        <rdfs:comment xml:lang="en">Opening hours, in OpenStreetMap opening_hours syntax.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Opening hours, in OpenStreetMap opening_hours syntax. (https://schema.org/openingHours)</rdfs:comment>
         <thkg:concept_id>https://schema.org/openingHours</thkg:concept_id>
         <thkg:alignment_status>external</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No matching UKC sense; aligned to schema.org openingHours (same OSM-style syntax).</thkg:alignment_note>
@@ -810,10 +581,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_operator -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_operator">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">operator</rdfs:label>
-        <rdfs:comment xml:lang="en">The comparison a condition rule applies: &gt;, &gt;=, &lt;, &lt;=.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The comparison a condition rule applies: &gt;, &gt;=, &lt;, &lt;=. (THKG26-53)</rdfs:comment>
         <thkg:concept_id>THKG26-53</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">Custom: a comparison sign between two numbers (&gt;, &gt;=, &lt;, &lt;=) that gives true or false. The nearest UKC meaning, UKC-65600 operator (mathematics: a symbol for a function from functions to functions), is a different concept.</thkg:alignment_note>
@@ -822,19 +591,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_osm_id -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_osm_id">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Trail"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#CarPark"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Lift"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">osm_id</rdfs:label>
-        <rdfs:comment xml:lang="en">The identifier of the element in OpenStreetMap, with its element type, e.g. way/123.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The identifier of the element in OpenStreetMap, with its element type, e.g. way/123. (THKG26-20)</rdfs:comment>
         <thkg:concept_id>THKG26-20</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -844,56 +602,38 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_precipitation -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_precipitation">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">precipitation</rdfs:label>
-        <rdfs:comment xml:lang="en">Total rain and melted snow over a day, in mm.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Total rain and melted snow over a day, in mm. (UKC-65528)</rdfs:comment>
         <thkg:concept_id>UKC-65528</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:unit xml:lang="en">mm</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_precipitation_probability -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_precipitation_probability">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">precipitation_probability</rdfs:label>
-        <rdfs:comment xml:lang="en">Probability of precipitation on the day, in %.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Probability of precipitation on the day, in %. (THKG26-47)</rdfs:comment>
         <thkg:concept_id>THKG26-47</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for probability of precipitation.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">%</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_return_duration -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_return_duration">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">return_duration</rdfs:label>
-        <rdfs:comment xml:lang="en">Walking time from the end back to the start of a trail, in minutes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Walking time from the end back to the start of a trail, in minutes. (THKG26-21)</rdfs:comment>
         <thkg:concept_id>THKG26-21</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-72859</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-72859 (duration): walking time in the opposite direction. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">min</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_round_trip -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_round_trip">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
         <rdfs:label xml:lang="en">round_trip</rdfs:label>
-        <rdfs:comment xml:lang="en">True if a trail ends where it starts.</rdfs:comment>
+        <rdfs:comment xml:lang="en">True if a trail ends where it starts. (UKC-1486)</rdfs:comment>
         <thkg:concept_id>UKC-1486</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -901,10 +641,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_sat_ref -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_sat_ref">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">sat_ref</rdfs:label>
-        <rdfs:comment xml:lang="en">The SAT number of a trail, e.g. 420A.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The SAT number of a trail, e.g. 420A. (THKG26-19)</rdfs:comment>
         <thkg:concept_id>THKG26-19</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -914,10 +652,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_season -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_season">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">season</rdfs:label>
-        <rdfs:comment xml:lang="en">The season in which a hiking condition applies: summer, winter, spring_autumn or any (all year).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The season in which a hiking condition applies: summer, winter, spring_autumn or any (all year). (UKC-73428)</rdfs:comment>
         <thkg:concept_id>UKC-73428</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense "season, time of year" (meaning 3): one of the natural periods into which the year is divided; its UKC sub-concepts include summer, winter, springtime and fall. spring_autumn joins two seasons because the rules treat them alike. Checked on the UKC site, 7 Dec 2026.</thkg:alignment_note>
@@ -926,10 +662,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_short_name -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_short_name">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#TransitLine"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">short_name</rdfs:label>
-        <rdfs:comment xml:lang="en">The short number of a line, e.g. B101.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The short number of a line, e.g. B101. (THKG26-31)</rdfs:comment>
         <thkg:concept_id>THKG26-31</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-2</thkg:broader_concept_id>
@@ -939,10 +673,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_sky_condition -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_sky_condition">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">sky_condition</rdfs:label>
-        <rdfs:comment xml:lang="en">Expected sky cover of the day (e.g. sunny, cloudy).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Expected sky cover of the day (e.g. sunny, cloudy). (THKG26-51)</rdfs:comment>
         <thkg:concept_id>THKG26-51</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for forecast sky condition.</thkg:alignment_note>
@@ -951,43 +683,28 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_snow_depth -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_snow_depth">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#DailyObservation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">snow_depth</rdfs:label>
-        <rdfs:comment xml:lang="en">Depth of the snow on the ground, in cm.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Depth of the snow on the ground, in cm. (THKG26-42)</rdfs:comment>
         <thkg:concept_id>THKG26-42</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for snow depth (AINEVA hs).</thkg:alignment_note>
-        <thkg:unit xml:lang="en">cm</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_snow_level -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_snow_level">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">snow_level</rdfs:label>
-        <rdfs:comment xml:lang="en">Altitude above which precipitation falls as snow, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Altitude above which precipitation falls as snow, in m. (THKG26-48)</rdfs:comment>
         <thkg:concept_id>THKG26-48</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for snow level / snow line in the forecast sense.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_source -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_source">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Equipment"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">source</rdfs:label>
-        <rdfs:comment xml:lang="en">The guideline a recommendation comes from (CAI, SAT, mountain rescue, ...).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The guideline or organization a rule or recommendation comes from (CAI, SAT, mountain rescue, or the team's own decision). (UKC-35156)</rdfs:comment>
         <thkg:concept_id>UKC-35156</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: a document (or organization) from which information is obtained.</thkg:alignment_note>
@@ -996,10 +713,8 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_station_code -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_station_code">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">station_code</rdfs:label>
-        <rdfs:comment xml:lang="en">The Meteotrentino code of a station or snow field, e.g. T0129 or 8PAN.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The Meteotrentino code of a station or snow field, e.g. T0129 or 8PAN. (THKG26-39)</rdfs:comment>
         <thkg:concept_id>THKG26-39</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-38423</thkg:broader_concept_id>
@@ -1009,89 +724,61 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_threshold -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_threshold">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">threshold</rdfs:label>
-        <rdfs:comment xml:lang="en">The value the variable of a condition rule is compared with, in the unit of the variable.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The value the variable of a condition rule is compared with, in the unit of the variable. (THKG26-54)</rdfs:comment>
         <thkg:concept_id>THKG26-54</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for a numeric value a rule compares with: threshold is a starting point, a sensation limit, a doorway or a boundary region; cutoff (meaning 1) is a limit beyond which something must stop, limit is a greatest degree or amount. Our threshold can be a lower or an upper bound and triggers a warning.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">unit of the variable</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_time_window -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_time_window">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">time_window</rdfs:label>
-        <rdfs:comment xml:lang="en">How many past days a condition rule looks at.</rdfs:comment>
+        <rdfs:comment xml:lang="en">How many past days a condition rule looks at. (THKG26-55)</rdfs:comment>
         <thkg:concept_id>THKG26-55</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC concept for a look-back window in days.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">days</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_top_altitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_top_altitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">top_altitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Altitude of the top station of a lift, in m.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Altitude of the top station of a lift, in m. (THKG26-34)</rdfs:comment>
         <thkg:concept_id>THKG26-34</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-27800</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-27800 (altitude): altitude of the top station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">m</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_top_latitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_top_latitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">top_latitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Latitude of the top station of a lift, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Latitude of the top station of a lift, in WGS84 decimal degrees. (THKG26-37)</rdfs:comment>
         <thkg:concept_id>THKG26-37</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-45423</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-45423 (latitude): latitude of the top station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_top_longitude -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_top_longitude">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Lift"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
         <rdfs:label xml:lang="en">top_longitude</rdfs:label>
-        <rdfs:comment xml:lang="en">Longitude of the top station of a lift, in WGS84 decimal degrees.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Longitude of the top station of a lift, in WGS84 decimal degrees. (THKG26-38)</rdfs:comment>
         <thkg:concept_id>THKG26-38</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-45429</thkg:broader_concept_id>
         <thkg:alignment_note xml:lang="en">A kind of UKC-45429 (longitude): longitude of the top station of a lift. UKC has no concept for the combination.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">decimal degrees (WGS84)</thkg:unit>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_type -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_type">
-        <rdfs:domain>
-            <owl:Class>
-                <owl:unionOf rdf:parseType="Collection">
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Equipment"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#TransitLine"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#Lift"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation"/>
-                    <rdf:Description rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation"/>
-                </owl:unionOf>
-            </owl:Class>
-        </rdfs:domain>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">type</rdfs:label>
-        <rdfs:comment xml:lang="en">The kind of an entity within its entity type, from a fixed list of values (e.g. alpine_hut, chair_lift, snow).</rdfs:comment>
+        <rdfs:comment xml:lang="en">The kind of an entity within its entity type, from a fixed list of values (e.g. alpine_hut, chair_lift, snow). (UKC-31362)</rdfs:comment>
         <thkg:concept_id>UKC-31362</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:DatatypeProperty>
@@ -1099,22 +786,18 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_variable -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_variable">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#HikingCondition"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">variable</rdfs:label>
-        <rdfs:comment xml:lang="en">The data property a condition rule tests, e.g. precipitation.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The quantity a condition rule tests: a data property, or a value computed from data properties, e.g. precipitation or snow_level - max_altitude. (UKC-31445)</rdfs:comment>
         <thkg:concept_id>UKC-31445</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:alignment_note xml:lang="en">UKC sense: a quantity that can assume any of a set of values; the value is a data property term, e.g. precipitation.</thkg:alignment_note>
+        <thkg:alignment_note xml:lang="en">UKC sense: a quantity that can assume any of a set of values; the value is a data property term, or a value computed from data property terms, e.g. precipitation or snow_level - max_altitude.</thkg:alignment_note>
     </owl:DatatypeProperty>
 
     <!-- http://knowdive.disi.unitn.it/etype#has_via_ferrata_grade -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_via_ferrata_grade">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#Trail"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:label xml:lang="en">via_ferrata_grade</rdfs:label>
-        <rdfs:comment xml:lang="en">Grade of a via ferrata (F, PD, D, MD); only for EEA trails.</rdfs:comment>
+        <rdfs:comment xml:lang="en">Grade of a via ferrata (F, PD, D, MD); only for EEA trails. (THKG26-25)</rdfs:comment>
         <thkg:concept_id>THKG26-25</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-69022</thkg:broader_concept_id>
@@ -1124,14 +807,11 @@
     <!-- http://knowdive.disi.unitn.it/etype#has_wind_gust -->
 
     <owl:DatatypeProperty rdf:about="http://knowdive.disi.unitn.it/etype#has_wind_gust">
-        <rdfs:domain rdf:resource="http://knowdive.disi.unitn.it/etype#WeatherForecast"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
         <rdfs:label xml:lang="en">wind_gust</rdfs:label>
-        <rdfs:comment xml:lang="en">Strongest expected wind gust of the day, in km/h (to verify).</rdfs:comment>
+        <rdfs:comment xml:lang="en">Strongest expected wind gust of the day, in km/h. (THKG26-50)</rdfs:comment>
         <thkg:concept_id>THKG26-50</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC "gust" is the event; ours is the strongest expected gust speed of a day.</thkg:alignment_note>
-        <thkg:unit xml:lang="en">km/h</thkg:unit>
     </owl:DatatypeProperty>
 
 
@@ -1145,7 +825,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#CarPark">
         <rdfs:label xml:lang="en">CarPark</rdfs:label>
-        <rdfs:comment xml:lang="en">An area open to the public where cars can be left.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An area open to the public where cars can be left. (UKC-45481)</rdfs:comment>
         <thkg:concept_id>UKC-45481</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1154,7 +834,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#DailyObservation">
         <rdfs:label xml:lang="en">DailyObservation</rdfs:label>
-        <rdfs:comment xml:lang="en">The values measured at one station on one day: precipitation, temperatures, snow depth and fresh snow.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The values measured at one station on one day: precipitation, temperatures, snow depth and fresh snow. (http://www.w3.org/ns/sosa/Observation)</rdfs:comment>
         <thkg:concept_id>http://www.w3.org/ns/sosa/Observation</thkg:concept_id>
         <thkg:alignment_status>external</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No matching UKC sense; aligned to SOSA Observation.</thkg:alignment_note>
@@ -1165,7 +845,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#DifficultyLevel">
         <rdfs:label xml:lang="en">DifficultyLevel</rdfs:label>
-        <rdfs:comment xml:lang="en">A grade of the CAI hiking difficulty scale (T, E, EE, EEA) that tells how demanding a trail is.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A grade of the CAI hiking difficulty scale (T, E, EE, EEA) that tells how demanding a trail is. (THKG26-01)</rdfs:comment>
         <thkg:concept_id>THKG26-01</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-69022</thkg:broader_concept_id>
@@ -1176,7 +856,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Equipment">
         <rdfs:label xml:lang="en">Equipment</rdfs:label>
-        <rdfs:comment xml:lang="en">An item of gear or clothing a hiker should bring or wear.</rdfs:comment>
+        <rdfs:comment xml:lang="en">An item of gear or clothing a hiker should bring or wear. (UKC-17519)</rdfs:comment>
         <thkg:concept_id>UKC-17519</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1185,7 +865,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ExperienceLevel">
         <rdfs:label xml:lang="en">ExperienceLevel</rdfs:label>
-        <rdfs:comment xml:lang="en">How much hiking experience a person has (beginner or experienced), used to choose the difficulty levels that suit them.</rdfs:comment>
+        <rdfs:comment xml:lang="en">How much hiking experience a person has (beginner or experienced), used to choose the difficulty levels that suit them. (THKG26-02)</rdfs:comment>
         <thkg:concept_id>THKG26-02</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-69022</thkg:broader_concept_id>
@@ -1196,7 +876,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#ForecastLocation">
         <rdfs:label xml:lang="en">ForecastLocation</rdfs:label>
-        <rdfs:comment xml:lang="en">A place for which forecasts are published: a municipality, or a mountain area with forecasts at several altitudes.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A place for which forecasts are published: a municipality, or a mountain area with forecasts at several altitudes. (THKG26-06)</rdfs:comment>
         <thkg:concept_id>THKG26-06</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-50</thkg:broader_concept_id>
@@ -1207,7 +887,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#HikingCondition">
         <rdfs:label xml:lang="en">HikingCondition</rdfs:label>
-        <rdfs:comment xml:lang="en">A rule that turns recent or forecast weather near a trail into a warning and recommended equipment, e.g. heavy rain in the last three days.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A rule that turns recent or forecast weather near a trail into a warning and recommended equipment, e.g. heavy rain in the last three days. (THKG26-07)</rdfs:comment>
         <thkg:concept_id>THKG26-07</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-31279</thkg:broader_concept_id>
@@ -1218,7 +898,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#InclineCategory">
         <rdfs:label xml:lang="en">InclineCategory</rdfs:label>
-        <rdfs:comment xml:lang="en">A class of trail steepness (gentle, moderate, steep), defined by thresholds on the metres climbed per kilometre.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A class of trail steepness (gentle, moderate, steep), defined by thresholds on the metres climbed per kilometre. (THKG26-03)</rdfs:comment>
         <thkg:concept_id>THKG26-03</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:broader_concept_id>UKC-69022</thkg:broader_concept_id>
@@ -1229,7 +909,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Lift">
         <rdfs:label xml:lang="en">Lift</rdfs:label>
-        <rdfs:comment xml:lang="en">A transport system that carries people up a mountain in chairs or cabins hanging from a cable (chair lift, gondola, cable car). Not an elevator.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A transport system that carries people up a mountain in chairs or cabins hanging from a cable (chair lift, gondola, cable car). Not an elevator. (UKC-22960)</rdfs:comment>
         <thkg:concept_id>UKC-22960</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense: ski lift. Ours also carries hikers in summer and includes gondolas and cable cars; not an elevator.</thkg:alignment_note>
@@ -1239,7 +919,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Municipality">
         <rdfs:label xml:lang="en">Municipality</rdfs:label>
-        <rdfs:comment xml:lang="en">A comune of the Autonomous Province of Trento, the smallest administrative area.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A comune of the Autonomous Province of Trento, the smallest administrative area. (UKC-45537)</rdfs:comment>
         <thkg:concept_id>UKC-45537</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1248,7 +928,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#PointOfInterest">
         <rdfs:label xml:lang="en">PointOfInterest</rdfs:label>
-        <rdfs:comment xml:lang="en">A place a hiker may want to reach or stop at along the way, such as a hut, a restaurant, a peak or a lake.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A place a hiker may want to reach or stop at along the way, such as a hut, a restaurant, a peak or a lake. (THKG26-05)</rdfs:comment>
         <thkg:concept_id>THKG26-05</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC sense for "point of interest"; schema:TouristAttraction is too narrow (no restaurants, peaks) and schema:Place too broad.</thkg:alignment_note>
@@ -1258,7 +938,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Trail">
         <rdfs:label xml:lang="en">Trail</rdfs:label>
-        <rdfs:comment xml:lang="en">A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot. (UKC-24361)</rdfs:comment>
         <thkg:concept_id>UKC-24361</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1267,7 +947,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#Trailhead">
         <rdfs:label xml:lang="en">Trailhead</rdfs:label>
-        <rdfs:comment xml:lang="en">A point where a trail begins or ends: either an access point that can be reached from a road, a car park or a public transport stop, or a junction with another trail where an out-and-back hike turns around.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A point where a trail begins or ends: either an access point that can be reached from a road, a car park or a public transport stop, or a junction with another trail where an out-and-back hike turns around. (UKC-45365)</rdfs:comment>
         <thkg:concept_id>UKC-45365</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">UKC sense "trailhead" (the place where a trail begins). Our trailheads also include the junction ends of hikes with one junction end (decision 1): 377 of the 1,106 trailheads in the 6 Dec 2026 data, kept as named turnaround points with coordinates and altitude (decided 7 Dec 2026).</thkg:alignment_note>
@@ -1277,7 +957,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#TransitLine">
         <rdfs:label xml:lang="en">TransitLine</rdfs:label>
-        <rdfs:comment xml:lang="en">A public transport service with a number and a fixed route, run by Trentino Trasporti.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A public transport service with a number and a fixed route, run by Trentino Trasporti. (UKC-24387)</rdfs:comment>
         <thkg:concept_id>UKC-24387</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1286,7 +966,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#TransportStop">
         <rdfs:label xml:lang="en">TransportStop</rdfs:label>
-        <rdfs:comment xml:lang="en">A place where a public transport line stops to let passengers on and off.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A place where a public transport line stops to let passengers on and off. (THKG26-04)</rdfs:comment>
         <thkg:concept_id>THKG26-04</thkg:concept_id>
         <thkg:alignment_status>custom</thkg:alignment_status>
         <thkg:alignment_note xml:lang="en">No UKC sense or vocabulary class covers bus, train and cable-car stops together; schema:BusStop covers buses only.</thkg:alignment_note>
@@ -1296,7 +976,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherForecast">
         <rdfs:label xml:lang="en">WeatherForecast</rdfs:label>
-        <rdfs:comment xml:lang="en">The expected weather for one location, day and altitude level, as published by the weather service.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The expected weather for one location, day and altitude level, as published by the weather service. (UKC-35550)</rdfs:comment>
         <thkg:concept_id>UKC-35550</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>
@@ -1305,7 +985,7 @@
 
     <owl:Class rdf:about="http://knowdive.disi.unitn.it/etype#WeatherStation">
         <rdfs:label xml:lang="en">WeatherStation</rdfs:label>
-        <rdfs:comment xml:lang="en">A site where weather or snow measurements are taken every day; covers both weather stations and snow fields.</rdfs:comment>
+        <rdfs:comment xml:lang="en">A site where weather or snow measurements are taken every day; covers both weather stations and snow fields. (UKC-45443)</rdfs:comment>
         <thkg:concept_id>UKC-45443</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
     </owl:Class>

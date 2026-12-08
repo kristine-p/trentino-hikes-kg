@@ -9,8 +9,8 @@ custom IDs), and cleans the datasets so that their column names and values match
 | Path | What it is | Status |
 |---|---|---|
 | `language/terms.csv` | Term list: every term of the Phase 1 model, initial vs final, with the reason for each change | final (29 Nov 2026) |
-| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov, 6 Dec 2026) |
-| `language/trentino_hikes_kg_language_teleontology.owl` | Language Teleontology (OWL, RDF/XML, opens in Protégé), generated from the two CSV files by `language/build_language_teleontology.py` | done (8 Dec 2026), checked in Protégé |
+| `language/language_resource_table.csv` | Language Resource Table: one row per final term, with concept ID, word, gloss and alignment | aligned (29 Nov 2026), checked and revised (30 Nov, 6 Dec, 8 Dec 2026) |
+| `language/trentino_hikes_kg_language_teleontology.owl` | Language Teleontology (OWL, RDF/XML, opens in Protégé), generated from the two CSV files by `language/build_language_teleontology.py` | done (8 Dec 2026) |
 | `cleaning/` | Cleaning scripts, one per dataset, documented in `cleaning/README.md` (input → output) | done (6 Dec 2026) |
 | `data/cleaned/` | Cleaned datasets: the frozen basis of the KG | done (6 Dec 2026) |
 | `rules/` | Clothing, equipment and warning rules (Equipment, HikingCondition) with their sources | to do |
@@ -94,6 +94,11 @@ Decisions of 8 Dec 2026 (rules data, details in `rules/README.md`): incline limi
 100 m/km and 500 m, moderate up to 150 m/km and 1,000 m, steep above); one rain rule (≥ 30 mm
 in 3 days); ice and snow rules compare the difference with the trail's highest point; wind gusts
 ≥ 50 km/h; a new valley frost rule; rule variables use the property names of the KG. No new terms.
+Glosses widened in the Language Resource Table (same UKC concepts): `variable` is "the quantity a
+condition rule tests: a data property, or a value computed from data properties" (with its note),
+since some variables are computed (e.g. `snow_level - max_altitude`); `source` is "the guideline or
+organization a rule or recommendation comes from", since HikingCondition uses it and "Team decision"
+is also a value. The language teleontology has no domains, ranges or units; they move to Phase 3.
 
 ## `language/language_resource_table.csv`
 
@@ -180,32 +185,32 @@ prefix `thkg:` (N1).
 |---|---|
 | IRI local name | `iri_local_name` (entity type name, or `has_` + word, N2/N3) |
 | `rdfs:label` (en) | `word` |
-| `rdfs:comment` (en) | `gloss_en` |
+| `rdfs:comment` (en) | `gloss_en` (`concept_id`), e.g. "A numbered SAT hiking path … (UKC-24361)", as in the Protégé examples of L17/L19 |
 | `thkg:concept_id` | `concept_id` (UKC-n, full URI or THKG26-nn) |
 | `thkg:alignment_status`, `thkg:broader_concept_id`, `thkg:alignment_note` | `status`, `broader_concept_id`, `note` |
 | `rdfs:seeAlso` | the reference vocabulary term, for the 2 external alignments |
-| `rdfs:domain` | `domain` in `terms.csv`; a term with several domains (N6) has the union of them (`owl:unionOf`), not one `rdfs:domain` per entity type, which would mean their intersection |
-| `rdfs:range` | `range` in `terms.csv`: an entity type, or an XML Schema datatype |
-| `thkg:unit` | `unit` in `terms.csv` (N4) |
 
-The five `thkg:` annotation properties carry the columns of the Language Resource Table; they are
+The four `thkg:` annotation properties carry the columns of the Language Resource Table; they are
 not terms of the KG. The broader concepts of custom terms are UKC concepts outside this file, so they
 are recorded as annotations, not as `rdfs:subClassOf`.
 
-The file is generated so that it always matches the two CSV files; after a change to them, rebuild it:
+The file has no domains, ranges or units: as in the L19 slides, they are added in Phase 3, in the
+knowledge teleontology (decided 8 Dec 2026). The first version of the build script, which already
+wrote them from `terms.csv`, was copied to `Phase 3 - Knowledge Definition/build_knowledge_teleontology.py`
+as the starting point of Phase 3.
+
+The file is generated so that it always matches the Language Resource Table; after a change to
+`language_resource_table.csv` or `terms.csv`, rebuild it from the repository root (the optional
+argument is the version date, default today):
 
 ```
-python "Phase 2 - Language Definition/language/build_language_teleontology.py" \
-  "Phase 2 - Language Definition/language" \
-  "Phase 2 - Language Definition/language/trentino_hikes_kg_language_teleontology.owl"
+python "Phase 2 - Language Definition/language/build_language_teleontology.py"
 ```
 
-The script stops if a term of `terms.csv` has no row in the table, if the domains differ between the
-two files, or if a term has more than one range. Checked on 7 Dec 2026: parses as RDF/XML, 91 terms,
-consistent with HermiT. HermiT does not accept `xsd:date` (the range of `date`), which is not in the
-OWL 2 datatype map; the check was run with that one range read as `xsd:dateTime`. `xsd:date` is
-kept on purpose (decided 8 Dec 2026): it matches the data (N9, `YYYY-MM-DD`). Known limitation: in
-Protégé, use the Pellet reasoner, which accepts it, or check the file without a reasoner.
+The script stops if a term of `terms.csv` has no row in the table, or if the entity types that use a
+term (`used_by`) differ from its domains in `terms.csv`. It writes the file with LF line endings on
+every system. Checked on 8 Dec 2026: parses as RDF/XML, with 17 classes, 19 object properties and
+55 data properties.
 
 ## Changes made in Phase 1 files
 
