@@ -13,7 +13,7 @@ team's own data, not downloaded: they are edited by hand here, in the repository
 | `equipment.csv` | One row per item, type `gear` or `clothing`, with its source |
 | `rules.csv` | Season rules S1–S3 and weather rules W1–W8 (HikingCondition), avalanche rule A1 (future improvement) |
 | `variables.csv` | The variables the rules test: meaning, unit, which entity and property they come from, Phase 1 name |
-| `sources.csv` | Where the rules and limits come from (SRC1–SRC12) |
+| `sources.csv` | Where the rules and limits come from (SRC1–SRC15) |
 
 Lists inside a cell are separated by `; ` (e.g. `Hiking boots; Water`). Every item in a list must
 exist in `equipment.csv` (or be a CAI code / source ID): `clean_rules.py` stops otherwise.
@@ -48,7 +48,9 @@ Decided on 8 Dec 2026:
 | Topic | Decision | Reason |
 |---|---|---|
 | Incline limits | gentle: up to 100 m/km and 500 m ascent; moderate: up to 150 m/km and 1,000 m; steep: above | Phase 1 gave no numbers. Calibrated on Trentino examples (SRC10: Val Gola, about 18 %, "very steep"; SRC11: about 8 %, "easy for the trained hiker") and a grading scheme with the same bands (SRC12); our 545 trails with ascent and length split into 102 / 155 / 288 (both limits apply; length and duration stay separate filters in the queries) |
-| W1 rain | one rule: total precipitation ≥ 30 mm over the last 3 days | catches both several rainy days and a single downpour; replaces "≥ 10 mm on each day" |
+| W1 rain | one rule: total precipitation ≥ 20 mm over the last 3 days (was 30 mm, without a source) | at least one "very intense" rain day's worth of rain (ISTAT index R20: ≥ 20 mm in a day, SRC13); catches both several rainy days and a single downpour; replaces "≥ 10 mm on each day" |
+| W2 rain likely | probability of precipitation ≥ 60 % (was 50 %) | the US National Weather Service words 30–50 % as "chance" and 60–70 % as "likely" (SRC14), and the message says "Rain is likely" |
+| W5 heat | maximum temperature ≥ 28 °C, kept as a team decision | no source gives an air temperature for hiking; the 28 °C of the sports-medicine literature (SRC15) is a WBGT, which also counts humidity and sun. 28 °C air temperature is already very hot for a mountain hike with climbing, so the team keeps it as a cautious limit |
 | W3, W4 | variable = difference with the trail's highest point, compared with 0 | `threshold` must be a number, the comparison value differs per trail |
 | W3 season | `any` (was `summer` in Phase 1) | ice on the high parts of a trail matters in spring and autumn too |
 | W6 wind | gusts ≥ 50 km/h | lower bound of Beaufort force 7 (50–61 km/h): walking against the wind is difficult (SRC9, ARPAE Emilia-Romagna; same scale from the US National Weather Service); avoid exposed ridges |
@@ -65,4 +67,4 @@ on 8 Dec 2026. The earlier layout is in the git history (commit 2c0c0ec).
 
 ## Still open
 
-- thresholds still marked "Threshold to verify": W1 (30 mm / 3 days), W2 (50 %), W5 (28 °C).
+- Nothing: the last three thresholds (W1, W2, W5) got their sources on 8 Dec 2026 (see Decisions).
