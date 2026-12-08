@@ -5,7 +5,8 @@ station, mountain area and incline category.
     python link_trails.py
 
 Input   Phase 2 data/cleaned/: trail.csv, trail.geojson, point_of_interest.csv,
-        weather_station.csv, forecast_location.csv, incline_category.csv
+        weather_station.csv, daily_observation.csv, forecast_location.csv,
+        incline_category.csv
 Output  data/linked/: trail_nearby_point_of_interest.csv (several per trail),
         trail_nearest_weather_station.csv, trail_nearest_snow_station.csv,
         trail_mountain_area.csv, trail_incline_category.csv (at most one per trail)
@@ -16,13 +17,20 @@ linked entity, so the Phase 2 files are not changed.
 - nearby_point_of_interest: every point of interest within POI_DISTANCE of the trail line
   (shortest distance to any segment of the trail).
 - nearest_weather_station / nearest_snow_station: the station of type `weather` / `snow`
-  closest to the trail line (shortest distance to any point of the trail).
+  closest to the trail line (shortest distance to any point of the trail) among those with
+  measurements in the downloaded period: precipitation for the weather stations, snow depth
+  for the snow fields. A station without data would leave the rules W1 and W8 without a
+  value, so these two links change with each download (decision of 8 Dec 2026). No altitude
+  condition: the station gives only the observed rain and snow; everything that depends on
+  height comes from the forecasts at altitude levels.
 - mountain_area: the mountain-area forecast location whose point is closest to the centre
   of the trail. meteo.report gives one point per area and no borders, so this is an
   approximation (limitation, agreed on 8 Dec 2026).
 - incline_category: the first category of incline_category.csv whose limits the trail
-  meets for both its gradient (ascent per km of length) and its total ascent; `steep`,
-  which has no limits, otherwise. Trails without ascent or length get no category.
+  meets for both its gradient and its total climb, measured in the steeper direction: the
+  larger of ascent and descent, per km of length and in total (a trail can be walked either
+  way). `steep`, which has no limits, otherwise. Trails without ascent or length get no
+  category.
 """
 from collections import Counter
 
@@ -62,8 +70,14 @@ def main():
 
     # ---------------------------------------------------- nearest stations
     stations = read("weather_station.csv")
-    for kind, term in (("weather", "nearest_weather_station"), ("snow", "nearest_snow_station")):
-        pts = [(s["station_code"], xy(s["latitude"], s["longitude"])) for s in stations if s["type"] == kind]
+    observations = read("daily_observation.csv")
+    for kind, term, measure in (("weather", "nearest_weather_station", "precipitation"),
+                                ("snow", "nearest_snow_station", "snow_depth")):
+        with_data = {o["weather_station"] for o in observations if o[measure]}
+        of_kind = [s for s in stations if s["type"] == kind]
+        pts = [(s["station_code"], xy(s["latitude"], s["longitude"]))
+               for s in of_kind if s["station_code"] in with_data]
+        print(f"{term}: {len(pts)} of {len(of_kind)} {kind} stations have {measure} in the period")
         alt = {s["station_code"]: float(s["altitude"]) for s in stations if s["altitude"]}
         rows, ds, dalt = [], [], []
         for t in trails:
@@ -104,10 +118,11 @@ def main():
         if not t["ascent"] or not t["length"] or float(t["length"]) == 0:
             skipped["no ascent or length"] += 1
             continue
-        ascent, length = float(t["ascent"]), float(t["length"])
-        gradient = ascent / length
+        length = float(t["length"])
+        climb = max(float(t["ascent"]), float(t["descent"] or 0))  # steeper direction
+        gradient = climb / length
         for c in cats:
-            if not c["max_gradient"] or (gradient <= float(c["max_gradient"]) and ascent <= float(c["max_ascent"])):
+            if not c["max_gradient"] or (gradient <= float(c["max_gradient"]) and climb <= float(c["max_ascent"])):
                 rows.append({"osm_id": t["osm_id"], "incline_category": c["name"]})
                 break
     report("incline_category", len(trails), len(rows), skipped)

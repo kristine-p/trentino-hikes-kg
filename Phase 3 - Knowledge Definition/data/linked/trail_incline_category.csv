@@ -37,7 +37,7 @@ relation/965406,moderate
 relation/1028797,gentle
 relation/1066067,steep
 relation/1066069,moderate
-relation/1066070,gentle
+relation/1066070,moderate
 relation/1066072,steep
 relation/1082886,gentle
 relation/1084813,steep
@@ -51,7 +51,7 @@ relation/1104559,moderate
 relation/1104560,steep
 relation/1113051,steep
 relation/1114897,steep
-relation/1115956,moderate
+relation/1115956,steep
 relation/1115957,moderate
 relation/1115959,steep
 relation/1119168,steep
@@ -88,7 +88,7 @@ relation/1639749,moderate
 relation/1649174,moderate
 relation/1649182,steep
 relation/1649186,moderate
-relation/1649188,moderate
+relation/1649188,steep
 relation/1649190,gentle
 relation/1649191,steep
 relation/1649192,gentle
@@ -112,11 +112,11 @@ relation/2109548,steep
 relation/2119402,steep
 relation/2120149,steep
 relation/2163156,steep
-relation/2168801,gentle
+relation/2168801,moderate
 relation/2168804,gentle
 relation/2168822,moderate
 relation/2168857,steep
-relation/2168865,gentle
+relation/2168865,steep
 relation/2168873,moderate
 relation/2168922,moderate
 relation/2168928,moderate
@@ -152,7 +152,7 @@ relation/2498220,steep
 relation/2520556,moderate
 relation/2579445,moderate
 relation/2584187,gentle
-relation/2584189,gentle
+relation/2584189,moderate
 relation/2584190,moderate
 relation/2585526,gentle
 relation/2585527,gentle
@@ -195,7 +195,7 @@ relation/3200368,moderate
 relation/3200505,moderate
 relation/3223324,steep
 relation/3228905,steep
-relation/3228957,moderate
+relation/3228957,steep
 relation/3228958,moderate
 relation/3235778,moderate
 relation/3258651,steep
@@ -239,7 +239,7 @@ relation/4466655,gentle
 relation/4593009,moderate
 relation/4784735,moderate
 relation/5412043,gentle
-relation/5431497,gentle
+relation/5431497,moderate
 relation/5455127,steep
 relation/5455172,gentle
 relation/5502479,steep
@@ -251,14 +251,14 @@ relation/6207372,steep
 relation/6305373,steep
 relation/6305377,steep
 relation/6305378,steep
-relation/6305411,moderate
+relation/6305411,steep
 relation/6305895,steep
 relation/6305896,steep
 relation/6308418,moderate
 relation/6308419,steep
 relation/6412386,moderate
 relation/6431097,steep
-relation/6431159,gentle
+relation/6431159,moderate
 relation/6431573,steep
 relation/6432067,gentle
 relation/6432166,steep
@@ -309,7 +309,7 @@ relation/7066262,gentle
 relation/7066322,moderate
 relation/7067880,moderate
 relation/7067883,gentle
-relation/7069186,gentle
+relation/7069186,steep
 relation/7069517,moderate
 relation/7075309,steep
 relation/7075310,steep
@@ -328,9 +328,9 @@ relation/7081948,steep
 relation/7082948,gentle
 relation/7083381,steep
 relation/7083729,moderate
-relation/7083918,gentle
+relation/7083918,steep
 relation/7084098,moderate
-relation/7084221,gentle
+relation/7084221,moderate
 relation/7084262,gentle
 relation/7098785,steep
 relation/7102971,steep
@@ -338,9 +338,9 @@ relation/7103863,moderate
 relation/7130176,gentle
 relation/7131928,moderate
 relation/7131993,steep
-relation/7132914,gentle
+relation/7132914,moderate
 relation/7132936,gentle
-relation/7132938,gentle
+relation/7132938,moderate
 relation/7134359,steep
 relation/7134436,gentle
 relation/7135283,moderate
@@ -387,7 +387,7 @@ relation/7208037,steep
 relation/7212200,steep
 relation/7220006,steep
 relation/7220116,gentle
-relation/7221018,moderate
+relation/7221018,steep
 relation/7221853,moderate
 relation/7221865,moderate
 relation/7222443,moderate
@@ -415,7 +415,7 @@ relation/7302362,moderate
 relation/7302379,steep
 relation/7302482,steep
 relation/7302531,steep
-relation/7302554,gentle
+relation/7302554,steep
 relation/7302579,gentle
 relation/7308138,moderate
 relation/7308142,moderate
@@ -495,7 +495,7 @@ relation/7462826,steep
 relation/7472724,steep
 relation/7472738,moderate
 relation/7482057,gentle
-relation/7487428,moderate
+relation/7487428,steep
 relation/7493387,moderate
 relation/7501777,gentle
 relation/7508328,steep
@@ -513,7 +513,7 @@ relation/7626672,steep
 relation/7634805,moderate
 relation/7639055,gentle
 relation/7641394,gentle
-relation/7641413,gentle
+relation/7641413,steep
 relation/7641485,steep
 relation/7643155,moderate
 relation/7643382,moderate
@@ -532,7 +532,7 @@ relation/12818603,gentle
 relation/12818703,gentle
 relation/14046357,moderate
 relation/14046407,moderate
-relation/14054360,moderate
+relation/14054360,steep
 relation/14054431,moderate
 relation/14056126,moderate
 relation/14056174,gentle
@@ -541,6 +541,6 @@ relation/15061379,moderate
 relation/15066038,moderate
 relation/15976024,steep
 relation/16391483,steep
-relation/16391484,moderate
+relation/16391484,steep
 relation/16391716,steep
-relation/16391717,moderate
+relation/16391717,steep
