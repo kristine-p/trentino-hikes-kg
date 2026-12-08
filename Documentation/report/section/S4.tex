@@ -33,16 +33,16 @@ N9 & Cleaned data: one UTF-8 CSV file per etype, column names = plain words, ISO
 \label{tab:conventions}
 \end{table}
 
-\noindent Every term of the Phase~1 model was then reviewed one by one and recorded in the file \texttt{terms.csv}, with its initial and final form and the reason for each change. The main changes were:
+\noindent Every term of the Phase~1 model was then reviewed and recorded in \texttt{terms.csv} with its initial and final form and the reason for the change. The main changes were:
 \begin{itemize}
     \item \textbf{Object properties} were renamed to the \texttt{has\_} form (17 uses), mostly after their range (\texttt{servedBy} $\rightarrow$ \texttt{has\_transit\_line}). Two properties between the same etypes are named by their role (\texttt{has\_start\_point}, \texttt{has\_end\_point}), and links computed from distances are marked as such (\texttt{has\_nearby\_car\_park}). \texttt{locatedIn} and \texttt{refersTo} have the same meaning, ``the municipality the entity is in or covers'', and became one term, \texttt{has\_municipality}, with three domains.
-    \item \textbf{Units were removed from the names} of data properties (\texttt{lengthKm} $\rightarrow$ \texttt{length}, \texttt{tempMinC} $\rightarrow$ \texttt{min\_temperature}). Apart from consistency, this allows alignment: UKC has a concept for ``length'' but none for ``lengthKm''.
-    \item \textbf{Shared terms}: attributes with the same meaning in several etypes became one term (\texttt{name} is used by 14 etypes, \texttt{latitude} and \texttt{longitude} by 6). The identifiers taken from OpenStreetMap and from the GTFS timetables were merged into \texttt{osm\_id} and \texttt{gtfs\_id}, and the six classification attributes (\texttt{poiType}, \texttt{liftType}, \ldots) into one term \texttt{type}. Since OSM numbers are unique only per element type, \texttt{osm\_id} carries it (\texttt{way/123}); \texttt{gtfs\_id} carries the timetable it comes from (\texttt{urban:123}).
-    \item \textbf{Added}: \texttt{return\_duration} (the walking time in the opposite direction, published for 94\% of the trails), so that an out-and-back hike takes \texttt{duration} + \texttt{return\_duration} instead of twice \texttt{duration}; \texttt{data\_quality}, the reliability of a weather observation from the quality codes of the Meteotrentino archive; and \texttt{season} for the clothing rules, together with \texttt{description} and \texttt{source}, which HikingCondition now shares with other etypes.
-    \item \textbf{Removed}: \texttt{outAndBackDurationMin}, which can be derived from the durations, and the altitude of Municipality. The latter had been added when the forecasts were assumed to exist only for municipalities, to correct a town's temperature to the height of a trail; the mountain-area forecasts at 1,500--3,000\,m make it unnecessary, and OpenStreetMap has it for none of the 166 municipalities.
+    \item \textbf{Units were removed from the names} (\texttt{lengthKm} $\rightarrow$ \texttt{length}), which also allows alignment: UKC has ``length'' but not ``lengthKm''.
+    \item \textbf{Shared terms}: attributes with the same meaning became one term (\texttt{name} is used by 14 etypes); the identifiers from OpenStreetMap and GTFS were merged into \texttt{osm\_id} (\texttt{way/123}, since OSM numbers are unique only per element type) and \texttt{gtfs\_id} (\texttt{urban:123}), and the six classification attributes into one term \texttt{type}.
+    \item \textbf{Added}: \texttt{return\_duration} (walking time in the opposite direction, so that an out-and-back hike takes \texttt{duration} + \texttt{return\_duration}); \texttt{data\_quality} (from the quality codes of the Meteotrentino archive); \texttt{season} for the rules, and \texttt{description} and \texttt{source} for HikingCondition.
+    \item \textbf{Removed}: \texttt{outAndBackDurationMin}, derived from the durations, and the altitude of Municipality, added when forecasts were assumed to exist only for municipalities; the mountain-area forecasts at 1,500--3,000\,m make it unnecessary, and OpenStreetMap has it for no municipality.
 \end{itemize}
 
-\noindent The etypes kept their names. The meaning of Trailhead was widened once the trails had been cleaned: besides the access points, it covers the junction where an out-and-back hike turns around, which has a name, coordinates and an altitude. The complete lists of initial and final terms are in Section~\ref{sec:language-eval}.
+\noindent The etypes kept their names; Trailhead now also covers the junction where an out-and-back hike turns around. Tables~\ref{tab:lrt-etypes}--\ref{tab:lrt-dataprops} give every term with its initial form.
 
 \subsubsection{Language Teleontology Alignment}
 \label{sec:alignment}
@@ -57,111 +57,143 @@ Each final term was aligned one by one, following Lecture~17. The term was first
 
 \noindent A custom concept is not left isolated: where an existing concept is broader than it, the custom concept is recorded as a kind of that concept, which places it in the hierarchy of the teleontology. DifficultyLevel, ExperienceLevel, InclineCategory and the via ferrata grade, for instance, are all kinds of ``level, grade, tier'' (UKC-69022, ``a relative position or degree of value in a graded group''), and \texttt{max\_altitude} is a kind of altitude. An object property named after its range etype has the same concept as that etype (\texttt{has\_transit\_line} and TransitLine both have UKC-24387).
 
-\noindent Of the 91 final terms, 31 were aligned to UKC and 2 to a reference vocabulary, whose full URI is used as concept ID, as in the Oncovirus report; the other 58 terms have custom concepts with 55 different IDs. Every custom term has a note explaining why no existing concept fitted. Table~\ref{tab:lrt} is the resulting Language Resource Table; the file \texttt{language\_resource\_table.csv} also holds, for each term, the etypes that use it, the broader concept and the note.
+\noindent Of the 91 final terms, 31 were aligned to UKC and 2 to a reference vocabulary, whose full URI is used as concept ID, as in the Oncovirus report; the other 58 terms have custom concepts with 55 different IDs. Every custom term has a note explaining why no existing concept fitted. Tables~\ref{tab:lrt-etypes}, \ref{tab:lrt-objprops} and~\ref{tab:lrt-dataprops} form the resulting Language Resource Table, together with the Phase~1 terms each final term replaces; the file \texttt{language\_resource\_table.csv} also holds the etypes that use each term, its broader concept and the note.
 
 {\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{9.6cm}|}
-\caption{Language Resource Table: every final term with its concept ID (UKC, a reference vocabulary, or a custom THKG26 ID) and its gloss. Blue: etypes; red: object properties; green: data properties.}\label{tab:lrt}\\
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{9.8cm}|}
+\caption{Language Resource Table, etypes. All 17 etype terms of Phase~1 were kept unchanged.}\label{tab:lrt-etypes}\\
 \hline
-\textbf{ConceptID} & \textbf{Word-en} & \textbf{Gloss-en} \\ \hline
+\textbf{Term} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
 \endfirsthead
 \hline
-\textbf{ConceptID} & \textbf{Word-en} & \textbf{Gloss-en} \\ \hline
+\textbf{Term} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
 \endhead
 \hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
 \endfoot
 \endlastfoot
-\rowcolor{blue!8}UKC-24361 & Trail & A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot. \\ \hline
-\rowcolor{blue!8}UKC-45365 & Trailhead & A point where a trail begins or ends: either an access point that can be reached from a road, a car park or a public transport stop, or a junction with another trail where an out-and-back hike turns around. \\ \hline
-\rowcolor{blue!8}THKG26-01 & DifficultyLevel & A grade of the CAI hiking difficulty scale (T, E, EE, EEA) that tells how demanding a trail is. \\ \hline
-\rowcolor{blue!8}THKG26-02 & ExperienceLevel & How much hiking experience a person has (beginner or experienced), used to choose the difficulty levels that suit them. \\ \hline
-\rowcolor{blue!8}THKG26-03 & InclineCategory & A class of trail steepness (gentle, moderate, steep), defined by thresholds on the metres climbed per kilometre. \\ \hline
-\rowcolor{blue!8}UKC-17519 & Equipment & An item of gear or clothing a hiker should bring or wear. \\ \hline
-\rowcolor{blue!8}UKC-45537 & Municipality & A comune of the Autonomous Province of Trento, the smallest administrative area. \\ \hline
-\rowcolor{blue!8}UKC-45481 & CarPark & An area open to the public where cars can be left. \\ \hline
-\rowcolor{blue!8}THKG26-04 & TransportStop & A place where a public transport line stops to let passengers on and off. \\ \hline
-\rowcolor{blue!8}UKC-24387 & TransitLine & A public transport service with a number and a fixed route, run by Trentino Trasporti. \\ \hline
-\rowcolor{blue!8}THKG26-05 & PointOfInterest & A place a hiker may want to reach or stop at along the way, such as a hut, a restaurant, a peak or a lake. \\ \hline
-\rowcolor{blue!8}UKC-22960 & Lift & A transport system that carries people up a mountain in chairs or cabins hanging from a cable (chair lift, gondola, cable car). Not an elevator. \\ \hline
-\rowcolor{blue!8}UKC-45443 & WeatherStation & A site where weather or snow measurements are taken every day; covers both weather stations and snow fields. \\ \hline
-\rowcolor{blue!8}\url{http://www.w3.org/ns/sosa/Observation} & DailyObservation & The values measured at one station on one day: precipitation, temperatures, snow depth and fresh snow. \\ \hline
-\rowcolor{blue!8}UKC-35550 & WeatherForecast & The expected weather for one location, day and altitude level, as published by the weather service. \\ \hline
-\rowcolor{blue!8}THKG26-06 & ForecastLocation & A place for which forecasts are published: a municipality, or a mountain area with forecasts at several altitudes. \\ \hline
-\rowcolor{blue!8}THKG26-07 & HikingCondition & A rule that turns recent or forecast weather near a trail into a warning and recommended equipment, e.g. heavy rain in the last three days. \\ \hline
-\rowcolor{red!8}THKG26-01 & difficulty\_level & Links a trail to its CAI difficulty grade. \\ \hline
-\rowcolor{red!8}THKG26-03 & incline\_category & Links a trail to its steepness class. \\ \hline
-\rowcolor{red!8}THKG26-08 & suitable\_difficulty\_level & Links an experience level to a difficulty grade that a hiker with that experience can manage. \\ \hline
-\rowcolor{red!8}UKC-45068 & start\_point & Links a trail to the trailhead where it begins. \\ \hline
-\rowcolor{red!8}UKC-45283 & end\_point & Links a trail to the trailhead where it ends. \\ \hline
-\rowcolor{red!8}THKG26-09 & nearby\_point\_of\_interest & Links a trail to a point of interest within a short walking distance of its path (distance fixed when the links are computed). \\ \hline
-\rowcolor{red!8}THKG26-10 & nearest\_weather\_station & Links a trail to the closest station that measures precipitation and temperature. \\ \hline
-\rowcolor{red!8}THKG26-11 & nearest\_snow\_station & Links a trail to the closest snow field. \\ \hline
-\rowcolor{red!8}THKG26-12 & mountain\_area & Links a trail to the mountain-area forecast location that covers it. \\ \hline
-\rowcolor{red!8}UKC-45537 & municipality & Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to. \\ \hline
-\rowcolor{red!8}THKG26-13 & nearby\_car\_park & Links a trailhead to a car park within walking distance (distance fixed when the links are computed). \\ \hline
-\rowcolor{red!8}THKG26-14 & nearby\_transport\_stop & Links a trailhead to a public transport stop within walking distance (distance fixed when the links are computed). \\ \hline
-\rowcolor{red!8}UKC-24387 & transit\_line & Links a stop to a line that stops there. \\ \hline
-\rowcolor{red!8}THKG26-15 & trailhead\_at\_top & Links a lift to a trailhead close to its top station (distance fixed when the links are computed). \\ \hline
-\rowcolor{red!8}THKG26-16 & car\_park\_at\_bottom & Links a lift to a car park close to its bottom station. \\ \hline
-\rowcolor{red!8}UKC-45443 & weather\_station & Links an observation to the station where it was measured. \\ \hline
-\rowcolor{red!8}THKG26-06 & forecast\_location & Links a forecast to the location it describes. \\ \hline
-\rowcolor{red!8}THKG26-17 & required\_equipment & Links a difficulty grade to the equipment a hiker needs for it. \\ \hline
-\rowcolor{red!8}THKG26-18 & recommended\_equipment & Links a hiking condition rule to the equipment it recommends. \\ \hline
-\rowcolor{green!8}THKG26-19 & sat\_ref & The SAT number of a trail, e.g. 420A. \\ \hline
-\rowcolor{green!8}THKG26-20 & osm\_id & The identifier of the element in OpenStreetMap, with its element type, e.g. way/123. \\ \hline
-\rowcolor{green!8}UKC-2 & name & The name of an entity, as shown to the user. \\ \hline
-\rowcolor{green!8}UKC-27809 & length & Length of a trail, in km. \\ \hline
-\rowcolor{green!8}UKC-72859 & duration & Walking time from the start to the end of a trail, in minutes. \\ \hline
-\rowcolor{green!8}THKG26-21 & return\_duration & Walking time from the end back to the start of a trail, in minutes. \\ \hline
-\rowcolor{green!8}THKG26-22 & ascent & Total height climbed from the start to the end of a trail, in m (sum of all uphill sections). \\ \hline
-\rowcolor{green!8}THKG26-23 & descent & Total height descended from the start to the end of a trail, in m (sum of all downhill sections). \\ \hline
-\rowcolor{green!8}THKG26-24 & max\_altitude & Altitude of the highest point of a trail, in m. \\ \hline
-\rowcolor{green!8}THKG26-25 & via\_ferrata\_grade & Grade of a via ferrata (F, PD, D, MD); only for EEA trails. \\ \hline
-\rowcolor{green!8}UKC-1486 & round\_trip & True if a trail ends where it starts. \\ \hline
-\rowcolor{green!8}UKC-38423 & identifier & An identifier generated by the project for an entity that has no external code. \\ \hline
-\rowcolor{green!8}UKC-45423 & latitude & Latitude of a point, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}UKC-45429 & longitude & Longitude of a point, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}UKC-27800 & altitude & Height above sea level, in m. \\ \hline
-\rowcolor{green!8}THKG26-26 & cai\_code & The CAI code of a difficulty level: T, E, EE or EEA. \\ \hline
-\rowcolor{green!8}UKC-3 & description & A plain-language explanation of the entity. \\ \hline
-\rowcolor{green!8}THKG26-27 & max\_ascent & Upper limit of the total ascent of an incline category, in m. \\ \hline
-\rowcolor{green!8}THKG26-28 & max\_gradient & Upper limit of the metres climbed per kilometre of an incline category. \\ \hline
-\rowcolor{green!8}UKC-31362 & type & The kind of an entity within its entity type, from a fixed list of values (e.g. alpine\_hut, chair\_lift, snow). \\ \hline
-\rowcolor{green!8}UKC-35156 & source & The guideline a recommendation comes from (CAI, SAT, mountain rescue, ...). \\ \hline
-\rowcolor{green!8}THKG26-29 & istat\_code & The ISTAT code of a municipality. \\ \hline
-\rowcolor{green!8}UKC-65568 & capacity & Number of car spaces of a car park. \\ \hline
-\rowcolor{green!8}UKC-62983 & fee & True if parking has to be paid for. \\ \hline
-\rowcolor{green!8}THKG26-30 & gtfs\_id & The identifier of a stop or line in the Trentino Trasporti GTFS feeds. \\ \hline
-\rowcolor{green!8}THKG26-31 & short\_name & The short number of a line, e.g. B101. \\ \hline
-\rowcolor{green!8}THKG26-32 & long\_name & The full name of a line, listing its main places. \\ \hline
-\rowcolor{green!8}\url{https://schema.org/openingHours} & opening\_hours & Opening hours, in OpenStreetMap opening\_hours syntax. \\ \hline
-\rowcolor{green!8}THKG26-33 & bottom\_altitude & Altitude of the bottom station of a lift, in m. \\ \hline
-\rowcolor{green!8}THKG26-34 & top\_altitude & Altitude of the top station of a lift, in m. \\ \hline
-\rowcolor{green!8}THKG26-35 & bottom\_latitude & Latitude of the bottom station of a lift, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}THKG26-36 & bottom\_longitude & Longitude of the bottom station of a lift, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}THKG26-37 & top\_latitude & Latitude of the top station of a lift, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}THKG26-38 & top\_longitude & Longitude of the top station of a lift, in WGS84 decimal degrees. \\ \hline
-\rowcolor{green!8}THKG26-39 & station\_code & The Meteotrentino code of a station or snow field, e.g. T0129 or 8PAN. \\ \hline
-\rowcolor{green!8}UKC-73013 & date & The day an observation or forecast refers to. \\ \hline
-\rowcolor{green!8}UKC-65528 & precipitation & Total rain and melted snow over a day, in mm. \\ \hline
-\rowcolor{green!8}THKG26-40 & min\_temperature & Lowest air temperature of a day, in \textdegree{}C. \\ \hline
-\rowcolor{green!8}THKG26-41 & max\_temperature & Highest air temperature of a day, in \textdegree{}C. \\ \hline
-\rowcolor{green!8}THKG26-42 & snow\_depth & Depth of the snow on the ground, in cm. \\ \hline
-\rowcolor{green!8}THKG26-43 & fresh\_snow & Snow fallen in the last 24 hours, in cm. \\ \hline
-\rowcolor{green!8}THKG26-44 & data\_quality & The least reliable quality category of the values of an observation (validated, plausible, not\_validated, uncertain, estimated). \\ \hline
-\rowcolor{green!8}THKG26-45 & issue\_date & When a forecast was obtained (download time). \\ \hline
-\rowcolor{green!8}THKG26-46 & altitude\_level & The altitude a mountain-area forecast refers to, in m. \\ \hline
-\rowcolor{green!8}THKG26-47 & precipitation\_probability & Probability of precipitation on the day, in \%. \\ \hline
-\rowcolor{green!8}THKG26-48 & snow\_level & Altitude above which precipitation falls as snow, in m. \\ \hline
-\rowcolor{green!8}THKG26-49 & freezing\_level & Altitude of the 0 \textdegree{}C level in the air, in m. \\ \hline
-\rowcolor{green!8}THKG26-50 & wind\_gust & Strongest expected wind gust of the day, in km/h (to verify). \\ \hline
-\rowcolor{green!8}THKG26-51 & sky\_condition & Expected sky cover of the day (e.g. sunny, cloudy). \\ \hline
-\rowcolor{green!8}THKG26-52 & meteo\_report\_id & The identifier of a forecast location in the meteo.report service. \\ \hline
-\rowcolor{green!8}UKC-31445 & variable & The data property a condition rule tests, e.g. precipitation. \\ \hline
-\rowcolor{green!8}THKG26-53 & operator & The comparison a condition rule applies: >, >=, <, <=. \\ \hline
-\rowcolor{green!8}THKG26-54 & threshold & The value the variable of a condition rule is compared with, in the unit of the variable. \\ \hline
-\rowcolor{green!8}THKG26-55 & time\_window & How many past days a condition rule looks at. \\ \hline
-\rowcolor{green!8}UKC-73428 & season & The season in which a hiking condition applies: summer, winter, spring\_autumn or any (all year). \\ \hline
+Trail & UKC-24361 & A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot. \\ \hline
+Trailhead & UKC-45365 & A point where a trail begins or ends: either an access point that can be reached from a road, a car park or a public transport stop, or a junction with another trail where an out-and-back hike turns around. \\ \hline
+DifficultyLevel & THKG26-01 & A grade of the CAI hiking difficulty scale (T, E, EE, EEA) that tells how demanding a trail is. \\ \hline
+ExperienceLevel & THKG26-02 & How much hiking experience a person has (beginner or experienced), used to choose the difficulty levels that suit them. \\ \hline
+InclineCategory & THKG26-03 & A class of trail steepness (gentle, moderate, steep), defined by thresholds on the metres climbed per kilometre. \\ \hline
+Equipment & UKC-17519 & An item of gear or clothing a hiker should bring or wear. \\ \hline
+Municipality & UKC-45537 & A comune of the Autonomous Province of Trento, the smallest administrative area. \\ \hline
+CarPark & UKC-45481 & An area open to the public where cars can be left. \\ \hline
+TransportStop & THKG26-04 & A place where a public transport line stops to let passengers on and off. \\ \hline
+TransitLine & UKC-24387 & A public transport service with a number and a fixed route, run by Trentino Trasporti. \\ \hline
+PointOfInterest & THKG26-05 & A place a hiker may want to reach or stop at along the way, such as a hut, a restaurant, a peak or a lake. \\ \hline
+Lift & UKC-22960 & A transport system that carries people up a mountain in chairs or cabins hanging from a cable (chair lift, gondola, cable car). Not an elevator. \\ \hline
+WeatherStation & UKC-45443 & A site where weather or snow measurements are taken every day; covers both weather stations and snow fields. \\ \hline
+DailyObservation & \url{http://www.w3.org/ns/sosa/Observation} & The values measured at one station on one day: precipitation, temperatures, snow depth and fresh snow. \\ \hline
+WeatherForecast & UKC-35550 & The expected weather for one location, day and altitude level, as published by the weather service. \\ \hline
+ForecastLocation & THKG26-06 & A place for which forecasts are published: a municipality, or a mountain area with forecasts at several altitudes. \\ \hline
+HikingCondition & THKG26-07 & A rule that turns recent or forecast weather near a trail into a warning and recommended equipment, e.g. heavy rain in the last three days. \\ \hline
+\end{longtable}
+}
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{7.1cm}|}
+\caption{Language Resource Table, object properties, with the Phase~1 terms each one replaces. The IRI of each term is \texttt{has\_} + the final term.}\label{tab:lrt-objprops}\\
+\hline
+\textbf{Final term} & \textbf{Initial term(s) (domain)} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
+\endfirsthead
+\hline
+\textbf{Final term} & \textbf{Initial term(s) (domain)} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+difficulty\_level & hasDifficulty (Trail) & THKG26-01 & Links a trail to its CAI difficulty grade. \\ \hline
+incline\_category & hasInclineCategory (Trail) & THKG26-03 & Links a trail to its steepness class. \\ \hline
+suitable\_difficulty\_level & suitableFor (ExperienceLevel) & THKG26-08 & Links an experience level to a difficulty grade that a hiker with that experience can manage. \\ \hline
+start\_point & startsAt (Trail) & UKC-45068 & Links a trail to the trailhead where it begins. \\ \hline
+end\_point & endsAt (Trail) & UKC-45283 & Links a trail to the trailhead where it ends. \\ \hline
+nearby\_point\_of\_interest & passesNear (Trail) & THKG26-09 & Links a trail to a point of interest within a short walking distance of its path (distance fixed when the links are computed). \\ \hline
+nearest\_weather\_station & nearestWeatherStation (Trail) & THKG26-10 & Links a trail to the closest station that measures precipitation and temperature. \\ \hline
+nearest\_snow\_station & nearestSnowStation (Trail) & THKG26-11 & Links a trail to the closest snow field. \\ \hline
+mountain\_area & inMountainArea (Trail) & THKG26-12 & Links a trail to the mountain-area forecast location that covers it. \\ \hline
+municipality & locatedIn (Trailhead), locatedIn (TransportStop), refersTo (ForecastLocation) & UKC-45537 & Links a place (trailhead, stop, forecast location) to the municipality it lies in or refers to. \\ \hline
+nearby\_car\_park & nearCarPark (Trailhead) & THKG26-13 & Links a trailhead to a car park within walking distance (distance fixed when the links are computed). \\ \hline
+nearby\_transport\_stop & nearStop (Trailhead) & THKG26-14 & Links a trailhead to a public transport stop within walking distance (distance fixed when the links are computed). \\ \hline
+transit\_line & servedBy (TransportStop) & UKC-24387 & Links a stop to a line that stops there. \\ \hline
+trailhead\_at\_top & topStationNear (Lift) & THKG26-15 & Links a lift to a trailhead close to its top station (distance fixed when the links are computed). \\ \hline
+car\_park\_at\_bottom & bottomStationNear (Lift) & THKG26-16 & Links a lift to a car park close to its bottom station. \\ \hline
+weather\_station & observedAt (DailyObservation) & UKC-45443 & Links an observation to the station where it was measured. \\ \hline
+forecast\_location & forecastFor (WeatherForecast) & THKG26-06 & Links a forecast to the location it describes. \\ \hline
+required\_equipment & requiresEquipment (DifficultyLevel) & THKG26-17 & Links a difficulty grade to the equipment a hiker needs for it. \\ \hline
+recommended\_equipment & recommendsEquipment (HikingCondition) & THKG26-18 & Links a hiking condition rule to the equipment it recommends. \\ \hline
+\end{longtable}
+}
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}p{3.5cm}|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{7.7cm}|}
+\caption{Language Resource Table, data properties, with the Phase~1 terms each one replaces (a term used by several etypes counts once); the last rows are the terms removed. The IRI of each term is \texttt{has\_} + the final term.}\label{tab:lrt-dataprops}\\
+\hline
+\textbf{Final term} & \textbf{Initial term(s)} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
+\endfirsthead
+\hline
+\textbf{Final term} & \textbf{Initial term(s)} & \textbf{Concept ID} & \textbf{Gloss} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+sat\_ref & trailId & THKG26-19 & The SAT number of a trail, e.g. 420A. \\ \hline
+osm\_id & osmRelationId, carParkId, poiId, liftId & THKG26-20 & The identifier of the element in OpenStreetMap, with its element type, e.g. way/123. \\ \hline
+name & name & UKC-2 & The name of an entity, as shown to the user. \\ \hline
+length & lengthKm & UKC-27809 & Length of a trail, in km. \\ \hline
+duration & durationMin & UKC-72859 & Walking time from the start to the end of a trail, in minutes. \\ \hline
+return\_duration & added (Trail) & THKG26-21 & Walking time from the end back to the start of a trail, in minutes. \\ \hline
+ascent & ascentM & THKG26-22 & Total height climbed from the start to the end of a trail, in m (sum of all uphill sections). \\ \hline
+descent & descentM & THKG26-23 & Total height descended from the start to the end of a trail, in m (sum of all downhill sections). \\ \hline
+max\_altitude & maxAltitudeM & THKG26-24 & Altitude of the highest point of a trail, in m. \\ \hline
+via\_ferrata\_grade & viaFerrataGrade & THKG26-25 & Grade of a via ferrata (F, PD, D, MD); only for EEA trails. \\ \hline
+round\_trip & isLoop & UKC-1486 & True if a trail ends where it starts. \\ \hline
+identifier & trailheadId & UKC-38423 & An identifier generated by the project for an entity that has no external code. \\ \hline
+latitude & latitude & UKC-45423 & Latitude of a point, in WGS84 decimal degrees. \\ \hline
+longitude & longitude & UKC-45429 & Longitude of a point, in WGS84 decimal degrees. \\ \hline
+altitude & altitudeM & UKC-27800 & Height above sea level, in m. \\ \hline
+cai\_code & code & THKG26-26 & The CAI code of a difficulty level: T, E, EE or EEA. \\ \hline
+description & description, added (HikingCondition) & UKC-3 & A plain-language explanation of the entity. \\ \hline
+max\_ascent & maxAscentM & THKG26-27 & Upper limit of the total ascent of an incline category, in m. \\ \hline
+max\_gradient & maxAscentPerKm & THKG26-28 & Upper limit of the metres climbed per kilometre of an incline category. \\ \hline
+type & category, mode, poiType, liftType, stationType, locationType & UKC-31362 & The kind of an entity within its entity type, from a fixed list of values (e.g. alpine\_hut, chair\_lift, snow). \\ \hline
+source & source, added (HikingCondition) & UKC-35156 & The guideline a recommendation comes from (CAI, SAT, mountain rescue, ...). \\ \hline
+istat\_code & istatCode & THKG26-29 & The ISTAT code of a municipality. \\ \hline
+capacity & capacity & UKC-65568 & Number of car spaces of a car park. \\ \hline
+fee & fee & UKC-62983 & True if parking has to be paid for. \\ \hline
+gtfs\_id & stopId, routeId & THKG26-30 & The identifier of a stop or line in the Trentino Trasporti GTFS feeds. \\ \hline
+short\_name & shortName & THKG26-31 & The short number of a line, e.g. B101. \\ \hline
+long\_name & longName & THKG26-32 & The full name of a line, listing its main places. \\ \hline
+opening\_hours & openingHours & \url{https://schema.org/openingHours} & Opening hours, in OpenStreetMap opening\_hours syntax. \\ \hline
+bottom\_altitude & bottomAltitudeM & THKG26-33 & Altitude of the bottom station of a lift, in m. \\ \hline
+top\_altitude & topAltitudeM & THKG26-34 & Altitude of the top station of a lift, in m. \\ \hline
+bottom\_latitude & bottomLatitude & THKG26-35 & Latitude of the bottom station of a lift, in WGS84 decimal degrees. \\ \hline
+bottom\_longitude & bottomLongitude & THKG26-36 & Longitude of the bottom station of a lift, in WGS84 decimal degrees. \\ \hline
+top\_latitude & topLatitude & THKG26-37 & Latitude of the top station of a lift, in WGS84 decimal degrees. \\ \hline
+top\_longitude & topLongitude & THKG26-38 & Longitude of the top station of a lift, in WGS84 decimal degrees. \\ \hline
+station\_code & stationCode & THKG26-39 & The Meteotrentino code of a station or snow field, e.g. T0129 or 8PAN. \\ \hline
+date & station + date, forecastLocation + forecastDate + altitudeLevelM & UKC-73013 & The day an observation or forecast refers to. \\ \hline
+precipitation & precipitationMm & UKC-65528 & Total rain and melted snow over a day, in mm. \\ \hline
+min\_temperature & tempMinC & THKG26-40 & Lowest air temperature of a day, in \textdegree{}C. \\ \hline
+max\_temperature & tempMaxC & THKG26-41 & Highest air temperature of a day, in \textdegree{}C. \\ \hline
+snow\_depth & snowDepthCm & THKG26-42 & Depth of the snow on the ground, in cm. \\ \hline
+fresh\_snow & freshSnowCm & THKG26-43 & Snow fallen in the last 24 hours, in cm. \\ \hline
+data\_quality & added (DailyObservation) & THKG26-44 & The least reliable quality category of the values of an observation (validated, plausible, not\_validated, uncertain, estimated). \\ \hline
+issue\_date & issueDate & THKG26-45 & When a forecast was obtained (download time). \\ \hline
+altitude\_level & altitudeLevelM & THKG26-46 & The altitude a mountain-area forecast refers to, in m. \\ \hline
+precipitation\_probability & precipProbability & THKG26-47 & Probability of precipitation on the day, in \%. \\ \hline
+snow\_level & snowLevelM & THKG26-48 & Altitude above which precipitation falls as snow, in m. \\ \hline
+freezing\_level & freezingLevelM & THKG26-49 & Altitude of the 0 \textdegree{}C level in the air, in m. \\ \hline
+wind\_gust & windGust & THKG26-50 & Strongest expected wind gust of the day, in km/h (to verify). \\ \hline
+sky\_condition & skyCondition & THKG26-51 & Expected sky cover of the day (e.g. sunny, cloudy). \\ \hline
+meteo\_report\_id & locationId & THKG26-52 & The identifier of a forecast location in the meteo.report service. \\ \hline
+variable & variable & UKC-31445 & The data property a condition rule tests, e.g. precipitation. \\ \hline
+operator & operator & THKG26-53 & The comparison a condition rule applies: >, >=, <, <=. \\ \hline
+threshold & threshold & THKG26-54 & The value the variable of a condition rule is compared with, in the unit of the variable. \\ \hline
+time\_window & windowDays & THKG26-55 & How many past days a condition rule looks at. \\ \hline
+season & added (HikingCondition) & UKC-73428 & The season in which a hiking condition applies: summer, winter, spring\_autumn or any (all year). \\ \hline
+-- & outAndBackDurationMin (Trail), removed & -- & derived value: duration + return\_duration \\ \hline
+-- & altitudeM (Municipality), removed & -- & no source: OpenStreetMap has no altitude for any of the 166 municipalities \\ \hline
 \end{longtable}
 }
 
@@ -235,7 +267,7 @@ valley\_frost & any & min\_temperature < 0 & Frost is forecast in the valley: lo
 \subsection{Qualitative Evaluation}
 \label{sec:language-eval}
 
-\paragraph{Terms initially and finally considered.} Table~\ref{tab:eval-counts} summarizes the language: all 17 etypes were kept, the object properties went from 20 to 19 and the data properties from 63 to 55. Of the 91 final terms, 33 could be aligned to an existing concept. Tables~\ref{tab:eval-etypes}, \ref{tab:eval-objprops} and~\ref{tab:eval-dataprops} give the details term by term. In the data property table, ``kept'' means that only the spelling changed to the conventions (\texttt{viaFerrataGrade} $\rightarrow$ \texttt{via\_ferrata\_grade}), and ``merged'' that the term became an existing shared term.
+\paragraph{Terms initially and finally considered.} Table~\ref{tab:eval-counts} summarizes the language: all 17 etypes were kept, the object properties went from 20 to 19 and the data properties from 63 to 55. Of the 91 final terms, 33 could be aligned to an existing concept. The term-level details, with the initial term, the final term and its concept, are in Tables~\ref{tab:lrt-etypes}, \ref{tab:lrt-objprops} and~\ref{tab:lrt-dataprops}.
 
 \begin{table}[htbp]
 \centering
@@ -252,230 +284,29 @@ Data properties & 63 (95 uses) & 55 (98 uses) & 17 & 1 & 18 & 37 \\ \hline
 \label{tab:eval-counts}
 \end{table}
 
-{\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{5.6cm}|>{\raggedright\arraybackslash}p{2.0cm}|}
-\caption{Etype terms: initial (Phase 1) and final, with their alignment.}\label{tab:eval-etypes}\\
-\hline
-\textbf{Initial term} & \textbf{Final term} & \textbf{Concept ID} & \textbf{Aligned to} \\ \hline
-\endfirsthead
-\hline
-\textbf{Initial term} & \textbf{Final term} & \textbf{Concept ID} & \textbf{Aligned to} \\ \hline
-\endhead
-\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
-\endfoot
-\endlastfoot
-Trail & Trail & UKC-24361 & UKC \\ \hline
-Trailhead & Trailhead & UKC-45365 & UKC \\ \hline
-DifficultyLevel & DifficultyLevel & THKG26-01 & custom \\ \hline
-ExperienceLevel & ExperienceLevel & THKG26-02 & custom \\ \hline
-InclineCategory & InclineCategory & THKG26-03 & custom \\ \hline
-Equipment & Equipment & UKC-17519 & UKC \\ \hline
-Municipality & Municipality & UKC-45537 & UKC \\ \hline
-CarPark & CarPark & UKC-45481 & UKC \\ \hline
-TransportStop & TransportStop & THKG26-04 & custom \\ \hline
-TransitLine & TransitLine & UKC-24387 & UKC \\ \hline
-PointOfInterest & PointOfInterest & THKG26-05 & custom \\ \hline
-Lift & Lift & UKC-22960 & UKC \\ \hline
-WeatherStation & WeatherStation & UKC-45443 & UKC \\ \hline
-DailyObservation & DailyObservation & \url{http://www.w3.org/ns/sosa/Observation} & external \\ \hline
-WeatherForecast & WeatherForecast & UKC-35550 & UKC \\ \hline
-ForecastLocation & ForecastLocation & THKG26-06 & custom \\ \hline
-HikingCondition & HikingCondition & THKG26-07 & custom \\ \hline
-\end{longtable}
-}
+\paragraph{Enrichment of the language teleontology.} The teleontology was enriched with 55 custom concepts, which fall into the groups of Table~\ref{tab:enrichment}; 26 custom terms are placed under an existing concept, so they extend the hierarchy instead of standing apart from it. The low share of aligned relationships is expected: UKC describes words, and relationships such as ``a trailhead near the top station of a lift'' are specific to the purpose of this KG.
 
-{\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{2.8cm}|>{\raggedright\arraybackslash}p{3.1cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{2.1cm}|}
-\caption{Object property terms: each use in the Phase 1 model with its final term and concept ID.}\label{tab:eval-objprops}\\
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.6cm}|c|>{\raggedright\arraybackslash}p{6.6cm}|>{\raggedright\arraybackslash}p{3.4cm}|}
 \hline
-\textbf{Domain} & \textbf{Initial term} & \textbf{Final term} & \textbf{Range} & \textbf{Change} & \textbf{Concept ID} \\ \hline
-\endfirsthead
-\hline
-\textbf{Domain} & \textbf{Initial term} & \textbf{Final term} & \textbf{Range} & \textbf{Change} & \textbf{Concept ID} \\ \hline
-\endhead
-\hline \multicolumn{6}{r}{\emph{continued on the next page}} \\
-\endfoot
-\endlastfoot
-Trail & hasDifficulty & has\_difficulty\_level & DifficultyLevel & renamed & THKG26-01 \\ \hline
-Trail & hasInclineCategory & has\_incline\_category & InclineCategory & kept & THKG26-03 \\ \hline
-ExperienceLevel & suitableFor & has\_suitable\_difficulty\_level & DifficultyLevel & renamed & THKG26-08 \\ \hline
-Trail & startsAt & has\_start\_point & Trailhead & renamed & UKC-45068 \\ \hline
-Trail & endsAt & has\_end\_point & Trailhead & renamed & UKC-45283 \\ \hline
-Trail & passesNear & has\_nearby\_point\_of\_interest & PointOfInterest & renamed & THKG26-09 \\ \hline
-Trail & nearestWeatherStation & has\_nearest\_weather\_station & WeatherStation & kept & THKG26-10 \\ \hline
-Trail & nearestSnowStation & has\_nearest\_snow\_station & WeatherStation & kept & THKG26-11 \\ \hline
-Trail & inMountainArea & has\_mountain\_area & ForecastLocation & renamed & THKG26-12 \\ \hline
-Trailhead & locatedIn & has\_municipality & Municipality & renamed & UKC-45537 \\ \hline
-TransportStop & locatedIn & has\_municipality & Municipality & renamed & UKC-45537 \\ \hline
-ForecastLocation & refersTo & has\_municipality & Municipality & merged & UKC-45537 \\ \hline
-Trailhead & nearCarPark & has\_nearby\_car\_park & CarPark & renamed & THKG26-13 \\ \hline
-Trailhead & nearStop & has\_nearby\_transport\_stop & TransportStop & renamed & THKG26-14 \\ \hline
-TransportStop & servedBy & has\_transit\_line & TransitLine & renamed & UKC-24387 \\ \hline
-Lift & topStationNear & has\_trailhead\_at\_top & Trailhead & renamed & THKG26-15 \\ \hline
-Lift & bottomStationNear & has\_car\_park\_at\_bottom & CarPark & renamed & THKG26-16 \\ \hline
-DailyObservation & observedAt & has\_weather\_station & WeatherStation & renamed & UKC-45443 \\ \hline
-WeatherForecast & forecastFor & has\_forecast\_location & ForecastLocation & renamed & THKG26-06 \\ \hline
-DifficultyLevel & requiresEquipment & has\_required\_equipment & Equipment & renamed & THKG26-17 \\ \hline
-HikingCondition & recommendsEquipment & has\_recommended\_equipment & Equipment & renamed & THKG26-18 \\ \hline
-\end{longtable}
-}
+\textbf{Group} & \textbf{Terms} & \textbf{Examples} & \textbf{Placed under} \\ \hline
+Etype with no exact UKC sense & 7 & DifficultyLevel, ExperienceLevel, InclineCategory, TransportStop, PointOfInterest, \ldots & UKC-31279, UKC-50, UKC-69022 \\ \hline
+Code of an external system & 7 & sat\_ref, osm\_id, cai\_code, istat\_code, gtfs\_id, \ldots & UKC-38423 \\ \hline
+Combination of an aligned word & 14 & return\_duration, max\_altitude, via\_ferrata\_grade, max\_ascent, short\_name, \ldots & THKG26-22, UKC-2, UKC-27800, UKC-45423, UKC-45429, UKC-69022, UKC-72859, UKC-73013 \\ \hline
+Quantity or notion with no matching UKC sense & 16 & ascent, descent, max\_gradient, min\_temperature, max\_temperature, \ldots & -- \\ \hline
+Relationship computed from distances & 7 & nearby\_point\_of\_interest, nearest\_weather\_station, nearest\_snow\_station, nearby\_car\_park, nearby\_transport\_stop, \ldots & -- \\ \hline
+Relationship named by its role & 4 & suitable\_difficulty\_level, mountain\_area, required\_equipment, recommended\_equipment & -- \\ \hline
+Object property named after its range: same concept as that etype (no new concept) & 3 & difficulty\_level, incline\_category, forecast\_location & -- \\ \hline
+\textbf{Total custom terms} & \textbf{58} & 55 new concepts with their own THKG26 ID &  \\ \hline
+\end{tabular}
+\caption{Enrichment of the language teleontology: the custom terms by group, with the existing concepts they are placed under. The reason for each term is in the note column of the Language Resource Table file.}
+\label{tab:enrichment}
+\end{table}
 
-{\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{3.7cm}|>{\raggedright\arraybackslash}p{1.4cm}|>{\raggedright\arraybackslash}p{1.8cm}|>{\raggedright\arraybackslash}p{2.6cm}|}
-\caption{Data property terms: one row per final term, with the Phase 1 terms it replaces, its unit and its concept ID; the last rows are the terms removed.}\label{tab:eval-dataprops}\\
-\hline
-\textbf{Final term} & \textbf{Used by} & \textbf{Initial term(s)} & \textbf{Unit} & \textbf{Change} & \textbf{Concept ID} \\ \hline
-\endfirsthead
-\hline
-\textbf{Final term} & \textbf{Used by} & \textbf{Initial term(s)} & \textbf{Unit} & \textbf{Change} & \textbf{Concept ID} \\ \hline
-\endhead
-\hline \multicolumn{6}{r}{\emph{continued on the next page}} \\
-\endfoot
-\endlastfoot
-sat\_ref & Trail & trailId &  & renamed & THKG26-19 \\ \hline
-osm\_id & Trail, CarPark, PointOfInterest, Lift & carParkId, liftId, osmRelationId, poiId &  & merged & THKG26-20 \\ \hline
-name & Trail, Trailhead, DifficultyLevel, ExperienceLevel, InclineCategory, Equipment, Municipality, CarPark, TransportStop, PointOfInterest, Lift, WeatherStation, ForecastLocation, HikingCondition & name &  & kept & UKC-2 \\ \hline
-length & Trail & lengthKm & km & renamed & UKC-27809 \\ \hline
-duration & Trail & durationMin & min & renamed & UKC-72859 \\ \hline
-return\_duration & Trail & --added for Trail & min & added & THKG26-21 \\ \hline
-ascent & Trail & ascentM & m & renamed & THKG26-22 \\ \hline
-descent & Trail & descentM & m & renamed & THKG26-23 \\ \hline
-max\_altitude & Trail & maxAltitudeM & m & renamed & THKG26-24 \\ \hline
-via\_ferrata\_grade & Trail & viaFerrataGrade &  & kept & THKG26-25 \\ \hline
-round\_trip & Trail & isLoop &  & renamed & UKC-1486 \\ \hline
-identifier & Trailhead & trailheadId &  & renamed & UKC-38423 \\ \hline
-latitude & Trailhead, CarPark, TransportStop, PointOfInterest, WeatherStation, ForecastLocation & latitude & decimal degrees (WGS84) & kept & UKC-45423 \\ \hline
-longitude & Trailhead, CarPark, TransportStop, PointOfInterest, WeatherStation, ForecastLocation & longitude & decimal degrees (WGS84) & kept & UKC-45429 \\ \hline
-altitude & Trailhead, PointOfInterest, WeatherStation & altitudeM & m & renamed & UKC-27800 \\ \hline
-cai\_code & DifficultyLevel & code &  & renamed & THKG26-26 \\ \hline
-description & DifficultyLevel, ExperienceLevel, Equipment, HikingCondition & description (added for HikingCondition) &  & added, kept & UKC-3 \\ \hline
-max\_ascent & InclineCategory & maxAscentM & m & renamed & THKG26-27 \\ \hline
-max\_gradient & InclineCategory & maxAscentPerKm & m per km & renamed & THKG26-28 \\ \hline
-type & Equipment, TransitLine, PointOfInterest, Lift, WeatherStation, ForecastLocation & category, liftType, locationType, mode, poiType, stationType &  & merged & UKC-31362 \\ \hline
-source & Equipment, HikingCondition & source (added for HikingCondition) &  & added, kept & UKC-35156 \\ \hline
-istat\_code & Municipality & istatCode &  & kept & THKG26-29 \\ \hline
-capacity & CarPark & capacity & parking spaces & kept & UKC-65568 \\ \hline
-fee & CarPark & fee &  & kept & UKC-62983 \\ \hline
-gtfs\_id & TransportStop, TransitLine & routeId, stopId &  & merged & THKG26-30 \\ \hline
-short\_name & TransitLine & shortName &  & kept & THKG26-31 \\ \hline
-long\_name & TransitLine & longName &  & kept & THKG26-32 \\ \hline
-opening\_hours & PointOfInterest & openingHours &  & kept & \url{https://schema.org/openingHours} \\ \hline
-bottom\_altitude & Lift & bottomAltitudeM & m & renamed & THKG26-33 \\ \hline
-top\_altitude & Lift & topAltitudeM & m & renamed & THKG26-34 \\ \hline
-bottom\_latitude & Lift & bottomLatitude & decimal degrees (WGS84) & kept & THKG26-35 \\ \hline
-bottom\_longitude & Lift & bottomLongitude & decimal degrees (WGS84) & kept & THKG26-36 \\ \hline
-top\_latitude & Lift & topLatitude & decimal degrees (WGS84) & kept & THKG26-37 \\ \hline
-top\_longitude & Lift & topLongitude & decimal degrees (WGS84) & kept & THKG26-38 \\ \hline
-station\_code & WeatherStation & stationCode &  & kept & THKG26-39 \\ \hline
-date & DailyObservation, WeatherForecast & forecastLocation + forecastDate + altitudeLevelM, station + date &  & renamed & UKC-73013 \\ \hline
-precipitation & DailyObservation, WeatherForecast & precipitationMm & mm & renamed & UKC-65528 \\ \hline
-min\_temperature & DailyObservation, WeatherForecast & tempMinC & \textdegree{}C & renamed & THKG26-40 \\ \hline
-max\_temperature & DailyObservation, WeatherForecast & tempMaxC & \textdegree{}C & renamed & THKG26-41 \\ \hline
-snow\_depth & DailyObservation & snowDepthCm & cm & renamed & THKG26-42 \\ \hline
-fresh\_snow & DailyObservation, WeatherForecast & freshSnowCm & cm & renamed & THKG26-43 \\ \hline
-data\_quality & DailyObservation & --added for DailyObservation &  & added & THKG26-44 \\ \hline
-issue\_date & WeatherForecast & issueDate &  & kept & THKG26-45 \\ \hline
-altitude\_level & WeatherForecast & altitudeLevelM & m & renamed & THKG26-46 \\ \hline
-precipitation\_probability & WeatherForecast & precipProbability & \% & renamed & THKG26-47 \\ \hline
-snow\_level & WeatherForecast & snowLevelM & m & renamed & THKG26-48 \\ \hline
-freezing\_level & WeatherForecast & freezingLevelM & m & renamed & THKG26-49 \\ \hline
-wind\_gust & WeatherForecast & windGust & km/h (to verify) & kept & THKG26-50 \\ \hline
-sky\_condition & WeatherForecast & skyCondition &  & kept & THKG26-51 \\ \hline
-meteo\_report\_id & ForecastLocation & locationId &  & renamed & THKG26-52 \\ \hline
-variable & HikingCondition & variable &  & kept & UKC-31445 \\ \hline
-operator & HikingCondition & operator &  & kept & THKG26-53 \\ \hline
-threshold & HikingCondition & threshold & unit of the variable & kept & THKG26-54 \\ \hline
-time\_window & HikingCondition & windowDays & days & renamed & THKG26-55 \\ \hline
-season & HikingCondition & --added for HikingCondition &  & added & UKC-73428 \\ \hline
--- & Trail & outAndBackDurationMin & min & removed & -- \\ \hline
--- & Municipality & altitudeM & m & removed & -- \\ \hline
-\end{longtable}
-}
+\paragraph{Changes to the Purpose Definition.} Yes: the term changes of Section~\ref{sec:fixing-terms} (renamed, merged, added and removed terms) and the completed rules of Section~\ref{sec:rules-data} changed the Phase~1 model, and decision~1 of the information gathering (what is a hike) is now applied in the cleaning. The ER diagram and the Purpose Formalization sheet in the repository were updated each time; Section~\ref{sec:er} keeps the Phase~1 model as it was.
 
-\paragraph{Enrichment of the language teleontology.} The teleontology was enriched with 55 custom concepts (Table~\ref{tab:enrichment}). 26 of the custom terms are placed under an existing concept, so they enrich the hierarchy instead of standing apart from it. Most custom concepts fall into a few groups: codes of external systems (SAT, OpenStreetMap, ISTAT, GTFS, Meteotrentino, meteo.report), combinations of an aligned word (\texttt{max\_altitude}, \texttt{short\_name}), relationships computed from distances, and weather quantities that UKC does not have (freezing level, snow level, probability of precipitation). The low share of aligned relationships is expected: UKC describes words, and relationships such as ``a trailhead near the top station of a lift'' are specific to the purpose of this KG.
-
-{\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{3.7cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{5.8cm}|}
-\caption{Enrichment of the language teleontology: the custom concepts, the existing concept each one is a kind of (where there is one), and why no existing concept could be used. The full reasons are in the Language Resource Table file.}\label{tab:enrichment}\\
-\hline
-\textbf{Concept ID} & \textbf{Word-en} & \textbf{Kind} & \textbf{Broader concept} & \textbf{Why a custom concept} \\ \hline
-\endfirsthead
-\hline
-\textbf{Concept ID} & \textbf{Word-en} & \textbf{Kind} & \textbf{Broader concept} & \textbf{Why a custom concept} \\ \hline
-\endhead
-\hline \multicolumn{5}{r}{\emph{continued on the next page}} \\
-\endfoot
-\endlastfoot
-\rowcolor{blue!8}THKG26-01 & DifficultyLevel & etype & UKC-69022 & no exact UKC sense; a kind of the broader concept \\ \hline
-\rowcolor{blue!8}THKG26-02 & ExperienceLevel & etype & UKC-69022 & no exact UKC sense; a kind of the broader concept \\ \hline
-\rowcolor{blue!8}THKG26-03 & InclineCategory & etype & UKC-69022 & no exact UKC sense; a kind of the broader concept \\ \hline
-\rowcolor{blue!8}THKG26-04 & TransportStop & etype & -- & no exact UKC sense or vocabulary class \\ \hline
-\rowcolor{blue!8}THKG26-05 & PointOfInterest & etype & -- & no exact UKC sense or vocabulary class \\ \hline
-\rowcolor{blue!8}THKG26-06 & ForecastLocation & etype & UKC-50 & no exact UKC sense; a kind of the broader concept \\ \hline
-\rowcolor{blue!8}THKG26-07 & HikingCondition & etype & UKC-31279 & no exact UKC sense; a kind of the broader concept \\ \hline
-\rowcolor{red!8}THKG26-01 & difficulty\_level & object property & -- & named after its range: same concept as the etype \\ \hline
-\rowcolor{red!8}THKG26-03 & incline\_category & object property & -- & named after its range: same concept as the etype \\ \hline
-\rowcolor{red!8}THKG26-08 & suitable\_difficulty\_level & object property & -- & named by role: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-09 & nearby\_point\_of\_interest & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-10 & nearest\_weather\_station & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-11 & nearest\_snow\_station & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-12 & mountain\_area & object property & -- & named by role: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-13 & nearby\_car\_park & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-14 & nearby\_transport\_stop & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-15 & trailhead\_at\_top & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-16 & car\_park\_at\_bottom & object property & -- & link computed from distance: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-06 & forecast\_location & object property & -- & named after its range: same concept as the etype \\ \hline
-\rowcolor{red!8}THKG26-17 & required\_equipment & object property & -- & named by role: no concept for the relation \\ \hline
-\rowcolor{red!8}THKG26-18 & recommended\_equipment & object property & -- & named by role: no concept for the relation \\ \hline
-\rowcolor{green!8}THKG26-19 & sat\_ref & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-20 & osm\_id & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-21 & return\_duration & data property & UKC-72859 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-22 & ascent & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-23 & descent & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-24 & max\_altitude & data property & UKC-27800 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-25 & via\_ferrata\_grade & data property & UKC-69022 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-26 & cai\_code & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-27 & max\_ascent & data property & THKG26-22 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-28 & max\_gradient & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-29 & istat\_code & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-30 & gtfs\_id & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-31 & short\_name & data property & UKC-2 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-32 & long\_name & data property & UKC-2 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-33 & bottom\_altitude & data property & UKC-27800 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-34 & top\_altitude & data property & UKC-27800 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-35 & bottom\_latitude & data property & UKC-45423 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-36 & bottom\_longitude & data property & UKC-45429 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-37 & top\_latitude & data property & UKC-45423 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-38 & top\_longitude & data property & UKC-45429 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-39 & station\_code & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-40 & min\_temperature & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-41 & max\_temperature & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-42 & snow\_depth & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-43 & fresh\_snow & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-44 & data\_quality & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-45 & issue\_date & data property & UKC-73013 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-46 & altitude\_level & data property & UKC-27800 & combination of an aligned word \\ \hline
-\rowcolor{green!8}THKG26-47 & precipitation\_probability & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-48 & snow\_level & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-49 & freezing\_level & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-50 & wind\_gust & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-51 & sky\_condition & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-52 & meteo\_report\_id & data property & UKC-38423 & code of an external system \\ \hline
-\rowcolor{green!8}THKG26-53 & operator & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-54 & threshold & data property & -- & no matching UKC sense \\ \hline
-\rowcolor{green!8}THKG26-55 & time\_window & data property & -- & no matching UKC sense \\ \hline
-\end{longtable}
-}
-
-\paragraph{Changes to the Purpose Definition.} The language definition changed the Phase~1 model in the following points; the ER diagram and the Purpose Formalization sheet were updated each time (Section~\ref{sec:er} keeps the Phase~1 model as it was):
-\begin{itemize}
-    \item every term follows the naming conventions; \texttt{refersTo} was merged into \texttt{has\_municipality};
-    \item \texttt{return\_duration}, \texttt{data\_quality} and \texttt{season} were added, and HikingCondition now also uses \texttt{description} and \texttt{source};
-    \item \texttt{outAndBackDurationMin} and the altitude of Municipality were removed;
-    \item decision~1 of the information gathering (what is a hike) is now applied in the cleaning, and Trailhead also covers the junctions where a hike turns around;
-    \item the clothing, equipment and warning rules were completed: limits for the incline categories, calibrated on described Trentino routes and on the gradients of our trails; one rain rule (at least 30\,mm in the last 3 days); ice and snow rules that compare the forecast freezing level and snow level with the trail's highest point; a wind rule (gusts of at least 50\,km/h); and a frost rule for the valleys.
-\end{itemize}
-
-\paragraph{Dataset-level transformations.} The formatting and transformations of each dataset are described in Section~\ref{sec:data-layer}. At the level of the language, all files use the column names of \texttt{terms.csv}, the units fixed in the glosses and the values of N7, which a shared function checks before any file is written; links with several values per entity, such as the lines that serve a stop, are stored in separate files with one pair per row.
+\paragraph{Dataset-level transformations.} Described per dataset in Section~\ref{sec:data-layer}. All cleaned files use the column names of \texttt{terms.csv}, which a shared function checks before any file is written.
 
 \paragraph{Remarks on LLM usage.} Both team members used an LLM (Claude, Anthropic) in this phase. It proposed the naming conventions and the term changes for the team to decide on, drafted the first Language Resource Table, wrote the cleaning scripts and the scripts that keep \texttt{terms.csv}, the Purpose Formalization sheet and the ER diagram consistent, and drafted the documentation. The LLM could not access the UKC site, so every UKC concept was looked up and checked by the team. This check found that the first draft of the table aligned several terms by word rather than by meaning (\texttt{start\_point}, \texttt{ascent}, \texttt{descent}, \texttt{threshold}), gave no reason for 43 of its 60 custom terms, and reused concept IDs inconsistently between properties and etypes; all of these were corrected. Other errors found by checking the outputs against the data and the sources: a cleaning rule taken from the information-gathering notes classified 48 alpine huts as restaurants, which was noticed because the number of huts no longer matched the findings; a count in the documentation was wrong; and a first proposal for the incline limits (steep from 20\%) was lowered to 15\% after published descriptions of Trentino routes showed that an 18\% route is described as very steep. The team took every decision on the language and the rules, ran all scripts on Windows, and compared their results with the findings of the information gathering. The answers to the phase-specific LLM questionnaire are given in Appendix~A.
