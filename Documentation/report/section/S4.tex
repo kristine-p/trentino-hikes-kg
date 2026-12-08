@@ -157,7 +157,7 @@ description & description, added (HikingCondition) & UKC-3 & A plain-language ex
 max\_ascent & maxAscentM & THKG26-27 & Upper limit of the total ascent of an incline category, in m. \\ \hline
 max\_gradient & maxAscentPerKm & THKG26-28 & Upper limit of the metres climbed per kilometre of an incline category. \\ \hline
 type & category, mode, poiType, liftType, stationType, locationType & UKC-31362 & The kind of an entity within its entity type, from a fixed list of values (e.g. alpine\_hut, chair\_lift, snow). \\ \hline
-source & source, added (HikingCondition) & UKC-35156 & The guideline a recommendation comes from (CAI, SAT, mountain rescue, ...). \\ \hline
+source & source, added (HikingCondition) & UKC-35156 & The guideline or organization a rule or recommendation comes from (CAI, SAT, mountain rescue, or the team's own decision). \\ \hline
 istat\_code & istatCode & THKG26-29 & The ISTAT code of a municipality. \\ \hline
 capacity & capacity & UKC-65568 & Number of car spaces of a car park. \\ \hline
 fee & fee & UKC-62983 & True if parking has to be paid for. \\ \hline
@@ -184,10 +184,10 @@ altitude\_level & altitudeLevelM & THKG26-46 & The altitude a mountain-area fore
 precipitation\_probability & precipProbability & THKG26-47 & Probability of precipitation on the day, in \%. \\ \hline
 snow\_level & snowLevelM & THKG26-48 & Altitude above which precipitation falls as snow, in m. \\ \hline
 freezing\_level & freezingLevelM & THKG26-49 & Altitude of the 0 \textdegree{}C level in the air, in m. \\ \hline
-wind\_gust & windGust & THKG26-50 & Strongest expected wind gust of the day, in km/h (to verify). \\ \hline
+wind\_gust & windGust & THKG26-50 & Strongest expected wind gust of the day, in km/h. \\ \hline
 sky\_condition & skyCondition & THKG26-51 & Expected sky cover of the day (e.g. sunny, cloudy). \\ \hline
 meteo\_report\_id & locationId & THKG26-52 & The identifier of a forecast location in the meteo.report service. \\ \hline
-variable & variable & UKC-31445 & The data property a condition rule tests, e.g. precipitation. \\ \hline
+variable & variable & UKC-31445 & The quantity a condition rule tests: a data property, or a value computed from data properties, e.g. precipitation or snow\_level - max\_altitude. \\ \hline
 operator & operator & THKG26-53 & The comparison a condition rule applies: >, >=, <, <=. \\ \hline
 threshold & threshold & THKG26-54 & The value the variable of a condition rule is compared with, in the unit of the variable. \\ \hline
 time\_window & windowDays & THKG26-55 & How many past days a condition rule looks at. \\ \hline
@@ -200,14 +200,55 @@ season & added (HikingCondition) & UKC-73428 & The season in which a hiking cond
 \subsection{Language Teleontology}
 \label{sec:ltlo}
 
-The Language Resource Table is formalized as the language teleontology \texttt{trentino\_hikes\_kg\_language\_teleontology.owl}, with the namespace and prefix of N1. It contains one class for each of the 17 etypes, one object property for each of the 19 object property terms and one data property for each of the 55 data property terms, named as in N2 and N3. Each element has the plain word as \texttt{rdfs:label} and its gloss and concept ID as \texttt{rdfs:comment}, and the broader concept of a custom term is recorded as an annotation.
+The Language Resource Table is formalized as the language teleontology \texttt{trentino\_hikes\_kg\_language\_teleontology.owl}, with the namespace and prefix of N1. It contains one class for each of the 17 etypes, one object property for each of the 19 object property terms and one data property for each of the 55 data property terms, named as in N2 and N3. As in the Prot\'eg\'e examples of Lectures~17 and~19, each element has the plain word as \texttt{rdfs:label} and its gloss followed by its concept ID as \texttt{rdfs:comment}, for instance ``A numbered SAT hiking path in Trentino: \ldots{} (UKC-24361)'' for Trail. Four annotation properties carry the other columns of the table: the concept ID, the alignment status, the broader concept of a custom term and the note. The broader concepts are UKC concepts that are not part of the file, so they are recorded as annotations rather than as subclass axioms; the two terms aligned to a reference vocabulary also point to it with \texttt{rdfs:seeAlso}.
 
-\noindent \textcolor{red}{[To complete when the OWL file is in the repository: how it was built (generated from the Language Resource Table and checked in Prot\'eg\'e, or built in Prot\'eg\'e), the Prot\'eg\'e screenshots of the classes, object properties and data properties, and the element counts shown by Prot\'eg\'e.]}
+\noindent The file is not edited by hand: the script \texttt{build\_language\_teleontology.py} generates it from \texttt{language\_resource\_table.csv}, so that the OWL file and the table cannot drift apart, and it stops if a term of \texttt{terms.csv} has no row in the table or if the etypes that use a term differ between the two files. Following Lecture~19, the language teleontology has no domains and ranges: they are added in the knowledge teleontology of Phase~3. A first version of the script that already wrote them from \texttt{terms.csv} was kept as the starting point of Phase~3. Following Lecture~13, the teleontology was built on UKC rather than on one of the reference teleontologies of the course.
+
+\noindent \textcolor{red}{[To add: the Prot\'eg\'e screenshots of the classes, object properties and data properties, with the element counts shown by Prot\'eg\'e.]}
 
 \subsection{Data Layer}
 \label{sec:data-layer}
 
-\textcolor{red}{[Section written by Ayush: for each downloaded dataset, what was filtered, cleaned and formatted, with the record counts before and after, and the known limitations.]}
+\subsubsection{Downloaded Datasets}
+\label{sec:downloaded-data}
+
+Each downloaded dataset is cleaned by its own script in the folder \texttt{cleaning/}, documented in its README (input $\rightarrow$ output). The scripts read the raw download of 6 December 2026 and write the cleaned files of N9 to \texttt{data/cleaned/}, one per etype, plus a file with one pair per row for the link from stops to lines. Every script prints the number of records before and after cleaning with the reason for each dropped record, and contains no hard-coded counts or record IDs, so the whole cleaning can be run again on a new download. Before a file is written, a shared function checks every column name against \texttt{terms.csv} and stops on a duplicate key. Table~\ref{tab:cleaning} gives the record counts and the main transformations.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.2cm}|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{1.7cm}|>{\raggedright\arraybackslash}p{9.9cm}|}
+\caption{Record counts of the downloaded datasets before and after cleaning (snapshot of 6 December 2026), with the main transformations.}\label{tab:cleaning}\\
+\hline
+\textbf{Etype (source)} & \textbf{Before} & \textbf{After} & \textbf{Filtered, cleaned and formatted} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype (source)} & \textbf{Before} & \textbf{After} & \textbf{Filtered, cleaned and formatted} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+Trail (SAT, OSM) & 1,135 & 625 & 504 junction-to-junction segments dropped (decision~1 of the information gathering) and 6 relations without geometry. The ways of each trail are chained into one line; trails drawn against their \texttt{from}/\texttt{to} tags are turned round, 17 from the names that other trails give to their ends and 51 from the altitude of their ends. Name ``SAT \textless ref\textgreater: \textless from\textgreater{} -- \textless to\textgreater''; CAI scale $\rightarrow$ difficulty level and via ferrata grade; durations in minutes. \\ \hline
+Trailhead (SAT, OSM) & 1,250 trail ends & 1,106 & Ends of different trails closer than 50\,m merged into one trailhead, with a generated identifier and the most frequent name of its ends. \\ \hline
+PointOfInterest (OSM) & 6,658 & 6,658 & Type taken from the tags in a fixed order, huts before restaurants, so that a hut that serves food stays a hut; \texttt{osm\_id} with its element type (N5). \\ \hline
+Municipality (OSM) & 166 & 166 & Only ISTAT codes of the Province of Trento (022\ldots), kept as text. \\ \hline
+CarPark (OSM) & 10,882 & 7,043 & 3,839 car parks closed to the public dropped (decision~9). Only 308 have a name in OSM; the others get ``Car park near \textless municipality\textgreater''. \\ \hline
+Lift (OSM) & 207 & 207 & Bottom and top station from the ends of the way; station altitudes from the OSM station nodes (75 of 414), the others from the elevation model. \\ \hline
+TransportStop, TransitLine (Trentino Trasporti GTFS) & 3,973 / 165 & 3,973 / 165 & \texttt{gtfs\_id} prefixed with the feed (urban, extra\_urban), since the two feeds number their IDs independently; type from the GTFS route type; 8,103 stop--line pairs from the trips. \\ \hline
+WeatherStation (Meteotrentino) & 262 & 172 & 90 inactive weather stations without observations in the window dropped; 117 weather stations and 55 snow fields, whose coordinates are converted from UTM to WGS84. \\ \hline
+DailyObservation (Meteotrentino) & 7.2 million series rows; 108 snow surveys & 770 + 92 & One row per station and day for 29 November -- 5 December 2026, merging the precipitation and temperature series; missing-value codes left empty; \texttt{data\_quality} from the quality codes. Snow surveys decoded with the AINEVA coding rules; 16 outside the window dropped. \\ \hline
+ForecastLocation (meteo.report) & 320 venues & 173 & 166 municipalities matched by name to \texttt{municipality.csv}, and the four altitude levels of each of the 7 mountain areas merged into one location; 108 hamlets and 18 venues that are not municipalities (passes, resort villages) dropped. \\ \hline
+WeatherForecast (meteo.report) & 1,164 & 1,164 & Daily values for 6--11 December 2026, one row per location, day and altitude level; sky codes translated into English (N7). \\ \hline
+Altitudes (Copernicus DEM GLO-30) & -- & -- & Highest point of all 625 trails and altitude of all 1,106 trailheads sampled from the 30\,m elevation model (decision~3); missing altitudes of 4,410 points of interest and 339 lift stations filled. \\ \hline
+\end{longtable}
+}
+
+\paragraph{Known limitations.}
+\begin{itemize}
+    \item 12 trails keep the direction in which they are drawn, although the altitude of their ends disagrees with their ascent and descent tags: for 6 of them the tags hardly differ (loops, ridges), for 3 the two ends are less than 50\,m apart in height, and for 3 the names of their ends show that they are drawn the right way.
+    \item On summits the elevation model reads lower than the real height (a median of about 20\,m, because a 30\,m cell averages the top with the slopes), so the altitude in OSM is kept wherever it exists.
+    \item The generated names of car parks use the municipality whose centre is nearest, which is not always the one the car park is in.
+    \item Trails below 1,500\,m use the municipality forecast as published, without a correction for their height.
+    \item The data is a snapshot: the observations cover 29 November -- 5 December and the forecasts 6--11 December 2026. The rule \texttt{recent\_heavy\_rain} (Table~\ref{tab:conditions}) sums the observed precipitation of the 3 days before the hike, so with this snapshot it can be evaluated only for a hike on 6 December; for the later days the observations are not yet available.
+\end{itemize}
 
 \subsubsection{Rules Data}
 \label{sec:rules-data}
