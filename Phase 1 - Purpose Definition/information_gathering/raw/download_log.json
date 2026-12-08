@@ -1414,5 +1414,11 @@
     "downloaded_at": "2026-12-06T19:29:15+00:00",
     "bytes": 42921831,
     "note": "Copernicus DEM GLO-30, 1 arc-second (~30 m), EGM2008 heights"
+  },
+  "osm_municipality_boundaries.json": {
+    "url": "https://overpass-api.de/api/interpreter",
+    "downloaded_at": "2026-12-08T17:19:30+00:00",
+    "bytes": 5020984,
+    "note": "[out:json][timeout:300];area[\"ISO3166-2\"=\"IT-TN\"]->.a;relation[\"boundary\"=\"administrative\"][\"admin_level\"=\"8\"](area.a);out geom;"
   }
 }
