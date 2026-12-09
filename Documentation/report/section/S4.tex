@@ -204,20 +204,30 @@ The Language Resource Table is formalized as the language teleontology \texttt{t
 
 \noindent The file is not edited by hand: the script \texttt{build\_language\_teleontology.py} generates it from \texttt{language\_resource\_table.csv}, so that the OWL file and the table cannot drift apart, and it stops if a term of \texttt{terms.csv} has no row in the table or if the etypes that use a term differ between the two files. As foreseen by the methodology, the language teleontology has no domains and ranges: they are added in the knowledge teleontology of Phase~3. A first version of the script that already wrote them from \texttt{terms.csv} was kept as the starting point of Phase~3. The teleontology was built on UKC rather than on one of the reference teleontologies of the course.
 
-\noindent Figure~\ref{fig:ltlo-protege} shows the teleontology opened in Prot\'eg\'e. Its ontology metrics list 17 classes, 19 object properties, 55 data properties and 4 annotation properties, the counts of the Language Resource Table.
+\noindent Figures~\ref{fig:ltlo-classes}, \ref{fig:ltlo-objprops} and~\ref{fig:ltlo-dataprops} show the teleontology opened in Prot\'eg\'e. Its ontology metrics list 17 classes, 19 object properties, 55 data properties and 4 annotation properties, the counts of the Language Resource Table.
 
-\begin{figure}[p]
+\begin{figure}[!htbp]
 \centering
-\includegraphics[width=\linewidth]{ltlo_classes}\\
-\small (a) Classes, with the annotations of Trail\\[8pt]
-\includegraphics[width=\linewidth]{ltlo_object_properties}\\
-\small (b) Object properties, with the annotations of \texttt{has\_municipality}\\[8pt]
-\includegraphics[width=\linewidth]{ltlo_data_properties}\\
-\small (c) Data properties (the list continues with \texttt{has\_via\_ferrata\_grade} and \texttt{has\_wind\_gust}), with the annotations of \texttt{has\_ascent}
-\caption{The language teleontology in Prot\'eg\'e: each element has its word as label, its gloss and concept ID as comment, and the alignment status, concept ID and, for custom terms and same-concept properties, the alignment note as annotations.}
-\label{fig:ltlo-protege}
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{ltlo_classes}
+\caption{The classes of the language teleontology in Prot\'eg\'e, with the annotations of Trail: word as label, gloss and concept ID as comment, alignment status and concept ID.}
+\label{fig:ltlo-classes}
 \end{figure}
 
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{ltlo_object_properties}
+\caption{The object properties of the language teleontology, with the annotations of \texttt{has\_municipality}.}
+\label{fig:ltlo-objprops}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{ltlo_data_properties}
+\caption{The data properties of the language teleontology (the list continues with \texttt{has\_via\_ferrata\_grade} and \texttt{has\_wind\_gust}), with the annotations of \texttt{has\_ascent}, including the alignment note of a custom term.}
+\label{fig:ltlo-dataprops}
+\end{figure}
+
+\FloatBarrier
 \subsection{Data Layer}
 \label{sec:data-layer}
 

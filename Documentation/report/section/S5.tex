@@ -48,6 +48,15 @@ HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (seaso
     \item \textbf{Reference classes declared, not imported.} The knowledge teleontology declares only the 11 reference classes it uses, with their original IRIs, so it opens without the large reference files and can be rebuilt from the repository alone; the script checks these IRIs against the reference files when they are available.
 \end{itemize}
 
+\noindent Figure~\ref{fig:k-classes} shows the resulting class hierarchy in Prot\'eg\'e.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase3_protege_trail}
+\caption{The class hierarchy of the knowledge teleontology in Prot\'eg\'e: Trail under \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars}, and the etypes placed under the Geospatial, GTFS and SOSA classes.}
+\label{fig:k-classes}
+\end{figure}
+
 \noindent Tables~\ref{tab:k-objprops} and~\ref{tab:k-dataprops} show the object and data properties; their words, glosses and concepts are given in Section~\ref{sec:language}.
 
 {\small
@@ -155,17 +164,20 @@ HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (seaso
     \item \textbf{Functional properties.} All data properties and the 10 object properties with exactly one value per entity are functional, so that a second value is detected as an error when the data is loaded. Links to nearby places, equipment and the lift links are not functional (a lift has up to 25 car parks near its bottom station).
 \end{itemize}
 
-\noindent Figure~\ref{fig:k-protege} shows the knowledge teleontology in Prot\'eg\'e; the HermiT reasoner classifies it without inconsistencies.
+\noindent Figures~\ref{fig:k-objprop} and~\ref{fig:k-dataprop} show an object and a data property in Prot\'eg\'e. The HermiT reasoner classifies the knowledge teleontology without inconsistencies.
 
-\begin{figure}[p]
+\begin{figure}[!htbp]
 \centering
-\includegraphics[width=\linewidth]{Phase3_protege_trail}\\
-\vspace{0.3cm}
-\includegraphics[width=\linewidth]{Phase3_protege_start_point}\\
-\vspace{0.3cm}
-\includegraphics[width=\linewidth]{Phase3_protege_latitude}
-\caption{The knowledge teleontology in Prot\'eg\'e: the class hierarchy with Trail under \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars} (top), the functional object property \texttt{start\_point} (middle) and the functional data property \texttt{latitude} with domain \texttt{osm\_place} (bottom).}
-\label{fig:k-protege}
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase3_protege_start_point}
+\caption{The functional object property \texttt{start\_point} in Prot\'eg\'e, with domain Trail and range Trailhead.}
+\label{fig:k-objprop}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase3_protege_latitude}
+\caption{The functional data property \texttt{latitude} in Prot\'eg\'e, with domain \texttt{osm\_place}, datatype \texttt{xsd:decimal} and unit.}
+\label{fig:k-dataprop}
 \end{figure}
 
 \subsubsection{Teleology}
@@ -173,13 +185,14 @@ HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (seaso
 
 The teleology is the knowledge teleontology without the reference ontologies: it contains only our 17 etypes, all directly under \texttt{owl:Thing}, and the domain of each property is the etype or the union of the etypes that use it. Ranges, functional properties and annotations are unchanged. It is generated from the same alignment table (Figure~\ref{fig:teleology-protege}).
 
-\begin{figure}[htbp]
+\begin{figure}[!htbp]
 \centering
-\includegraphics[width=\linewidth]{Phase3_protege_teleology}
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase3_protege_teleology}
 \caption{The teleology in Prot\'eg\'e: the 17 etypes of the KG.}
 \label{fig:teleology-protege}
 \end{figure}
 
+\FloatBarrier
 \subsection{Data Layer}
 \label{sec:knowledge-data-layer}
 
