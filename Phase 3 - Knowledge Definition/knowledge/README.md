@@ -1,7 +1,7 @@
 # Knowledge layer (Phase 3)
 
-Alignment of our vocabulary to the reference ontologies, and the script that builds the
-knowledge teleontology from it (the teleology script follows).
+Alignment of our vocabulary to the reference ontologies, and the scripts that build the
+knowledge teleontology and the teleology from it.
 
 | File | Kind | Content |
 |---|---|---|
@@ -9,6 +9,8 @@ knowledge teleontology from it (the teleology script follows).
 | `reference_entities.csv` | hand-edited input | the classes and properties of the reference ontologies that the table uses |
 | `build_knowledge_teleontology.py` | script | builds the OWL file below |
 | `trentino_hikes_kg_knowledge_teleontology.owl` | generated | the knowledge teleontology (open in Protégé) |
+| `build_teleology.py` | script | builds the teleology below |
+| `trentino_hikes_kg_teleology.owl` | generated | the teleology: flat schema of our 17 etypes, onto which the data is mapped (Phase 4) |
 
 ## alignment_table.csv
 
@@ -90,3 +92,21 @@ link above; check the MD5), `Geospatial2017.owl` and `GTFSOWL2017Nov.owl` (GitHu
 into `knowledge/reference/`, which is git-ignored. The script then checks that every entity of
 `reference_entities.csv` exists in that file with the same kind and, for classes, the same
 parent. This needs `rdflib` (in `requirements.txt`); without the files the check is skipped.
+
+## build_teleology.py
+
+```
+python "Phase 3 - Knowledge Definition/knowledge/build_teleology.py" [version]
+```
+
+Input: `alignment_table.csv` and `terms.csv` + `language_resource_table.csv` of Phase 2.
+Output: `trentino_hikes_kg_teleology.owl` next to the script (RDF/XML, sorted, LF; ontology IRI
+`http://knowdive.disi.unitn.it/etype/teleology`, same entity IRIs as the other two files).
+
+The teleology is the knowledge teleontology without the reference ontologies: only our 17 etypes,
+all directly under `owl:Thing`; no KTLO or other reference classes and no parent properties. The
+domain of each property is the etype that uses it, or the union of the etypes that use it (from
+the Language Resource Table), so `ktlo:openstreetmap_place` is replaced by the etypes below it.
+Ranges, `owl:FunctionalProperty` and the annotations of the language teleontology are as in the
+knowledge teleontology. The script stops with a message if the alignment table and the Phase 2
+files disagree (terms, kind, range).
