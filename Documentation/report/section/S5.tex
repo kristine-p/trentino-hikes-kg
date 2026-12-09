@@ -1,22 +1,184 @@
 \section{Knowledge Definition}
-This section is dedicated to the description of the Knowledge Definition phase. Like in the previous section, it aims to describe the different sub activities performed by all the team members, as well as the phase outcomes produced. The knowledge definition sub activities include:
+\label{sec:knowledge}
+
+The goal of the Knowledge Definition phase is to give the language of Phase~2 a formal structure. In the knowledge layer we placed the etypes in a class hierarchy aligned to the Knowledge Teleontology provided by the course and to other reference ontologies, and assigned domains, ranges and cardinalities to the properties; the result is the knowledge teleontology and, derived from it, the teleology onto which the data is mapped in Phase~4. In the data layer we computed the relationships that no dataset provides directly. All files of this phase are in the folder \texttt{Phase 3 - Knowledge Definition} of the repository.
+
+\subsection{Knowledge Layer}
+\label{sec:knowledge-layer-3}
+
+\subsubsection{Knowledge Teleontology Alignment}
+\label{sec:ktlo-alignment}
+
+The reference is the Knowledge Teleontology of the course (\texttt{KTLO-KG.owl}), which describes OpenStreetMap places: 829 classes under the root \texttt{osm\_place}, one for each OpenStreetMap layer and feature type (\texttt{road}, \texttt{railway}, \texttt{transport}, \texttt{alpine\_hut}, \ldots), with one object property and 16 data properties. Where KTLO has no fitting class, we composed the etype from the KnowDive Geospatial and GTFS ontologies or from the W3C SOSA ontology; otherwise the etype is free. Every decision is recorded with its reason in \texttt{alignment\_table.csv}, one row per term of the Language Resource Table, from which two scripts generate the knowledge teleontology and the teleology. Table~\ref{tab:k-etypes} shows the placement of the etypes.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{5.0cm}|>{\raggedright\arraybackslash}p{1.5cm}|>{\raggedright\arraybackslash}p{6.6cm}|}
+\caption{Etypes of the knowledge teleontology with their parent classes (\texttt{owl:Thing}: free etype).}\label{tab:k-etypes}\\
+\hline
+\textbf{Etype} & \textbf{Parent classes} & \textbf{Source} & \textbf{Reason} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype} & \textbf{Parent classes} & \textbf{Source} & \textbf{Reason} \\ \hline
+\endhead
+Trail & \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars} & KTLO & SAT trails are OSM ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars \\ \hline
+Trailhead & \texttt{osm\_place} & KTLO & A start/end point of a trail; no specific KTLO class (not a stop, not a POI) \\ \hline
+DifficultyLevel & \texttt{owl:Thing} & own & CAI difficulty scale (T, E, EE, EEA); no reference class \\ \hline
+ExperienceLevel & \texttt{owl:Thing} & own & hiker experience (beginner, experienced); no reference class \\ \hline
+InclineCategory & \texttt{owl:Thing} & own & gentle/moderate/steep categories defined by us; no reference class \\ \hline
+Equipment & \texttt{owl:Thing} & own & hiking equipment items; no reference class \\ \hline
+Municipality & \texttt{administrativeDivision} & Geospatial & A comune is an administrative unit; KTLO places are settlements (city, village …) and have no administrative class \\ \hline
+CarPark & \texttt{osm\_place} $\rightarrow$ \texttt{traffic} $\rightarrow$ \texttt{fuel\_and\_parking} & KTLO & OSM amenity=parking of several kinds (surface, multi-storey, underground), so the group class rather than one leaf \\ \hline
+TransportStop & \texttt{osm\_place} $\rightarrow$ \texttt{transport} & KTLO & Bus/train/tram stops of Trentino Trasporti; KTLO transport groups bus\_stop, railway\_station, tram\_stop … \\ \hline
+TransitLine & \texttt{route} & GTFS & A public transport line from GTFS routes.txt = GTFS ontology route \\ \hline
+PointOfInterest & \texttt{osm\_place} & KTLO & Our POIs mix several KTLO layers (pois: alpine\_hut, viewpoint …; natural: peak, spring), so their common root \\ \hline
+Lift & \texttt{osm\_place} $\rightarrow$ \texttt{railway} & KTLO & KTLO puts aerialways (cable\_car, chair\_lift, gondola …) under railways \\ \hline
+WeatherStation & \texttt{osm\_place} & KTLO & KTLO has no monitoring/weather station class; it is a place with coordinates \\ \hline
+DailyObservation & \texttt{Observation} & SOSA & A station's measured daily values = an observation in SOSA (W3C standard, not a course fragment) \\ \hline
+WeatherForecast & \texttt{weatherForecast} & GTFS & The GTFS ontology has a weatherForecast class \\ \hline
+ForecastLocation & \texttt{osm\_place} & KTLO & A municipality centre or mountain area point that forecasts refer to; no specific KTLO class \\ \hline
+HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (season, weather); no reference class \\ \hline
+\end{longtable}
+}
+
+\noindent The main choices for the etypes were:
 \begin{itemize}
-    \item The activities aim at defining the knowledge structure of the information, using the language terms, to be considered to satisfy the project purpose. More in details, the producer process, in this phase, aims at defining the knowledge structure for each dataset to be formalize, singularly. The data within such datasets, are then aligned with the structure d knowledge.
-    
-    \begin{itemize}
-        \item Knowledge layer:
-        \begin{itemize}
-            \item Teleology definition: You are provided with fragments of ontologies (also known as atoms). You need to compose relevant fragments together to model the Teleology. Notice, in very specific aspects of your purpose, you might have to enrich the ontology fragments or, in extreme cases, create the fragment from scratch.
-            \item Knowledge Teleontology alignment: given the teleology, align the etype, object properties and data properties to their parents in the provided Knowledge Teleontology. In specific cases of your purpose, you might need to enrich and extend the Knowledge Teleontology with free etypes and free properties.
-        \end{itemize}
-        \item Data layer:
-        \begin{itemize}
-            \item Dataset cleaning and formatting following the shape (etype, object properties and data properties) of the knowledge layer.
-        \end{itemize}
-    \end{itemize}
+    \item \textbf{No own superclass.} The KTLO root \texttt{osm\_place} already groups our eight etypes that are places on the map, so we did not create one. \emph{Weak point}: some of them, such as the trailheads and weather stations, do not come from OpenStreetMap.
+    \item \textbf{Most specific class that fits every entity.} Trail, Lift, TransportStop and CarPark are placed under a specific KTLO class; points of interest mix several KTLO layers (huts, viewpoints, peaks, springs), and KTLO has no class for trailheads, weather stations or forecast points, so these are placed directly under \texttt{osm\_place}.
+    \item \textbf{Municipality outside KTLO.} KTLO only has settlements (city, village, hamlet), while a \emph{comune} is an administrative unit, so Municipality is a Geospatial \texttt{administrativeDivision}.
+    \item \textbf{Reference classes declared, not imported.} The knowledge teleontology declares only the 11 reference classes it uses, with their original IRIs, so it opens without the large reference files and can be rebuilt from the repository alone; the script checks these IRIs against the reference files when they are available.
 \end{itemize}
 
-\noindent The report of the work done during this phase of the methodology, has to includes also the description of the  different choices made, with their strong and weak points. In other words the report should provide to the reader, a clear description of the reasoning conducted by all the different team members.
+\noindent Tables~\ref{tab:k-objprops} and~\ref{tab:k-dataprops} show the object and data properties; their words, glosses and concepts are given in Section~\ref{sec:language}.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{4.4cm}|c|}
+\caption{Object properties of the knowledge teleontology: domain, range, parent property ($\sqsubseteq$: sub-property of; --: free) and whether the property is functional. IRI = \texttt{has\_} + property.}\label{tab:k-objprops}\\
+\hline
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Parent} & \textbf{Func.} \\ \hline
+\endfirsthead
+\hline
+\textbf{Property} & \textbf{Domain} & \textbf{Range} & \textbf{Parent} & \textbf{Func.} \\ \hline
+\endhead
+\texttt{car\_\allowbreak{}park\_\allowbreak{}at\_\allowbreak{}bottom} & Lift & CarPark & -- & no \\ \hline
+\texttt{difficulty\_\allowbreak{}level} & Trail & DifficultyLevel & -- & yes \\ \hline
+\texttt{end\_\allowbreak{}point} & Trail & Trailhead & -- & yes \\ \hline
+\texttt{forecast\_\allowbreak{}location} & WeatherForecast & ForecastLocation & -- & yes \\ \hline
+\texttt{incline\_\allowbreak{}category} & Trail & InclineCategory & -- & yes \\ \hline
+\texttt{mountain\_\allowbreak{}area} & Trail & ForecastLocation & -- & yes \\ \hline
+\texttt{municipality} & \texttt{osm\_place} & Municipality & -- & yes \\ \hline
+\texttt{nearby\_\allowbreak{}car\_\allowbreak{}park} & Trailhead & CarPark & -- & no \\ \hline
+\texttt{nearby\_\allowbreak{}point\_\allowbreak{}of\_\allowbreak{}interest} & Trail & PointOfInterest & -- & no \\ \hline
+\texttt{nearby\_\allowbreak{}transport\_\allowbreak{}stop} & Trailhead & TransportStop & -- & no \\ \hline
+\texttt{nearest\_\allowbreak{}snow\_\allowbreak{}station} & Trail & WeatherStation & -- & yes \\ \hline
+\texttt{nearest\_\allowbreak{}weather\_\allowbreak{}station} & Trail & WeatherStation & -- & yes \\ \hline
+\texttt{recommended\_\allowbreak{}equipment} & HikingCondition & Equipment & -- & no \\ \hline
+\texttt{required\_\allowbreak{}equipment} & DifficultyLevel & Equipment & -- & no \\ \hline
+\texttt{start\_\allowbreak{}point} & Trail & Trailhead & -- & yes \\ \hline
+\texttt{suitable\_\allowbreak{}difficulty\_\allowbreak{}level} & ExperienceLevel & DifficultyLevel & -- & no \\ \hline
+\texttt{trailhead\_\allowbreak{}at\_\allowbreak{}top} & Lift & Trailhead & -- & no \\ \hline
+\texttt{transit\_\allowbreak{}line} & TransportStop & TransitLine & -- & no \\ \hline
+\texttt{weather\_\allowbreak{}station} & DailyObservation & WeatherStation & $\sqsubseteq$ \texttt{observedFrom} (GTFS) & yes \\ \hline
+\end{longtable}
+}
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{4.2cm}|c|}
+\caption{Data properties of the knowledge teleontology: domain, datatype, parent property ($\sqsubseteq$: sub-property of; $\approx$: close match, \texttt{skos:closeMatch}; --: free) and whether the property is functional. IRI = \texttt{has\_} + property.}\label{tab:k-dataprops}\\
+\hline
+\textbf{Property} & \textbf{Domain} & \textbf{Datatype} & \textbf{Parent} & \textbf{Func.} \\ \hline
+\endfirsthead
+\hline
+\textbf{Property} & \textbf{Domain} & \textbf{Datatype} & \textbf{Parent} & \textbf{Func.} \\ \hline
+\endhead
+\texttt{altitude} & \texttt{osm\_place} & \texttt{xsd:integer} & $\sqsubseteq$ \texttt{altitude} (Geospatial) & yes \\ \hline
+\texttt{altitude\_\allowbreak{}level} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{ascent} & Trail & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{bottom\_\allowbreak{}altitude} & Lift & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{bottom\_\allowbreak{}latitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{bottom\_\allowbreak{}longitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{cai\_\allowbreak{}code} & DifficultyLevel & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{capacity} & CarPark & \texttt{xsd:integer} & $\sqsubseteq$ \texttt{capacity} (GTFS) & yes \\ \hline
+\texttt{data\_\allowbreak{}quality} & DailyObservation & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{date} & DailyObservation, WeatherForecast & \texttt{xsd:date} & -- & yes \\ \hline
+\texttt{descent} & Trail & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{description} & DifficultyLevel, ExperienceLevel, Equipment, HikingCondition & \texttt{xsd:string} & $\sqsubseteq$ \texttt{description} (GTFS) & yes \\ \hline
+\texttt{duration} & Trail & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{fee} & CarPark & \texttt{xsd:boolean} & -- & yes \\ \hline
+\texttt{freezing\_\allowbreak{}level} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{fresh\_\allowbreak{}snow} & DailyObservation, WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{gtfs\_\allowbreak{}id} & TransportStop, TransitLine & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{identifier} & Trailhead & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{issue\_\allowbreak{}date} & WeatherForecast & \texttt{xsd:dateTime} & -- & yes \\ \hline
+\texttt{istat\_\allowbreak{}code} & Municipality & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{latitude} & \texttt{osm\_place} & \texttt{xsd:decimal} & $\approx$ \texttt{coordinates} (KTLO) & yes \\ \hline
+\texttt{length} & Trail & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{long\_\allowbreak{}name} & TransitLine & \texttt{xsd:string} & $\sqsubseteq$ \texttt{routeLongName} (GTFS) & yes \\ \hline
+\texttt{longitude} & \texttt{osm\_place} & \texttt{xsd:decimal} & $\approx$ \texttt{coordinates} (KTLO) & yes \\ \hline
+\texttt{max\_\allowbreak{}altitude} & Trail & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{max\_\allowbreak{}ascent} & InclineCategory & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{max\_\allowbreak{}gradient} & InclineCategory & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{max\_\allowbreak{}temperature} & DailyObservation, WeatherForecast & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{meteo\_\allowbreak{}report\_\allowbreak{}id} & ForecastLocation & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{min\_\allowbreak{}temperature} & DailyObservation, WeatherForecast & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{name} & 14 etypes (all but DailyObservation, TransitLine, WeatherForecast) & \texttt{xsd:string} & $\approx$ \texttt{name} (KTLO) & yes \\ \hline
+\texttt{opening\_\allowbreak{}hours} & PointOfInterest & \texttt{xsd:string} & $\sqsubseteq$ \texttt{openingHours} (GTFS) & yes \\ \hline
+\texttt{operator} & HikingCondition & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{osm\_\allowbreak{}id} & \texttt{osm\_place} & \texttt{xsd:string} & $\approx$ \texttt{osm\_id} (KTLO) & yes \\ \hline
+\texttt{precipitation} & DailyObservation, WeatherForecast & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{precipitation\_\allowbreak{}probability} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{return\_\allowbreak{}duration} & Trail & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{round\_\allowbreak{}trip} & Trail & \texttt{xsd:boolean} & -- & yes \\ \hline
+\texttt{sat\_\allowbreak{}ref} & Trail & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{season} & HikingCondition & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{short\_\allowbreak{}name} & TransitLine & \texttt{xsd:string} & $\sqsubseteq$ \texttt{routeShortName} (GTFS) & yes \\ \hline
+\texttt{sky\_\allowbreak{}condition} & WeatherForecast & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{snow\_\allowbreak{}depth} & DailyObservation & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{snow\_\allowbreak{}level} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{source} & Equipment, HikingCondition & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{station\_\allowbreak{}code} & WeatherStation & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{threshold} & HikingCondition & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{time\_\allowbreak{}window} & HikingCondition & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{top\_\allowbreak{}altitude} & Lift & \texttt{xsd:integer} & -- & yes \\ \hline
+\texttt{top\_\allowbreak{}latitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{top\_\allowbreak{}longitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
+\texttt{type} & 6 etypes (all but CarPark, DailyObservation, DifficultyLevel, ExperienceLevel, HikingCondition, InclineCategory, Municipality, Trail, Trailhead, TransportStop, WeatherForecast) & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{variable} & HikingCondition & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{via\_\allowbreak{}ferrata\_\allowbreak{}grade} & Trail & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{wind\_\allowbreak{}gust} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
+\end{longtable}
+}
+
+\noindent The main choices for the properties were:
+\begin{itemize}
+    \item \textbf{Domains.} A property shared by etypes that all lie under \texttt{osm\_place} has \texttt{osm\_place} as domain, as in KTLO; a property shared by other etypes has the union of these etypes.
+    \item \textbf{Parent properties.} \texttt{name}, \texttt{osm\_id}, \texttt{latitude} and \texttt{longitude} match KTLO properties in meaning but cannot be their sub-properties: KTLO \texttt{name} has the domain \texttt{osm\_place}, which would make every equipment item an OpenStreetMap place, KTLO \texttt{osm\_id} is a number, and KTLO stores coordinates as one WKT text. They are linked as close matches instead. Seven properties are sub-properties of a GTFS or Geospatial property whose domain and datatype are compatible with ours; all others are free.
+    \item \textbf{Functional properties.} All data properties and the 10 object properties with exactly one value per entity are functional, so that a second value is detected as an error when the data is loaded. Links to nearby places, equipment and the lift links are not functional (a lift has up to 25 car parks near its bottom station).
+\end{itemize}
+
+\noindent Figure~\ref{fig:k-protege} shows the knowledge teleontology in Prot\'eg\'e; the HermiT reasoner classifies it without inconsistencies.
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=\linewidth]{Phase3_protege_trail}\\
+\vspace{0.3cm}
+\includegraphics[width=\linewidth]{Phase3_protege_start_point}\\
+\vspace{0.3cm}
+\includegraphics[width=\linewidth]{Phase3_protege_latitude}
+\caption{The knowledge teleontology in Prot\'eg\'e: the class hierarchy with Trail under \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars} (top), the functional object property \texttt{start\_point} (middle) and the functional data property \texttt{latitude} with domain \texttt{osm\_place} (bottom).}
+\label{fig:k-protege}
+\end{figure}
+
+\subsubsection{Teleology}
+\label{sec:teleology}
+
+The teleology is the knowledge teleontology without the reference ontologies: it contains only our 17 etypes, all directly under \texttt{owl:Thing}, and the domain of each property is the etype or the union of the etypes that use it. Ranges, functional properties and annotations are unchanged. It is generated from the same alignment table (Figure~\ref{fig:teleology-protege}).
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{Phase3_protege_teleology}
+\caption{The teleology in Prot\'eg\'e: the 17 etypes of the KG.}
+\label{fig:teleology-protege}
+\end{figure}
 
 \subsection{Data Layer}
 \label{sec:knowledge-data-layer}
@@ -24,12 +186,12 @@ This section is dedicated to the description of the Knowledge Definition phase. 
 \subsubsection{Computed Links}
 \label{sec:computed-links}
 
-Eleven of the 21 uses of object properties are not given by any dataset: they link entities of different sources by their position, such as a trailhead and the car parks around it, or classify an entity with data of the KG, such as the incline category of a trail. Ayush computed them with the linking scripts in the folder \texttt{Phase 3 - Knowledge Definition/linking/}. The scripts only read the cleaned data of Phase~2 and write one link file per object property to \texttt{data/linked/}, with one pair of keys per row as in N9 (Table~\ref{tab:conventions}); no Phase~2 file is changed, and the column names are checked against \texttt{terms.csv} by the same function as in Phase~2. The scripts use only the Python standard library: distances are computed in metres on a plane around 46\textdegree{}\,N, whose error over the size of Trentino is well below 1\,\%, far less than the precision the distance limits need. Run on the same data, they give the same files, and every run prints the number of links and the distances found, so the limits can be checked again on every new download. ForecastLocation $\rightarrow$ \texttt{municipality} needed no computation: meteo.report names the municipality of each forecast, and the link was made in Phase~2.
+Eleven of the 21 uses of object properties are not given by any dataset: they link entities of different sources by their position, such as a trailhead and the car parks around it, or classify an entity with data of the KG, such as the incline category of a trail. They are computed by the linking scripts in the folder \texttt{Phase 3 - Knowledge Definition/linking/}. The scripts only read the cleaned data of Phase~2 and write one link file per object property to \texttt{data/linked/}, with one pair of keys per row as in N9 (Table~\ref{tab:conventions}); no Phase~2 file is changed, and the column names are checked against \texttt{terms.csv} by the same function as in Phase~2. The scripts use only the Python standard library: distances are computed in metres on a plane around 46\textdegree{}\,N, whose error over the size of Trentino is well below 1\,\%, far less than the precision the distance limits need. Run on the same data, they give the same files, and every run prints the number of links and the distances found, so the limits can be checked again on every new download. ForecastLocation $\rightarrow$ \texttt{municipality} needed no computation: meteo.report names the municipality of each forecast, and the link was made in Phase~2.
 
 \noindent The distance limits are the drafts of Phase~1, checked on the data before they were fixed. Table~\ref{tab:linked} gives the rule and the result of each link; the alternatives measured are in the README of the folder. For the points of interest, for instance, 100\,m would still reach 244 of the 262 alpine huts near a trail, but would miss restaurants and lakes just off the path, while 300\,m would add mostly restaurants in the villages the trails cross (4,034 links instead of 2,968).
 
 {\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{6.6cm}|>{\raggedright\arraybackslash}p{5.7cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{6.3cm}|>{\raggedright\arraybackslash}p{5.7cm}|}
 \caption{Computed links (data of 6 December 2026).}\label{tab:linked}\\
 \hline
 \textbf{Link} & \textbf{Rule} & \textbf{Result} \\ \hline
@@ -63,15 +225,47 @@ Lift $\rightarrow$ \texttt{car\_park\_at\_bottom} & every car park within 300\,m
     \item \textbf{Incline in the steeper direction.} A trail can be walked either way, so its category uses the larger of its ascent and descent, for both the gradient and the ascent limit; 45 trails descend more than they climb.
 \end{itemize}
 
-\noindent \textbf{Qualitative Evaluation:} A detailed description of the Knowledge layer evaluation over the knowledge layer of the KG -
-\begin{itemize}
-    \item How many etypes initially considered? How many etypes finally considered? How many etypes composed from the provided reference ontology fragments for modelling the Teleology? How many etypes could be aligned to the  knowledge teleontology? report each etype level details in a table.
-    \item How many object properties initially considered in the teleology? How many object properties finally considered? How many object properties could be aligned to the knowledge teleontology? report each object property details in a table.
-    \item How many data properties initially considered in the teleology? How many data properties finally considered?  How many data property could be aligned to the knowledge teleontology? report each data property term details in a table.
-    \item If valid, how was the knowledge teleontology enriched/adapted? report element level details in a table.
-    \item Did you have to return to change something in the Purpose Definition and/or Language Definition phase? If yes, report here.
-    \item If valid, report dataset-level formatting and transformations done in this phase?
-    \item Any remarks on LLM usage
-\end{itemize}
+\subsection{Qualitative Evaluation}
+\label{sec:knowledge-eval}
 
-\noindent \textbf{Answer phase specific LLM questionnaire in the appendix A}
+\paragraph{Elements initially and finally considered.} All 91 terms of the Language Resource Table were kept; Table~\ref{tab:k-counts} shows how they were aligned, and Tables~\ref{tab:k-etypes}, \ref{tab:k-objprops} and~\ref{tab:k-dataprops} give the details. The etypes align well, because KTLO is a hierarchy of the kinds of places our data describes. The properties hardly align: the KTLO properties describe single OpenStreetMap layers (such as the speed limit of roads), while ours describe hiking, weather and rules.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Elements} & \textbf{Initial} & \textbf{Final} & \textbf{Aligned to KTLO} & \textbf{Other reference} & \textbf{Free} \\ \hline
+Etypes & 17 & 17 & 8 (subclass) & 4 (subclass) & 5 \\ \hline
+Object properties & 19 & 19 & 0 & 1 (sub-property) & 18 \\ \hline
+Data properties & 55 & 55 & 4 (close match) & 6 (sub-property) & 45 \\ \hline
+\end{tabular}
+\caption{Etypes and properties initially and finally considered, and their alignment to KTLO, to the Geospatial, GTFS or SOSA ontologies, or free.}
+\label{tab:k-counts}
+\end{table}
+
+\noindent In Prot\'eg\'e, the knowledge teleontology has 29 classes, 20 object properties, 64 data properties, 12 annotation properties, 248 logical axioms and 1,028 axioms in total; the extra classes and properties are those of the reference ontologies. The teleology has 18 classes, 19 object properties, 55 data properties, 9 annotation properties, 230 logical axioms and 832 axioms. Both class counts include \texttt{owl:Thing}, and the annotation properties include the built-in ones (label, comment, \ldots).
+
+\paragraph{Enrichment of the Knowledge Teleontology.} KTLO was extended as shown in Table~\ref{tab:k-enrichment}; the free elements are the part of the KG that is specific to its purpose.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{|>{\raggedright\arraybackslash}p{4.0cm}|c|>{\raggedright\arraybackslash}p{6.4cm}|>{\raggedright\arraybackslash}p{4.0cm}|}
+\hline
+\textbf{Enrichment} & \textbf{Elements} & \textbf{Elements or examples} & \textbf{Reason} \\ \hline
+Etypes below KTLO classes & 8 & Trail, Lift, TransportStop, CarPark, Trailhead, PointOfInterest, WeatherStation, ForecastLocation & KTLO has the general class only \\ \hline
+Etypes from other ontologies & 4 & Municipality, TransitLine, WeatherForecast, DailyObservation & no KTLO class \\ \hline
+Free etypes & 5 & DifficultyLevel, ExperienceLevel, InclineCategory, Equipment, HikingCondition & classification and rules data \\ \hline
+Free object properties & 18 & start\_point, difficulty\_level, nearby\_car\_park, \ldots & links between our etypes \\ \hline
+Free data properties & 45 & ascent, cai\_code, via\_ferrata\_grade, threshold, \ldots & hiking, weather and rule attributes \\ \hline
+\end{tabular}
+\caption{Enrichment of the course Knowledge Teleontology.}
+\label{tab:k-enrichment}
+\end{table}
+
+\paragraph{Changes to the Purpose Definition and the Language Definition.} Yes, both resulting from the computed links. The nearest station of a trail is no longer one ``at a similar altitude'' but the nearest one with measurements in the period (Section~\ref{sec:er}); the incline category is computed in the steeper direction of the trail, which changed the split of the trails from 102/155/288 to 89/154/302 (Table~\ref{tab:incline}); and the glosses of the two nearest-station properties were updated accordingly. No term was added or removed.
+
+\paragraph{Dataset-level transformations.} The knowledge layer does not change the data; the data layer adds the link files and the municipality boundaries described in Section~\ref{sec:computed-links}.
+
+\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used to read the reference ontologies, propose the alignment table with options for each open choice, write the scripts that generate the OWL files and the links, and draft this section. Every choice was made by the team, and the outputs were checked against the data and in Prot\'eg\'e: for example, the data showed that the lift links cannot be functional. The answers to the LLM questionnaire are given in Appendix~A.
