@@ -199,8 +199,8 @@ are recorded as annotations, not as `rdfs:subClassOf`.
 
 The file has no domains, ranges or units: as in the L19 slides, they are added in Phase 3, in the
 knowledge teleontology (decided 8 Dec 2026). The first version of the build script, which already
-wrote them from `terms.csv`, was copied to `Phase 3 - Knowledge Definition/build_knowledge_teleontology.py`
-as the starting point of Phase 3.
+wrote them from `terms.csv`, was the starting point of the Phase 3 script
+`Phase 3 - Knowledge Definition/knowledge/build_knowledge_teleontology.py`.
 
 The file is generated so that it always matches the Language Resource Table; after a change to
 `language_resource_table.csv` or `terms.csv`, rebuild it from the repository root (the optional

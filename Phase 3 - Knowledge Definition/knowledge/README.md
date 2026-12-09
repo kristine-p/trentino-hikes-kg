@@ -1,7 +1,14 @@
 # Knowledge layer (Phase 3)
 
-Alignment of our vocabulary to the reference ontologies, and (next) the scripts that build the
-knowledge teleontology and the teleology from it.
+Alignment of our vocabulary to the reference ontologies, and the script that builds the
+knowledge teleontology from it (the teleology script follows).
+
+| File | Kind | Content |
+|---|---|---|
+| `alignment_table.csv` | hand-edited input | parent, relation, domain, range and functional flag of every term |
+| `reference_entities.csv` | hand-edited input | the classes and properties of the reference ontologies that the table uses |
+| `build_knowledge_teleontology.py` | script | builds the OWL file below |
+| `trentino_hikes_kg_knowledge_teleontology.owl` | generated | the knowledge teleontology (open in Protégé) |
 
 ## alignment_table.csv
 
@@ -34,3 +41,52 @@ a matching KTLO property that would (`name`, `osm_id`, coordinates) is recorded 
 | `geospatial:` | `http://www.semanticweb.org/subhashis/ontologies/2015/8/untitled-ontology-2#` | KnowDive Geospatial ontology, https://github.com/subhashishhh/Geospatial-Ontology (`Geospatial2017.owl`) |
 | `gtfs:` | `http://www.semanticweb.org/subhashis/ontologies/2016/4/untitled-ontology-156#` | KnowDive GTFS ontology, https://github.com/subhashishhh/GTFSOntology (`GTFSOWL2017Nov.owl`) |
 | `sosa:` | `http://www.w3.org/ns/sosa/` | W3C SOSA (Sensor, Observation, Sample, and Actuator) |
+
+## reference_entities.csv
+
+The reference ontologies are not imported (they are large, and KTLO-KG.owl is course material
+that we do not publish). Instead, the OWL file declares the reference classes and properties
+that the alignment table uses, with their original IRIs. This file lists them: `iri` (prefixed),
+`kind` (`class`, `object_property`, `data_property`), `parent` (for KTLO classes: the KTLO parent,
+so the chain up to `openstreetmap_place` is in our file and a domain on a KTLO class covers our
+etypes below it), `label` and `comment` as in the reference ontology (empty where it has none;
+the SOSA comment is a paraphrase of the W3C definition).
+
+## build_knowledge_teleontology.py
+
+```
+python "Phase 3 - Knowledge Definition/knowledge/build_knowledge_teleontology.py" [version]
+```
+
+Input: `alignment_table.csv`, `reference_entities.csv`, and `terms.csv` +
+`language_resource_table.csv` of Phase 2 (labels, glosses, concept IDs, units, which etypes
+use each term). Output: `trentino_hikes_kg_knowledge_teleontology.owl` next to the script, in
+RDF/XML, sorted, with LF line endings (a rebuild gives a clean diff). The optional `version`
+(default: today) goes into `owl:versionInfo`. Ontology IRI
+`http://knowdive.disi.unitn.it/etype/knowledge-teleontology`; the entities keep the IRIs of the
+language teleontology (`http://knowdive.disi.unitn.it/etype#…`).
+
+How the table becomes OWL:
+
+| Table | OWL |
+|---|---|
+| etype with parent | `rdfs:subClassOf` the parent (own etypes: `owl:Thing`) |
+| relation `subPropertyOf` | `rdfs:subPropertyOf` the parent property |
+| relation `annotation` | `skos:closeMatch` the reference property (same or related meaning, no inference) |
+| domain `A\|B` | `rdfs:domain` = union of the classes |
+| functional `yes` | `owl:FunctionalProperty` |
+| reason | annotation `thkg:knowledge_note` |
+
+The annotations of the language teleontology are kept (label, gloss + concept ID, concept ID,
+alignment status, broader concept, note, unit).
+
+The script stops with a message if the inputs disagree: a term missing from the table or the
+Language Resource Table, a different kind or range than in Phase 2, a union domain that does not
+list exactly the etypes using the property, a KTLO-class domain that is not a parent of all of
+them, or a prefixed IRI missing from `reference_entities.csv`.
+
+**Optional check against the reference files.** Put any of `KTLO-KG.owl` (course Drive folder,
+link above; check the MD5), `Geospatial2017.owl` and `GTFSOWL2017Nov.owl` (GitHub, links above)
+into `knowledge/reference/`, which is git-ignored. The script then checks that every entity of
+`reference_entities.csv` exists in that file with the same kind and, for classes, the same
+parent. This needs `rdflib` (in `requirements.txt`); without the files the check is skipped.

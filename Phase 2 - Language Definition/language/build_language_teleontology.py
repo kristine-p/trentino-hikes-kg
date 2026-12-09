@@ -7,7 +7,7 @@ this script, and the output is written there as trentino_hikes_kg_language_teleo
 layout Protégé writes, sorted by name and with LF line endings, so a rebuild gives a clean diff.
 
 The language teleontology has no domains, ranges or units: they are added in Phase 3 (knowledge
-teleontology, see Phase 3 - Knowledge Definition/build_knowledge_teleontology.py).
+teleontology, see Phase 3 - Knowledge Definition/knowledge/build_knowledge_teleontology.py).
 """
 import collections
 import csv

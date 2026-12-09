@@ -1,0 +1,22 @@
+iri,kind,parent,label,comment
+ktlo:openstreetmap_place,class,,osm_place,A place from the OpenStreetMap.
+ktlo:roads,class,ktlo:openstreetmap_place,road,"A line place such as road, track, path, ..."
+ktlo:Paths_unsuitable_for_cars,class,ktlo:roads,path_unsuitable_for_cars,A path is unsuitable for cars.
+ktlo:railways,class,ktlo:openstreetmap_place,railway,"A line place such as railway, subway, light rail, tram, ..."
+ktlo:transport,class,ktlo:openstreetmap_place,transport,"A transport related place, such as parking lot, petrol (gas) station, ..."
+ktlo:traffic,class,ktlo:openstreetmap_place,traffic,A traffic related place.
+ktlo:fuel_and_parking,class,ktlo:traffic,fuel_and_parking,A traffic place about fuel and parking.
+geospatial:administrativeDivision,class,,administrativeDivision,a district defined for administrative purposes
+gtfs:route,class,,route,an established line of travel or access
+gtfs:weatherForecast,class,,weatherForecast,
+sosa:Observation,class,,Observation,"Act of estimating or calculating the value of a property of a feature of interest, e.g. a station measuring the rain of a day (W3C SOSA)."
+ktlo:name,data_property,,name,"Name of this feature, like a street or place name."
+ktlo:osm_id,data_property,,osm_id,"OSM Id taken from the Id of this feature (node_id, way_id, or relation_id) in the OSM database."
+ktlo:st_astext,data_property,,coordinates,coordinates
+geospatial:altitude,data_property,,altitude,
+gtfs:routeShortName,data_property,,routeShortName,
+gtfs:routeLongName,data_property,,routeLongName,
+gtfs:openingHours,data_property,,openingHours,Opening hours of a facilities or the parking site.
+gtfs:capacity,data_property,,capacity,the amount that can be contained
+gtfs:description,data_property,,description,A description of the item.
+gtfs:observedFrom,object_property,,observedFrom,

@@ -19,3 +19,6 @@ __pycache__/
 # The download log stays in the repo as the record of what was downloaded and when.
 Phase 1 - Purpose Definition/information_gathering/raw/*
 !Phase 1 - Purpose Definition/information_gathering/raw/download_log.json
+# Reference ontologies of the course (not ours to publish): put them here for the optional check
+# of Phase 3 - Knowledge Definition/knowledge/build_knowledge_teleontology.py (see its README).
+Phase 3 - Knowledge Definition/knowledge/reference/
