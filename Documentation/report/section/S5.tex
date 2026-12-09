@@ -20,7 +20,7 @@ The reference is the Knowledge Teleontology of the course (\texttt{KTLO-KG.owl})
 \hline
 \textbf{Etype} & \textbf{Parent classes} & \textbf{Source} & \textbf{Reason} \\ \hline
 \endhead
-Trail & \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars} & KTLO & SAT trails are OSM ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars \\ \hline
+Trail & \texttt{osm\_place} $\rightarrow$ \texttt{road} $\rightarrow$ \texttt{path\_unsuitable\_for\_cars} & KTLO & SAT trails are OSM hiking route relations made of ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars \\ \hline
 Trailhead & \texttt{osm\_place} & KTLO & A start/end point of a trail; no specific KTLO class (not a stop, not a POI) \\ \hline
 DifficultyLevel & \texttt{owl:Thing} & own & CAI difficulty scale (T, E, EE, EEA); no reference class \\ \hline
 ExperienceLevel & \texttt{owl:Thing} & own & hiker experience (beginner, experienced); no reference class \\ \hline
@@ -150,7 +150,7 @@ HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (seaso
 \texttt{top\_\allowbreak{}altitude} & Lift & \texttt{xsd:integer} & -- & yes \\ \hline
 \texttt{top\_\allowbreak{}latitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
 \texttt{top\_\allowbreak{}longitude} & Lift & \texttt{xsd:decimal} & -- & yes \\ \hline
-\texttt{type} & 6 etypes (all but CarPark, DailyObservation, DifficultyLevel, ExperienceLevel, HikingCondition, InclineCategory, Municipality, Trail, Trailhead, TransportStop, WeatherForecast) & \texttt{xsd:string} & -- & yes \\ \hline
+\texttt{type} & Equipment, TransitLine, PointOfInterest, Lift, WeatherStation, ForecastLocation & \texttt{xsd:string} & -- & yes \\ \hline
 \texttt{variable} & HikingCondition & \texttt{xsd:string} & -- & yes \\ \hline
 \texttt{via\_\allowbreak{}ferrata\_\allowbreak{}grade} & Trail & \texttt{xsd:string} & -- & yes \\ \hline
 \texttt{wind\_\allowbreak{}gust} & WeatherForecast & \texttt{xsd:integer} & -- & yes \\ \hline
@@ -161,7 +161,7 @@ HikingCondition & \texttt{owl:Thing} & own & rule-based hiking conditions (seaso
 \begin{itemize}
     \item \textbf{Domains.} A property shared by etypes that all lie under \texttt{osm\_place} has \texttt{osm\_place} as domain, as in KTLO; a property shared by other etypes has the union of these etypes.
     \item \textbf{Parent properties.} \texttt{name}, \texttt{osm\_id}, \texttt{latitude} and \texttt{longitude} match KTLO properties in meaning but cannot be their sub-properties: KTLO \texttt{name} has the domain \texttt{osm\_place}, which would make every equipment item an OpenStreetMap place, KTLO \texttt{osm\_id} is a number, and KTLO stores coordinates as one WKT text. They are linked as close matches instead. Seven properties are sub-properties of a GTFS or Geospatial property whose domain and datatype are compatible with ours; all others are free.
-    \item \textbf{Functional properties.} All data properties and the 10 object properties with exactly one value per entity are functional, so that a second value is detected as an error when the data is loaded. Links to nearby places, equipment and the lift links are not functional (a lift has up to 25 car parks near its bottom station).
+    \item \textbf{Functional properties.} All data properties and the 10 object properties with exactly one value per entity are functional. For a data property, a second value makes the KG inconsistent and is detected as an error when the data is loaded; for an object property, OWL has no unique name assumption, so the reasoner instead infers that the two values are the same entity, and uniqueness has to be checked in the data. Links to nearby places, equipment and the lift links are not functional (a lift has up to 25 car parks near its bottom station).
 \end{itemize}
 
 \noindent Figures~\ref{fig:k-objprop} and~\ref{fig:k-dataprop} show an object and a data property in Prot\'eg\'e. The HermiT reasoner classifies the knowledge teleontology without inconsistencies.

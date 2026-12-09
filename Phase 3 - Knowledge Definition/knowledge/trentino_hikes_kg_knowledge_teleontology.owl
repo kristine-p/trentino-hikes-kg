@@ -1478,7 +1478,7 @@
         <rdfs:comment xml:lang="en">A numbered SAT hiking path in Trentino: one segment of the trail network between two end points, walked on foot. (UKC-24361)</rdfs:comment>
         <thkg:concept_id>UKC-24361</thkg:concept_id>
         <thkg:alignment_status>UKC</thkg:alignment_status>
-        <thkg:knowledge_note xml:lang="en">SAT trails are OSM ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars</thkg:knowledge_note>
+        <thkg:knowledge_note xml:lang="en">SAT trails are OSM hiking route relations made of ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars</thkg:knowledge_note>
     </owl:Class>
 
     <!-- http://knowdive.disi.unitn.it/etype#Trailhead -->

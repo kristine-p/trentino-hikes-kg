@@ -1,5 +1,5 @@
 kind,term,parent,relation,domain,range,functional,status,reason
-etype,Trail,ktlo:Paths_unsuitable_for_cars,subClassOf,,,,decided,SAT trails are OSM ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars
+etype,Trail,ktlo:Paths_unsuitable_for_cars,subClassOf,,,,decided,SAT trails are OSM hiking route relations made of ways tagged path/footway (roads layer); the parent groups all paths unsuitable for cars
 etype,Trailhead,ktlo:openstreetmap_place,subClassOf,,,,decided,"A start/end point of a trail; no specific KTLO class (not a stop, not a POI)"
 etype,DifficultyLevel,,free,,,,decided,"Own: CAI difficulty scale (T, E, EE, EEA); no reference class"
 etype,ExperienceLevel,,free,,,,decided,"Own: hiker experience (beginner, experienced); no reference class"
