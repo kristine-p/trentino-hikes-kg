@@ -1,0 +1,38 @@
+# CQ7  I have a car - where does the trail start, where can I park, and how do I get back to my car at the end?
+# Parameter: the trail. The start with the car parks near it; for the way back: a round trip
+# ends at the car, otherwise walk back (return duration) or take a line that stops both near the
+# end and near the start.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?start ?car_parks ?back_to_the_car ?lines_from_end_to_start
+WHERE {
+  VALUES ?trail { e:trail_relation_7643155 }
+  ?trail thkg:has_start_point ?s ; thkg:has_end_point ?e ; thkg:has_round_trip ?round_trip .
+  OPTIONAL { ?trail thkg:has_return_duration ?back_min }
+  {
+    SELECT ?s (GROUP_CONCAT(CONCAT(COALESCE(?cp_name, "car park"), COALESCE(CONCAT(", ", STR(?cap), " places"), ""),
+                                   IF(BOUND(?fee), IF(?fee, ", fee", ", free"), "")); separator=" | ") AS ?car_parks)
+    WHERE {
+      ?s thkg:has_nearby_car_park ?cp .
+      OPTIONAL { ?cp thkg:has_name ?cp_name }
+      OPTIONAL { ?cp thkg:has_capacity ?cap }
+      OPTIONAL { ?cp thkg:has_fee ?fee }
+    }
+    GROUP BY ?s
+  }
+  OPTIONAL {
+    SELECT ?s ?e (GROUP_CONCAT(DISTINCT CONCAT(?short, " ", ?long); separator=" | ") AS ?lines_from_end_to_start)
+    WHERE {
+      ?e thkg:has_nearby_transport_stop/thkg:has_transit_line ?line .
+      ?s thkg:has_nearby_transport_stop/thkg:has_transit_line ?line .
+      ?line thkg:has_short_name ?short ; thkg:has_long_name ?long .
+    }
+    GROUP BY ?s ?e
+  }
+  OPTIONAL { ?s thkg:has_name ?start_name }
+  BIND (CONCAT(COALESCE(?start_name, ""), " (", STR(?s), ")") AS ?start)
+  BIND (IF(?round_trip, "Round trip: it ends at the car",
+           CONCAT("Walk back in ", STR(?back_min), " min, or take a line below")) AS ?back_to_the_car)
+}

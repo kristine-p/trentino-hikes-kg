@@ -1,0 +1,34 @@
+# CQ3  Which suitable trails start near me, or near a place I want to visit?
+# Parameters: where I am (latitude, longitude), a radius in km and the name of a place to visit.
+# "Suitable": a difficulty level suitable for a beginner. Answer 1: trails that start within the
+# radius (distance on an equirectangular projection, enough at this scale). Answer 2: trails that
+# pass near a point of interest with that name.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX ofn: <http://www.ontotext.com/sparql/functions/>
+
+SELECT ?how ?trail ?name ?difficulty ?start ?distance_km ?place
+WHERE {
+  VALUES (?my_lat ?my_lon ?radius_km ?place_name) { (46.0679 11.1211 10 "Lago di Lamar") }
+  e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
+  ?trail a thkg:Trail ;
+         thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level ;
+         thkg:has_start_point ?th .
+  ?level thkg:has_cai_code ?difficulty .
+  OPTIONAL { ?th thkg:has_name ?start }
+  {
+    ?th thkg:has_latitude ?lat ; thkg:has_longitude ?lon .
+    BIND (ofn:sqrt(ofn:pow((?lat - ?my_lat) * 111.2, 2) + ofn:pow((?lon - ?my_lon) * 77.2, 2)) AS ?d)
+    FILTER (?d <= ?radius_km)
+    BIND (xsd:decimal(ROUND(?d * 10) / 10) AS ?distance_km)
+    BIND ("starts near me" AS ?how)
+  } UNION {
+    ?trail thkg:has_nearby_point_of_interest ?poi .
+    ?poi thkg:has_name ?place .
+    FILTER (CONTAINS(LCASE(?place), LCASE(?place_name)))
+    BIND ("passes near the place" AS ?how)
+  }
+}
+ORDER BY ?how ?distance_km ?name

@@ -1,0 +1,6 @@
+direction,line,line_name,line_type,stops_near_trail
+there: get off near the start,1,Ospedale P.Dante Sopramonte,bus,"Sopramonte Piazza Oveno | Sopramonte ""Bunaga"" | Sopramonte ""Maso Banal"" | Sopramonte ""Novai"" | Sopramonte ""M.Petoci"""
+there: get off near the start,6,Vela P.Dante Villazzano Grotta,bus,"Sopramonte Piazza Oveno | Sopramonte ""Bunaga"" | Sopramonte ""Maso Banal"" | Sopramonte ""Novai"" | Sopramonte ""M.Petoci"""
+there: get off near the start,8,Centochiavi Piazza Dante Mattarello,bus,"Sopramonte Piazza Oveno | Sopramonte ""Bunaga"" | Sopramonte ""Maso Banal"" | Sopramonte ""Novai"" | Sopramonte ""M.Petoci"""
+there: get off near the start,B206,Trento-Cadine-Sopramonte-Terlago-MTerlago,bus,Sopramonte | Sopramonte-Bunaga | Maso Banal | Sopramonte. Via Belina | Sopramonte. Via Belina 11
+back: get on near the end,B202,Trento-Sardagna-Candriai-Vaneze-Vason-Viote,bus,Viote Golfo Sp85 | Viote. Parcheggio

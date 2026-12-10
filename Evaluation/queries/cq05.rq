@@ -1,0 +1,18 @@
+# CQ5  How long does this trail take, how long is it, and what are its ascent and descent?
+# Parameter: the trail (here SAT 621, the example trail of CQ5-CQ11).
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?duration_min ?return_duration_min ?length_km ?ascent_m ?descent_m ?max_altitude_m ?round_trip
+WHERE {
+  VALUES ?trail { e:trail_relation_7643155 }
+  ?trail thkg:has_name ?name ;
+         thkg:has_length ?length_km ;
+         thkg:has_round_trip ?round_trip .
+  OPTIONAL { ?trail thkg:has_duration ?duration_min }
+  OPTIONAL { ?trail thkg:has_return_duration ?return_duration_min }
+  OPTIONAL { ?trail thkg:has_ascent ?ascent_m }
+  OPTIONAL { ?trail thkg:has_descent ?descent_m }
+  OPTIONAL { ?trail thkg:has_max_altitude ?max_altitude_m }
+}

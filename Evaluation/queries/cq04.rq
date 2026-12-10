@@ -1,0 +1,23 @@
+# CQ4  Can I take a cable car or lift up and then hike mostly downhill?
+# Lifts whose top station is near the start of a trail that goes down more than it goes up.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?lift_name ?lift_type ?bottom_altitude ?top_altitude ?trail ?trail_name ?difficulty ?descent_m ?ascent_m ?duration_min
+WHERE {
+  ?lift a thkg:Lift ;
+        thkg:has_trailhead_at_top ?th ;
+        thkg:has_top_altitude ?top_altitude .
+  OPTIONAL { ?lift thkg:has_name ?lift_name }
+  OPTIONAL { ?lift thkg:has_type ?lift_type }
+  OPTIONAL { ?lift thkg:has_bottom_altitude ?bottom_altitude }
+  ?trail thkg:has_start_point ?th ;
+         thkg:has_name ?trail_name ;
+         thkg:has_descent ?descent_m ;
+         thkg:has_ascent ?ascent_m .
+  FILTER (?descent_m > ?ascent_m)
+  OPTIONAL { ?trail thkg:has_difficulty_level/thkg:has_cai_code ?difficulty }
+  OPTIONAL { ?trail thkg:has_duration ?duration_min }
+}
+ORDER BY DESC(?descent_m - ?ascent_m)

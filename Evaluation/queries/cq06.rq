@@ -1,0 +1,27 @@
+# CQ6  Is there a hut or restaurant on the way, or should I pack lunch?
+# Parameter: the trail. Huts, restaurants, bars and cafes within 200 m of the trail, and the advice.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?places_to_eat ?advice ?places
+WHERE {
+  {
+    SELECT ?trail (COUNT(?poi) AS ?places_to_eat)
+           (GROUP_CONCAT(CONCAT(?poi_name, " (", ?type, COALESCE(CONCAT(", ", ?hours), ""), ")"); separator=" | ") AS ?places)
+    WHERE {
+      VALUES ?trail { e:trail_relation_7643155 }
+      OPTIONAL {
+        ?trail thkg:has_nearby_point_of_interest ?poi .
+        ?poi thkg:has_type ?type .
+        FILTER (?type IN ("alpine_hut", "restaurant", "bar", "cafe"))
+        OPTIONAL { ?poi thkg:has_name ?n }
+        OPTIONAL { ?poi thkg:has_opening_hours ?hours }
+        BIND (COALESCE(?n, "no name") AS ?poi_name)
+      }
+    }
+    GROUP BY ?trail
+  }
+  ?trail thkg:has_name ?name .
+  BIND (IF(?places_to_eat > 0, "There is a place to eat on the way", "Pack lunch") AS ?advice)
+}

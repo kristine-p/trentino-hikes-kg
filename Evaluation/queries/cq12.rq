@@ -1,0 +1,85 @@
+# CQ12  I'm inexperienced, have a car and don't like steep trails - what are my options today,
+#       how long do they take, where do I park and how do I get back to my car, do I need lunch,
+#       and what should I wear and bring?
+# Parameters: the day of the hike (in both VALUES) and the shortest duration wanted. CQ1 (suitable, not steep) with a car park at the
+# start (CQ7), the way back to the car (CQ7), places to eat (CQ6), the equipment of the difficulty
+# level (CQ9), and the mountain forecast with the hiking conditions it triggers (CQ10); trails of
+# at least ?min_duration minutes, the shortest first.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?difficulty ?incline ?duration_min ?car_parks ?back_to_the_car ?lunch ?forecast
+       (GROUP_CONCAT(DISTINCT ?condition; separator=", ") AS ?warnings) ?equipment
+WHERE {
+  VALUES (?today ?min_duration) { ("2026-12-06"^^xsd:date 60) }
+  # the trails of CQ1 with a car park at the start
+  {
+    SELECT ?trail (COUNT(?cp) AS ?car_parks)
+    WHERE {
+      e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
+      ?trail thkg:has_difficulty_level ?level ; thkg:has_incline_category ?category ; thkg:has_start_point ?s .
+      FILTER (?category != e:incline_category_steep)
+      ?s thkg:has_nearby_car_park ?cp .
+    }
+    GROUP BY ?trail
+  }
+  ?trail thkg:has_name ?name ; thkg:has_duration ?duration_min ; thkg:has_round_trip ?round_trip ;
+         thkg:has_max_altitude ?top ; thkg:has_mountain_area ?area ;
+         thkg:has_difficulty_level ?level ; thkg:has_incline_category/thkg:has_name ?incline .
+  FILTER (?duration_min >= ?min_duration)
+  ?level thkg:has_cai_code ?difficulty .
+  OPTIONAL { ?trail thkg:has_return_duration ?back_min }
+  BIND (IF(?round_trip, "round trip", CONCAT("walk back ", STR(?back_min), " min")) AS ?back_to_the_car)
+
+  # places to eat and equipment
+  OPTIONAL {
+    SELECT ?trail (COUNT(?poi) AS ?eat)
+    WHERE { ?trail thkg:has_nearby_point_of_interest ?poi .
+            ?poi thkg:has_type ?t FILTER (?t IN ("alpine_hut", "restaurant", "bar", "cafe")) }
+    GROUP BY ?trail
+  }
+  BIND (IF(COALESCE(?eat, 0) > 0, CONCAT("places to eat: ", STR(?eat)), "pack lunch") AS ?lunch)
+  {
+    SELECT ?level (GROUP_CONCAT(?eq; separator=", ") AS ?equipment)
+    WHERE { ?level thkg:has_required_equipment/thkg:has_name ?eq }
+    GROUP BY ?level
+  }
+
+  # mountain forecast at the altitude level closest to the top (the lower one on a tie)
+  {
+    SELECT ?trail ?fm ?lvl
+    WHERE {
+      {
+        SELECT ?trail ?a ?today (MIN(ABS(?lv - ?t_top) * 10000 + ?lv) AS ?key)
+        WHERE {
+          VALUES ?today { "2026-12-06"^^xsd:date }
+          ?trail thkg:has_max_altitude ?t_top ; thkg:has_mountain_area ?a .
+          ?f thkg:has_forecast_location ?a ; thkg:has_date ?today ; thkg:has_altitude_level ?lv .
+        }
+        GROUP BY ?trail ?a ?today
+      }
+      BIND (xsd:integer(?key - FLOOR(?key / 10000) * 10000) AS ?lvl)
+      ?fm thkg:has_forecast_location ?a ; thkg:has_date ?today ; thkg:has_altitude_level ?lvl .
+    }
+  }
+  ?fm thkg:has_sky_condition ?sky ; thkg:has_min_temperature ?min_c ; thkg:has_max_temperature ?max_c ;
+      thkg:has_freezing_level ?frz ; thkg:has_snow_level ?snow ; thkg:has_wind_gust ?gust ;
+      thkg:has_precipitation_probability ?pp .
+  BIND (CONCAT(?sky, ", ", STR(?min_c), " to ", STR(?max_c), " °C at ", STR(?lvl), " m") AS ?forecast)
+  # hiking conditions: the clothing of the season (there is one for every season, so each trail
+  # keeps at least one row) and the rules that the mountain forecast triggers
+  BIND (MONTH(?today) AS ?month)
+  BIND (IF(?month IN (12, 1, 2), "winter", IF(?month IN (6, 7, 8), "summer", "spring_autumn")) AS ?today_season)
+  ?c a thkg:HikingCondition ; thkg:has_name ?condition ; thkg:has_season ?season .
+  FILTER (?season IN ("any", ?today_season))
+  OPTIONAL { ?c thkg:has_variable ?var ; thkg:has_threshold ?thr }
+  FILTER ((!BOUND(?var))
+       || (?var = "freezing_level - max_altitude" && ?frz - ?top < ?thr)
+       || (?var = "snow_level - max_altitude" && ?snow - ?top < ?thr)
+       || (?var = "wind_gust" && ?gust >= ?thr)
+       || (?var = "precipitation_probability" && ?pp >= ?thr))
+}
+GROUP BY ?name ?difficulty ?incline ?duration_min ?car_parks ?back_to_the_car ?lunch ?forecast ?equipment
+ORDER BY ?duration_min ?name
+LIMIT 20

@@ -1,0 +1,41 @@
+# CQ11  Has there been heavy rain or snow near this trail recently - should I be careful?
+# Parameters: the trail and the day of the hike, in all three VALUES (each part of the UNION is
+# evaluated on its own); observations up to 5 Dec 2026. Rain: total
+# precipitation at the nearest weather station over the time window of the condition before the
+# day. Snow: the latest snow depth at the nearest snow station before the day.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?condition ?station ?value ?operator ?threshold ?careful ?advice
+WHERE {
+  VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
+  ?trail thkg:has_name ?name .
+  {
+    SELECT ?trail ?today ?c ?station_iri (SUM(?p) AS ?value)
+    WHERE {
+      VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
+      ?c thkg:has_variable "precipitation_total" ; thkg:has_time_window ?days .
+      ?trail thkg:has_nearest_weather_station ?station_iri .
+      ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_precipitation ?p .
+      FILTER (?d < ?today && ?d >= ?today - STRDT(CONCAT("P", STR(?days), "D"), xsd:dayTimeDuration))
+    }
+    GROUP BY ?trail ?today ?c ?station_iri
+  }
+  UNION
+  {
+    VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
+    ?c thkg:has_variable "snow_depth" .
+    ?trail thkg:has_nearest_snow_station ?station_iri .
+    ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_snow_depth ?value .
+    FILTER (?d < ?today)
+    FILTER NOT EXISTS {
+      ?o2 thkg:has_weather_station ?station_iri ; thkg:has_date ?d2 ; thkg:has_snow_depth ?v2 .
+      FILTER (?d2 > ?d && ?d2 < ?today)
+    }
+  }
+  ?c thkg:has_name ?condition ; thkg:has_operator ?operator ; thkg:has_threshold ?threshold ; thkg:has_description ?advice .
+  ?station_iri thkg:has_name ?station .
+  BIND ((?operator = ">=" && ?value >= ?threshold) || (?operator = ">" && ?value > ?threshold) AS ?careful)
+}
+ORDER BY ?condition
