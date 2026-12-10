@@ -174,6 +174,26 @@ twice. The example is the pilot, `difficulty_level.csv`.
      (PyTransforms and semantic types, useful for the report).
 6. Copy the model to `mapping/<table>-model.ttl` and run `build_kg.py` for that table.
 
+### Link files
+
+The 15 link files all have the same shape: column 1 is the key of the subject, column 2 the key
+of the target, and the file is named `<subject etype>_<column 2>`; the property is
+`has_<column 2>` and the target class its range in the teleology. Two were mapped in Karma
+(`difficulty_level_required_equipment` from `data/cleaned/` and `lift_trailhead_at_top` from
+`data/linked/`): two PyTransforms (`iri` and `target_iri`), "uri of Class" on both, and Add
+Outgoing Link with the property; the original key columns have no type. The other 13 models are
+copies of the first one with the names replaced, written by
+
+```
+python "Phase 4 - Entity Definition/make_link_models.py"           # only models that are missing
+python "Phase 4 - Entity Definition/make_link_models.py" --force   # rewrite the generated ones
+```
+
+They are normal Karma models: worksheet history and R2RML, so a CSV imported in Karma with
+Apply R2RML Model shows the same graph as a hand-made one. The two models made in Karma are
+never overwritten. For all 15 files the links in `kg/` are exactly the (subject, target) pairs
+of the CSV rows, and the two made in Karma give the same triples as Publish → RDF.
+
 ## Build and check the KG
 
 From the repository root, in the project environment (README "Setup"; uses `rdflib`):
@@ -220,4 +240,4 @@ applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 | `forecast_location` | Ayush | done |
 | `daily_observation` | Ayush | done |
 | `weather_forecast` | Ayush | done |
-| the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | |
+| the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | done (2 in Karma, 13 with `make_link_models.py`) |

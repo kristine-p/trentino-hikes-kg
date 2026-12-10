@@ -1,0 +1,367 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9g4ajuix1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "transport_stop_municipality.csv" ;
+	km-dev:modelPublicationTime "1796911484882"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"municipality\"}],[{\"columnName\":\"gtfs_id\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"target_iri\"}],[{\"columnName\":\"iri\"}]]" ;
+	km-dev:hasModelLabel "transport_stop_municipality.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"gtfs_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#transport_stop_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"gtfs_id\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"gtfs_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"municipality\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"target_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#municipality_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"municipality\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"municipality\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransportStop\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TransportStop\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:TransportStop1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"target_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Municipality1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:Municipality1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#Municipality1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_municipality\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#Municipality\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#TransportStop\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_83ff05e1-f95c-5f1a-a5fd-56bd31793adc a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_83ff05e1-f95c-5f1a-a5fd-56bd31793adc .
+
+km-dev:TriplesMap_83ff05e1-f95c-5f1a-a5fd-56bd31793adc km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix2 rr:tableName "transport_stop_municipality.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix2 .
+
+km-dev:TriplesMap_83ff05e1-f95c-5f1a-a5fd-56bd31793adc rr:logicalTable _:node1k9g4ajuix2 ;
+	rr:subjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix3 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#TransportStop1" ;
+	rr:class thkg:TransportStop ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_99c780c8-dc16-5ea4-ba1f-d68e37dbe0b0 rr:predicate thkg:has_municipality .
+
+km-dev:RefObjectMap_72f15a61-81ba-56fc-b20e-30e73a6782d7 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_f884224f-0879-558a-b678-5a0b0323f958 ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasObjectMap km-dev:RefObjectMap_72f15a61-81ba-56fc-b20e-30e73a6782d7 .
+
+km-dev:PredicateObjectMap_99c780c8-dc16-5ea4-ba1f-d68e37dbe0b0 rr:objectMap km-dev:RefObjectMap_72f15a61-81ba-56fc-b20e-30e73a6782d7 .
+
+km-dev:TriplesMap_83ff05e1-f95c-5f1a-a5fd-56bd31793adc rr:predicateObjectMap km-dev:PredicateObjectMap_99c780c8-dc16-5ea4-ba1f-d68e37dbe0b0 .
+
+km-dev:PredicateObjectMap_99c780c8-dc16-5ea4-ba1f-d68e37dbe0b0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_99c780c8-dc16-5ea4-ba1f-d68e37dbe0b0 .
+
+km-dev:TriplesMap_f884224f-0879-558a-b678-5a0b0323f958 a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_f884224f-0879-558a-b678-5a0b0323f958 .
+
+km-dev:TriplesMap_f884224f-0879-558a-b678-5a0b0323f958 km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix4 rr:tableName "transport_stop_municipality.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix4 .
+
+km-dev:TriplesMap_f884224f-0879-558a-b678-5a0b0323f958 rr:logicalTable _:node1k9g4ajuix4 ;
+	rr:subjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix5 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Municipality1" ;
+	rr:class thkg:Municipality ;
+	rr:template "{target_iri}" .

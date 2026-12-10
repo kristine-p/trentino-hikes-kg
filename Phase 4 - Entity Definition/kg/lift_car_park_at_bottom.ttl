@@ -1,0 +1,1085 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:lift_way_102637383 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_6797461457 .
+
+entity:lift_way_103537079 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_98184588 .
+
+entity:lift_way_1054631063 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_119968777,
+        entity:car_park_way_231083094,
+        entity:car_park_way_231083095,
+        entity:car_park_way_231083097,
+        entity:car_park_way_427970738,
+        entity:car_park_way_427970743 .
+
+entity:lift_way_1054631065 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_427970729 .
+
+entity:lift_way_106303641 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_129475938 .
+
+entity:lift_way_106305159 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_129475937,
+        entity:car_park_way_291747844 .
+
+entity:lift_way_1252971902 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1544561912,
+        entity:car_park_way_203774862,
+        entity:car_park_way_659778585,
+        entity:car_park_way_659778586 .
+
+entity:lift_way_1359798389 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1131211258,
+        entity:car_park_way_1138040619,
+        entity:car_park_way_1364524120,
+        entity:car_park_way_227895934,
+        entity:car_park_way_227895992,
+        entity:car_park_way_913995325 .
+
+entity:lift_way_145005775 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_129475937,
+        entity:car_park_way_291747843,
+        entity:car_park_way_291747844 .
+
+entity:lift_way_1464345944 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_208117209 .
+
+entity:lift_way_1479343518 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_362654866,
+        entity:car_park_way_375207126 .
+
+entity:lift_way_160039474 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_172750448,
+        entity:car_park_way_199553749 .
+
+entity:lift_way_168485461 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_14196412318,
+        entity:car_park_way_1560456116,
+        entity:car_park_way_1560456118,
+        entity:car_park_way_236310811,
+        entity:car_park_way_84171838 .
+
+entity:lift_way_184435033 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_1346770186,
+        entity:car_park_node_1364971748,
+        entity:car_park_node_1364971788,
+        entity:car_park_node_293333192,
+        entity:car_park_way_122079381,
+        entity:car_park_way_166235509 .
+
+entity:lift_way_186202676 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_424993472,
+        entity:car_park_way_424993485,
+        entity:car_park_way_424993487 .
+
+entity:lift_way_199275485 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_201029048,
+        entity:car_park_way_374966391,
+        entity:car_park_way_679238999,
+        entity:car_park_way_679239000,
+        entity:car_park_way_679239001,
+        entity:car_park_way_679239003,
+        entity:car_park_way_679239014 .
+
+entity:lift_way_199518475 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1311961293,
+        entity:car_park_way_167096836,
+        entity:car_park_way_904706295 .
+
+entity:lift_way_223679392 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1081190088,
+        entity:car_park_way_1089859584 .
+
+entity:lift_way_23121768 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_4356462449,
+        entity:car_park_way_608125645,
+        entity:car_park_way_88073998 .
+
+entity:lift_way_23450262 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_58278080 .
+
+entity:lift_way_241114324 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_3759967757 .
+
+entity:lift_way_24310196 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1103149923,
+        entity:car_park_way_1103178518,
+        entity:car_park_way_1103180274,
+        entity:car_park_way_1103184737 .
+
+entity:lift_way_243640141 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_2488843147,
+        entity:car_park_way_930697105 .
+
+entity:lift_way_25389158 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_276713630,
+        entity:car_park_node_388393380,
+        entity:car_park_way_519385673,
+        entity:car_park_way_519385674,
+        entity:car_park_way_648775717 .
+
+entity:lift_way_25426300 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1190587754 .
+
+entity:lift_way_25626086 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1208887160 .
+
+entity:lift_way_25706901 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_333791380,
+        entity:car_park_node_4356462449 .
+
+entity:lift_way_25870996 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_5986782903 .
+
+entity:lift_way_25916955 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_172750448,
+        entity:car_park_way_172750449 .
+
+entity:lift_way_25916964 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_272337355,
+        entity:car_park_way_263380183,
+        entity:car_park_way_663148063,
+        entity:car_park_way_663151874 .
+
+entity:lift_way_26724330 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_14196412318,
+        entity:car_park_way_1560456116,
+        entity:car_park_way_1560456118,
+        entity:car_park_way_236310811,
+        entity:car_park_way_84171838 .
+
+entity:lift_way_27175778 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_333791380,
+        entity:car_park_way_1091276207,
+        entity:car_park_way_1091276210,
+        entity:car_park_way_130035721,
+        entity:car_park_way_138618840 .
+
+entity:lift_way_27175791 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_438259080,
+        entity:car_park_way_88059930 .
+
+entity:lift_way_27176128 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_438259080,
+        entity:car_park_way_88059930 .
+
+entity:lift_way_27242879 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_241075626,
+        entity:car_park_way_432415700,
+        entity:car_park_way_87526644,
+        entity:car_park_way_87526650,
+        entity:car_park_way_954905945 .
+
+entity:lift_way_27255606 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1410575283,
+        entity:car_park_way_26653177,
+        entity:car_park_way_27217071,
+        entity:car_park_way_27217073 .
+
+entity:lift_way_28177974 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1310431204,
+        entity:car_park_way_28175644,
+        entity:car_park_way_90830992 .
+
+entity:lift_way_28177975 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1066980551,
+        entity:car_park_way_1310431204,
+        entity:car_park_way_203774865,
+        entity:car_park_way_203774867,
+        entity:car_park_way_403052542,
+        entity:car_park_way_422427609,
+        entity:car_park_way_422427617,
+        entity:car_park_way_422427623,
+        entity:car_park_way_429051129,
+        entity:car_park_way_90830992 .
+
+entity:lift_way_28461142 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1103149923,
+        entity:car_park_way_1103184737 .
+
+entity:lift_way_29496041 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_230751468,
+        entity:car_park_way_230751469,
+        entity:car_park_way_230751470 .
+
+entity:lift_way_29496167 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_230751468,
+        entity:car_park_way_230751469,
+        entity:car_park_way_230751470 .
+
+entity:lift_way_29496348 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1208887160 .
+
+entity:lift_way_30286590 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_659768888,
+        entity:car_park_way_907693536 .
+
+entity:lift_way_30791793 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_14103771618,
+        entity:car_park_way_112259943,
+        entity:car_park_way_1548343569,
+        entity:car_park_way_1548343570,
+        entity:car_park_way_1549149982,
+        entity:car_park_way_654288533,
+        entity:car_park_way_654288543,
+        entity:car_park_way_654288545,
+        entity:car_park_way_654288549,
+        entity:car_park_way_654288551,
+        entity:car_park_way_654288555,
+        entity:car_park_way_654288556,
+        entity:car_park_way_654288557,
+        entity:car_park_way_663821934,
+        entity:car_park_way_663821991,
+        entity:car_park_way_663821993,
+        entity:car_park_way_663822017,
+        entity:car_park_way_663822033,
+        entity:car_park_way_666497511 .
+
+entity:lift_way_30792482 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_13072004302,
+        entity:car_park_node_13072004501,
+        entity:car_park_way_1291754285,
+        entity:car_park_way_58618951 .
+
+entity:lift_way_31721148 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1246264568,
+        entity:car_park_way_1247020984 .
+
+entity:lift_way_31721172 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_199797343,
+        entity:car_park_way_199797344,
+        entity:car_park_way_199797345 .
+
+entity:lift_way_31721283 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_123981885,
+        entity:car_park_way_71335747,
+        entity:car_park_way_71335748,
+        entity:car_park_way_71335750 .
+
+entity:lift_way_31721286 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_123981885,
+        entity:car_park_way_71335747,
+        entity:car_park_way_71335748,
+        entity:car_park_way_71335750 .
+
+entity:lift_way_31749417 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1550798981,
+        entity:car_park_way_394984181 .
+
+entity:lift_way_317776329 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1190587754 .
+
+entity:lift_way_34167337 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_374958114 .
+
+entity:lift_way_366561435 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_228406845,
+        entity:car_park_way_228895371,
+        entity:car_park_way_677073831,
+        entity:car_park_way_677073839,
+        entity:car_park_way_745185222,
+        entity:car_park_way_84648072 .
+
+entity:lift_way_36662975 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_1523289857,
+        entity:car_park_node_1524976353,
+        entity:car_park_node_1525040908,
+        entity:car_park_node_1525442395,
+        entity:car_park_node_1525442417,
+        entity:car_park_node_1525442420,
+        entity:car_park_way_1221834813,
+        entity:car_park_way_1223161098,
+        entity:car_park_way_1223161099,
+        entity:car_park_way_1223161100,
+        entity:car_park_way_276728565,
+        entity:car_park_way_513931744,
+        entity:car_park_way_698776481 .
+
+entity:lift_way_37261994 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_227347795 .
+
+entity:lift_way_39275726 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_3283832450,
+        entity:car_park_way_1557470082,
+        entity:car_park_way_300582846,
+        entity:car_park_way_768801592 .
+
+entity:lift_way_43975853 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_13904415571,
+        entity:car_park_node_1558778507,
+        entity:car_park_node_811087095,
+        entity:car_park_way_1211277167,
+        entity:car_park_way_1211277176,
+        entity:car_park_way_1211519226,
+        entity:car_park_way_1211557213,
+        entity:car_park_way_1453397784,
+        entity:car_park_way_189253191,
+        entity:car_park_way_385279887,
+        entity:car_park_way_385279888,
+        entity:car_park_way_618549799,
+        entity:car_park_way_902569772,
+        entity:car_park_way_914173139,
+        entity:car_park_way_914196531,
+        entity:car_park_way_914196532,
+        entity:car_park_way_914206545,
+        entity:car_park_way_914262112,
+        entity:car_park_way_914453331,
+        entity:car_park_way_914453332,
+        entity:car_park_way_914453333,
+        entity:car_park_way_914453334,
+        entity:car_park_way_914453335,
+        entity:car_park_way_914453336,
+        entity:car_park_way_914453337 .
+
+entity:lift_way_4702278 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_26653177,
+        entity:car_park_way_27217071,
+        entity:car_park_way_27217073,
+        entity:car_park_way_475079536,
+        entity:car_park_way_58532254 .
+
+entity:lift_way_4702282 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_6709798570,
+        entity:car_park_way_1497490101,
+        entity:car_park_way_231697368,
+        entity:car_park_way_321830494,
+        entity:car_park_way_326740596,
+        entity:car_park_way_59265860,
+        entity:car_park_way_668310718 .
+
+entity:lift_way_4702284 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_167968216,
+        entity:car_park_way_255228203 .
+
+entity:lift_way_47403550 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1310611394,
+        entity:car_park_way_836713129 .
+
+entity:lift_way_47403568 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_333791380,
+        entity:car_park_way_1091276207,
+        entity:car_park_way_1091276210,
+        entity:car_park_way_138618840 .
+
+entity:lift_way_47704960 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_96586128 .
+
+entity:lift_way_47704961 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_126172942 .
+
+entity:lift_way_49357314 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_228406845,
+        entity:car_park_way_228895371,
+        entity:car_park_way_677073831,
+        entity:car_park_way_677073839,
+        entity:car_park_way_745185222,
+        entity:car_park_way_84648072 .
+
+entity:lift_way_50823787 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_96586128 .
+
+entity:lift_way_50823789 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_96586128 .
+
+entity:lift_way_50840884 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_9963209182,
+        entity:car_park_node_9963209183,
+        entity:car_park_node_9963209198,
+        entity:car_park_way_1087413514,
+        entity:car_park_way_1087413516,
+        entity:car_park_way_50843067,
+        entity:car_park_way_50843068 .
+
+entity:lift_way_52057887 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1124293967,
+        entity:car_park_way_1124293968,
+        entity:car_park_way_1124293969,
+        entity:car_park_way_482334451,
+        entity:car_park_way_95616969 .
+
+entity:lift_way_52057892 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1086448327,
+        entity:car_park_way_1124150654,
+        entity:car_park_way_1124293956,
+        entity:car_park_way_1124293958,
+        entity:car_park_way_1124293960,
+        entity:car_park_way_1529034598,
+        entity:car_park_way_1529742751,
+        entity:car_park_way_160080079,
+        entity:car_park_way_482334440,
+        entity:car_park_way_482334441,
+        entity:car_park_way_715516641 .
+
+entity:lift_way_52057893 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1086448327,
+        entity:car_park_way_1124150654,
+        entity:car_park_way_1124293956,
+        entity:car_park_way_1124293958,
+        entity:car_park_way_1124293960,
+        entity:car_park_way_1529034598,
+        entity:car_park_way_1529742751,
+        entity:car_park_way_160080079,
+        entity:car_park_way_482334440,
+        entity:car_park_way_482334441,
+        entity:car_park_way_715516641 .
+
+entity:lift_way_52057894 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1086448327,
+        entity:car_park_way_1086452372,
+        entity:car_park_way_1124150654,
+        entity:car_park_way_1124293956,
+        entity:car_park_way_1124293958,
+        entity:car_park_way_1124293960,
+        entity:car_park_way_1529034598,
+        entity:car_park_way_1529742751,
+        entity:car_park_way_160080079,
+        entity:car_park_way_482334440,
+        entity:car_park_way_482334441,
+        entity:car_park_way_715516641 .
+
+entity:lift_way_58178097 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_37067321 .
+
+entity:lift_way_66087775 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_1416625316,
+        entity:car_park_node_8645353648 .
+
+entity:lift_way_67220309 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_50364571,
+        entity:car_park_way_50364574,
+        entity:car_park_way_50364575,
+        entity:car_park_way_50364578,
+        entity:car_park_way_715441874 .
+
+entity:lift_way_67334217 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_501431339 .
+
+entity:lift_way_67354093 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1237460921,
+        entity:car_park_way_1237460922 .
+
+entity:lift_way_67883202 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_88222372,
+        entity:car_park_way_88222373 .
+
+entity:lift_way_908011728 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_1098424065,
+        entity:car_park_node_333783339,
+        entity:car_park_node_333783340,
+        entity:car_park_way_908011727 .
+
+entity:lift_way_90835840 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1544561912,
+        entity:car_park_way_203774862,
+        entity:car_park_way_659778585,
+        entity:car_park_way_659778586 .
+
+entity:lift_way_91036486 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1544561912,
+        entity:car_park_way_203774862,
+        entity:car_park_way_28175644,
+        entity:car_park_way_659778585,
+        entity:car_park_way_659778586 .
+
+entity:lift_way_92289742 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_92289738 .
+
+entity:lift_way_93670002 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_1371177059,
+        entity:car_park_node_293333189,
+        entity:car_park_way_122079375,
+        entity:car_park_way_122798400 .
+
+entity:lift_way_93670033 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_node_424453247 .
+
+entity:lift_way_94364347 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_659768888,
+        entity:car_park_way_907693536 .
+
+entity:lift_way_94364355 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1187838668,
+        entity:car_park_way_323015636,
+        entity:car_park_way_323265593 .
+
+entity:lift_way_94364358 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_relation_20657036,
+        entity:car_park_way_659768888,
+        entity:car_park_way_907693536 .
+
+entity:lift_way_96562448 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1020377673,
+        entity:car_park_way_1020377674,
+        entity:car_park_way_1427190263,
+        entity:car_park_way_96562447 .
+
+entity:lift_way_96562452 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1347975760 .
+
+entity:lift_way_96693478 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1364460713 .
+
+entity:lift_way_96693481 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_122101452,
+        entity:car_park_way_122101453,
+        entity:car_park_way_360350454,
+        entity:car_park_way_712358748 .
+
+entity:lift_way_97177172 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_1246264568,
+        entity:car_park_way_1247020984 .
+
+entity:lift_way_97736969 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_73879483,
+        entity:car_park_way_73879499 .
+
+entity:lift_way_97736977 a thkg:Lift ;
+    thkg:has_car_park_at_bottom entity:car_park_way_96586128 .
+
+entity:car_park_node_1098424065 a thkg:CarPark .
+
+entity:car_park_node_13072004302 a thkg:CarPark .
+
+entity:car_park_node_13072004501 a thkg:CarPark .
+
+entity:car_park_node_1346770186 a thkg:CarPark .
+
+entity:car_park_node_1364971748 a thkg:CarPark .
+
+entity:car_park_node_1364971788 a thkg:CarPark .
+
+entity:car_park_node_1371177059 a thkg:CarPark .
+
+entity:car_park_node_13904415571 a thkg:CarPark .
+
+entity:car_park_node_14103771618 a thkg:CarPark .
+
+entity:car_park_node_1416625316 a thkg:CarPark .
+
+entity:car_park_node_1523289857 a thkg:CarPark .
+
+entity:car_park_node_1524976353 a thkg:CarPark .
+
+entity:car_park_node_1525040908 a thkg:CarPark .
+
+entity:car_park_node_1525442395 a thkg:CarPark .
+
+entity:car_park_node_1525442417 a thkg:CarPark .
+
+entity:car_park_node_1525442420 a thkg:CarPark .
+
+entity:car_park_node_1558778507 a thkg:CarPark .
+
+entity:car_park_node_2488843147 a thkg:CarPark .
+
+entity:car_park_node_272337355 a thkg:CarPark .
+
+entity:car_park_node_276713630 a thkg:CarPark .
+
+entity:car_park_node_293333189 a thkg:CarPark .
+
+entity:car_park_node_293333192 a thkg:CarPark .
+
+entity:car_park_node_3283832450 a thkg:CarPark .
+
+entity:car_park_node_333783339 a thkg:CarPark .
+
+entity:car_park_node_333783340 a thkg:CarPark .
+
+entity:car_park_node_3759967757 a thkg:CarPark .
+
+entity:car_park_node_388393380 a thkg:CarPark .
+
+entity:car_park_node_424453247 a thkg:CarPark .
+
+entity:car_park_node_5986782903 a thkg:CarPark .
+
+entity:car_park_node_6709798570 a thkg:CarPark .
+
+entity:car_park_node_6797461457 a thkg:CarPark .
+
+entity:car_park_node_811087095 a thkg:CarPark .
+
+entity:car_park_node_8645353648 a thkg:CarPark .
+
+entity:car_park_node_9963209182 a thkg:CarPark .
+
+entity:car_park_node_9963209183 a thkg:CarPark .
+
+entity:car_park_node_9963209198 a thkg:CarPark .
+
+entity:car_park_relation_20657036 a thkg:CarPark .
+
+entity:car_park_way_1020377673 a thkg:CarPark .
+
+entity:car_park_way_1020377674 a thkg:CarPark .
+
+entity:car_park_way_1066980551 a thkg:CarPark .
+
+entity:car_park_way_1081190088 a thkg:CarPark .
+
+entity:car_park_way_1086452372 a thkg:CarPark .
+
+entity:car_park_way_1087413514 a thkg:CarPark .
+
+entity:car_park_way_1087413516 a thkg:CarPark .
+
+entity:car_park_way_1089859584 a thkg:CarPark .
+
+entity:car_park_way_1103178518 a thkg:CarPark .
+
+entity:car_park_way_1103180274 a thkg:CarPark .
+
+entity:car_park_way_112259943 a thkg:CarPark .
+
+entity:car_park_way_1124293967 a thkg:CarPark .
+
+entity:car_park_way_1124293968 a thkg:CarPark .
+
+entity:car_park_way_1124293969 a thkg:CarPark .
+
+entity:car_park_way_1131211258 a thkg:CarPark .
+
+entity:car_park_way_1138040619 a thkg:CarPark .
+
+entity:car_park_way_1187838668 a thkg:CarPark .
+
+entity:car_park_way_119968777 a thkg:CarPark .
+
+entity:car_park_way_1211277167 a thkg:CarPark .
+
+entity:car_park_way_1211277176 a thkg:CarPark .
+
+entity:car_park_way_1211519226 a thkg:CarPark .
+
+entity:car_park_way_1211557213 a thkg:CarPark .
+
+entity:car_park_way_122079375 a thkg:CarPark .
+
+entity:car_park_way_122079381 a thkg:CarPark .
+
+entity:car_park_way_122101452 a thkg:CarPark .
+
+entity:car_park_way_122101453 a thkg:CarPark .
+
+entity:car_park_way_1221834813 a thkg:CarPark .
+
+entity:car_park_way_1223161098 a thkg:CarPark .
+
+entity:car_park_way_1223161099 a thkg:CarPark .
+
+entity:car_park_way_1223161100 a thkg:CarPark .
+
+entity:car_park_way_122798400 a thkg:CarPark .
+
+entity:car_park_way_1237460921 a thkg:CarPark .
+
+entity:car_park_way_1237460922 a thkg:CarPark .
+
+entity:car_park_way_126172942 a thkg:CarPark .
+
+entity:car_park_way_1291754285 a thkg:CarPark .
+
+entity:car_park_way_129475938 a thkg:CarPark .
+
+entity:car_park_way_130035721 a thkg:CarPark .
+
+entity:car_park_way_1310611394 a thkg:CarPark .
+
+entity:car_park_way_1311961293 a thkg:CarPark .
+
+entity:car_park_way_1347975760 a thkg:CarPark .
+
+entity:car_park_way_1364460713 a thkg:CarPark .
+
+entity:car_park_way_1364524120 a thkg:CarPark .
+
+entity:car_park_way_1410575283 a thkg:CarPark .
+
+entity:car_park_way_1427190263 a thkg:CarPark .
+
+entity:car_park_way_1453397784 a thkg:CarPark .
+
+entity:car_park_way_1497490101 a thkg:CarPark .
+
+entity:car_park_way_1548343569 a thkg:CarPark .
+
+entity:car_park_way_1548343570 a thkg:CarPark .
+
+entity:car_park_way_1549149982 a thkg:CarPark .
+
+entity:car_park_way_1550798981 a thkg:CarPark .
+
+entity:car_park_way_1557470082 a thkg:CarPark .
+
+entity:car_park_way_166235509 a thkg:CarPark .
+
+entity:car_park_way_167096836 a thkg:CarPark .
+
+entity:car_park_way_167968216 a thkg:CarPark .
+
+entity:car_park_way_172750449 a thkg:CarPark .
+
+entity:car_park_way_189253191 a thkg:CarPark .
+
+entity:car_park_way_199553749 a thkg:CarPark .
+
+entity:car_park_way_199797343 a thkg:CarPark .
+
+entity:car_park_way_199797344 a thkg:CarPark .
+
+entity:car_park_way_199797345 a thkg:CarPark .
+
+entity:car_park_way_201029048 a thkg:CarPark .
+
+entity:car_park_way_203774865 a thkg:CarPark .
+
+entity:car_park_way_203774867 a thkg:CarPark .
+
+entity:car_park_way_208117209 a thkg:CarPark .
+
+entity:car_park_way_227347795 a thkg:CarPark .
+
+entity:car_park_way_227895934 a thkg:CarPark .
+
+entity:car_park_way_227895992 a thkg:CarPark .
+
+entity:car_park_way_231083094 a thkg:CarPark .
+
+entity:car_park_way_231083095 a thkg:CarPark .
+
+entity:car_park_way_231083097 a thkg:CarPark .
+
+entity:car_park_way_231697368 a thkg:CarPark .
+
+entity:car_park_way_241075626 a thkg:CarPark .
+
+entity:car_park_way_255228203 a thkg:CarPark .
+
+entity:car_park_way_263380183 a thkg:CarPark .
+
+entity:car_park_way_276728565 a thkg:CarPark .
+
+entity:car_park_way_291747843 a thkg:CarPark .
+
+entity:car_park_way_300582846 a thkg:CarPark .
+
+entity:car_park_way_321830494 a thkg:CarPark .
+
+entity:car_park_way_323015636 a thkg:CarPark .
+
+entity:car_park_way_323265593 a thkg:CarPark .
+
+entity:car_park_way_326740596 a thkg:CarPark .
+
+entity:car_park_way_360350454 a thkg:CarPark .
+
+entity:car_park_way_362654866 a thkg:CarPark .
+
+entity:car_park_way_37067321 a thkg:CarPark .
+
+entity:car_park_way_374958114 a thkg:CarPark .
+
+entity:car_park_way_374966391 a thkg:CarPark .
+
+entity:car_park_way_375207126 a thkg:CarPark .
+
+entity:car_park_way_385279887 a thkg:CarPark .
+
+entity:car_park_way_385279888 a thkg:CarPark .
+
+entity:car_park_way_394984181 a thkg:CarPark .
+
+entity:car_park_way_403052542 a thkg:CarPark .
+
+entity:car_park_way_422427609 a thkg:CarPark .
+
+entity:car_park_way_422427617 a thkg:CarPark .
+
+entity:car_park_way_422427623 a thkg:CarPark .
+
+entity:car_park_way_424993472 a thkg:CarPark .
+
+entity:car_park_way_424993485 a thkg:CarPark .
+
+entity:car_park_way_424993487 a thkg:CarPark .
+
+entity:car_park_way_427970729 a thkg:CarPark .
+
+entity:car_park_way_427970738 a thkg:CarPark .
+
+entity:car_park_way_427970743 a thkg:CarPark .
+
+entity:car_park_way_429051129 a thkg:CarPark .
+
+entity:car_park_way_432415700 a thkg:CarPark .
+
+entity:car_park_way_475079536 a thkg:CarPark .
+
+entity:car_park_way_482334451 a thkg:CarPark .
+
+entity:car_park_way_501431339 a thkg:CarPark .
+
+entity:car_park_way_50364571 a thkg:CarPark .
+
+entity:car_park_way_50364574 a thkg:CarPark .
+
+entity:car_park_way_50364575 a thkg:CarPark .
+
+entity:car_park_way_50364578 a thkg:CarPark .
+
+entity:car_park_way_50843067 a thkg:CarPark .
+
+entity:car_park_way_50843068 a thkg:CarPark .
+
+entity:car_park_way_513931744 a thkg:CarPark .
+
+entity:car_park_way_519385673 a thkg:CarPark .
+
+entity:car_park_way_519385674 a thkg:CarPark .
+
+entity:car_park_way_58278080 a thkg:CarPark .
+
+entity:car_park_way_58532254 a thkg:CarPark .
+
+entity:car_park_way_58618951 a thkg:CarPark .
+
+entity:car_park_way_59265860 a thkg:CarPark .
+
+entity:car_park_way_608125645 a thkg:CarPark .
+
+entity:car_park_way_618549799 a thkg:CarPark .
+
+entity:car_park_way_648775717 a thkg:CarPark .
+
+entity:car_park_way_654288533 a thkg:CarPark .
+
+entity:car_park_way_654288543 a thkg:CarPark .
+
+entity:car_park_way_654288545 a thkg:CarPark .
+
+entity:car_park_way_654288549 a thkg:CarPark .
+
+entity:car_park_way_654288551 a thkg:CarPark .
+
+entity:car_park_way_654288555 a thkg:CarPark .
+
+entity:car_park_way_654288556 a thkg:CarPark .
+
+entity:car_park_way_654288557 a thkg:CarPark .
+
+entity:car_park_way_663148063 a thkg:CarPark .
+
+entity:car_park_way_663151874 a thkg:CarPark .
+
+entity:car_park_way_663821934 a thkg:CarPark .
+
+entity:car_park_way_663821991 a thkg:CarPark .
+
+entity:car_park_way_663821993 a thkg:CarPark .
+
+entity:car_park_way_663822017 a thkg:CarPark .
+
+entity:car_park_way_663822033 a thkg:CarPark .
+
+entity:car_park_way_666497511 a thkg:CarPark .
+
+entity:car_park_way_668310718 a thkg:CarPark .
+
+entity:car_park_way_679238999 a thkg:CarPark .
+
+entity:car_park_way_679239000 a thkg:CarPark .
+
+entity:car_park_way_679239001 a thkg:CarPark .
+
+entity:car_park_way_679239003 a thkg:CarPark .
+
+entity:car_park_way_679239014 a thkg:CarPark .
+
+entity:car_park_way_698776481 a thkg:CarPark .
+
+entity:car_park_way_712358748 a thkg:CarPark .
+
+entity:car_park_way_715441874 a thkg:CarPark .
+
+entity:car_park_way_73879483 a thkg:CarPark .
+
+entity:car_park_way_73879499 a thkg:CarPark .
+
+entity:car_park_way_768801592 a thkg:CarPark .
+
+entity:car_park_way_836713129 a thkg:CarPark .
+
+entity:car_park_way_87526644 a thkg:CarPark .
+
+entity:car_park_way_87526650 a thkg:CarPark .
+
+entity:car_park_way_88073998 a thkg:CarPark .
+
+entity:car_park_way_88222372 a thkg:CarPark .
+
+entity:car_park_way_88222373 a thkg:CarPark .
+
+entity:car_park_way_902569772 a thkg:CarPark .
+
+entity:car_park_way_904706295 a thkg:CarPark .
+
+entity:car_park_way_908011727 a thkg:CarPark .
+
+entity:car_park_way_913995325 a thkg:CarPark .
+
+entity:car_park_way_914173139 a thkg:CarPark .
+
+entity:car_park_way_914196531 a thkg:CarPark .
+
+entity:car_park_way_914196532 a thkg:CarPark .
+
+entity:car_park_way_914206545 a thkg:CarPark .
+
+entity:car_park_way_914262112 a thkg:CarPark .
+
+entity:car_park_way_914453331 a thkg:CarPark .
+
+entity:car_park_way_914453332 a thkg:CarPark .
+
+entity:car_park_way_914453333 a thkg:CarPark .
+
+entity:car_park_way_914453334 a thkg:CarPark .
+
+entity:car_park_way_914453335 a thkg:CarPark .
+
+entity:car_park_way_914453336 a thkg:CarPark .
+
+entity:car_park_way_914453337 a thkg:CarPark .
+
+entity:car_park_way_92289738 a thkg:CarPark .
+
+entity:car_park_way_930697105 a thkg:CarPark .
+
+entity:car_park_way_954905945 a thkg:CarPark .
+
+entity:car_park_way_95616969 a thkg:CarPark .
+
+entity:car_park_way_96562447 a thkg:CarPark .
+
+entity:car_park_way_98184588 a thkg:CarPark .
+
+entity:car_park_node_14196412318 a thkg:CarPark .
+
+entity:car_park_node_4356462449 a thkg:CarPark .
+
+entity:car_park_way_1091276207 a thkg:CarPark .
+
+entity:car_park_way_1091276210 a thkg:CarPark .
+
+entity:car_park_way_1103149923 a thkg:CarPark .
+
+entity:car_park_way_1103184737 a thkg:CarPark .
+
+entity:car_park_way_1190587754 a thkg:CarPark .
+
+entity:car_park_way_1208887160 a thkg:CarPark .
+
+entity:car_park_way_123981885 a thkg:CarPark .
+
+entity:car_park_way_1246264568 a thkg:CarPark .
+
+entity:car_park_way_1247020984 a thkg:CarPark .
+
+entity:car_park_way_129475937 a thkg:CarPark .
+
+entity:car_park_way_1310431204 a thkg:CarPark .
+
+entity:car_park_way_138618840 a thkg:CarPark .
+
+entity:car_park_way_1560456116 a thkg:CarPark .
+
+entity:car_park_way_1560456118 a thkg:CarPark .
+
+entity:car_park_way_172750448 a thkg:CarPark .
+
+entity:car_park_way_228406845 a thkg:CarPark .
+
+entity:car_park_way_228895371 a thkg:CarPark .
+
+entity:car_park_way_230751468 a thkg:CarPark .
+
+entity:car_park_way_230751469 a thkg:CarPark .
+
+entity:car_park_way_230751470 a thkg:CarPark .
+
+entity:car_park_way_236310811 a thkg:CarPark .
+
+entity:car_park_way_26653177 a thkg:CarPark .
+
+entity:car_park_way_27217071 a thkg:CarPark .
+
+entity:car_park_way_27217073 a thkg:CarPark .
+
+entity:car_park_way_28175644 a thkg:CarPark .
+
+entity:car_park_way_291747844 a thkg:CarPark .
+
+entity:car_park_way_438259080 a thkg:CarPark .
+
+entity:car_park_way_677073831 a thkg:CarPark .
+
+entity:car_park_way_677073839 a thkg:CarPark .
+
+entity:car_park_way_71335747 a thkg:CarPark .
+
+entity:car_park_way_71335748 a thkg:CarPark .
+
+entity:car_park_way_71335750 a thkg:CarPark .
+
+entity:car_park_way_745185222 a thkg:CarPark .
+
+entity:car_park_way_84171838 a thkg:CarPark .
+
+entity:car_park_way_84648072 a thkg:CarPark .
+
+entity:car_park_way_88059930 a thkg:CarPark .
+
+entity:car_park_way_90830992 a thkg:CarPark .
+
+entity:car_park_node_333791380 a thkg:CarPark .
+
+entity:car_park_way_1086448327 a thkg:CarPark .
+
+entity:car_park_way_1124150654 a thkg:CarPark .
+
+entity:car_park_way_1124293956 a thkg:CarPark .
+
+entity:car_park_way_1124293958 a thkg:CarPark .
+
+entity:car_park_way_1124293960 a thkg:CarPark .
+
+entity:car_park_way_1529034598 a thkg:CarPark .
+
+entity:car_park_way_1529742751 a thkg:CarPark .
+
+entity:car_park_way_1544561912 a thkg:CarPark .
+
+entity:car_park_way_160080079 a thkg:CarPark .
+
+entity:car_park_way_203774862 a thkg:CarPark .
+
+entity:car_park_way_482334440 a thkg:CarPark .
+
+entity:car_park_way_482334441 a thkg:CarPark .
+
+entity:car_park_way_659768888 a thkg:CarPark .
+
+entity:car_park_way_659778585 a thkg:CarPark .
+
+entity:car_park_way_659778586 a thkg:CarPark .
+
+entity:car_park_way_715516641 a thkg:CarPark .
+
+entity:car_park_way_907693536 a thkg:CarPark .
+
+entity:car_park_way_96586128 a thkg:CarPark .
+

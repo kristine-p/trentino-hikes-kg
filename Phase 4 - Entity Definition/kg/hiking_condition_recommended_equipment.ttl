@@ -1,0 +1,95 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:hiking_condition_freezing_on_trail a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Gloves,
+        entity:equipment_Warm_hat,
+        entity:equipment_Warm_mid-layer .
+
+entity:hiking_condition_hot_day a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Sun_hat,
+        entity:equipment_Water .
+
+entity:hiking_condition_rain_likely a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Backpack_cover,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:hiking_condition_recent_heavy_rain a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Gaiters,
+        entity:equipment_Hiking_boots,
+        entity:equipment_Spare_socks,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:hiking_condition_snow_on_ground a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Gaiters,
+        entity:equipment_Hiking_boots,
+        entity:equipment_Microspikes,
+        entity:equipment_Trekking_poles .
+
+entity:hiking_condition_snow_on_trail a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Microspikes,
+        entity:equipment_Trekking_poles .
+
+entity:hiking_condition_spring_autumn_clothing a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Base_layer,
+        entity:equipment_Gloves,
+        entity:equipment_Head_torch,
+        entity:equipment_Warm_hat,
+        entity:equipment_Warm_mid-layer .
+
+entity:hiking_condition_strong_wind a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:hiking_condition_summer_clothing a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Base_layer,
+        entity:equipment_Sun_cream,
+        entity:equipment_Sun_hat,
+        entity:equipment_Sunglasses,
+        entity:equipment_Warm_mid-layer,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:hiking_condition_valley_frost a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Gloves,
+        entity:equipment_Warm_mid-layer .
+
+entity:hiking_condition_winter_clothing a thkg:HikingCondition ;
+    thkg:has_recommended_equipment entity:equipment_Base_layer,
+        entity:equipment_Gloves,
+        entity:equipment_Sun_cream,
+        entity:equipment_Sunglasses,
+        entity:equipment_Warm_hat,
+        entity:equipment_Warm_mid-layer,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:equipment_Backpack_cover a thkg:Equipment .
+
+entity:equipment_Head_torch a thkg:Equipment .
+
+entity:equipment_Spare_socks a thkg:Equipment .
+
+entity:equipment_Water a thkg:Equipment .
+
+entity:equipment_Gaiters a thkg:Equipment .
+
+entity:equipment_Hiking_boots a thkg:Equipment .
+
+entity:equipment_Microspikes a thkg:Equipment .
+
+entity:equipment_Sun_cream a thkg:Equipment .
+
+entity:equipment_Sun_hat a thkg:Equipment .
+
+entity:equipment_Sunglasses a thkg:Equipment .
+
+entity:equipment_Trekking_poles a thkg:Equipment .
+
+entity:equipment_Base_layer a thkg:Equipment .
+
+entity:equipment_Warm_hat a thkg:Equipment .
+
+entity:equipment_Gloves a thkg:Equipment .
+
+entity:equipment_Warm_mid-layer a thkg:Equipment .
+
+entity:equipment_Waterproof_and_windproof_jacket a thkg:Equipment .
+

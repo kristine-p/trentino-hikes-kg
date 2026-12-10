@@ -1,0 +1,179 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:lift_way_102637383 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_04943-11_32942 .
+
+entity:lift_way_1464345944 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_49664-11_75123 .
+
+entity:lift_way_151422774 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_47256-11_86847 .
+
+entity:lift_way_151641974 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_43370-11_66437 .
+
+entity:lift_way_181081515 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_38379-10_63118 .
+
+entity:lift_way_186202676 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_05049-11_31729 .
+
+entity:lift_way_241114324 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_05318-10_51355 .
+
+entity:lift_way_243640141 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_17450-10_79997 .
+
+entity:lift_way_25389158 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_22492-11_12283 .
+
+entity:lift_way_25626086 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_34472-11_55901 .
+
+entity:lift_way_25706901 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_22608-10_80117 .
+
+entity:lift_way_25916955 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_39084-11_78011 .
+
+entity:lift_way_25916965 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_34472-11_55901 .
+
+entity:lift_way_27175778 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_24923-10_81410 .
+
+entity:lift_way_27175791 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_24923-10_81410 .
+
+entity:lift_way_27242879 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_16735-10_78645 .
+
+entity:lift_way_28461145 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_49664-11_75123 .
+
+entity:lift_way_28461146 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_49664-11_75123 .
+
+entity:lift_way_29496041 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_35116-11_54512 .
+
+entity:lift_way_30791793 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_43370-11_66437 .
+
+entity:lift_way_30792512 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_43370-11_66437 .
+
+entity:lift_way_31749384 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_40425-11_60922,
+        entity:trailhead_TH-46_40456-11_60828 .
+
+entity:lift_way_32873521 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_22002-10_58493 .
+
+entity:lift_way_36662977 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_15792-10_95375 .
+
+entity:lift_way_36969823 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_38039-10_65946 .
+
+entity:lift_way_39275727 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_26470-11_83307 .
+
+entity:lift_way_40841293 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_05049-11_31729 .
+
+entity:lift_way_42445779 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_27408-10_82354 .
+
+entity:lift_way_4702284 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_50028-11_80775 .
+
+entity:lift_way_47404565 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_24923-10_81410 .
+
+entity:lift_way_47405266 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_21966-10_88902 .
+
+entity:lift_way_47704960 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-45_87645-11_20337 .
+
+entity:lift_way_49357314 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_44542-11_77176 .
+
+entity:lift_way_50823787 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-45_87645-11_20337 .
+
+entity:lift_way_52302205 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_23929-10_58087 .
+
+entity:lift_way_66087775 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_02680-11_05896 .
+
+entity:lift_way_908011728 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_30241-10_80885 .
+
+entity:lift_way_93670033 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_02680-11_05896 .
+
+entity:lift_way_94364358 a thkg:Lift ;
+    thkg:has_trailhead_at_top entity:trailhead_TH-46_30241-10_80885 .
+
+entity:trailhead_TH-46_04943-11_32942 a thkg:Trailhead .
+
+entity:trailhead_TH-46_05318-10_51355 a thkg:Trailhead .
+
+entity:trailhead_TH-46_15792-10_95375 a thkg:Trailhead .
+
+entity:trailhead_TH-46_16735-10_78645 a thkg:Trailhead .
+
+entity:trailhead_TH-46_17450-10_79997 a thkg:Trailhead .
+
+entity:trailhead_TH-46_21966-10_88902 a thkg:Trailhead .
+
+entity:trailhead_TH-46_22002-10_58493 a thkg:Trailhead .
+
+entity:trailhead_TH-46_22492-11_12283 a thkg:Trailhead .
+
+entity:trailhead_TH-46_22608-10_80117 a thkg:Trailhead .
+
+entity:trailhead_TH-46_23929-10_58087 a thkg:Trailhead .
+
+entity:trailhead_TH-46_26470-11_83307 a thkg:Trailhead .
+
+entity:trailhead_TH-46_27408-10_82354 a thkg:Trailhead .
+
+entity:trailhead_TH-46_35116-11_54512 a thkg:Trailhead .
+
+entity:trailhead_TH-46_38039-10_65946 a thkg:Trailhead .
+
+entity:trailhead_TH-46_38379-10_63118 a thkg:Trailhead .
+
+entity:trailhead_TH-46_39084-11_78011 a thkg:Trailhead .
+
+entity:trailhead_TH-46_40425-11_60922 a thkg:Trailhead .
+
+entity:trailhead_TH-46_40456-11_60828 a thkg:Trailhead .
+
+entity:trailhead_TH-46_44542-11_77176 a thkg:Trailhead .
+
+entity:trailhead_TH-46_47256-11_86847 a thkg:Trailhead .
+
+entity:trailhead_TH-46_50028-11_80775 a thkg:Trailhead .
+
+entity:trailhead_TH-45_87645-11_20337 a thkg:Trailhead .
+
+entity:trailhead_TH-46_02680-11_05896 a thkg:Trailhead .
+
+entity:trailhead_TH-46_05049-11_31729 a thkg:Trailhead .
+
+entity:trailhead_TH-46_30241-10_80885 a thkg:Trailhead .
+
+entity:trailhead_TH-46_34472-11_55901 a thkg:Trailhead .
+
+entity:trailhead_TH-46_24923-10_81410 a thkg:Trailhead .
+
+entity:trailhead_TH-46_43370-11_66437 a thkg:Trailhead .
+
+entity:trailhead_TH-46_49664-11_75123 a thkg:Trailhead .
+

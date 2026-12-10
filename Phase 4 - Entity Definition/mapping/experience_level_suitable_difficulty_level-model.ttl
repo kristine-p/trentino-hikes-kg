@@ -1,0 +1,367 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9g4ajuix1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "experience_level_suitable_difficulty_level.csv" ;
+	km-dev:modelPublicationTime "1796911484882"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"suitable_difficulty_level\"}],[{\"columnName\":\"name\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"target_iri\"}],[{\"columnName\":\"iri\"}]]" ;
+	km-dev:hasModelLabel "experience_level_suitable_difficulty_level.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#experience_level_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"name\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"suitable_difficulty_level\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"target_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#difficulty_level_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"suitable_difficulty_level\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"suitable_difficulty_level\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:ExperienceLevel1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"target_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:DifficultyLevel1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_suitable_difficulty_level\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#DifficultyLevel\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#ExperienceLevel\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_f89efe80-3183-5473-b5e9-726b7fa64375 a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_f89efe80-3183-5473-b5e9-726b7fa64375 .
+
+km-dev:TriplesMap_f89efe80-3183-5473-b5e9-726b7fa64375 km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix2 rr:tableName "experience_level_suitable_difficulty_level.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix2 .
+
+km-dev:TriplesMap_f89efe80-3183-5473-b5e9-726b7fa64375 rr:logicalTable _:node1k9g4ajuix2 ;
+	rr:subjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix3 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#ExperienceLevel1" ;
+	rr:class thkg:ExperienceLevel ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_e2399a9a-9cc3-536c-82d3-fcff80b10ead rr:predicate thkg:has_suitable_difficulty_level .
+
+km-dev:RefObjectMap_ef2f239e-bae5-5b4a-af70-1bb33b3d10b6 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_076397a3-0ea8-550a-8e0b-66e3af5fb2c1 ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasObjectMap km-dev:RefObjectMap_ef2f239e-bae5-5b4a-af70-1bb33b3d10b6 .
+
+km-dev:PredicateObjectMap_e2399a9a-9cc3-536c-82d3-fcff80b10ead rr:objectMap km-dev:RefObjectMap_ef2f239e-bae5-5b4a-af70-1bb33b3d10b6 .
+
+km-dev:TriplesMap_f89efe80-3183-5473-b5e9-726b7fa64375 rr:predicateObjectMap km-dev:PredicateObjectMap_e2399a9a-9cc3-536c-82d3-fcff80b10ead .
+
+km-dev:PredicateObjectMap_e2399a9a-9cc3-536c-82d3-fcff80b10ead a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_e2399a9a-9cc3-536c-82d3-fcff80b10ead .
+
+km-dev:TriplesMap_076397a3-0ea8-550a-8e0b-66e3af5fb2c1 a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_076397a3-0ea8-550a-8e0b-66e3af5fb2c1 .
+
+km-dev:TriplesMap_076397a3-0ea8-550a-8e0b-66e3af5fb2c1 km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix4 rr:tableName "experience_level_suitable_difficulty_level.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix4 .
+
+km-dev:TriplesMap_076397a3-0ea8-550a-8e0b-66e3af5fb2c1 rr:logicalTable _:node1k9g4ajuix4 ;
+	rr:subjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix5 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#DifficultyLevel1" ;
+	rr:class thkg:DifficultyLevel ;
+	rr:template "{target_iri}" .

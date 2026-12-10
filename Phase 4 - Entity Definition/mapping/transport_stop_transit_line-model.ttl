@@ -1,0 +1,367 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9g4ajuix1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "transport_stop_transit_line.csv" ;
+	km-dev:modelPublicationTime "1796911484882"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"transit_line\"}],[{\"columnName\":\"gtfs_id\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"target_iri\"}],[{\"columnName\":\"iri\"}]]" ;
+	km-dev:hasModelLabel "transport_stop_transit_line.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"gtfs_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#transport_stop_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"gtfs_id\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"gtfs_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"transit_line\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"target_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#transit_line_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"transit_line\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"transit_line\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransportStop\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TransportStop\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:TransportStop1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"target_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransitLine\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#TransitLine1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#TransitLine\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#TransitLine1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:TransitLine1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#TransitLine1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_transit_line\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#TransitLine\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#TransportStop1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#TransportStop\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_d2410f97-fc6c-5051-89c4-778d38b0d98f a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_d2410f97-fc6c-5051-89c4-778d38b0d98f .
+
+km-dev:TriplesMap_d2410f97-fc6c-5051-89c4-778d38b0d98f km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix2 rr:tableName "transport_stop_transit_line.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix2 .
+
+km-dev:TriplesMap_d2410f97-fc6c-5051-89c4-778d38b0d98f rr:logicalTable _:node1k9g4ajuix2 ;
+	rr:subjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix3 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#TransportStop1" ;
+	rr:class thkg:TransportStop ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_704d9f30-cfa7-5f51-bc5d-f618189f3a96 rr:predicate thkg:has_transit_line .
+
+km-dev:RefObjectMap_3aab2988-9b5c-5035-ad9d-3beb5b47910d a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_baf6fb52-0591-5d64-b842-a6537d65b9d1 ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasObjectMap km-dev:RefObjectMap_3aab2988-9b5c-5035-ad9d-3beb5b47910d .
+
+km-dev:PredicateObjectMap_704d9f30-cfa7-5f51-bc5d-f618189f3a96 rr:objectMap km-dev:RefObjectMap_3aab2988-9b5c-5035-ad9d-3beb5b47910d .
+
+km-dev:TriplesMap_d2410f97-fc6c-5051-89c4-778d38b0d98f rr:predicateObjectMap km-dev:PredicateObjectMap_704d9f30-cfa7-5f51-bc5d-f618189f3a96 .
+
+km-dev:PredicateObjectMap_704d9f30-cfa7-5f51-bc5d-f618189f3a96 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_704d9f30-cfa7-5f51-bc5d-f618189f3a96 .
+
+km-dev:TriplesMap_baf6fb52-0591-5d64-b842-a6537d65b9d1 a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_baf6fb52-0591-5d64-b842-a6537d65b9d1 .
+
+km-dev:TriplesMap_baf6fb52-0591-5d64-b842-a6537d65b9d1 km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix4 rr:tableName "transport_stop_transit_line.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix4 .
+
+km-dev:TriplesMap_baf6fb52-0591-5d64-b842-a6537d65b9d1 rr:logicalTable _:node1k9g4ajuix4 ;
+	rr:subjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix5 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#TransitLine1" ;
+	rr:class thkg:TransitLine ;
+	rr:template "{target_iri}" .

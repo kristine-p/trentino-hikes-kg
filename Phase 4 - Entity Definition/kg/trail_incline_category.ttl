@@ -1,0 +1,1644 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:trail_relation_1028797 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1066067 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1066069 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1066070 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1066072 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1082886 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1084813 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1101171 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1101172 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1101173 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1104555 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1104556 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1104557 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1104559 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1104560 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1113051 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1114897 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1115956 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1115957 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1115959 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1119168 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1130723 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1130745 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1130764 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1130765 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1141649 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1144001 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1144089 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1144091 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1144094 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1151142 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1152957 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1164559 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1168037 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1168050 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1168054 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1169757 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1170251 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1172242 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1205614 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1215000 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_12740318 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_12818603 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_12818703 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_129320 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_129332 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_129334 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_136322 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1403435 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_140401 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_140451 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_14046357 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_140464 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_14046407 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_140470 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_140476 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_140480 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_140510 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_14054360 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_14054431 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_140557 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_14056126 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_14056174 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_14056194 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1436889 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_15061379 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_15066038 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1520033 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1524702 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1526195 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1572730 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_158566 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_158983 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_15976024 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1608369 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1608537 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1608538 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_16391483 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_16391484 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_16391716 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_16391717 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1639749 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1649174 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1649182 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1649186 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1649188 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1649190 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1649191 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1649192 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1658583 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1748124 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_1840914 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_190764 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1933426 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1933428 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_193514 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_193515 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1959919 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1982725 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1991065 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1992468 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_1999610 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_1999611 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2027781 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2063656 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2073248 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2077271 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2089060 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2109548 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2119402 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2120149 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2163156 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2168801 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2168804 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2168822 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2168857 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2168865 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2168873 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2168922 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2168928 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2169848 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2169862 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2173982 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2174035 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2174943 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2174945 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2174946 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2174947 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2174948 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2179091 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2179093 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2179094 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2184837 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2186963 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2224048 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2225274 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2225275 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2227233 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2268784 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2271199 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2273150 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2277877 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2279985 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_228016 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2323380 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2330989 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2351809 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2377432 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2417489 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2498220 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2520556 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2579445 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2584187 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2584189 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2584190 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2585526 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2585527 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2594878 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2726096 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2728333 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2729854 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2737281 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2800194 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2800685 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2800686 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2812869 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2812871 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2812873 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2812875 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2817223 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_2817224 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_2818747 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_2970284 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_297178 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3059538 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3059701 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3074335 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3089299 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3089322 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3091801 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3091802 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3106019 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3106070 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3106099 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3107255 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3108646 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3117936 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3120062 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_313435 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_313437 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_313455 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_313457 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3155910 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3155911 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3185705 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3186858 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3189512 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3200368 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3200505 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3223324 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3228905 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3228957 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3228958 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3235778 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3258651 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3258754 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3258778 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_325907 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3267351 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3267375 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3267400 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3274481 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3333303 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3333304 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3333312 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3333315 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3333319 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3413542 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3413548 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3415474 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3427656 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3438614 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3438621 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3474772 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3474776 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3476865 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3479001 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3495588 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3528151 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3536484 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_356773 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_357504 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_361132 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3814651 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3881931 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_3881972 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3882360 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3882362 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_388656 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3891805 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3916045 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_3918015 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_3952442 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_4026420 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_4026421 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_4146047 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_4466655 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_4593009 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_4784735 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_5412043 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_5431497 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_5455127 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_5455172 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_5502479 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_5503201 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_5520422 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_593775 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6033913 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6072191 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6207372 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305373 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305377 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305378 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305411 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305895 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6305896 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6308418 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6308419 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6412386 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6431097 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6431159 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6431573 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6432067 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_6432166 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6435064 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6435066 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6447282 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6449921 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6449923 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6553686 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6585138 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6636529 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6636531 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6653064 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6740735 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6897319 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6983310 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_6983311 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_6995190 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7009824 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7012448 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7033747 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7034254 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7034295 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7034585 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7034586 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7035165 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7035348 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7035769 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7041546 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7046894 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7062187 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7062212 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7062227 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7062235 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7062560 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7062595 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7064261 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7064274 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7064333 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7065285 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7065312 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7065605 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7065645 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7065667 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7066114 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7066171 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7066262 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7066322 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7067880 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7067883 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7069186 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7069517 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7075309 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7075310 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7075342 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7077845 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7078910 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7079038 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7079059 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7079136 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7080419 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7081742 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7081803 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7081859 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7081918 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7081948 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7082948 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7083381 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7083729 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7083918 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7084098 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7084221 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7084262 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7098785 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7102971 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7103863 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7130176 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7131928 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7131993 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7132914 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7132936 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7132938 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7134359 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7134436 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7135283 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7135341 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7135376 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7135443 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7141957 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7142001 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7142034 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7142143 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7146982 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7151770 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7151956 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7158293 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7158294 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7161958 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7161968 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7163774 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7163855 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7172701 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7177042 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7177077 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7182319 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7186608 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7186616 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7186675 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7186805 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7187817 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7187820 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7191512 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7191554 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7191573 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7191637 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7193841 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7200775 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7200800 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7200816 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7204036 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7205545 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7206204 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7206238 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7208030 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7208037 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7212200 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7220006 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7220116 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7221018 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7221853 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7221865 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7222443 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7224437 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7224601 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7224935 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7225188 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7225430 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7225503 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7233541 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7260985 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7263593 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7274582 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7274587 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7289718 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7289913 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7289938 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7289949 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7296387 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7298050 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7300916 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7300926 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7300977 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7302362 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7302379 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7302482 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7302531 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7302554 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7302579 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7308138 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7308142 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7326029 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7338882 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7338930 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7338974 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7340194 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7380639 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7382497 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7383522 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7384108 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7384152 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7385466 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7388192 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7389282 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7391370 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7394243 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7395311 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7395875 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7395889 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7395930 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7396852 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7397183 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7397211 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7397286 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7408441 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7410495 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7410514 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7411760 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7411767 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7413132 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7413148 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413149 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413153 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413159 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413163 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413645 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413672 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7413700 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7415368 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7415393 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7415424 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7415426 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7415428 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7416657 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7417766 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7417787 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7426027 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7426055 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7426087 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7426324 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7428976 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7428977 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7428987 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7429675 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7429694 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7439750 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7439758 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7446682 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7446760 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7449585 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7451519 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7453368 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7454458 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7454855 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7454889 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7456445 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7457555 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7457556 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7458964 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7459929 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7460025 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7461421 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7461510 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7462826 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7472724 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7472738 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7482057 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7487428 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7493387 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7501777 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7508328 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7508862 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7510083 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7510113 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7510145 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7581732 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7583969 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7590934 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7593417 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7621964 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7622091 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7626672 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7634805 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7639055 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7641394 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7641413 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7641485 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7643155 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7643382 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7645809 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7649518 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7651358 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_7651362 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7651403 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7651451 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7651870 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_7658476 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_7815174 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_941586 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_948944 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_949849 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:trail_relation_952176 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_965405 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_steep .
+
+entity:trail_relation_965406 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_moderate .
+
+entity:trail_relation_9959013 a thkg:Trail ;
+    thkg:has_incline_category entity:incline_category_gentle .
+
+entity:incline_category_gentle a thkg:InclineCategory .
+
+entity:incline_category_moderate a thkg:InclineCategory .
+
+entity:incline_category_steep a thkg:InclineCategory .
+

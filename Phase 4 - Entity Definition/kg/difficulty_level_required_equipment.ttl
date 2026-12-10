@@ -1,0 +1,67 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:difficulty_level_E a thkg:DifficultyLevel ;
+    thkg:has_required_equipment entity:equipment_First_aid_kit,
+        entity:equipment_Food,
+        entity:equipment_Hiking_boots,
+        entity:equipment_Map_or_charged_phone,
+        entity:equipment_Small_backpack,
+        entity:equipment_Water,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:difficulty_level_EE a thkg:DifficultyLevel ;
+    thkg:has_required_equipment entity:equipment_First_aid_kit,
+        entity:equipment_Food,
+        entity:equipment_Hiking_boots,
+        entity:equipment_Map_or_charged_phone,
+        entity:equipment_Small_backpack,
+        entity:equipment_Trekking_poles,
+        entity:equipment_Water,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:difficulty_level_EEA a thkg:DifficultyLevel ;
+    thkg:has_required_equipment entity:equipment_First_aid_kit,
+        entity:equipment_Food,
+        entity:equipment_Gloves,
+        entity:equipment_Harness,
+        entity:equipment_Helmet,
+        entity:equipment_Hiking_boots,
+        entity:equipment_Map_or_charged_phone,
+        entity:equipment_Small_backpack,
+        entity:equipment_Trekking_poles,
+        entity:equipment_Via_ferrata_set,
+        entity:equipment_Water,
+        entity:equipment_Waterproof_and_windproof_jacket .
+
+entity:difficulty_level_T a thkg:DifficultyLevel ;
+    thkg:has_required_equipment entity:equipment_Small_backpack,
+        entity:equipment_Sturdy_shoes_with_good_grip,
+        entity:equipment_Water .
+
+entity:equipment_Gloves a thkg:Equipment .
+
+entity:equipment_Harness a thkg:Equipment .
+
+entity:equipment_Helmet a thkg:Equipment .
+
+entity:equipment_Sturdy_shoes_with_good_grip a thkg:Equipment .
+
+entity:equipment_Via_ferrata_set a thkg:Equipment .
+
+entity:equipment_Trekking_poles a thkg:Equipment .
+
+entity:equipment_First_aid_kit a thkg:Equipment .
+
+entity:equipment_Food a thkg:Equipment .
+
+entity:equipment_Hiking_boots a thkg:Equipment .
+
+entity:equipment_Map_or_charged_phone a thkg:Equipment .
+
+entity:equipment_Waterproof_and_windproof_jacket a thkg:Equipment .
+
+entity:equipment_Small_backpack a thkg:Equipment .
+
+entity:equipment_Water a thkg:Equipment .
+
