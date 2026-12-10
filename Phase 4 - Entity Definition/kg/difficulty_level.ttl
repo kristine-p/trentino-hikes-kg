@@ -1,0 +1,23 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:difficulty_level_E a thkg:DifficultyLevel ;
+    thkg:has_cai_code "E" ;
+    thkg:has_description "Mountain trail: wear hiking boots and carry rain protection." ;
+    thkg:has_name "Hiking trail" .
+
+entity:difficulty_level_EE a thkg:DifficultyLevel ;
+    thkg:has_cai_code "EE" ;
+    thkg:has_description "Expert trail: steep or exposed sections, you need to be sure-footed. A helmet is advised on exposed or rocky sections." ;
+    thkg:has_name "Expert hiking trail" .
+
+entity:difficulty_level_EEA a thkg:DifficultyLevel ;
+    thkg:has_cai_code "EEA" ;
+    thkg:has_description "Via ferrata: helmet, harness and via ferrata set are required." ;
+    thkg:has_name "Expert hiking trail with equipment (via ferrata)" .
+
+entity:difficulty_level_T a thkg:DifficultyLevel ;
+    thkg:has_cai_code "T" ;
+    thkg:has_description "Easy path: sturdy shoes with good grip are enough." ;
+    thkg:has_name "Tourist trail" .
+
