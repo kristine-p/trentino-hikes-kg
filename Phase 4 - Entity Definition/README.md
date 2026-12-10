@@ -126,7 +126,8 @@ twice. The example is the pilot, `difficulty_level.csv`.
 
 1. **Import the teleology**: Import → From File →
    `Phase 3 - Knowledge Definition/knowledge/trentino_hikes_kg_teleology.owl`
-   (the teleology, not the knowledge teleontology). Once per Karma session.
+   (the teleology, not the knowledge teleontology). Once per Karma session: after a restart
+   Karma has forgotten it, and the class list in the semantic type dialog shows only `owl:Thing`.
 2. **Import the table**: Import → From File → the CSV. Keep comma, `"`, header row 1,
    data from row 2, UTF-8; set **Rows to import to 0** (all rows; the default stops at 10,000).
 3. **IRI column**: menu of the identifier column → PyTransform, new column `iri`:
@@ -156,6 +157,14 @@ twice. The example is the pilot, `difficulty_level.csv`.
      not in the Commands list on the left; setting the type yourself replaces it.
    - The result is one node per entity with a `uri` link to its IRI column and one link per
      value column; the IRI column itself gives no value.
+   - **Links** (an object property in an etype table, or a link file): make a second IRI
+     column for the target with the target's prefix (an empty cell must give `""`, so that no
+     link is made), give it "uri of Class" with a new node of the target class (e.g.
+     `Municipality1 (add)`), then click the first node → **Add Outgoing Link** → the target
+     node and the property (e.g. `has_municipality`). Karma does not always draw this link
+     itself: without it the two nodes are separate trees and the link is missing in the RDF.
+     Leave the original key column of the target without a type. The target node also gives
+     a type triple for each target (the same as in the target's own table; the merge keeps one).
 5. **Publish**, from the menu next to the worksheet name:
    - Publish → RDF: writes `publish/RDF/<worksheet>.ttl`, useful to look at the triples.
    - Publish → Model, with the graph `http://knowdive.disi.unitn.it/models/<table>` in
