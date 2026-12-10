@@ -39,7 +39,19 @@ Scope: all 32 tables (17 etype tables and 4 link files in `data/cleaned/`, 11 li
   `transport_stop_extra_urban_1`, `equipment_Hiking_boots`,
   `daily_observation_10MS_2026-12-05`, `difficulty_level_EEA`.
 - The original identifier is also kept as a value (`has_osm_id`, `has_cai_code`, ...).
-- A link file gives both IRIs directly from its two columns, without the other table's model.
+- A key of several columns joins its parts with `_`; **empty key parts are left out**.
+  Most weather forecasts have no altitude level:
+  `weather_forecast_022409ae-b6f4-430a-90c4-e1a07423f88b_2026-12-06`, while one with a level is
+  `weather_forecast_14438ac2-9c39-474b-a239-8389a125035f_2026-12-06_1500`.
+- **A link IRI takes the prefix of the target etype** (the range of the property), not the
+  name of the property or column. A link file therefore gives both IRIs directly from its two
+  columns, without the other table's model:
+  - `trailhead_nearby_car_park.csv`: `trailhead_TH-45_71926-10_85554` → `car_park_way_1568788071`
+  - `trail_nearest_snow_station.csv`: `trail_relation_129320` → `weather_station_49VA`
+  - `trail_mountain_area.csv`: `trail_relation_129320` →
+    `forecast_location_73fa7229-c343-4d22-80aa-68f460313c93` (mountain areas are forecast locations)
+  - the same for the link columns of the etype tables, e.g. `difficulty_level` of `trail.csv`
+    → `difficulty_level_EEA`.
 - Literal types follow the ranges in the teleology (`xsd:date`, `xsd:decimal`, ...).
   Empty cells give no triple.
 
@@ -122,9 +134,14 @@ twice. The example is the pilot, `difficulty_level.csv`.
    import re
    return "http://knowdive.disi.unitn.it/entity#difficulty_level_" + re.sub(r"[^A-Za-z0-9_-]", "_", getValue("cai_code"))
    ```
-   For a two-column identifier, join the columns with `_` before the replacement, e.g.
-   `getValue("weather_station") + "_" + getValue("date")`. For a link file, make one IRI
-   column per side, each with the etype of that side (e.g. `trailhead_` and `car_park_`).
+   For a key of several columns, leave out the empty parts and join the rest with `_`:
+   ```python
+   import re
+   key = "_".join(v for v in [getValue("forecast_location"), getValue("date"), getValue("altitude_level")] if v)
+   return "http://knowdive.disi.unitn.it/entity#weather_forecast_" + re.sub(r"[^A-Za-z0-9_-]", "_", key)
+   ```
+   For a link file, make one IRI column per side, each with the prefix of the etype of that
+   side (e.g. `trailhead_` and `car_park_`; see the IRI rules above).
 4. **Semantic types**: click the dot above each column (or column menu → Set Semantic Type).
    - The IRI column: row "uri of Class" → Edit → the class, e.g. `DifficultyLevel`
      (it appears as `DifficultyLevel1 (add)` the first time). Tick the row and Primary, Save.
@@ -171,10 +188,14 @@ The check, on the merged KG, against the teleology:
 - **errors** (exit status 1): a class or property not in the teleology; a subject outside the
   entity namespace or with other characters in its local name; an entity with more than one
   type; a value whose datatype differs from the range; an empty value; an object property
-  pointing outside the entity namespace or at an entity of another type than the range;
-  a subject outside the domain; more than one value for a functional property;
-- **warnings**: a link to or from an entity without a type, i.e. whose etype table is not
-  mapped yet. They should disappear once all tables are mapped.
+  pointing outside the entity namespace, at an IRI without the prefix of its range, or at an
+  entity of another type than the range; a subject outside the domain; more than one value
+  for a functional property; an etype table that gives a different number of entities than
+  its CSV has rows (two identifiers that become the same IRI after the replacement, or an
+  empty identifier), or entities without the prefix of the table;
+- **links to or from an entity without a type**: warnings while some tables have no output in
+  `kg/` yet (the script lists them), errors once every table is mapped, since the IRI is then
+  wrong or the entity is missing from its table.
 
 Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
 applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.

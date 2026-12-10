@@ -24,6 +24,7 @@ import argparse
 import csv
 import os
 import platform
+import re
 import subprocess
 import sys
 import tempfile
@@ -106,6 +107,15 @@ def write_turtle(g, path):
         f.write(g.serialize(format="turtle"))
 
 
+def all_tables():
+    return sorted(p.stem for d in DATA_DIRS for p in d.glob("*.csv"))
+
+
+def table_name(cls):
+    """File name of an etype: PointOfInterest -> point_of_interest."""
+    return re.sub(r"(?<!^)(?=[A-Z])", "_", str(cls).split("#")[-1]).lower()
+
+
 def csv_rows(path):
     with open(path, newline="", encoding="utf-8") as f:
         return sum(1 for _ in csv.DictReader(f))
@@ -132,9 +142,13 @@ def load_teleology():
 
 # ---------------------------------------------------------------- check
 
-def check(g):
+def check(g, complete):
+    """Check the merged KG. complete: every table has a model, so a link to or from an entity
+    without a type is an error (a wrong IRI or a missing row), not a table still to be mapped."""
     classes, obj_props, data_props, functional, domain, rng = load_teleology()
     errors, warnings = [], []
+    untyped = errors if complete else warnings
+    later = "" if complete else " (its etype table is not mapped yet?)"
     types = defaultdict(set)
     for s, o in g.subject_objects(RDF.type):
         types[s].add(o)
@@ -172,19 +186,44 @@ def check(g):
                 continue
             if types[o] and rng[p] not in types[o]:
                 errors.append(f"{s} {p} {o}: object of type {sorted(map(str, types[o]))}, range {rng[p]}")
+            prefix = str(ENTITY) + table_name(rng[p]) + "_"
+            if not str(o).startswith(prefix):
+                errors.append(f"{s} {p} {o}: a link IRI takes the prefix of the target etype, {prefix}")
             if not types[o]:
-                warnings.append(f"{p.split('#')[-1]}: object {o} has no type (its etype table is not mapped yet?)")
+                untyped.append(f"{p.split('#')[-1]}: object {o} has no type{later}")
         else:
             errors.append(f"{s}: property {p} is not in the teleology")
             continue
         if types[s] and not types[s] & domain[p]:
             errors.append(f"{s} {p}: subject of type {sorted(map(str, types[s]))}, not in the domain")
         if not types[s]:
-            warnings.append(f"{p.split('#')[-1]}: subject {s} has no type (its etype table is not mapped yet?)")
+            untyped.append(f"{p.split('#')[-1]}: subject {s} has no type{later}")
     for (s, p), n in per_subject.items():
         if p in functional and n > 1:
             errors.append(f"{s} {p}: {n} values for a functional property")
     return errors, warnings
+
+
+def check_counts(classes):
+    """Each etype table gives one entity per CSV row, with the prefix of its etype: fewer
+    entities mean that two identifiers became the same IRI (or an identifier is empty)."""
+    errors = []
+    for cls in sorted(classes):
+        table = table_name(cls)
+        part = KG / f"{table}.ttl"
+        if not part.exists():
+            continue
+        g = Graph().parse(part, format="turtle")
+        entities = set(g.subjects(RDF.type, cls))
+        rows = csv_rows(find_csv(table))
+        if len(entities) != rows:
+            errors.append(f"{table}: {len(entities)} entities of {cls.split('#')[-1]} for {rows} rows "
+                          f"(identifiers that give the same IRI, or empty identifiers?)")
+        prefix = str(ENTITY) + table + "_"
+        wrong = sorted(str(e) for e in entities if not str(e).startswith(prefix))
+        if wrong:
+            errors.append(f"{table}: {len(wrong)} IRIs without the prefix {prefix}, e.g. {wrong[0]}")
+    return errors
 
 
 def summarise(messages, limit=15):
@@ -231,8 +270,14 @@ def main():
     missing = sorted(set(models) - {p.stem for p in parts})
     if missing:
         print(f"models without output in kg/ (run without --skip-karma): {', '.join(missing)}")
+    unmapped = sorted(set(all_tables()) - {p.stem for p in parts})
+    complete = not unmapped
+    if unmapped:
+        print(f"{len(unmapped)} tables not mapped yet, so links to entities without a type are "
+              f"warnings: {', '.join(unmapped)}")
 
-    errors, warnings = check(merged)
+    errors, warnings = check(merged, complete)
+    errors += check_counts(load_teleology()[0])
     print(f"\ncheck against {TELEOLOGY.relative_to(ROOT)}: {len(errors)} errors, {len(warnings)} warnings")
     if warnings:
         print("warnings:", *summarise(sorted(set(warnings))), sep="\n")
