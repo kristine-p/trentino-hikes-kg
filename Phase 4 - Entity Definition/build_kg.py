@@ -254,11 +254,11 @@ def main():
         if not jar.exists():
             sys.exit(f"karma-offline jar not found: {jar} (set KARMA_OFFLINE_JAR, see README)")
         java = find_java()
-        print(f"{'table':45} {'rows':>7} {'entities':>9} {'triples':>8}")
+        print(f"{'table':45} {'rows':>7} {'typed IRIs':>10} {'triples':>8}")
         for table in args.tables or models:
             g, source = run_karma(table, java, jar)
             entities = len(set(g.subjects(RDF.type)))
-            print(f"{table:45} {csv_rows(source):7} {entities:9} {len(g):8}")
+            print(f"{table:45} {csv_rows(source):7} {entities:10} {len(g):8}")
 
     merged = Graph()
     parts = sorted(p for p in KG.glob("*.ttl") if p != MERGED)
