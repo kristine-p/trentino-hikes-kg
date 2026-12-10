@@ -187,7 +187,8 @@ The check, on the merged KG, against the teleology:
 
 - **errors** (exit status 1): a class or property not in the teleology; a subject outside the
   entity namespace or with other characters in its local name; an entity with more than one
-  type; a value whose datatype differs from the range; an empty value; an object property
+  type; a value whose datatype differs from the range or that is not valid for it (e.g. `1.5` as
+  `xsd:integer`); an empty value; an object property
   pointing outside the entity namespace, at an IRI without the prefix of its range, or at an
   entity of another type than the range; a subject outside the domain; more than one value
   for a functional property; an etype table that gives a different number of entities than

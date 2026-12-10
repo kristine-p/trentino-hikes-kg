@@ -178,6 +178,8 @@ def check(g, complete):
             datatype = o.datatype or XSD.string  # a plain literal is an xsd:string (RDF 1.1)
             if datatype != rng[p]:
                 errors.append(f"{s} {p} {o!r}: datatype {datatype}, teleology range {rng[p]}")
+            elif o.ill_typed:
+                errors.append(f"{s} {p} {o!r}: not a valid {datatype.split('#')[-1]}")
             if str(o) == "":
                 errors.append(f"{s} {p}: empty literal (an empty cell must give no triple)")
         elif p in obj_props:
