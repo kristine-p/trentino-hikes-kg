@@ -1,0 +1,2276 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+entity:lift_way_102637383 a thkg:Lift ;
+    thkg:has_bottom_altitude 1514 ;
+    thkg:has_bottom_latitude 46.058791 ;
+    thkg:has_bottom_longitude 11.321925 ;
+    thkg:has_name "Rigolor" ;
+    thkg:has_osm_id "way/102637383" ;
+    thkg:has_top_altitude 1926 ;
+    thkg:has_top_latitude 46.049811 ;
+    thkg:has_top_longitude 11.32995 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_103118867 a thkg:Lift ;
+    thkg:has_bottom_altitude 1694 ;
+    thkg:has_bottom_latitude 46.142408 ;
+    thkg:has_bottom_longitude 11.010204 ;
+    thkg:has_name "Sant'Antonio" ;
+    thkg:has_osm_id "way/103118867" ;
+    thkg:has_top_altitude 1924 ;
+    thkg:has_top_latitude 46.137039 ;
+    thkg:has_top_longitude 11.023201 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_103537053 a thkg:Lift ;
+    thkg:has_bottom_altitude 1600 ;
+    thkg:has_bottom_latitude 46.267775 ;
+    thkg:has_bottom_longitude 11.778926 ;
+    thkg:has_name "Coston" ;
+    thkg:has_osm_id "way/103537053" ;
+    thkg:has_top_altitude 1980 ;
+    thkg:has_top_latitude 46.264021 ;
+    thkg:has_top_longitude 11.767406 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_103537071 a thkg:Lift ;
+    thkg:has_bottom_altitude 1878 ;
+    thkg:has_bottom_latitude 46.292768 ;
+    thkg:has_bottom_longitude 11.779394 ;
+    thkg:has_name "Ferrari" ;
+    thkg:has_osm_id "way/103537071" ;
+    thkg:has_top_altitude 2019 ;
+    thkg:has_top_latitude 46.293744 ;
+    thkg:has_top_longitude 11.787696 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_103537079 a thkg:Lift ;
+    thkg:has_bottom_altitude 1957 ;
+    thkg:has_bottom_latitude 46.295545 ;
+    thkg:has_bottom_longitude 11.782419 ;
+    thkg:has_name "Cimon" ;
+    thkg:has_osm_id "way/103537079" ;
+    thkg:has_top_altitude 2019 ;
+    thkg:has_top_latitude 46.293773 ;
+    thkg:has_top_longitude 11.788011 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1054631063 a thkg:Lift ;
+    thkg:has_bottom_altitude 2073 ;
+    thkg:has_bottom_latitude 46.45859 ;
+    thkg:has_bottom_longitude 11.863333 ;
+    thkg:has_name "Fedaia-Pian dei Fiacconi" ;
+    thkg:has_osm_id "way/1054631063" ;
+    thkg:has_top_altitude 2625 ;
+    thkg:has_top_latitude 46.445923 ;
+    thkg:has_top_longitude 11.860117 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_1054631065 a thkg:Lift ;
+    thkg:has_bottom_altitude 2054 ;
+    thkg:has_bottom_latitude 46.453457 ;
+    thkg:has_bottom_longitude 11.88847 ;
+    thkg:has_name "Fedaia-Sass del Mul" ;
+    thkg:has_osm_id "way/1054631065" ;
+    thkg:has_top_altitude 2612 ;
+    thkg:has_top_latitude 46.443424 ;
+    thkg:has_top_longitude 11.881303 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1061407840 a thkg:Lift ;
+    thkg:has_bottom_altitude 1546 ;
+    thkg:has_bottom_latitude 46.366306 ;
+    thkg:has_bottom_longitude 11.8334 ;
+    thkg:has_name "Funivia ENEL Lago Cavia" ;
+    thkg:has_osm_id "way/1061407840" ;
+    thkg:has_top_altitude 2092 ;
+    thkg:has_top_latitude 46.361215 ;
+    thkg:has_top_longitude 11.819436 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_106303641 a thkg:Lift ;
+    thkg:has_bottom_altitude 1910 ;
+    thkg:has_bottom_latitude 46.379137 ;
+    thkg:has_bottom_longitude 11.794574 ;
+    thkg:has_name "Gigante" ;
+    thkg:has_osm_id "way/106303641" ;
+    thkg:has_top_altitude 2266 ;
+    thkg:has_top_latitude 46.392183 ;
+    thkg:has_top_longitude 11.801381 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_106303775 a thkg:Lift ;
+    thkg:has_bottom_altitude 2170 ;
+    thkg:has_bottom_latitude 46.391883 ;
+    thkg:has_bottom_longitude 11.800987 ;
+    thkg:has_name "Cima Uomo" ;
+    thkg:has_osm_id "way/106303775" ;
+    thkg:has_top_altitude 2394 ;
+    thkg:has_top_latitude 46.398063 ;
+    thkg:has_top_longitude 11.799236 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_106305159 a thkg:Lift ;
+    thkg:has_bottom_altitude 1874 ;
+    thkg:has_bottom_latitude 46.377407 ;
+    thkg:has_bottom_longitude 11.801874 ;
+    thkg:has_name "Col Margherita" ;
+    thkg:has_osm_id "way/106305159" ;
+    thkg:has_top_altitude 2514 ;
+    thkg:has_top_latitude 46.367617 ;
+    thkg:has_top_longitude 11.793705 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_1219838097 a thkg:Lift ;
+    thkg:has_bottom_altitude 2200 ;
+    thkg:has_bottom_latitude 46.2488 ;
+    thkg:has_bottom_longitude 11.759575 ;
+    thkg:has_name "Cima Tognola" ;
+    thkg:has_osm_id "way/1219838097" ;
+    thkg:has_top_altitude 2341 ;
+    thkg:has_top_latitude 46.251312 ;
+    thkg:has_top_longitude 11.755354 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1252971902 a thkg:Lift ;
+    thkg:has_bottom_altitude 1029 ;
+    thkg:has_bottom_latitude 46.160551 ;
+    thkg:has_bottom_longitude 11.00209 ;
+    thkg:has_name "Baby Express" ;
+    thkg:has_osm_id "way/1252971902" ;
+    thkg:has_top_altitude 1161 ;
+    thkg:has_top_latitude 46.156764 ;
+    thkg:has_top_longitude 11.002517 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_1359798389 a thkg:Lift ;
+    thkg:has_bottom_altitude 583 ;
+    thkg:has_bottom_latitude 46.030549 ;
+    thkg:has_bottom_longitude 10.732757 ;
+    thkg:has_name "Seggiovia Pianezze" ;
+    thkg:has_osm_id "way/1359798389" ;
+    thkg:has_top_altitude 763 ;
+    thkg:has_top_latitude 46.025195 ;
+    thkg:has_top_longitude 10.733187 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1360625135 a thkg:Lift ;
+    thkg:has_bottom_altitude 1860 ;
+    thkg:has_bottom_latitude 46.287866 ;
+    thkg:has_bottom_longitude 10.818599 ;
+    thkg:has_name "Ometto" ;
+    thkg:has_osm_id "way/1360625135" ;
+    thkg:has_top_altitude 2119 ;
+    thkg:has_top_latitude 46.274301 ;
+    thkg:has_top_longitude 10.818974 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1421484785 a thkg:Lift ;
+    thkg:has_bottom_altitude 478 ;
+    thkg:has_bottom_latitude 46.299399 ;
+    thkg:has_bottom_longitude 11.073728 ;
+    thkg:has_name "Funivia delle mele" ;
+    thkg:has_osm_id "way/1421484785" ;
+    thkg:has_top_altitude 559 ;
+    thkg:has_top_latitude 46.298686 ;
+    thkg:has_top_longitude 11.084527 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_145005775 a thkg:Lift ;
+    thkg:has_bottom_altitude 1874 ;
+    thkg:has_bottom_latitude 46.378131 ;
+    thkg:has_bottom_longitude 11.801451 ;
+    thkg:has_name "Del Passo" ;
+    thkg:has_osm_id "way/145005775" ;
+    thkg:has_top_altitude 1932 ;
+    thkg:has_top_latitude 46.380273 ;
+    thkg:has_top_longitude 11.79739 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_145007899 a thkg:Lift ;
+    thkg:has_bottom_altitude 1798 ;
+    thkg:has_bottom_latitude 46.324247 ;
+    thkg:has_bottom_longitude 11.698264 ;
+    thkg:has_name "Fassane - Morea" ;
+    thkg:has_osm_id "way/145007899" ;
+    thkg:has_top_altitude 1965 ;
+    thkg:has_top_latitude 46.331198 ;
+    thkg:has_top_longitude 11.708017 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_145007900 a thkg:Lift ;
+    thkg:has_bottom_altitude 1770 ;
+    thkg:has_bottom_latitude 46.35609 ;
+    thkg:has_bottom_longitude 11.68515 ;
+    thkg:has_name "Piavac" ;
+    thkg:has_osm_id "way/145007900" ;
+    thkg:has_top_altitude 2200 ;
+    thkg:has_top_latitude 46.345431 ;
+    thkg:has_top_longitude 11.692446 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_145010637 a thkg:Lift ;
+    thkg:has_bottom_altitude 1655 ;
+    thkg:has_bottom_latitude 46.340931 ;
+    thkg:has_bottom_longitude 11.578793 ;
+    thkg:has_name "Campo Scuola Gardonè" ;
+    thkg:has_osm_id "way/145010637" ;
+    thkg:has_top_altitude 1721 ;
+    thkg:has_top_latitude 46.341815 ;
+    thkg:has_top_longitude 11.574361 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_1464345944 a thkg:Lift ;
+    thkg:has_bottom_altitude 1414 ;
+    thkg:has_bottom_latitude 46.474492 ;
+    thkg:has_bottom_longitude 11.746699 ;
+    thkg:has_name "Col Rodella" ;
+    thkg:has_osm_id "way/1464345944" ;
+    thkg:has_top_altitude 2485 ;
+    thkg:has_top_latitude 46.495858 ;
+    thkg:has_top_longitude 11.75129 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_1478606378 a thkg:Lift ;
+    thkg:has_bottom_altitude 1176 ;
+    thkg:has_bottom_latitude 45.907196 ;
+    thkg:has_bottom_longitude 11.181144 ;
+    thkg:has_name "Francolini - Sommo Alto" ;
+    thkg:has_osm_id "way/1478606378" ;
+    thkg:has_top_altitude 1639 ;
+    thkg:has_top_latitude 45.887178 ;
+    thkg:has_top_longitude 11.200967 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_1479343518 a thkg:Lift ;
+    thkg:has_bottom_altitude 1164 ;
+    thkg:has_bottom_latitude 46.374137 ;
+    thkg:has_bottom_longitude 11.657893 ;
+    thkg:has_name "Moena-Valbona" ;
+    thkg:has_osm_id "way/1479343518" ;
+    thkg:has_top_altitude 1815 ;
+    thkg:has_top_latitude 46.357804 ;
+    thkg:has_top_longitude 11.684187 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_151422774 a thkg:Lift ;
+    thkg:has_bottom_altitude 1613 ;
+    thkg:has_bottom_latitude 46.495421 ;
+    thkg:has_bottom_longitude 11.874443 ;
+    thkg:has_name "Funifor Arabba - Portavescovo" ;
+    thkg:has_osm_id "way/151422774" ;
+    thkg:has_top_altitude 2478 ;
+    thkg:has_top_latitude 46.473112 ;
+    thkg:has_top_longitude 11.867106 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_151641974 a thkg:Lift ;
+    thkg:has_bottom_altitude 1951 ;
+    thkg:has_bottom_latitude 46.436622 ;
+    thkg:has_bottom_longitude 11.669072 ;
+    thkg:has_name "Camp Scuola Ciampediè" ;
+    thkg:has_osm_id "way/151641974" ;
+    thkg:has_top_altitude 1997 ;
+    thkg:has_top_latitude 46.43375 ;
+    thkg:has_top_longitude 11.666388 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_159499260 a thkg:Lift ;
+    thkg:has_bottom_altitude 1868 ;
+    thkg:has_bottom_latitude 46.240235 ;
+    thkg:has_bottom_longitude 11.758233 ;
+    thkg:has_name "Scandola" ;
+    thkg:has_osm_id "way/159499260" ;
+    thkg:has_top_altitude 2194 ;
+    thkg:has_top_latitude 46.234651 ;
+    thkg:has_top_longitude 11.77353 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_160039474 a thkg:Lift ;
+    thkg:has_bottom_altitude 1870 ;
+    thkg:has_bottom_latitude 46.378789 ;
+    thkg:has_bottom_longitude 11.781032 ;
+    thkg:has_name "Campigol" ;
+    thkg:has_osm_id "way/160039474" ;
+    thkg:has_top_altitude 1978 ;
+    thkg:has_top_latitude 46.383126 ;
+    thkg:has_top_longitude 11.783547 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168485459 a thkg:Lift ;
+    thkg:has_bottom_altitude 1973 ;
+    thkg:has_bottom_latitude 46.370399 ;
+    thkg:has_bottom_longitude 10.66302 ;
+    thkg:has_name "Stavelin" ;
+    thkg:has_osm_id "way/168485459" ;
+    thkg:has_top_altitude 2076 ;
+    thkg:has_top_latitude 46.372871 ;
+    thkg:has_top_longitude 10.661518 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168485461 a thkg:Lift ;
+    thkg:has_bottom_altitude 1410 ;
+    thkg:has_bottom_latitude 46.35548 ;
+    thkg:has_bottom_longitude 10.661577 ;
+    thkg:has_name "Mezoli" ;
+    thkg:has_osm_id "way/168485461" ;
+    thkg:has_top_altitude 1544 ;
+    thkg:has_top_latitude 46.358119 ;
+    thkg:has_top_longitude 10.652418 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168515230 a thkg:Lift ;
+    thkg:has_bottom_altitude 1734 ;
+    thkg:has_bottom_latitude 46.225703 ;
+    thkg:has_bottom_longitude 10.835384 ;
+    thkg:has_name "Spinale II" ;
+    thkg:has_osm_id "way/168515230" ;
+    thkg:has_top_altitude 2097 ;
+    thkg:has_top_latitude 46.223165 ;
+    thkg:has_top_longitude 10.847427 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168643336 a thkg:Lift ;
+    thkg:has_bottom_altitude 1886 ;
+    thkg:has_bottom_latitude 46.172995 ;
+    thkg:has_bottom_longitude 10.813522 ;
+    thkg:has_name "Grual - Monte Grual" ;
+    thkg:has_osm_id "way/168643336" ;
+    thkg:has_top_altitude 1959 ;
+    thkg:has_top_latitude 46.175078 ;
+    thkg:has_top_longitude 10.817199 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168643338 a thkg:Lift ;
+    thkg:has_bottom_altitude 1780 ;
+    thkg:has_bottom_latitude 46.177987 ;
+    thkg:has_bottom_longitude 10.81383 ;
+    thkg:has_name "Malga Grual - Doss del Sabion" ;
+    thkg:has_osm_id "way/168643338" ;
+    thkg:has_top_altitude 2096 ;
+    thkg:has_top_latitude 46.167552 ;
+    thkg:has_top_longitude 10.806536 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168643340 a thkg:Lift ;
+    thkg:has_bottom_altitude 1664 ;
+    thkg:has_bottom_latitude 46.187404 ;
+    thkg:has_bottom_longitude 10.816452 ;
+    thkg:has_name "Puza dai Fò - Monte Grual" ;
+    thkg:has_osm_id "way/168643340" ;
+    thkg:has_top_altitude 1957 ;
+    thkg:has_top_latitude 46.175371 ;
+    thkg:has_top_longitude 10.817095 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_168643341 a thkg:Lift ;
+    thkg:has_bottom_altitude 1887 ;
+    thkg:has_bottom_latitude 46.172584 ;
+    thkg:has_bottom_longitude 10.812552 ;
+    thkg:has_name "Grual - Zapel" ;
+    thkg:has_osm_id "way/168643341" ;
+    thkg:has_top_altitude 1968 ;
+    thkg:has_top_latitude 46.173906 ;
+    thkg:has_top_longitude 10.80799 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_181081515 a thkg:Lift ;
+    thkg:has_bottom_altitude 1997 ;
+    thkg:has_bottom_latitude 46.369845 ;
+    thkg:has_bottom_longitude 10.659598 ;
+    thkg:has_name "Funifor Pejo 3000" ;
+    thkg:has_osm_id "way/181081515" ;
+    thkg:has_top_altitude 2976 ;
+    thkg:has_top_latitude 46.383752 ;
+    thkg:has_top_longitude 10.631409 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_184435033 a thkg:Lift ;
+    thkg:has_bottom_altitude 1449 ;
+    thkg:has_bottom_latitude 46.046777 ;
+    thkg:has_bottom_longitude 11.067718 ;
+    thkg:has_name "Montesel" ;
+    thkg:has_osm_id "way/184435033" ;
+    thkg:has_top_altitude 1722 ;
+    thkg:has_top_latitude 46.038894 ;
+    thkg:has_top_longitude 11.066027 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_186202676 a thkg:Lift ;
+    thkg:has_bottom_altitude 1771 ;
+    thkg:has_bottom_latitude 46.050452 ;
+    thkg:has_bottom_longitude 11.317067 ;
+    thkg:has_name "Rifugio" ;
+    thkg:has_osm_id "way/186202676" ;
+    thkg:has_top_altitude 1821 ;
+    thkg:has_top_latitude 46.048722 ;
+    thkg:has_top_longitude 11.318884 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199230088 a thkg:Lift ;
+    thkg:has_bottom_altitude 1855 ;
+    thkg:has_bottom_latitude 46.331832 ;
+    thkg:has_bottom_longitude 11.700585 ;
+    thkg:has_name "Campo - Le Cune" ;
+    thkg:has_osm_id "way/199230088" ;
+    thkg:has_top_altitude 2214 ;
+    thkg:has_top_latitude 46.3438 ;
+    thkg:has_top_longitude 11.694246 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199275482 a thkg:Lift ;
+    thkg:has_bottom_altitude 1855 ;
+    thkg:has_bottom_latitude 46.331777 ;
+    thkg:has_bottom_longitude 11.70086 ;
+    thkg:has_name "Campo - Lasté" ;
+    thkg:has_osm_id "way/199275482" ;
+    thkg:has_top_altitude 2338 ;
+    thkg:has_top_latitude 46.344898 ;
+    thkg:has_top_longitude 11.721089 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199275485 a thkg:Lift ;
+    thkg:has_bottom_altitude 1370 ;
+    thkg:has_bottom_latitude 46.368094 ;
+    thkg:has_bottom_longitude 11.687783 ;
+    thkg:has_name "Ronchi - Valbona" ;
+    thkg:has_osm_id "way/199275485" ;
+    thkg:has_top_altitude 1820 ;
+    thkg:has_top_latitude 46.357862 ;
+    thkg:has_top_longitude 11.684897 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_199513824 a thkg:Lift ;
+    thkg:has_bottom_altitude 1892 ;
+    thkg:has_bottom_latitude 46.25033 ;
+    thkg:has_bottom_longitude 11.493673 ;
+    thkg:has_name "Costabella" ;
+    thkg:has_osm_id "way/199513824" ;
+    thkg:has_top_altitude 2223 ;
+    thkg:has_top_latitude 46.242271 ;
+    thkg:has_top_longitude 11.503145 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199513826 a thkg:Lift ;
+    thkg:has_bottom_altitude 2010 ;
+    thkg:has_bottom_latitude 46.250986 ;
+    thkg:has_bottom_longitude 11.503108 ;
+    thkg:has_name "Lagorai" ;
+    thkg:has_osm_id "way/199513826" ;
+    thkg:has_top_altitude 2224 ;
+    thkg:has_top_latitude 46.242602 ;
+    thkg:has_top_longitude 11.503848 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199513830 a thkg:Lift ;
+    thkg:has_bottom_altitude 1761 ;
+    thkg:has_bottom_latitude 46.247221 ;
+    thkg:has_bottom_longitude 11.488407 ;
+    thkg:has_name "Prà Fiori" ;
+    thkg:has_osm_id "way/199513830" ;
+    thkg:has_top_altitude 2250 ;
+    thkg:has_top_latitude 46.234494 ;
+    thkg:has_top_longitude 11.499807 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_199518475 a thkg:Lift ;
+    thkg:has_bottom_altitude 1552 ;
+    thkg:has_bottom_latitude 46.313215 ;
+    thkg:has_bottom_longitude 11.688036 ;
+    thkg:has_name "Castelir - Fassane" ;
+    thkg:has_osm_id "way/199518475" ;
+    thkg:has_top_altitude 1798 ;
+    thkg:has_top_latitude 46.324247 ;
+    thkg:has_top_longitude 11.698264 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_199518476 a thkg:Lift ;
+    thkg:has_bottom_altitude 1820 ;
+    thkg:has_bottom_latitude 46.357862 ;
+    thkg:has_bottom_longitude 11.684897 ;
+    thkg:has_name "Valbona - Le Cune" ;
+    thkg:has_osm_id "way/199518476" ;
+    thkg:has_top_altitude 2197 ;
+    thkg:has_top_latitude 46.346083 ;
+    thkg:has_top_longitude 11.693501 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_223679392 a thkg:Lift ;
+    thkg:has_bottom_altitude 1509 ;
+    thkg:has_bottom_latitude 46.218806 ;
+    thkg:has_bottom_longitude 10.821887 ;
+    thkg:has_name "Pinzolo Campiglio express III" ;
+    thkg:has_osm_id "way/223679392" ;
+    thkg:has_top_altitude 1756 ;
+    thkg:has_top_latitude 46.228124 ;
+    thkg:has_top_longitude 10.815142 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_223679396 a thkg:Lift ;
+    thkg:has_bottom_altitude 1145 ;
+    thkg:has_bottom_latitude 46.197731 ;
+    thkg:has_bottom_longitude 10.819762 ;
+    thkg:has_name "Pinzolo Campiglio express II" ;
+    thkg:has_osm_id "way/223679396" ;
+    thkg:has_top_altitude 1510 ;
+    thkg:has_top_latitude 46.218776 ;
+    thkg:has_top_longitude 10.82189 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_23121768 a thkg:Lift ;
+    thkg:has_bottom_altitude 1514 ;
+    thkg:has_bottom_latitude 46.228409 ;
+    thkg:has_bottom_longitude 10.829422 ;
+    thkg:has_name "Spinale Express" ;
+    thkg:has_osm_id "way/23121768" ;
+    thkg:has_top_altitude 2099 ;
+    thkg:has_top_latitude 46.223238 ;
+    thkg:has_top_longitude 10.84778 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_23450262 a thkg:Lift ;
+    thkg:has_bottom_altitude 1407 ;
+    thkg:has_bottom_latitude 46.254972 ;
+    thkg:has_bottom_longitude 11.798818 ;
+    thkg:has_name "Tognola" ;
+    thkg:has_osm_id "way/23450262" ;
+    thkg:has_top_altitude 2139 ;
+    thkg:has_top_latitude 46.24163 ;
+    thkg:has_top_longitude 11.77744 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_23450264 a thkg:Lift ;
+    thkg:has_bottom_altitude 1922 ;
+    thkg:has_bottom_latitude 46.24639 ;
+    thkg:has_bottom_longitude 11.773455 ;
+    thkg:has_name "Rododendro" ;
+    thkg:has_osm_id "way/23450264" ;
+    thkg:has_top_altitude 2138 ;
+    thkg:has_top_latitude 46.241281 ;
+    thkg:has_top_longitude 11.777124 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_241114324 a thkg:Lift ;
+    thkg:has_bottom_altitude 1273 ;
+    thkg:has_bottom_latitude 46.007755 ;
+    thkg:has_bottom_longitude 10.5118 ;
+    thkg:has_name "Funivia Boazzo" ;
+    thkg:has_osm_id "way/241114324" ;
+    thkg:has_top_altitude 1792 ;
+    thkg:has_top_latitude 46.05336 ;
+    thkg:has_top_longitude 10.514021 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_242496883 a thkg:Lift ;
+    thkg:has_bottom_altitude 1145 ;
+    thkg:has_bottom_latitude 46.19772 ;
+    thkg:has_bottom_longitude 10.819757 ;
+    thkg:has_name "Pinzolo Campiglio express I" ;
+    thkg:has_osm_id "way/242496883" ;
+    thkg:has_top_altitude 1660 ;
+    thkg:has_top_latitude 46.187701 ;
+    thkg:has_top_longitude 10.817048 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_24310196 a thkg:Lift ;
+    thkg:has_bottom_altitude 1728 ;
+    thkg:has_bottom_latitude 46.490651 ;
+    thkg:has_bottom_longitude 11.782941 ;
+    thkg:has_name "Pian Frataces - Gherdecia" ;
+    thkg:has_osm_id "way/24310196" ;
+    thkg:has_top_altitude 2203 ;
+    thkg:has_top_latitude 46.482231 ;
+    thkg:has_top_longitude 11.804955 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_24310198 a thkg:Lift ;
+    thkg:has_bottom_altitude 2149 ;
+    thkg:has_bottom_latitude 46.482289 ;
+    thkg:has_bottom_longitude 11.801434 ;
+    thkg:has_name "Sass Becè" ;
+    thkg:has_osm_id "way/24310198" ;
+    thkg:has_top_altitude 2418 ;
+    thkg:has_top_latitude 46.478273 ;
+    thkg:has_top_longitude 11.81225 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_243640141 a thkg:Lift ;
+    thkg:has_bottom_altitude 850 ;
+    thkg:has_bottom_latitude 46.176295 ;
+    thkg:has_bottom_longitude 10.770822 ;
+    thkg:has_name "Tulot - Malga Cioca" ;
+    thkg:has_osm_id "way/243640141" ;
+    thkg:has_top_altitude 1727 ;
+    thkg:has_top_latitude 46.173691 ;
+    thkg:has_top_longitude 10.800318 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_25389158 a thkg:Lift ;
+    thkg:has_bottom_altitude 254 ;
+    thkg:has_bottom_latitude 46.218567 ;
+    thkg:has_bottom_longitude 11.118857 ;
+    thkg:has_name "Mezzocorona - Monte" ;
+    thkg:has_osm_id "way/25389158" ;
+    thkg:has_top_altitude 872 ;
+    thkg:has_top_latitude 46.224024 ;
+    thkg:has_top_longitude 11.123247 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_25426300 a thkg:Lift ;
+    thkg:has_bottom_altitude 862 ;
+    thkg:has_bottom_latitude 46.28317 ;
+    thkg:has_bottom_longitude 11.471575 ;
+    thkg:has_name "Fondovalle - Doss dei Laresi" ;
+    thkg:has_osm_id "way/25426300" ;
+    thkg:has_top_altitude 1277 ;
+    thkg:has_top_latitude 46.264909 ;
+    thkg:has_top_longitude 11.480506 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_25626086 a thkg:Lift ;
+    thkg:has_bottom_altitude 1874 ;
+    thkg:has_bottom_latitude 46.342882 ;
+    thkg:has_bottom_longitude 11.550271 ;
+    thkg:has_name "La Residenza - Passo Feudo" ;
+    thkg:has_osm_id "way/25626086" ;
+    thkg:has_top_altitude 2164 ;
+    thkg:has_top_latitude 46.346561 ;
+    thkg:has_top_longitude 11.55853 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_25706901 a thkg:Lift ;
+    thkg:has_bottom_altitude 1526 ;
+    thkg:has_bottom_latitude 46.230313 ;
+    thkg:has_bottom_longitude 10.825861 ;
+    thkg:has_name "5 Laghi" ;
+    thkg:has_osm_id "way/25706901" ;
+    thkg:has_top_altitude 2064 ;
+    thkg:has_top_latitude 46.226213 ;
+    thkg:has_top_longitude 10.801227 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_25870996 a thkg:Lift ;
+    thkg:has_bottom_altitude 1278 ;
+    thkg:has_bottom_latitude 46.264963 ;
+    thkg:has_bottom_longitude 11.480733 ;
+    thkg:has_name "Doss dei Laresi - Cermis" ;
+    thkg:has_osm_id "way/25870996" ;
+    thkg:has_top_altitude 2010 ;
+    thkg:has_top_latitude 46.25108 ;
+    thkg:has_top_longitude 11.503407 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_25916955 a thkg:Lift ;
+    thkg:has_bottom_altitude 1924 ;
+    thkg:has_bottom_latitude 46.379379 ;
+    thkg:has_bottom_longitude 11.785228 ;
+    thkg:has_name "Costabella" ;
+    thkg:has_osm_id "way/25916955" ;
+    thkg:has_top_altitude 2273 ;
+    thkg:has_top_latitude 46.393356 ;
+    thkg:has_top_longitude 11.78134 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_25916964 a thkg:Lift ;
+    thkg:has_bottom_altitude 1056 ;
+    thkg:has_bottom_latitude 46.327721 ;
+    thkg:has_bottom_longitude 11.602049 ;
+    thkg:has_name "Stalimen - Gardonè" ;
+    thkg:has_osm_id "way/25916964" ;
+    thkg:has_top_altitude 1648 ;
+    thkg:has_top_latitude 46.340561 ;
+    thkg:has_top_longitude 11.578405 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_25916965 a thkg:Lift ;
+    thkg:has_bottom_altitude 1650 ;
+    thkg:has_bottom_latitude 46.339432 ;
+    thkg:has_bottom_longitude 11.577355 ;
+    thkg:has_name "Gardonè - Passo Feudo" ;
+    thkg:has_osm_id "way/25916965" ;
+    thkg:has_top_altitude 2200 ;
+    thkg:has_top_latitude 46.346857 ;
+    thkg:has_top_longitude 11.558742 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_26724330 a thkg:Lift ;
+    thkg:has_bottom_altitude 1407 ;
+    thkg:has_bottom_latitude 46.356039 ;
+    thkg:has_bottom_longitude 10.66247 ;
+    thkg:has_name "Pejo Fonti - Tarlenta" ;
+    thkg:has_osm_id "way/26724330" ;
+    thkg:has_top_altitude 1998 ;
+    thkg:has_top_latitude 46.370036 ;
+    thkg:has_top_longitude 10.660173 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27175778 a thkg:Lift ;
+    thkg:has_bottom_altitude 1546 ;
+    thkg:has_bottom_latitude 46.233982 ;
+    thkg:has_bottom_longitude 10.825567 ;
+    thkg:has_name "Pradalago" ;
+    thkg:has_osm_id "way/27175778" ;
+    thkg:has_top_altitude 2108 ;
+    thkg:has_top_latitude 46.247239 ;
+    thkg:has_top_longitude 10.812991 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27175791 a thkg:Lift ;
+    thkg:has_bottom_altitude 1649 ;
+    thkg:has_bottom_latitude 46.235789 ;
+    thkg:has_bottom_longitude 10.836308 ;
+    thkg:has_name "Fortini Express" ;
+    thkg:has_osm_id "way/27175791" ;
+    thkg:has_top_altitude 2100 ;
+    thkg:has_top_latitude 46.250532 ;
+    thkg:has_top_longitude 10.81321 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27176128 a thkg:Lift ;
+    thkg:has_bottom_altitude 1600 ;
+    thkg:has_bottom_latitude 46.236733 ;
+    thkg:has_bottom_longitude 10.836142 ;
+    thkg:has_name "Grostè 1 express" ;
+    thkg:has_osm_id "way/27176128" ;
+    thkg:has_top_altitude 2085 ;
+    thkg:has_top_latitude 46.226252 ;
+    thkg:has_top_longitude 10.876138 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27242879 a thkg:Lift ;
+    thkg:has_bottom_altitude 793 ;
+    thkg:has_bottom_latitude 46.163516 ;
+    thkg:has_bottom_longitude 10.765712 ;
+    thkg:has_name "Pinzolo - Prà Rodont" ;
+    thkg:has_osm_id "way/27242879" ;
+    thkg:has_top_altitude 1506 ;
+    thkg:has_top_latitude 46.167139 ;
+    thkg:has_top_longitude 10.785986 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27242892 a thkg:Lift ;
+    thkg:has_bottom_altitude 1498 ;
+    thkg:has_bottom_latitude 46.167432 ;
+    thkg:has_bottom_longitude 10.785375 ;
+    thkg:has_name "Prà Rodont - Doss del Sabion" ;
+    thkg:has_osm_id "way/27242892" ;
+    thkg:has_top_altitude 2100 ;
+    thkg:has_top_latitude 46.167361 ;
+    thkg:has_top_longitude 10.806303 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_27242903 a thkg:Lift ;
+    thkg:has_bottom_altitude 1492 ;
+    thkg:has_bottom_latitude 46.169094 ;
+    thkg:has_bottom_longitude 10.786781 ;
+    thkg:has_name "Fossadei - Malga Cioca" ;
+    thkg:has_osm_id "way/27242903" ;
+    thkg:has_top_altitude 1762 ;
+    thkg:has_top_latitude 46.170543 ;
+    thkg:has_top_longitude 10.798078 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_27255606 a thkg:Lift ;
+    thkg:has_bottom_altitude 1334 ;
+    thkg:has_bottom_latitude 46.428984 ;
+    thkg:has_bottom_longitude 11.694396 ;
+    thkg:has_name "Aloch" ;
+    thkg:has_osm_id "way/27255606" ;
+    thkg:has_top_altitude 1642 ;
+    thkg:has_top_latitude 46.420705 ;
+    thkg:has_top_longitude 11.696256 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28177974 a thkg:Lift ;
+    thkg:has_bottom_altitude 1054 ;
+    thkg:has_bottom_latitude 46.161351 ;
+    thkg:has_bottom_longitude 11.008497 ;
+    thkg:has_name "Rindole - Dos de Leva" ;
+    thkg:has_osm_id "way/28177974" ;
+    thkg:has_top_altitude 1103 ;
+    thkg:has_top_latitude 46.1602 ;
+    thkg:has_top_longitude 11.009927 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28177975 a thkg:Lift ;
+    thkg:has_bottom_altitude 1031 ;
+    thkg:has_bottom_latitude 46.163574 ;
+    thkg:has_bottom_longitude 11.0056 ;
+    thkg:has_name "Andalo - Doss Pelà" ;
+    thkg:has_osm_id "way/28177975" ;
+    thkg:has_top_altitude 1781 ;
+    thkg:has_top_latitude 46.145564 ;
+    thkg:has_top_longitude 11.021341 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_28177978 a thkg:Lift ;
+    thkg:has_bottom_altitude 1973 ;
+    thkg:has_bottom_latitude 46.149014 ;
+    thkg:has_bottom_longitude 11.037531 ;
+    thkg:has_name "La Selletta - Cima Paganella" ;
+    thkg:has_osm_id "way/28177978" ;
+    thkg:has_top_altitude 2124 ;
+    thkg:has_top_latitude 46.143898 ;
+    thkg:has_top_longitude 11.037698 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28181537 a thkg:Lift ;
+    thkg:has_bottom_altitude 1738 ;
+    thkg:has_bottom_latitude 46.147868 ;
+    thkg:has_bottom_longitude 11.023554 ;
+    thkg:has_name "Albi de Mez - Cima Paganella" ;
+    thkg:has_osm_id "way/28181537" ;
+    thkg:has_top_altitude 2120 ;
+    thkg:has_top_latitude 46.142805 ;
+    thkg:has_top_longitude 11.036932 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28461142 a thkg:Lift ;
+    thkg:has_bottom_altitude 1725 ;
+    thkg:has_bottom_latitude 46.492367 ;
+    thkg:has_bottom_longitude 11.78104 ;
+    thkg:has_name "Pradel - Rodella" ;
+    thkg:has_osm_id "way/28461142" ;
+    thkg:has_top_altitude 2227 ;
+    thkg:has_top_latitude 46.502294 ;
+    thkg:has_top_longitude 11.752401 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_28461143 a thkg:Lift ;
+    thkg:has_bottom_altitude 2122 ;
+    thkg:has_bottom_latitude 46.502117 ;
+    thkg:has_bottom_longitude 11.757621 ;
+    thkg:has_name "Norei - 5 Dita" ;
+    thkg:has_osm_id "way/28461143" ;
+    thkg:has_top_altitude 2376 ;
+    thkg:has_top_latitude 46.504615 ;
+    thkg:has_top_longitude 11.744876 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28461145 a thkg:Lift ;
+    thkg:has_bottom_altitude 2123 ;
+    thkg:has_bottom_latitude 46.501591 ;
+    thkg:has_bottom_longitude 11.757787 ;
+    thkg:has_name "Salei" ;
+    thkg:has_osm_id "way/28461145" ;
+    thkg:has_top_altitude 2396 ;
+    thkg:has_top_latitude 46.496985 ;
+    thkg:has_top_longitude 11.751714 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28461146 a thkg:Lift ;
+    thkg:has_bottom_altitude 2225 ;
+    thkg:has_bottom_latitude 46.501708 ;
+    thkg:has_bottom_longitude 11.752728 ;
+    thkg:has_name "Rodella des Alpes" ;
+    thkg:has_osm_id "way/28461146" ;
+    thkg:has_top_altitude 2394 ;
+    thkg:has_top_latitude 46.497033 ;
+    thkg:has_top_longitude 11.751543 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28461150 a thkg:Lift ;
+    thkg:has_bottom_altitude 1931 ;
+    thkg:has_bottom_latitude 46.480364 ;
+    thkg:has_bottom_longitude 11.789586 ;
+    thkg:has_name "Toè" ;
+    thkg:has_osm_id "way/28461150" ;
+    thkg:has_top_altitude 2268 ;
+    thkg:has_top_latitude 46.477322 ;
+    thkg:has_top_longitude 11.804574 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_28461151 a thkg:Lift ;
+    thkg:has_bottom_altitude 2062 ;
+    thkg:has_bottom_latitude 46.485194 ;
+    thkg:has_bottom_longitude 11.795552 ;
+    thkg:has_name "Kristiania" ;
+    thkg:has_osm_id "way/28461151" ;
+    thkg:has_top_altitude 2373 ;
+    thkg:has_top_latitude 46.474713 ;
+    thkg:has_top_longitude 11.8022 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_28461152 a thkg:Lift ;
+    thkg:has_bottom_altitude 2077 ;
+    thkg:has_bottom_latitude 46.486612 ;
+    thkg:has_bottom_longitude 11.825105 ;
+    thkg:has_name "Lezuo" ;
+    thkg:has_osm_id "way/28461152" ;
+    thkg:has_top_altitude 2415 ;
+    thkg:has_top_latitude 46.478762 ;
+    thkg:has_top_longitude 11.813187 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_29415727 a thkg:Lift ;
+    thkg:has_bottom_altitude 2045 ;
+    thkg:has_bottom_latitude 46.430062 ;
+    thkg:has_bottom_longitude 11.724237 ;
+    thkg:has_name "Col de Valvacin" ;
+    thkg:has_osm_id "way/29415727" ;
+    thkg:has_top_altitude 2356 ;
+    thkg:has_top_latitude 46.433945 ;
+    thkg:has_top_longitude 11.735557 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_29428779 a thkg:Lift ;
+    thkg:has_bottom_altitude 1935 ;
+    thkg:has_bottom_latitude 46.431744 ;
+    thkg:has_bottom_longitude 11.717246 ;
+    thkg:has_name "Buffaure" ;
+    thkg:has_osm_id "way/29428779" ;
+    thkg:has_top_altitude 2119 ;
+    thkg:has_top_latitude 46.432226 ;
+    thkg:has_top_longitude 11.724122 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_29496041 a thkg:Lift ;
+    thkg:has_bottom_altitude 1762 ;
+    thkg:has_bottom_latitude 46.342377 ;
+    thkg:has_bottom_longitude 11.540857 ;
+    thkg:has_name "Latemar" ;
+    thkg:has_osm_id "way/29496041" ;
+    thkg:has_top_altitude 2016 ;
+    thkg:has_top_latitude 46.350654 ;
+    thkg:has_top_longitude 11.547588 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_29496167 a thkg:Lift ;
+    thkg:has_bottom_altitude 1761 ;
+    thkg:has_bottom_latitude 46.341911 ;
+    thkg:has_bottom_longitude 11.541055 ;
+    thkg:has_name "Monte Agnello" ;
+    thkg:has_osm_id "way/29496167" ;
+    thkg:has_top_altitude 2180 ;
+    thkg:has_top_latitude 46.333633 ;
+    thkg:has_top_longitude 11.547824 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_29496348 a thkg:Lift ;
+    thkg:has_bottom_altitude 1835 ;
+    thkg:has_bottom_latitude 46.341923 ;
+    thkg:has_bottom_longitude 11.548677 ;
+    thkg:has_name "Tresca" ;
+    thkg:has_osm_id "way/29496348" ;
+    thkg:has_top_altitude 2185 ;
+    thkg:has_top_latitude 46.330922 ;
+    thkg:has_top_longitude 11.557458 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_30286590 a thkg:Lift ;
+    thkg:has_bottom_altitude 1475 ;
+    thkg:has_bottom_latitude 46.301952 ;
+    thkg:has_bottom_longitude 10.812098 ;
+    thkg:has_name "Panciana" ;
+    thkg:has_osm_id "way/30286590" ;
+    thkg:has_top_altitude 1882 ;
+    thkg:has_top_latitude 46.286022 ;
+    thkg:has_top_longitude 10.820865 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_30286605 a thkg:Lift ;
+    thkg:has_bottom_altitude 1875 ;
+    thkg:has_bottom_latitude 46.289676 ;
+    thkg:has_bottom_longitude 10.820186 ;
+    thkg:has_name "Doss della Pesa" ;
+    thkg:has_osm_id "way/30286605" ;
+    thkg:has_top_altitude 2234 ;
+    thkg:has_top_latitude 46.280001 ;
+    thkg:has_top_longitude 10.815315 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_30791793 a thkg:Lift ;
+    thkg:has_bottom_altitude 1423 ;
+    thkg:has_bottom_latitude 46.421266 ;
+    thkg:has_bottom_longitude 11.671198 ;
+    thkg:has_name "Vigo - Catinaccio" ;
+    thkg:has_osm_id "way/30791793" ;
+    thkg:has_top_altitude 1990 ;
+    thkg:has_top_latitude 46.433265 ;
+    thkg:has_top_longitude 11.665289 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_30792355 a thkg:Lift ;
+    thkg:has_bottom_altitude 1804 ;
+    thkg:has_bottom_latitude 46.438856 ;
+    thkg:has_bottom_longitude 11.662641 ;
+    thkg:has_name "Pian Peccei - Pramartin" ;
+    thkg:has_osm_id "way/30792355" ;
+    thkg:has_top_altitude 2094 ;
+    thkg:has_top_latitude 46.433319 ;
+    thkg:has_top_longitude 11.655103 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_30792482 a thkg:Lift ;
+    thkg:has_bottom_altitude 1319 ;
+    thkg:has_bottom_latitude 46.438335 ;
+    thkg:has_bottom_longitude 11.693623 ;
+    thkg:has_name "Vajolet I" ;
+    thkg:has_osm_id "way/30792482" ;
+    thkg:has_top_altitude 1581 ;
+    thkg:has_top_latitude 46.442898 ;
+    thkg:has_top_longitude 11.681375 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_30792484 a thkg:Lift ;
+    thkg:has_bottom_altitude 1575 ;
+    thkg:has_bottom_latitude 46.443246 ;
+    thkg:has_bottom_longitude 11.681512 ;
+    thkg:has_name "Vajolet II" ;
+    thkg:has_osm_id "way/30792484" ;
+    thkg:has_top_altitude 1802 ;
+    thkg:has_top_latitude 46.438647 ;
+    thkg:has_top_longitude 11.663322 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_30792512 a thkg:Lift ;
+    thkg:has_bottom_altitude 1805 ;
+    thkg:has_bottom_latitude 46.438156 ;
+    thkg:has_bottom_longitude 11.663463 ;
+    thkg:has_name "Pian Peccei - Ciampedie" ;
+    thkg:has_osm_id "way/30792512" ;
+    thkg:has_top_altitude 1994 ;
+    thkg:has_top_latitude 46.434158 ;
+    thkg:has_top_longitude 11.664157 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_31721148 a thkg:Lift ;
+    thkg:has_bottom_altitude 1245 ;
+    thkg:has_bottom_latitude 45.91803 ;
+    thkg:has_bottom_longitude 11.194382 ;
+    thkg:has_name "Costa - Moreta" ;
+    thkg:has_osm_id "way/31721148" ;
+    thkg:has_top_altitude 1451 ;
+    thkg:has_top_latitude 45.909655 ;
+    thkg:has_top_longitude 11.203245 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_31721172 a thkg:Lift ;
+    thkg:has_bottom_altitude 1343 ;
+    thkg:has_bottom_latitude 45.900515 ;
+    thkg:has_bottom_longitude 11.206529 ;
+    thkg:has_name "Malga Ortesino - Sommo Alto" ;
+    thkg:has_osm_id "way/31721172" ;
+    thkg:has_top_altitude 1587 ;
+    thkg:has_top_latitude 45.893923 ;
+    thkg:has_top_longitude 11.199505 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_31721283 a thkg:Lift ;
+    thkg:has_bottom_altitude 1337 ;
+    thkg:has_bottom_latitude 45.892271 ;
+    thkg:has_bottom_longitude 11.191384 ;
+    thkg:has_name "Fondo Grande - Sommo Alto" ;
+    thkg:has_osm_id "way/31721283" ;
+    thkg:has_top_altitude 1646 ;
+    thkg:has_top_latitude 45.886965 ;
+    thkg:has_top_longitude 11.200541 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_31721286 a thkg:Lift ;
+    thkg:has_bottom_altitude 1329 ;
+    thkg:has_bottom_latitude 45.893074 ;
+    thkg:has_bottom_longitude 11.187577 ;
+    thkg:has_name "Fondo Grande - Dosso Martinella" ;
+    thkg:has_osm_id "way/31721286" ;
+    thkg:has_top_altitude 1619 ;
+    thkg:has_top_latitude 45.887307 ;
+    thkg:has_top_longitude 11.179067 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_31749384 a thkg:Lift ;
+    thkg:has_bottom_altitude 1638 ;
+    thkg:has_bottom_latitude 46.407558 ;
+    thkg:has_bottom_longitude 11.59245 ;
+    thkg:has_name "Hubertus" ;
+    thkg:has_osm_id "way/31749384" ;
+    thkg:has_top_altitude 1763 ;
+    thkg:has_top_latitude 46.403168 ;
+    thkg:has_top_longitude 11.607104 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_31749417 a thkg:Lift ;
+    thkg:has_bottom_altitude 1754 ;
+    thkg:has_bottom_latitude 46.403652 ;
+    thkg:has_bottom_longitude 11.60882 ;
+    thkg:has_name "Pra di Tori" ;
+    thkg:has_osm_id "way/31749417" ;
+    thkg:has_top_altitude 2050 ;
+    thkg:has_top_latitude 46.395647 ;
+    thkg:has_top_longitude 11.600829 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_317776329 a thkg:Lift ;
+    thkg:has_bottom_altitude 862 ;
+    thkg:has_bottom_latitude 46.28317 ;
+    thkg:has_bottom_longitude 11.471575 ;
+    thkg:has_name "Cavalese - Fondovalle" ;
+    thkg:has_osm_id "way/317776329" ;
+    thkg:has_top_altitude 973 ;
+    thkg:has_top_latitude 46.285191 ;
+    thkg:has_top_longitude 11.464731 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_32212412 a thkg:Lift ;
+    thkg:has_bottom_altitude 1926 ;
+    thkg:has_bottom_latitude 46.480934 ;
+    thkg:has_bottom_longitude 11.788427 ;
+    thkg:has_name "Pecol - Col dei Rossi" ;
+    thkg:has_osm_id "way/32212412" ;
+    thkg:has_top_altitude 2389 ;
+    thkg:has_top_latitude 46.47469 ;
+    thkg:has_top_longitude 11.801763 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_32547882 a thkg:Lift ;
+    thkg:has_bottom_altitude 2150 ;
+    thkg:has_bottom_latitude 46.48217 ;
+    thkg:has_bottom_longitude 11.801308 ;
+    thkg:has_name "Belvedere" ;
+    thkg:has_osm_id "way/32547882" ;
+    thkg:has_top_altitude 2274 ;
+    thkg:has_top_latitude 46.478402 ;
+    thkg:has_top_longitude 11.80711 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_32548267 a thkg:Lift ;
+    thkg:has_bottom_altitude 2908 ;
+    thkg:has_bottom_latitude 46.437613 ;
+    thkg:has_bottom_longitude 11.879304 ;
+    thkg:has_name "Serauta - Punta Rocca" ;
+    thkg:has_osm_id "way/32548267" ;
+    thkg:has_top_altitude 3197 ;
+    thkg:has_top_latitude 46.433649 ;
+    thkg:has_top_longitude 11.862379 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_326850880 a thkg:Lift ;
+    thkg:has_bottom_altitude 1707 ;
+    thkg:has_bottom_latitude 46.105184 ;
+    thkg:has_bottom_longitude 11.666841 ;
+    thkg:has_osm_id "way/326850880" ;
+    thkg:has_top_altitude 1852 ;
+    thkg:has_top_latitude 46.104574 ;
+    thkg:has_top_longitude 11.66001 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_327013528 a thkg:Lift ;
+    thkg:has_bottom_altitude 1569 ;
+    thkg:has_bottom_latitude 46.177028 ;
+    thkg:has_bottom_longitude 10.796518 ;
+    thkg:has_name "Malga Cioca - Zapel" ;
+    thkg:has_osm_id "way/327013528" ;
+    thkg:has_top_altitude 1968 ;
+    thkg:has_top_latitude 46.173906 ;
+    thkg:has_top_longitude 10.80799 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_327014460 a thkg:Lift ;
+    thkg:has_bottom_altitude 1889 ;
+    thkg:has_bottom_latitude 46.230633 ;
+    thkg:has_bottom_longitude 10.809256 ;
+    thkg:has_name "Pancugolo" ;
+    thkg:has_osm_id "way/327014460" ;
+    thkg:has_top_altitude 2086 ;
+    thkg:has_top_latitude 46.232065 ;
+    thkg:has_top_longitude 10.804924 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_327015525 a thkg:Lift ;
+    thkg:has_bottom_altitude 2085 ;
+    thkg:has_bottom_latitude 46.226252 ;
+    thkg:has_bottom_longitude 10.876138 ;
+    thkg:has_name "Grostè 2 express" ;
+    thkg:has_osm_id "way/327015525" ;
+    thkg:has_top_altitude 2485 ;
+    thkg:has_top_latitude 46.215108 ;
+    thkg:has_top_longitude 10.900884 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_327016211 a thkg:Lift ;
+    thkg:has_bottom_altitude 1894 ;
+    thkg:has_bottom_latitude 46.229012 ;
+    thkg:has_bottom_longitude 10.866318 ;
+    thkg:has_name "Vagliana" ;
+    thkg:has_osm_id "way/327016211" ;
+    thkg:has_top_altitude 2076 ;
+    thkg:has_top_latitude 46.235898 ;
+    thkg:has_top_longitude 10.868302 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_32873521 a thkg:Lift ;
+    thkg:has_bottom_altitude 2721 ;
+    thkg:has_bottom_latitude 46.228111 ;
+    thkg:has_bottom_longitude 10.58036 ;
+    thkg:has_name "Ghiacciaio Presena" ;
+    thkg:has_osm_id "way/32873521" ;
+    thkg:has_top_altitude 2992 ;
+    thkg:has_top_latitude 46.220095 ;
+    thkg:has_top_longitude 10.585287 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_34167337 a thkg:Lift ;
+    thkg:has_bottom_altitude 1360 ;
+    thkg:has_bottom_latitude 46.403899 ;
+    thkg:has_bottom_longitude 11.206647 ;
+    thkg:has_name "Seggiovia Monte Roen - Campi da Golf/Mezzavia" ;
+    thkg:has_osm_id "way/34167337" ;
+    thkg:has_top_altitude 1597 ;
+    thkg:has_top_latitude 46.391937 ;
+    thkg:has_top_longitude 11.208684 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_347990818 a thkg:Lift ;
+    thkg:has_bottom_altitude 1397 ;
+    thkg:has_bottom_latitude 46.130374 ;
+    thkg:has_bottom_longitude 11.601798 ;
+    thkg:has_osm_id "way/347990818" ;
+    thkg:has_top_altitude 2017 ;
+    thkg:has_top_latitude 46.130854 ;
+    thkg:has_top_longitude 11.585759 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_366561435 a thkg:Lift ;
+    thkg:has_bottom_altitude 1489 ;
+    thkg:has_bottom_latitude 46.457645 ;
+    thkg:has_bottom_longitude 11.788949 ;
+    thkg:has_name "FUF Alba - Col dei Rossi" ;
+    thkg:has_osm_id "way/366561435" ;
+    thkg:has_top_altitude 2389 ;
+    thkg:has_top_latitude 46.47429 ;
+    thkg:has_top_longitude 11.80197 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_36662975 a thkg:Lift ;
+    thkg:has_bottom_altitude 900 ;
+    thkg:has_bottom_latitude 46.144618 ;
+    thkg:has_bottom_longitude 10.964932 ;
+    thkg:has_name "Funivie Molveno Pradel" ;
+    thkg:has_osm_id "way/36662975" ;
+    thkg:has_top_altitude 1362 ;
+    thkg:has_top_latitude 46.151517 ;
+    thkg:has_top_longitude 10.960776 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_36662977 a thkg:Lift ;
+    thkg:has_bottom_altitude 1378 ;
+    thkg:has_bottom_latitude 46.152363 ;
+    thkg:has_bottom_longitude 10.961773 ;
+    thkg:has_name "Pradel - Palon di Tovre" ;
+    thkg:has_osm_id "way/36662977" ;
+    thkg:has_top_altitude 1541 ;
+    thkg:has_top_latitude 46.156248 ;
+    thkg:has_top_longitude 10.955222 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_36969823 a thkg:Lift ;
+    thkg:has_bottom_altitude 1974 ;
+    thkg:has_bottom_latitude 46.370611 ;
+    thkg:has_bottom_longitude 10.664009 ;
+    thkg:has_name "Doss dei Cembri" ;
+    thkg:has_osm_id "way/36969823" ;
+    thkg:has_top_altitude 2308 ;
+    thkg:has_top_latitude 46.380214 ;
+    thkg:has_top_longitude 10.659361 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_37132695 a thkg:Lift ;
+    thkg:has_bottom_altitude 1791 ;
+    thkg:has_bottom_latitude 46.264319 ;
+    thkg:has_bottom_longitude 10.830551 ;
+    thkg:has_name "Malghette" ;
+    thkg:has_osm_id "way/37132695" ;
+    thkg:has_top_altitude 2179 ;
+    thkg:has_top_latitude 46.274657 ;
+    thkg:has_top_longitude 10.827364 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_37250403 a thkg:Lift ;
+    thkg:has_bottom_altitude 1415 ;
+    thkg:has_bottom_latitude 46.164734 ;
+    thkg:has_bottom_longitude 11.050531 ;
+    thkg:has_name "Meriz - La Selletta" ;
+    thkg:has_osm_id "way/37250403" ;
+    thkg:has_top_altitude 1978 ;
+    thkg:has_top_latitude 46.150063 ;
+    thkg:has_top_longitude 11.037816 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_37253016 a thkg:Lift ;
+    thkg:has_bottom_altitude 1422 ;
+    thkg:has_bottom_latitude 46.163361 ;
+    thkg:has_bottom_longitude 11.050414 ;
+    thkg:has_name "Meriz" ;
+    thkg:has_osm_id "way/37253016" ;
+    thkg:has_top_altitude 1522 ;
+    thkg:has_top_latitude 46.158774 ;
+    thkg:has_top_longitude 11.050304 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_37261994 a thkg:Lift ;
+    thkg:has_bottom_altitude 1041 ;
+    thkg:has_bottom_latitude 46.175328 ;
+    thkg:has_bottom_longitude 11.052607 ;
+    thkg:has_name "Santel - Meriz" ;
+    thkg:has_osm_id "way/37261994" ;
+    thkg:has_top_altitude 1425 ;
+    thkg:has_top_latitude 46.163894 ;
+    thkg:has_top_longitude 11.049497 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_39275726 a thkg:Lift ;
+    thkg:has_bottom_altitude 1507 ;
+    thkg:has_bottom_latitude 46.264126 ;
+    thkg:has_bottom_longitude 11.805212 ;
+    thkg:has_name "Cabinovia Colverde" ;
+    thkg:has_osm_id "way/39275726" ;
+    thkg:has_top_altitude 1956 ;
+    thkg:has_top_latitude 46.271936 ;
+    thkg:has_top_longitude 11.821285 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_39275727 a thkg:Lift ;
+    thkg:has_bottom_altitude 1970 ;
+    thkg:has_bottom_latitude 46.271885 ;
+    thkg:has_bottom_longitude 11.82188 ;
+    thkg:has_name "Funivia Rosetta" ;
+    thkg:has_osm_id "way/39275727" ;
+    thkg:has_top_altitude 2614 ;
+    thkg:has_top_latitude 46.264819 ;
+    thkg:has_top_longitude 11.832938 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_39823167 a thkg:Lift ;
+    thkg:has_bottom_altitude 1304 ;
+    thkg:has_bottom_latitude 46.30331 ;
+    thkg:has_bottom_longitude 10.858904 ;
+    thkg:has_name "Folgarida" ;
+    thkg:has_osm_id "way/39823167" ;
+    thkg:has_top_altitude 1852 ;
+    thkg:has_top_latitude 46.290648 ;
+    thkg:has_top_longitude 10.851206 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_40841293 a thkg:Lift ;
+    thkg:has_bottom_altitude 1570 ;
+    thkg:has_bottom_latitude 46.056984 ;
+    thkg:has_bottom_longitude 11.313639 ;
+    thkg:has_name "Malga" ;
+    thkg:has_osm_id "way/40841293" ;
+    thkg:has_top_altitude 1825 ;
+    thkg:has_top_latitude 46.048693 ;
+    thkg:has_top_longitude 11.319348 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42438171 a thkg:Lift ;
+    thkg:has_bottom_altitude 1847 ;
+    thkg:has_bottom_latitude 46.287712 ;
+    thkg:has_bottom_longitude 10.83268 ;
+    thkg:has_name "Mastellina" ;
+    thkg:has_osm_id "way/42438171" ;
+    thkg:has_top_altitude 2044 ;
+    thkg:has_top_latitude 46.279821 ;
+    thkg:has_top_longitude 10.831857 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42445774 a thkg:Lift ;
+    thkg:has_bottom_altitude 1851 ;
+    thkg:has_bottom_latitude 46.290021 ;
+    thkg:has_bottom_longitude 10.851558 ;
+    thkg:has_name "Bamby" ;
+    thkg:has_osm_id "way/42445774" ;
+    thkg:has_top_altitude 1878 ;
+    thkg:has_top_latitude 46.288676 ;
+    thkg:has_top_longitude 10.847296 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42445778 a thkg:Lift ;
+    thkg:has_bottom_altitude 1961 ;
+    thkg:has_bottom_latitude 46.278819 ;
+    thkg:has_bottom_longitude 10.837716 ;
+    thkg:has_name "Vigo" ;
+    thkg:has_osm_id "way/42445778" ;
+    thkg:has_top_altitude 2162 ;
+    thkg:has_top_latitude 46.275543 ;
+    thkg:has_top_longitude 10.827746 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42445779 a thkg:Lift ;
+    thkg:has_bottom_altitude 1854 ;
+    thkg:has_bottom_latitude 46.287047 ;
+    thkg:has_bottom_longitude 10.819347 ;
+    thkg:has_name "Orso Bruno" ;
+    thkg:has_osm_id "way/42445779" ;
+    thkg:has_top_altitude 2168 ;
+    thkg:has_top_latitude 46.275167 ;
+    thkg:has_top_longitude 10.82695 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42445781 a thkg:Lift ;
+    thkg:has_bottom_altitude 1851 ;
+    thkg:has_bottom_latitude 46.289932 ;
+    thkg:has_bottom_longitude 10.851646 ;
+    thkg:has_name "Spolverino" ;
+    thkg:has_osm_id "way/42445781" ;
+    thkg:has_top_altitude 2090 ;
+    thkg:has_top_latitude 46.285571 ;
+    thkg:has_top_longitude 10.837608 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42445782 a thkg:Lift ;
+    thkg:has_bottom_altitude 1965 ;
+    thkg:has_bottom_latitude 46.279857 ;
+    thkg:has_bottom_longitude 10.837463 ;
+    thkg:has_name "Bassetta" ;
+    thkg:has_osm_id "way/42445782" ;
+    thkg:has_top_altitude 2090 ;
+    thkg:has_top_latitude 46.284884 ;
+    thkg:has_top_longitude 10.837216 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42447792 a thkg:Lift ;
+    thkg:has_bottom_altitude 2253 ;
+    thkg:has_bottom_latitude 46.218904 ;
+    thkg:has_bottom_longitude 10.888584 ;
+    thkg:has_name "Grostè" ;
+    thkg:has_osm_id "way/42447792" ;
+    thkg:has_top_altitude 2510 ;
+    thkg:has_top_latitude 46.211133 ;
+    thkg:has_top_longitude 10.902105 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_42690041 a thkg:Lift ;
+    thkg:has_bottom_altitude 1779 ;
+    thkg:has_bottom_latitude 46.264175 ;
+    thkg:has_bottom_longitude 10.829947 ;
+    thkg:has_name "Genziana Express" ;
+    thkg:has_osm_id "way/42690041" ;
+    thkg:has_top_altitude 2161 ;
+    thkg:has_top_latitude 46.256405 ;
+    thkg:has_top_longitude 10.813511 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_43975853 a thkg:Lift ;
+    thkg:has_bottom_altitude 192 ;
+    thkg:has_bottom_latitude 46.069608 ;
+    thkg:has_bottom_longitude 11.115742 ;
+    thkg:has_name "Funivia Trento Sardagna" ;
+    thkg:has_osm_id "way/43975853" ;
+    thkg:has_top_altitude 595 ;
+    thkg:has_top_latitude 46.06598 ;
+    thkg:has_top_longitude 11.102693 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_45791956 a thkg:Lift ;
+    thkg:has_bottom_altitude 1651 ;
+    thkg:has_bottom_latitude 46.24104 ;
+    thkg:has_bottom_longitude 10.843184 ;
+    thkg:has_name "Nube d'Argento" ;
+    thkg:has_osm_id "way/45791956" ;
+    thkg:has_top_altitude 1802 ;
+    thkg:has_top_latitude 46.233404 ;
+    thkg:has_top_longitude 10.845409 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_4699599 a thkg:Lift ;
+    thkg:has_bottom_altitude 1635 ;
+    thkg:has_bottom_latitude 46.407953 ;
+    thkg:has_bottom_longitude 11.591894 ;
+    thkg:has_name "Paolina" ;
+    thkg:has_osm_id "way/4699599" ;
+    thkg:has_top_altitude 2125 ;
+    thkg:has_top_latitude 46.415677 ;
+    thkg:has_top_longitude 11.614451 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_4702278 a thkg:Lift ;
+    thkg:has_bottom_altitude 1346 ;
+    thkg:has_bottom_latitude 46.427822 ;
+    thkg:has_bottom_longitude 11.698351 ;
+    thkg:has_name "Pozza - Buffaure" ;
+    thkg:has_osm_id "way/4702278" ;
+    thkg:has_top_altitude 2065 ;
+    thkg:has_top_latitude 46.4307 ;
+    thkg:has_top_longitude 11.722622 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_4702282 a thkg:Lift ;
+    thkg:has_bottom_altitude 1449 ;
+    thkg:has_bottom_latitude 46.474364 ;
+    thkg:has_bottom_longitude 11.774789 ;
+    thkg:has_name "Canazei - Pecol" ;
+    thkg:has_osm_id "way/4702282" ;
+    thkg:has_top_altitude 1926 ;
+    thkg:has_top_latitude 46.48117 ;
+    thkg:has_top_longitude 11.788171 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_4702284 a thkg:Lift ;
+    thkg:has_bottom_altitude 2242 ;
+    thkg:has_bottom_latitude 46.488732 ;
+    thkg:has_bottom_longitude 11.810587 ;
+    thkg:has_name "Sass Pordoi" ;
+    thkg:has_osm_id "way/4702284" ;
+    thkg:has_top_altitude 2861 ;
+    thkg:has_top_latitude 46.500283 ;
+    thkg:has_top_longitude 11.807752 ;
+    thkg:has_type "cable_car" .
+
+entity:lift_way_47099328 a thkg:Lift ;
+    thkg:has_bottom_altitude 1882 ;
+    thkg:has_bottom_latitude 46.286466 ;
+    thkg:has_bottom_longitude 10.822202 ;
+    thkg:has_name "Sghirlat" ;
+    thkg:has_osm_id "way/47099328" ;
+    thkg:has_top_altitude 1964 ;
+    thkg:has_top_latitude 46.282586 ;
+    thkg:has_top_longitude 10.82506 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47403550 a thkg:Lift ;
+    thkg:has_bottom_altitude 1700 ;
+    thkg:has_bottom_latitude 46.229749 ;
+    thkg:has_bottom_longitude 10.818621 ;
+    thkg:has_name "Patascoss" ;
+    thkg:has_osm_id "way/47403550" ;
+    thkg:has_top_altitude 2152 ;
+    thkg:has_top_latitude 46.228929 ;
+    thkg:has_top_longitude 10.796312 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47403568 a thkg:Lift ;
+    thkg:has_bottom_altitude 1556 ;
+    thkg:has_bottom_latitude 46.232615 ;
+    thkg:has_bottom_longitude 10.824134 ;
+    thkg:has_name "Miramonti" ;
+    thkg:has_osm_id "way/47403568" ;
+    thkg:has_top_altitude 1731 ;
+    thkg:has_top_latitude 46.232073 ;
+    thkg:has_top_longitude 10.818934 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47404565 a thkg:Lift ;
+    thkg:has_bottom_altitude 1943 ;
+    thkg:has_bottom_latitude 46.251204 ;
+    thkg:has_bottom_longitude 10.825907 ;
+    thkg:has_name "Zeledria" ;
+    thkg:has_osm_id "way/47404565" ;
+    thkg:has_top_altitude 2096 ;
+    thkg:has_top_latitude 46.250822 ;
+    thkg:has_top_longitude 10.814546 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47405266 a thkg:Lift ;
+    thkg:has_bottom_altitude 1892 ;
+    thkg:has_bottom_latitude 46.228797 ;
+    thkg:has_bottom_longitude 10.865747 ;
+    thkg:has_name "Rododendro express" ;
+    thkg:has_osm_id "way/47405266" ;
+    thkg:has_top_altitude 2274 ;
+    thkg:has_top_latitude 46.217066 ;
+    thkg:has_top_longitude 10.889918 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47405272 a thkg:Lift ;
+    thkg:has_bottom_altitude 1955 ;
+    thkg:has_bottom_latitude 46.225122 ;
+    thkg:has_bottom_longitude 10.862289 ;
+    thkg:has_name "Boch" ;
+    thkg:has_osm_id "way/47405272" ;
+    thkg:has_top_altitude 2066 ;
+    thkg:has_top_latitude 46.224133 ;
+    thkg:has_top_longitude 10.853651 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47405315 a thkg:Lift ;
+    thkg:has_bottom_altitude 1775 ;
+    thkg:has_bottom_latitude 46.235157 ;
+    thkg:has_bottom_longitude 10.847479 ;
+    thkg:has_name "Nube d'Oro" ;
+    thkg:has_osm_id "way/47405315" ;
+    thkg:has_top_altitude 2098 ;
+    thkg:has_top_latitude 46.223216 ;
+    thkg:has_top_longitude 10.848286 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_474568281 a thkg:Lift ;
+    thkg:has_bottom_altitude 2176 ;
+    thkg:has_bottom_latitude 46.375371 ;
+    thkg:has_bottom_longitude 10.669177 ;
+    thkg:has_name "Saroden" ;
+    thkg:has_osm_id "way/474568281" ;
+    thkg:has_top_altitude 2463 ;
+    thkg:has_top_latitude 46.382139 ;
+    thkg:has_top_longitude 10.662558 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47704960 a thkg:Lift ;
+    thkg:has_bottom_altitude 1483 ;
+    thkg:has_bottom_latitude 45.880651 ;
+    thkg:has_bottom_longitude 11.200867 ;
+    thkg:has_name "Fondo Piccolo - Cargaore" ;
+    thkg:has_osm_id "way/47704960" ;
+    thkg:has_top_altitude 1632 ;
+    thkg:has_top_latitude 45.875852 ;
+    thkg:has_top_longitude 11.205353 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_47704961 a thkg:Lift ;
+    thkg:has_bottom_altitude 1550 ;
+    thkg:has_bottom_latitude 45.877937 ;
+    thkg:has_bottom_longitude 11.204029 ;
+    thkg:has_name "Fondo Piccolo - Cengio Rosso" ;
+    thkg:has_osm_id "way/47704961" ;
+    thkg:has_top_altitude 1659 ;
+    thkg:has_top_latitude 45.874401 ;
+    thkg:has_top_longitude 11.208034 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_49068270 a thkg:Lift ;
+    thkg:has_bottom_altitude 2209 ;
+    thkg:has_bottom_latitude 46.504237 ;
+    thkg:has_bottom_longitude 11.753786 ;
+    thkg:has_name "Ciavazes - Grohmann" ;
+    thkg:has_osm_id "way/49068270" ;
+    thkg:has_top_altitude 2320 ;
+    thkg:has_top_latitude 46.505294 ;
+    thkg:has_top_longitude 11.747198 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_49357308 a thkg:Lift ;
+    thkg:has_bottom_altitude 2113 ;
+    thkg:has_bottom_latitude 46.439307 ;
+    thkg:has_bottom_longitude 11.735037 ;
+    thkg:has_name "Orsa Maggiore" ;
+    thkg:has_osm_id "way/49357308" ;
+    thkg:has_top_altitude 2421 ;
+    thkg:has_top_latitude 46.43748 ;
+    thkg:has_top_longitude 11.759258 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_49357309 a thkg:Lift ;
+    thkg:has_bottom_altitude 2109 ;
+    thkg:has_bottom_latitude 46.439832 ;
+    thkg:has_bottom_longitude 11.733992 ;
+    thkg:has_name "Pala del Gheiger" ;
+    thkg:has_osm_id "way/49357309" ;
+    thkg:has_top_altitude 2329 ;
+    thkg:has_top_latitude 46.43392 ;
+    thkg:has_top_longitude 11.733243 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_49357314 a thkg:Lift ;
+    thkg:has_bottom_altitude 1489 ;
+    thkg:has_bottom_latitude 46.457943 ;
+    thkg:has_bottom_longitude 11.788691 ;
+    thkg:has_name "Alba – Ciampac" ;
+    thkg:has_osm_id "way/49357314" ;
+    thkg:has_top_altitude 2147 ;
+    thkg:has_top_latitude 46.4466 ;
+    thkg:has_top_longitude 11.772194 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_49357315 a thkg:Lift ;
+    thkg:has_bottom_altitude 2143 ;
+    thkg:has_bottom_latitude 46.445274 ;
+    thkg:has_bottom_longitude 11.772263 ;
+    thkg:has_name "Sella Brunech" ;
+    thkg:has_osm_id "way/49357315" ;
+    thkg:has_top_altitude 2317 ;
+    thkg:has_top_latitude 46.438911 ;
+    thkg:has_top_longitude 11.763211 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_50823787 a thkg:Lift ;
+    thkg:has_bottom_altitude 1480 ;
+    thkg:has_bottom_latitude 45.881207 ;
+    thkg:has_bottom_longitude 11.198422 ;
+    thkg:has_name "Fondo Piccolo - Trugalait" ;
+    thkg:has_osm_id "way/50823787" ;
+    thkg:has_top_altitude 1614 ;
+    thkg:has_top_latitude 45.877489 ;
+    thkg:has_top_longitude 11.200303 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_50823789 a thkg:Lift ;
+    thkg:has_bottom_altitude 1471 ;
+    thkg:has_bottom_latitude 45.882181 ;
+    thkg:has_bottom_longitude 11.19556 ;
+    thkg:has_name "Fondo Piccolo - Cima Spill" ;
+    thkg:has_osm_id "way/50823789" ;
+    thkg:has_top_altitude 1634 ;
+    thkg:has_top_latitude 45.878023 ;
+    thkg:has_top_longitude 11.193917 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_50840884 a thkg:Lift ;
+    thkg:has_bottom_altitude 1358 ;
+    thkg:has_bottom_latitude 46.298847 ;
+    thkg:has_bottom_longitude 10.866921 ;
+    thkg:has_name "Belvedere" ;
+    thkg:has_osm_id "way/50840884" ;
+    thkg:has_top_altitude 1852 ;
+    thkg:has_top_latitude 46.290673 ;
+    thkg:has_top_longitude 10.851693 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_50844355 a thkg:Lift ;
+    thkg:has_bottom_altitude 1855 ;
+    thkg:has_bottom_latitude 46.287436 ;
+    thkg:has_bottom_longitude 10.846572 ;
+    thkg:has_name "Brenzi" ;
+    thkg:has_osm_id "way/50844355" ;
+    thkg:has_top_altitude 2090 ;
+    thkg:has_top_latitude 46.285339 ;
+    thkg:has_top_longitude 10.837751 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_51646822 a thkg:Lift ;
+    thkg:has_bottom_altitude 1936 ;
+    thkg:has_bottom_latitude 46.349781 ;
+    thkg:has_bottom_longitude 11.541859 ;
+    thkg:has_name "Pala di Santa" ;
+    thkg:has_osm_id "way/51646822" ;
+    thkg:has_top_altitude 2314 ;
+    thkg:has_top_latitude 46.347307 ;
+    thkg:has_top_longitude 11.52745 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52057887 a thkg:Lift ;
+    thkg:has_bottom_altitude 1909 ;
+    thkg:has_bottom_latitude 46.263083 ;
+    thkg:has_bottom_longitude 10.590667 ;
+    thkg:has_name "Valbiolo" ;
+    thkg:has_osm_id "way/52057887" ;
+    thkg:has_top_altitude 2242 ;
+    thkg:has_top_latitude 46.280937 ;
+    thkg:has_top_longitude 10.581167 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_52057892 a thkg:Lift ;
+    thkg:has_bottom_altitude 1885 ;
+    thkg:has_bottom_latitude 46.259276 ;
+    thkg:has_bottom_longitude 10.58178 ;
+    thkg:has_name "Vittoria" ;
+    thkg:has_osm_id "way/52057892" ;
+    thkg:has_top_altitude 2027 ;
+    thkg:has_top_latitude 46.265508 ;
+    thkg:has_top_longitude 10.578207 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52057893 a thkg:Lift ;
+    thkg:has_bottom_altitude 1888 ;
+    thkg:has_bottom_latitude 46.259679 ;
+    thkg:has_bottom_longitude 10.582833 ;
+    thkg:has_name "Alpe Alta" ;
+    thkg:has_osm_id "way/52057893" ;
+    thkg:has_top_altitude 2179 ;
+    thkg:has_top_latitude 46.270809 ;
+    thkg:has_top_longitude 10.578121 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52057894 a thkg:Lift ;
+    thkg:has_bottom_altitude 1889 ;
+    thkg:has_bottom_latitude 46.259955 ;
+    thkg:has_bottom_longitude 10.583232 ;
+    thkg:has_name "Valena" ;
+    thkg:has_osm_id "way/52057894" ;
+    thkg:has_top_altitude 2013 ;
+    thkg:has_top_latitude 46.266245 ;
+    thkg:has_top_longitude 10.583473 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52057896 a thkg:Lift ;
+    thkg:has_bottom_altitude 2265 ;
+    thkg:has_bottom_latitude 46.280018 ;
+    thkg:has_bottom_longitude 10.580952 ;
+    thkg:has_name "Seggiovia Malga Valbiolo" ;
+    thkg:has_osm_id "way/52057896" ;
+    thkg:has_top_altitude 3000 ;
+    thkg:has_top_latitude 46.279075 ;
+    thkg:has_top_longitude 10.57016 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52057897 a thkg:Lift ;
+    thkg:has_bottom_altitude 2212 ;
+    thkg:has_bottom_latitude 46.281106 ;
+    thkg:has_bottom_longitude 10.582844 ;
+    thkg:has_name "Seggiovia Passo Contrabbandieri" ;
+    thkg:has_osm_id "way/52057897" ;
+    thkg:has_top_altitude 2577 ;
+    thkg:has_top_latitude 46.291644 ;
+    thkg:has_top_longitude 10.574492 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_52302204 a thkg:Lift ;
+    thkg:has_bottom_altitude 2587 ;
+    thkg:has_bottom_latitude 46.238367 ;
+    thkg:has_bottom_longitude 10.580979 ;
+    thkg:has_name "Ghiacciaio Presena" ;
+    thkg:has_osm_id "way/52302204" ;
+    thkg:has_top_altitude 2721 ;
+    thkg:has_top_latitude 46.228111 ;
+    thkg:has_top_longitude 10.58036 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_52302205 a thkg:Lift ;
+    thkg:has_bottom_altitude 1855 ;
+    thkg:has_bottom_latitude 46.256842 ;
+    thkg:has_bottom_longitude 10.571733 ;
+    thkg:has_name "Paradiso" ;
+    thkg:has_osm_id "way/52302205" ;
+    thkg:has_top_altitude 2584 ;
+    thkg:has_top_latitude 46.239055 ;
+    thkg:has_top_longitude 10.580381 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_58178097 a thkg:Lift ;
+    thkg:has_bottom_altitude 1472 ;
+    thkg:has_bottom_latitude 46.264088 ;
+    thkg:has_bottom_longitude 11.789261 ;
+    thkg:has_name "Colbricon Express" ;
+    thkg:has_osm_id "way/58178097" ;
+    thkg:has_top_altitude 1833 ;
+    thkg:has_top_latitude 46.273716 ;
+    thkg:has_top_longitude 11.767798 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_58178103 a thkg:Lift ;
+    thkg:has_bottom_altitude 1891 ;
+    thkg:has_bottom_latitude 46.261881 ;
+    thkg:has_bottom_longitude 11.76087 ;
+    thkg:has_name "Coston" ;
+    thkg:has_osm_id "way/58178103" ;
+    thkg:has_top_altitude 1980 ;
+    thkg:has_top_latitude 46.264021 ;
+    thkg:has_top_longitude 11.767406 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_58178110 a thkg:Lift ;
+    thkg:has_bottom_altitude 1885 ;
+    thkg:has_bottom_latitude 46.261532 ;
+    thkg:has_bottom_longitude 11.760582 ;
+    thkg:has_name "Valcigolera" ;
+    thkg:has_osm_id "way/58178110" ;
+    thkg:has_top_altitude 2346 ;
+    thkg:has_top_latitude 46.251303 ;
+    thkg:has_top_longitude 11.754545 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_58178122 a thkg:Lift ;
+    thkg:has_bottom_altitude 1603 ;
+    thkg:has_bottom_latitude 46.268215 ;
+    thkg:has_bottom_longitude 11.77864 ;
+    thkg:has_name "Punta Ces" ;
+    thkg:has_osm_id "way/58178122" ;
+    thkg:has_top_altitude 2221 ;
+    thkg:has_top_latitude 46.267906 ;
+    thkg:has_top_longitude 11.75959 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_58230679 a thkg:Lift ;
+    thkg:has_bottom_altitude 1988 ;
+    thkg:has_bottom_latitude 46.301377 ;
+    thkg:has_bottom_longitude 11.786597 ;
+    thkg:has_name "Castellazzo" ;
+    thkg:has_osm_id "way/58230679" ;
+    thkg:has_top_altitude 2215 ;
+    thkg:has_top_latitude 46.302047 ;
+    thkg:has_top_longitude 11.798992 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_58230680 a thkg:Lift ;
+    thkg:has_bottom_altitude 1876 ;
+    thkg:has_bottom_latitude 46.293103 ;
+    thkg:has_bottom_longitude 11.778279 ;
+    thkg:has_name "Paradiso" ;
+    thkg:has_osm_id "way/58230680" ;
+    thkg:has_top_altitude 2189 ;
+    thkg:has_top_latitude 46.287465 ;
+    thkg:has_top_longitude 11.785101 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_654013767 a thkg:Lift ;
+    thkg:has_bottom_altitude 1212 ;
+    thkg:has_bottom_latitude 46.420895 ;
+    thkg:has_bottom_longitude 11.178683 ;
+    thkg:has_osm_id "way/654013767" ;
+    thkg:has_top_altitude 1334 ;
+    thkg:has_top_latitude 46.418188 ;
+    thkg:has_top_longitude 11.181864 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_66087775 a thkg:Lift ;
+    thkg:has_bottom_altitude 1657 ;
+    thkg:has_bottom_latitude 46.037983 ;
+    thkg:has_bottom_longitude 11.058261 ;
+    thkg:has_name "Palon" ;
+    thkg:has_osm_id "way/66087775" ;
+    thkg:has_top_altitude 2084 ;
+    thkg:has_top_latitude 46.026968 ;
+    thkg:has_top_longitude 11.058717 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_67220309 a thkg:Lift ;
+    thkg:has_bottom_altitude 1272 ;
+    thkg:has_bottom_latitude 45.890923 ;
+    thkg:has_bottom_longitude 11.157729 ;
+    thkg:has_name "Serrada - Dosso Martinella" ;
+    thkg:has_osm_id "way/67220309" ;
+    thkg:has_top_altitude 1607 ;
+    thkg:has_top_latitude 45.88819 ;
+    thkg:has_top_longitude 11.175785 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_67334217 a thkg:Lift ;
+    thkg:has_bottom_altitude 1447 ;
+    thkg:has_bottom_latitude 45.759905 ;
+    thkg:has_bottom_longitude 10.877898 ;
+    thkg:has_name "Prà Alpesina" ;
+    thkg:has_osm_id "way/67334217" ;
+    thkg:has_top_altitude 1835 ;
+    thkg:has_top_latitude 45.759843 ;
+    thkg:has_top_longitude 10.865567 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_67354093 a thkg:Lift ;
+    thkg:has_bottom_altitude 1195 ;
+    thkg:has_bottom_latitude 45.782483 ;
+    thkg:has_bottom_longitude 10.938308 ;
+    thkg:has_name "Montagnola" ;
+    thkg:has_osm_id "way/67354093" ;
+    thkg:has_top_altitude 1507 ;
+    thkg:has_top_latitude 45.773022 ;
+    thkg:has_top_longitude 10.948925 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_67883202 a thkg:Lift ;
+    thkg:has_bottom_altitude 1191 ;
+    thkg:has_bottom_latitude 45.785802 ;
+    thkg:has_bottom_longitude 10.919918 ;
+    thkg:has_name "Bucaneve" ;
+    thkg:has_osm_id "way/67883202" ;
+    thkg:has_top_altitude 1516 ;
+    thkg:has_top_latitude 45.776796 ;
+    thkg:has_top_longitude 10.925854 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_702183347 a thkg:Lift ;
+    thkg:has_bottom_altitude 1378 ;
+    thkg:has_bottom_latitude 46.303037 ;
+    thkg:has_bottom_longitude 10.836753 ;
+    thkg:has_name "Daolasa 2" ;
+    thkg:has_osm_id "way/702183347" ;
+    thkg:has_top_altitude 2044 ;
+    thkg:has_top_latitude 46.280701 ;
+    thkg:has_top_longitude 10.832341 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_71339806 a thkg:Lift ;
+    thkg:has_bottom_altitude 1336 ;
+    thkg:has_bottom_latitude 46.14921 ;
+    thkg:has_bottom_longitude 10.995693 ;
+    thkg:has_name "Teresat" ;
+    thkg:has_osm_id "way/71339806" ;
+    thkg:has_top_altitude 1392 ;
+    thkg:has_top_latitude 46.147179 ;
+    thkg:has_top_longitude 10.996977 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_767889369 a thkg:Lift ;
+    thkg:has_bottom_altitude 1461 ;
+    thkg:has_bottom_latitude 46.154202 ;
+    thkg:has_bottom_longitude 11.016896 ;
+    thkg:has_name "Pian Dosson - Selletta" ;
+    thkg:has_osm_id "way/767889369" ;
+    thkg:has_top_altitude 1978 ;
+    thkg:has_top_latitude 46.149947 ;
+    thkg:has_top_longitude 11.036033 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_767910846 a thkg:Lift ;
+    thkg:has_bottom_altitude 1919 ;
+    thkg:has_bottom_latitude 46.246625 ;
+    thkg:has_bottom_longitude 11.773436 ;
+    thkg:has_name "Cigolera" ;
+    thkg:has_osm_id "way/767910846" ;
+    thkg:has_top_altitude 2201 ;
+    thkg:has_top_latitude 46.248883 ;
+    thkg:has_top_longitude 11.759931 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_84653314 a thkg:Lift ;
+    thkg:has_bottom_altitude 2187 ;
+    thkg:has_bottom_latitude 46.44019 ;
+    thkg:has_bottom_longitude 11.76931 ;
+    thkg:has_name "Roseal - Giumela" ;
+    thkg:has_osm_id "way/84653314" ;
+    thkg:has_top_altitude 2436 ;
+    thkg:has_top_latitude 46.436335 ;
+    thkg:has_top_longitude 11.759545 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_88601309 a thkg:Lift ;
+    thkg:has_bottom_altitude 1231 ;
+    thkg:has_bottom_latitude 45.777393 ;
+    thkg:has_bottom_longitude 10.936185 ;
+    thkg:has_name "Rosa del Sole" ;
+    thkg:has_osm_id "way/88601309" ;
+    thkg:has_top_altitude 1541 ;
+    thkg:has_top_latitude 45.772953 ;
+    thkg:has_top_longitude 10.926951 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_90576365 a thkg:Lift ;
+    thkg:has_bottom_altitude 1670 ;
+    thkg:has_bottom_latitude 46.14502 ;
+    thkg:has_bottom_longitude 11.015325 ;
+    thkg:has_name "Salare Conca" ;
+    thkg:has_osm_id "way/90576365" ;
+    thkg:has_top_altitude 1859 ;
+    thkg:has_top_latitude 46.139107 ;
+    thkg:has_top_longitude 11.021543 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_908011728 a thkg:Lift ;
+    thkg:has_bottom_altitude 932 ;
+    thkg:has_bottom_latitude 46.314047 ;
+    thkg:has_bottom_longitude 10.812541 ;
+    thkg:has_name "Marilleva 900" ;
+    thkg:has_osm_id "way/908011728" ;
+    thkg:has_top_altitude 1476 ;
+    thkg:has_top_latitude 46.301387 ;
+    thkg:has_top_longitude 10.809762 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_90830985 a thkg:Lift ;
+    thkg:has_bottom_altitude 1336 ;
+    thkg:has_bottom_latitude 46.149764 ;
+    thkg:has_bottom_longitude 10.996984 ;
+    thkg:has_name "Prati di Gaggia - Paganella 2" ;
+    thkg:has_osm_id "way/90830985" ;
+    thkg:has_top_altitude 1770 ;
+    thkg:has_top_latitude 46.140728 ;
+    thkg:has_top_longitude 11.01563 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_90835840 a thkg:Lift ;
+    thkg:has_bottom_altitude 1031 ;
+    thkg:has_bottom_latitude 46.159414 ;
+    thkg:has_bottom_longitude 11.001431 ;
+    thkg:has_name "Laghet - Prati di Gaggia" ;
+    thkg:has_osm_id "way/90835840" ;
+    thkg:has_top_altitude 1334 ;
+    thkg:has_top_latitude 46.150107 ;
+    thkg:has_top_longitude 10.996589 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_91036486 a thkg:Lift ;
+    thkg:has_bottom_altitude 1026 ;
+    thkg:has_bottom_latitude 46.161366 ;
+    thkg:has_bottom_longitude 11.002579 ;
+    thkg:has_name "Laghet - Doss" ;
+    thkg:has_osm_id "way/91036486" ;
+    thkg:has_top_altitude 1061 ;
+    thkg:has_top_latitude 46.160746 ;
+    thkg:has_top_longitude 11.004274 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_92289728 a thkg:Lift ;
+    thkg:has_bottom_altitude 1703 ;
+    thkg:has_bottom_latitude 46.099063 ;
+    thkg:has_bottom_longitude 11.6676 ;
+    thkg:has_osm_id "way/92289728" ;
+    thkg:has_top_altitude 2042 ;
+    thkg:has_top_latitude 46.096733 ;
+    thkg:has_top_longitude 11.655996 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_92289742 a thkg:Lift ;
+    thkg:has_bottom_altitude 1613 ;
+    thkg:has_bottom_latitude 46.114816 ;
+    thkg:has_bottom_longitude 11.659766 ;
+    thkg:has_osm_id "way/92289742" ;
+    thkg:has_top_altitude 1906 ;
+    thkg:has_top_latitude 46.104848 ;
+    thkg:has_top_longitude 11.65442 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_93670002 a thkg:Lift ;
+    thkg:has_bottom_altitude 1304 ;
+    thkg:has_bottom_latitude 46.049979 ;
+    thkg:has_bottom_longitude 11.072371 ;
+    thkg:has_name "3-Tre" ;
+    thkg:has_osm_id "way/93670002" ;
+    thkg:has_top_altitude 1633 ;
+    thkg:has_top_latitude 46.041241 ;
+    thkg:has_top_longitude 11.069637 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_93670033 a thkg:Lift ;
+    thkg:has_bottom_altitude 1188 ;
+    thkg:has_bottom_latitude 46.041024 ;
+    thkg:has_bottom_longitude 11.036837 ;
+    thkg:has_name "Rocce-Rosse" ;
+    thkg:has_osm_id "way/93670033" ;
+    thkg:has_top_altitude 1994 ;
+    thkg:has_top_latitude 46.026815 ;
+    thkg:has_top_longitude 11.056104 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_94364347 a thkg:Lift ;
+    thkg:has_bottom_altitude 1475 ;
+    thkg:has_bottom_latitude 46.301432 ;
+    thkg:has_bottom_longitude 10.81186 ;
+    thkg:has_name "Marilleva" ;
+    thkg:has_osm_id "way/94364347" ;
+    thkg:has_top_altitude 1889 ;
+    thkg:has_top_latitude 46.290239 ;
+    thkg:has_top_longitude 10.812983 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_94364355 a thkg:Lift ;
+    thkg:has_bottom_altitude 814 ;
+    thkg:has_bottom_latitude 46.319179 ;
+    thkg:has_bottom_longitude 10.836202 ;
+    thkg:has_name "Daolasa 1" ;
+    thkg:has_osm_id "way/94364355" ;
+    thkg:has_top_altitude 1378 ;
+    thkg:has_top_latitude 46.303037 ;
+    thkg:has_top_longitude 10.836753 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_94364358 a thkg:Lift ;
+    thkg:has_bottom_altitude 1366 ;
+    thkg:has_bottom_latitude 46.304411 ;
+    thkg:has_bottom_longitude 10.811705 ;
+    thkg:has_name "Albaré" ;
+    thkg:has_osm_id "way/94364358" ;
+    thkg:has_top_altitude 1475 ;
+    thkg:has_top_latitude 46.302156 ;
+    thkg:has_top_longitude 10.81197 ;
+    thkg:has_type "gondola" .
+
+entity:lift_way_96562438 a thkg:Lift ;
+    thkg:has_bottom_altitude 1332 ;
+    thkg:has_bottom_latitude 45.952657 ;
+    thkg:has_bottom_longitude 11.280233 ;
+    thkg:has_name "Ust" ;
+    thkg:has_osm_id "way/96562438" ;
+    thkg:has_top_altitude 1383 ;
+    thkg:has_top_latitude 45.954288 ;
+    thkg:has_top_longitude 11.284757 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_96562443 a thkg:Lift ;
+    thkg:has_bottom_altitude 1332 ;
+    thkg:has_bottom_latitude 45.952044 ;
+    thkg:has_bottom_longitude 11.280366 ;
+    thkg:has_name "Sonneck" ;
+    thkg:has_osm_id "way/96562443" ;
+    thkg:has_top_altitude 1375 ;
+    thkg:has_top_latitude 45.950461 ;
+    thkg:has_top_longitude 11.276091 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_96562448 a thkg:Lift ;
+    thkg:has_bottom_altitude 1192 ;
+    thkg:has_bottom_latitude 45.949753 ;
+    thkg:has_bottom_longitude 11.264651 ;
+    thkg:has_name "Tablat" ;
+    thkg:has_osm_id "way/96562448" ;
+    thkg:has_top_altitude 1379 ;
+    thkg:has_top_latitude 45.950599 ;
+    thkg:has_top_longitude 11.275507 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_96562452 a thkg:Lift ;
+    thkg:has_bottom_altitude 1198 ;
+    thkg:has_bottom_latitude 45.957577 ;
+    thkg:has_bottom_longitude 11.293785 ;
+    thkg:has_name "Laghetto - Ust" ;
+    thkg:has_osm_id "way/96562452" ;
+    thkg:has_top_altitude 1383 ;
+    thkg:has_top_latitude 45.954288 ;
+    thkg:has_top_longitude 11.284757 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_96693478 a thkg:Lift ;
+    thkg:has_bottom_altitude 1184 ;
+    thkg:has_bottom_latitude 45.953571 ;
+    thkg:has_bottom_longitude 11.302344 ;
+    thkg:has_name "Laghetto - Virgo Maria" ;
+    thkg:has_osm_id "way/96693478" ;
+    thkg:has_top_altitude 1550 ;
+    thkg:has_top_latitude 45.954608 ;
+    thkg:has_top_longitude 11.317872 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_96693481 a thkg:Lift ;
+    thkg:has_bottom_altitude 1420 ;
+    thkg:has_bottom_latitude 45.955324 ;
+    thkg:has_bottom_longitude 11.328843 ;
+    thkg:has_name "Virgo Maria - Vezzena" ;
+    thkg:has_osm_id "way/96693481" ;
+    thkg:has_top_altitude 1550 ;
+    thkg:has_top_latitude 45.954608 ;
+    thkg:has_top_longitude 11.317872 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_97177172 a thkg:Lift ;
+    thkg:has_bottom_altitude 1241 ;
+    thkg:has_bottom_latitude 45.917989 ;
+    thkg:has_bottom_longitude 11.19288 ;
+    thkg:has_name "Costa - Dosso della Madonna" ;
+    thkg:has_osm_id "way/97177172" ;
+    thkg:has_top_altitude 1304 ;
+    thkg:has_top_latitude 45.916308 ;
+    thkg:has_top_longitude 11.193116 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_97736969 a thkg:Lift ;
+    thkg:has_bottom_altitude 1616 ;
+    thkg:has_bottom_latitude 45.877166 ;
+    thkg:has_bottom_longitude 11.218004 ;
+    thkg:has_name "Passo Coe - Plaut" ;
+    thkg:has_osm_id "way/97736969" ;
+    thkg:has_top_altitude 1705 ;
+    thkg:has_top_latitude 45.88108 ;
+    thkg:has_top_longitude 11.213637 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_97736975 a thkg:Lift ;
+    thkg:has_bottom_altitude 1572 ;
+    thkg:has_bottom_latitude 45.874994 ;
+    thkg:has_bottom_longitude 11.226801 ;
+    thkg:has_name "Malga Piovernetta - Monte Pioverna" ;
+    thkg:has_osm_id "way/97736975" ;
+    thkg:has_top_altitude 1776 ;
+    thkg:has_top_latitude 45.88126 ;
+    thkg:has_top_longitude 11.235762 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_97736977 a thkg:Lift ;
+    thkg:has_bottom_altitude 1480 ;
+    thkg:has_bottom_latitude 45.881001 ;
+    thkg:has_bottom_longitude 11.200203 ;
+    thkg:has_name "Fondo Piccolo - Plaut" ;
+    thkg:has_osm_id "way/97736977" ;
+    thkg:has_top_altitude 1706 ;
+    thkg:has_top_latitude 45.881049 ;
+    thkg:has_top_longitude 11.212839 ;
+    thkg:has_type "chair_lift" .
+
+entity:lift_way_97736981 a thkg:Lift ;
+    thkg:has_bottom_altitude 1573 ;
+    thkg:has_bottom_latitude 45.875013 ;
+    thkg:has_bottom_longitude 11.226234 ;
+    thkg:has_name "Malga Piovernetta - Termental" ;
+    thkg:has_osm_id "way/97736981" ;
+    thkg:has_top_altitude 1676 ;
+    thkg:has_top_latitude 45.880384 ;
+    thkg:has_top_longitude 11.218638 ;
+    thkg:has_type "chair_lift" .
+
