@@ -13,8 +13,9 @@ Usage, from the repository root:
     python "Phase 4 - Entity Definition/build_kg.py" difficulty_level  # only these tables, then merge + check
     python "Phase 4 - Entity Definition/build_kg.py" --skip-karma    # only merge + check the kg/ files
 
-Karma needs Java 8. The script looks for it in this order: the KARMA_JAVA environment variable
-(path of the java executable), `/usr/libexec/java_home -v 1.8` on macOS, JAVA_HOME, `java`.
+Java is looked for in this order: the KARMA_JAVA environment variable (path of the java
+executable), `/usr/libexec/java_home -v 1.8` on macOS, JAVA_HOME, `java`. Building Karma
+needs Java 8; the batch tool also ran on Java 21 (see README).
 The karma-offline jar is taken from KARMA_OFFLINE_JAR, by default
 ~/Web-Karma/karma-offline/target/karma-offline-0.0.1-SNAPSHOT-shaded.jar (see README).
 """
@@ -83,7 +84,7 @@ def run_karma(table, java, jar):
         out = Path(tmp) / f"{table}.nt"
         cmd = [java, "-cp", str(jar), "edu.isi.karma.rdf.OfflineRdfGenerator",
                "--sourcetype", "CSV", "--filepath", str(source), "--modelfilepath", str(model),
-               "--sourcename", table, "--outputfile", str(out)]
+               "--sourcename", table, "--encoding", "UTF-8", "--outputfile", str(out)]
         result = subprocess.run(cmd, capture_output=True, text=True)
         if result.returncode != 0 or not out.exists():
             print(result.stdout[-3000:], result.stderr[-3000:], sep="\n")
@@ -100,7 +101,9 @@ def write_turtle(g, path):
     g.bind("xsd", XSD)
     path.parent.mkdir(parents=True, exist_ok=True)
     # rdflib sorts subjects and predicates, so the file only changes when the triples change
-    path.write_text(g.serialize(format="turtle"), encoding="utf-8")
+    # "\n" line ends on every system, so a run on Windows does not change the files in git
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(g.serialize(format="turtle"))
 
 
 def csv_rows(path):

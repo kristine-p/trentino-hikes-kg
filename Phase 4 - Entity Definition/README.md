@@ -46,34 +46,66 @@ Scope: all 32 tables (17 etype tables and 4 link files in `data/cleaned/`, 11 li
 ## Install Karma
 
 Karma (Web-Karma 2.5.x) is no longer maintained (the repository was archived in April 2025)
-and must be built from source with Java 8. Tested on macOS 27 on Apple Silicon (M3).
+and must be built from source with Java 8 and Maven. It needs about 2.5 GB (with the Maven
+cache) and 5 to 10 minutes. The macOS steps were tested on macOS 27 on Apple Silicon (M3);
+the Windows steps follow the same build but were not tested on a Windows machine.
 
-1. Java 8 next to your usual Java (Java 21 stays the default):
+Recent Maven (3.9+) stops on a duplicate dependency in Karma: after cloning, open
+`Web-Karma/karma-jsonld/pom.xml` and delete the second of the two identical `commons-io` 2.7
+`<dependency>` blocks (around line 119), on both systems.
+
+### macOS
+
+1. Java 8 next to your usual Java (which stays the default):
    `brew install --cask zulu@8` (Azul Zulu, native on Apple Silicon; asks for your password).
-   Temurin 8 exists for Intel Macs only. On Windows, install a JDK 8 (Zulu or Temurin) and
-   set `JAVA_HOME` to it in the terminal you build in.
-2. Maven: `brew install maven` (Windows: download it from maven.apache.org).
-3. Download and build (about 2.5 GB with the Maven cache, 5 to 10 minutes):
+   Temurin 8 exists for Intel Macs only.
+2. Maven: `brew install maven`.
+3. Download, fix the pom (above), build:
    ```
    git clone --depth 1 https://github.com/usc-isi-i2/Web-Karma.git ~/Web-Karma
    cd ~/Web-Karma
-   ```
-   Recent Maven (3.9+) stops on a duplicate dependency in `karma-jsonld/pom.xml`:
-   delete the second of the two identical `commons-io` 2.7 blocks (around line 119). Then:
-   ```
    JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn clean install -Dmaven.test.skip=true
    cd karma-offline
    JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn install -P shaded -Dmaven.test.skip=true
    ```
-   The second build gives the batch tool used by `build_kg.py`:
-   `~/Web-Karma/karma-offline/target/karma-offline-0.0.1-SNAPSHOT-shaded.jar`.
-4. Start the Karma web interface and open http://localhost:8080:
+4. Start the web interface:
    ```
    cd ~/Web-Karma/karma-web
    JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn jetty:run
    ```
-   It is ready at "Started Jetty Server"; stop it with Ctrl+C. Karma keeps its files in
-   `~/karma/` and the published files in `~/Web-Karma/karma-web/src/main/webapp/publish/`.
+
+### Windows (PowerShell)
+
+1. Java 8 next to your usual Java: `winget install Azul.Zulu.8.JDK`, or the MSI installer of
+   Zulu 8 from azul.com. It installs to `C:\Program Files\Zulu\zulu-8` (check the folder name).
+2. Maven: download the "Binary zip archive" from https://maven.apache.org/download.cgi, unzip it
+   (e.g. to `C:\Tools\apache-maven-3.9.x`) and add its `bin` folder to the `Path`
+   (Settings → System → About → Advanced system settings → Environment Variables).
+   Open a new PowerShell and check with `mvn -v`.
+3. Download, fix the pom (above), build. `$env:JAVA_HOME` only applies to this PowerShell
+   window, so Java 8 is used for Karma and nothing else changes:
+   ```
+   $env:JAVA_HOME = "C:\Program Files\Zulu\zulu-8"
+   git clone --depth 1 https://github.com/usc-isi-i2/Web-Karma.git $HOME\Web-Karma
+   cd $HOME\Web-Karma
+   mvn clean install "-Dmaven.test.skip=true"
+   cd karma-offline
+   mvn install -P shaded "-Dmaven.test.skip=true"
+   ```
+   (The quotes around `-D...` keep PowerShell from splitting the argument.)
+4. Start the web interface (in a new window, set `$env:JAVA_HOME` again first):
+   ```
+   cd $HOME\Web-Karma\karma-web
+   mvn jetty:run
+   ```
+
+### Both
+
+The web interface is ready at "Started Jetty Server": open http://localhost:8080; stop it with
+Ctrl+C. Karma keeps its files in `karma/` in your home folder and the published files in
+`Web-Karma/karma-web/src/main/webapp/publish/`. The `karma-offline` build gives the batch tool
+used by `build_kg.py`: `Web-Karma/karma-offline/target/karma-offline-0.0.1-SNAPSHOT-shaded.jar`
+in your home folder (the script's default).
 
 ## Map a table in Karma
 
@@ -127,9 +159,12 @@ python "Phase 4 - Entity Definition/build_kg.py" --skip-karma       # only merge
 ```
 
 For each table the script prints the rows of the CSV, the entities and the triples it gave.
-Java 8 is found with `KARMA_JAVA` (path of `java`), `/usr/libexec/java_home -v 1.8` on macOS,
-`JAVA_HOME` or `java`, in this order; the jar with `KARMA_OFFLINE_JAR`, by default the path
-above. The output files are sorted, so they only change in git when the triples change.
+Java is found with `KARMA_JAVA` (path of the `java` executable), `/usr/libexec/java_home -v 1.8`
+on macOS, `JAVA_HOME` or `java`, in this order; the jar with `KARMA_OFFLINE_JAR`, by default
+the path above. Building Karma needs Java 8, but the batch tool also ran on Java 21 in the
+pilot (same 16 triples), so on Windows the default `java` should work; if not, point
+`KARMA_JAVA` at Java 8: `$env:KARMA_JAVA = "C:\Program Files\Zulu\zulu-8\bin\java.exe"`.
+The output files are sorted, so they only change in git when the triples change.
 
 The check, on the merged KG, against the teleology:
 
