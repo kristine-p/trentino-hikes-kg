@@ -209,5 +209,6 @@ applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 | the 12 other etypes without weather | Kristine | |
 | `weather_station` | Ayush | done |
 | `forecast_location` | Ayush | done |
-| `daily_observation`, `weather_forecast` | Ayush | |
+| `daily_observation` | Ayush | done |
+| `weather_forecast` | Ayush | |
 | the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | |
