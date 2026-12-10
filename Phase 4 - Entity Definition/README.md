@@ -1,0 +1,154 @@
+# Entity definition (Phase 4)
+
+The data of Phase 2 (`data/cleaned/`) and the computed links of Phase 3 (`data/linked/`) are
+mapped onto the teleology of Phase 3 (`knowledge/trentino_hikes_kg_teleology.owl`) with
+[Karma](https://github.com/usc-isi-i2/Web-Karma). Each table has one Karma model (R2RML);
+a script applies all models with Karma's batch tool, merges the outputs into one KG file and
+checks it against the teleology, so anyone can rebuild the KG from the committed models.
+
+| Path | Kind | Content |
+|---|---|---|
+| `mapping/<table>-model.ttl` | Karma model (R2RML) | how the columns of `<table>.csv` become entities, values and links |
+| `kg/<table>.ttl` | generated | the RDF of one table |
+| `kg/trentino_hikes_kg.ttl` | generated | all tables merged: the KG |
+| `build_kg.py` | script | applies the models, merges and checks |
+
+Scope: all 32 tables (17 etype tables and 4 link files in `data/cleaned/`, 11 link files in
+`data/linked/`); `trail.geojson` is not mapped.
+
+## Identifiers and IRIs
+
+| Etype | Identifier column |
+|---|---|
+| Trail | `osm_id` (not `sat_ref`: the same SAT number is used for 136 different trails) |
+| PointOfInterest, CarPark, Lift | `osm_id` |
+| Trailhead | `identifier` |
+| TransportStop, TransitLine | `gtfs_id` |
+| Municipality | `istat_code` |
+| WeatherStation | `station_code` |
+| ForecastLocation | `meteo_report_id` |
+| DifficultyLevel | `cai_code` |
+| Equipment, ExperienceLevel, InclineCategory, HikingCondition | `name` |
+| DailyObservation | `weather_station` + `date` |
+| WeatherForecast | `forecast_location` + `date` + `altitude_level` (one issue per location, so `issue_date` is left out) |
+
+- Namespace of the entities: `http://knowdive.disi.unitn.it/entity#` (classes and properties
+  stay in `http://knowdive.disi.unitn.it/etype#`, the namespace of the teleology).
+- Local name: file name of the etype + `_` + identifier, with every character other than
+  letters, digits, `-` and `_` replaced by `_`. Examples: `trail_relation_129320`,
+  `transport_stop_extra_urban_1`, `equipment_Hiking_boots`,
+  `daily_observation_10MS_2026-12-05`, `difficulty_level_EEA`.
+- The original identifier is also kept as a value (`has_osm_id`, `has_cai_code`, ...).
+- A link file gives both IRIs directly from its two columns, without the other table's model.
+- Literal types follow the ranges in the teleology (`xsd:date`, `xsd:decimal`, ...).
+  Empty cells give no triple.
+
+## Install Karma
+
+Karma (Web-Karma 2.5.x) is no longer maintained (the repository was archived in April 2025)
+and must be built from source with Java 8. Tested on macOS 27 on Apple Silicon (M3).
+
+1. Java 8 next to your usual Java (Java 21 stays the default):
+   `brew install --cask zulu@8` (Azul Zulu, native on Apple Silicon; asks for your password).
+   Temurin 8 exists for Intel Macs only. On Windows, install a JDK 8 (Zulu or Temurin) and
+   set `JAVA_HOME` to it in the terminal you build in.
+2. Maven: `brew install maven` (Windows: download it from maven.apache.org).
+3. Download and build (about 2.5 GB with the Maven cache, 5 to 10 minutes):
+   ```
+   git clone --depth 1 https://github.com/usc-isi-i2/Web-Karma.git ~/Web-Karma
+   cd ~/Web-Karma
+   ```
+   Recent Maven (3.9+) stops on a duplicate dependency in `karma-jsonld/pom.xml`:
+   delete the second of the two identical `commons-io` 2.7 blocks (around line 119). Then:
+   ```
+   JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn clean install -Dmaven.test.skip=true
+   cd karma-offline
+   JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn install -P shaded -Dmaven.test.skip=true
+   ```
+   The second build gives the batch tool used by `build_kg.py`:
+   `~/Web-Karma/karma-offline/target/karma-offline-0.0.1-SNAPSHOT-shaded.jar`.
+4. Start the Karma web interface and open http://localhost:8080:
+   ```
+   cd ~/Web-Karma/karma-web
+   JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn jetty:run
+   ```
+   It is ready at "Started Jetty Server"; stop it with Ctrl+C. Karma keeps its files in
+   `~/karma/` and the published files in `~/Web-Karma/karma-web/src/main/webapp/publish/`.
+
+## Map a table in Karma
+
+Before mapping a table, tell the others which one you are taking, so that no table is mapped
+twice. The example is the pilot, `difficulty_level.csv`.
+
+1. **Import the teleology**: Import → From File →
+   `Phase 3 - Knowledge Definition/knowledge/trentino_hikes_kg_teleology.owl`
+   (the teleology, not the knowledge teleontology). Once per Karma session.
+2. **Import the table**: Import → From File → the CSV. Keep comma, `"`, header row 1,
+   data from row 2, UTF-8; set **Rows to import to 0** (all rows; the default stops at 10,000).
+3. **IRI column**: menu of the identifier column → PyTransform, new column `iri`:
+   ```python
+   import re
+   return "http://knowdive.disi.unitn.it/entity#difficulty_level_" + re.sub(r"[^A-Za-z0-9_-]", "_", getValue("cai_code"))
+   ```
+   For a two-column identifier, join the columns with `_` before the replacement, e.g.
+   `getValue("weather_station") + "_" + getValue("date")`. For a link file, make one IRI
+   column per side, each with the etype of that side (e.g. `trailhead_` and `car_park_`).
+4. **Semantic types**: click the dot above each column (or column menu → Set Semantic Type).
+   - The IRI column: row "uri of Class" → Edit → the class, e.g. `DifficultyLevel`
+     (it appears as `DifficultyLevel1 (add)` the first time). Tick the row and Primary, Save.
+   - Every other column: row "Property of Class" → Edit → the class node **already made**
+     (`DifficultyLevel1`, not a new `DifficultyLevel2`) and the property from
+     "Properties of Selected Class" (`has_cai_code`, ...). Tick the row and Primary, Save.
+   - Columns whose range is not `xsd:string` need the **Literal Type** in the same dialog
+     (`xsd:date`, `xsd:decimal`, `xsd:integer`, `xsd:boolean`, `xsd:dateTime`);
+     `build_kg.py` reports every value whose datatype differs from the teleology.
+   - Karma runs in "Automatic Mode" and draws its own guesses as links in the graph (in the
+     pilot it made `iri` the value of `has_difficulty_level` of an unnamed Trail). A guess is
+     not in the Commands list on the left; setting the type yourself replaces it.
+   - The result is one node per entity with a `uri` link to its IRI column and one link per
+     value column; the IRI column itself gives no value.
+5. **Publish**, from the menu next to the worksheet name:
+   - Publish → RDF: writes `publish/RDF/<worksheet>.ttl`, useful to look at the triples.
+   - Publish → Model, with the graph `http://knowdive.disi.unitn.it/models/<table>` in
+     "Create New Graph" (Karma's suggestion `http://localhost/worksheets/<table>.csv` is
+     refused as "Invalid Url format for context"). It writes
+     `publish/R2RML/<table>.csv-model.ttl` and a summary `publish/REPORT/<table>.csv.md`
+     (PyTransforms and semantic types, useful for the report).
+6. Copy the model to `mapping/<table>-model.ttl` and run `build_kg.py` for that table.
+
+## Build and check the KG
+
+From the repository root, in the project environment (README "Setup"; uses `rdflib`):
+
+```
+python "Phase 4 - Entity Definition/build_kg.py"                    # all models
+python "Phase 4 - Entity Definition/build_kg.py" difficulty_level   # only these tables
+python "Phase 4 - Entity Definition/build_kg.py" --skip-karma       # only merge and check kg/
+```
+
+For each table the script prints the rows of the CSV, the entities and the triples it gave.
+Java 8 is found with `KARMA_JAVA` (path of `java`), `/usr/libexec/java_home -v 1.8` on macOS,
+`JAVA_HOME` or `java`, in this order; the jar with `KARMA_OFFLINE_JAR`, by default the path
+above. The output files are sorted, so they only change in git when the triples change.
+
+The check, on the merged KG, against the teleology:
+
+- **errors** (exit status 1): a class or property not in the teleology; a subject outside the
+  entity namespace or with other characters in its local name; an entity with more than one
+  type; a value whose datatype differs from the range; an empty value; an object property
+  pointing outside the entity namespace or at an entity of another type than the range;
+  a subject outside the domain; more than one value for a functional property;
+- **warnings**: a link to or from an entity without a type, i.e. whose etype table is not
+  mapped yet. They should disappear once all tables are mapped.
+
+Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
+applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
+
+## Tables
+
+| Table | Who | Status |
+|---|---|---|
+| `difficulty_level` | Ayush | done (pilot) |
+| the 12 other etypes without weather | Kristine | |
+| `weather_station`, `daily_observation`, `forecast_location`, `weather_forecast` | Ayush | |
+| the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | |

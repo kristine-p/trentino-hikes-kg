@@ -10,4 +10,5 @@ rasterio>=1.3
 
 # Phase 3 – knowledge teleontology: optional check against the reference ontologies
 # (build_knowledge_teleontology.py, only if files are in knowledge/reference/)
+# Phase 4 – merge and check of the KG (build_kg.py)
 rdflib>=7.0
