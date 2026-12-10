@@ -6688,74 +6688,147 @@ entity:daily_observation_T0469_2026-12-05 a thkg:DailyObservation ;
     thkg:has_weather_station entity:weather_station_T0469 .
 
 entity:experience_level_beginner a thkg:ExperienceLevel ;
+    thkg:has_description "Little or no experience of mountain trails: tourist and hiking trails." ;
+    thkg:has_name "beginner" ;
     thkg:has_suitable_difficulty_level entity:difficulty_level_E,
         entity:difficulty_level_T .
 
 entity:experience_level_experienced a thkg:ExperienceLevel ;
+    thkg:has_description "Sure-footed and used to mountain terrain: all trails, including expert trails and via ferratas." ;
+    thkg:has_name "experienced" ;
     thkg:has_suitable_difficulty_level entity:difficulty_level_E,
         entity:difficulty_level_EE,
         entity:difficulty_level_EEA,
         entity:difficulty_level_T .
 
 entity:hiking_condition_freezing_on_trail a thkg:HikingCondition ;
+    thkg:has_description "Freezing temperatures are forecast on the highest part of the trail: watch out for ice." ;
+    thkg:has_name "freezing_on_trail" ;
+    thkg:has_operator "<" ;
     thkg:has_recommended_equipment entity:equipment_Gloves,
         entity:equipment_Warm_hat,
-        entity:equipment_Warm_mid-layer .
+        entity:equipment_Warm_mid-layer ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "freezing_level - max_altitude" .
 
 entity:hiking_condition_hot_day a thkg:HikingCondition ;
+    thkg:has_description "Hot day: bring extra water and start early." ;
+    thkg:has_name "hot_day" ;
+    thkg:has_operator ">=" ;
     thkg:has_recommended_equipment entity:equipment_Sun_hat,
-        entity:equipment_Water .
+        entity:equipment_Water ;
+    thkg:has_season "summer" ;
+    thkg:has_source "Team decision; Nichols (2014) – Heat-related illness in sports and exercise, Current Reviews in Musculoskeletal Medicine 7(4): 355–365" ;
+    thkg:has_threshold 28.0 ;
+    thkg:has_variable "max_temperature" .
 
 entity:hiking_condition_rain_likely a thkg:HikingCondition ;
+    thkg:has_description "Rain is likely on the day of the hike." ;
+    thkg:has_name "rain_likely" ;
+    thkg:has_operator ">=" ;
     thkg:has_recommended_equipment entity:equipment_Backpack_cover,
-        entity:equipment_Waterproof_and_windproof_jacket .
+        entity:equipment_Waterproof_and_windproof_jacket ;
+    thkg:has_season "any" ;
+    thkg:has_source "US National Weather Service – Forecast terms; Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_threshold 60.0 ;
+    thkg:has_variable "precipitation_probability" .
 
 entity:hiking_condition_recent_heavy_rain a thkg:HikingCondition ;
+    thkg:has_description "It has rained a lot in the last 3 days: the trail may be muddy and slippery." ;
+    thkg:has_name "recent_heavy_rain" ;
+    thkg:has_operator ">=" ;
     thkg:has_recommended_equipment entity:equipment_Gaiters,
         entity:equipment_Hiking_boots,
         entity:equipment_Spare_socks,
-        entity:equipment_Waterproof_and_windproof_jacket .
+        entity:equipment_Waterproof_and_windproof_jacket ;
+    thkg:has_season "any" ;
+    thkg:has_source "ISTAT – Glossario dati meteoclimatici (climate indices)" ;
+    thkg:has_threshold 20.0 ;
+    thkg:has_time_window 3 ;
+    thkg:has_variable "precipitation_total" .
 
 entity:hiking_condition_snow_on_ground a thkg:HikingCondition ;
+    thkg:has_description "There is snow on the ground near this trail: expect snow or ice on the path." ;
+    thkg:has_name "snow_on_ground" ;
+    thkg:has_operator ">" ;
     thkg:has_recommended_equipment entity:equipment_Gaiters,
         entity:equipment_Hiking_boots,
         entity:equipment_Microspikes,
-        entity:equipment_Trekking_poles .
+        entity:equipment_Trekking_poles ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "snow_depth" .
 
 entity:hiking_condition_snow_on_trail a thkg:HikingCondition ;
+    thkg:has_description "Snowfall is forecast down to below the top of the trail: bring microspikes if it may be icy." ;
+    thkg:has_name "snow_on_trail" ;
+    thkg:has_operator "<" ;
     thkg:has_recommended_equipment entity:equipment_Microspikes,
-        entity:equipment_Trekking_poles .
+        entity:equipment_Trekking_poles ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "snow_level - max_altitude" .
 
 entity:hiking_condition_spring_autumn_clothing a thkg:HikingCondition ;
+    thkg:has_description "Mornings and evenings are cold and days are short: bring a warm layer and a head torch." ;
+    thkg:has_name "spring_autumn_clothing" ;
     thkg:has_recommended_equipment entity:equipment_Base_layer,
         entity:equipment_Gloves,
         entity:equipment_Head_torch,
         entity:equipment_Warm_hat,
-        entity:equipment_Warm_mid-layer .
+        entity:equipment_Warm_mid-layer ;
+    thkg:has_season "spring_autumn" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs; Team decision" .
 
 entity:hiking_condition_strong_wind a thkg:HikingCondition ;
-    thkg:has_recommended_equipment entity:equipment_Waterproof_and_windproof_jacket .
+    thkg:has_description "Strong gusts are forecast: be careful on ridges and exposed sections." ;
+    thkg:has_name "strong_wind" ;
+    thkg:has_operator ">=" ;
+    thkg:has_recommended_equipment entity:equipment_Waterproof_and_windproof_jacket ;
+    thkg:has_season "any" ;
+    thkg:has_source "ARPAE Emilia-Romagna – Scala Beaufort della forza del vento" ;
+    thkg:has_threshold 50.0 ;
+    thkg:has_variable "wind_gust" .
 
 entity:hiking_condition_summer_clothing a thkg:HikingCondition ;
+    thkg:has_description "Dress in layers: the weather changes quickly in the mountains." ;
+    thkg:has_name "summer_clothing" ;
     thkg:has_recommended_equipment entity:equipment_Base_layer,
         entity:equipment_Sun_cream,
         entity:equipment_Sun_hat,
         entity:equipment_Sunglasses,
         entity:equipment_Warm_mid-layer,
-        entity:equipment_Waterproof_and_windproof_jacket .
+        entity:equipment_Waterproof_and_windproof_jacket ;
+    thkg:has_season "summer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" .
 
 entity:hiking_condition_valley_frost a thkg:HikingCondition ;
+    thkg:has_description "Frost is forecast in the valley: low parts of the trail may be icy in the morning." ;
+    thkg:has_name "valley_frost" ;
+    thkg:has_operator "<" ;
     thkg:has_recommended_equipment entity:equipment_Gloves,
-        entity:equipment_Warm_mid-layer .
+        entity:equipment_Warm_mid-layer ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "min_temperature" .
 
 entity:hiking_condition_winter_clothing a thkg:HikingCondition ;
+    thkg:has_description "Dress in layers and protect yourself from cold and wind." ;
+    thkg:has_name "winter_clothing" ;
     thkg:has_recommended_equipment entity:equipment_Base_layer,
         entity:equipment_Gloves,
         entity:equipment_Sun_cream,
         entity:equipment_Sunglasses,
         entity:equipment_Warm_hat,
         entity:equipment_Warm_mid-layer,
-        entity:equipment_Waterproof_and_windproof_jacket .
+        entity:equipment_Waterproof_and_windproof_jacket ;
+    thkg:has_season "winter" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, winter FAQs; Visit Trentino – Caution in the mountains, FAQs" .
 
 entity:lift_way_102637383 a thkg:Lift ;
     thkg:has_car_park_at_bottom entity:car_park_node_6797461457 ;
@@ -56855,21 +56928,48 @@ entity:difficulty_level_EEA a thkg:DifficultyLevel ;
         entity:equipment_Water,
         entity:equipment_Waterproof_and_windproof_jacket .
 
-entity:equipment_Backpack_cover a thkg:Equipment .
+entity:equipment_Backpack_cover a thkg:Equipment ;
+    thkg:has_name "Backpack cover" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Harness a thkg:Equipment .
+entity:equipment_Harness a thkg:Equipment ;
+    thkg:has_name "Harness" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Head_torch a thkg:Equipment .
+entity:equipment_Head_torch a thkg:Equipment ;
+    thkg:has_description "With a spare battery, for short days or delays." ;
+    thkg:has_name "Head torch" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Helmet a thkg:Equipment .
+entity:equipment_Helmet a thkg:Equipment ;
+    thkg:has_description "Against falling rocks on via ferratas and exposed rocky sections." ;
+    thkg:has_name "Helmet" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Spare_socks a thkg:Equipment .
+entity:equipment_Spare_socks a thkg:Equipment ;
+    thkg:has_name "Spare socks" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Sturdy_shoes_with_good_grip a thkg:Equipment .
+entity:equipment_Sturdy_shoes_with_good_grip a thkg:Equipment ;
+    thkg:has_description "Closed shoes with a grippy sole, enough on easy paths." ;
+    thkg:has_name "Sturdy shoes with good grip" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Via_ferrata_set a thkg:Equipment .
+entity:equipment_Via_ferrata_set a thkg:Equipment ;
+    thkg:has_description "Certified kit with shock-absorbing lanyards and carabiners." ;
+    thkg:has_name "Via ferrata set" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:municipality_022054 a thkg:Municipality .
+entity:municipality_022054 a thkg:Municipality ;
+    thkg:has_istat_code "022054" ;
+    thkg:has_name "Cavizzana" .
 
 entity:point_of_interest_node_10010956613 a thkg:PointOfInterest .
 
@@ -63869,15 +63969,33 @@ entity:difficulty_level_T a thkg:DifficultyLevel ;
         entity:equipment_Sturdy_shoes_with_good_grip,
         entity:equipment_Water .
 
-entity:equipment_Gaiters a thkg:Equipment .
+entity:equipment_Gaiters a thkg:Equipment ;
+    thkg:has_description "Keep mud and water out of the boots." ;
+    thkg:has_name "Gaiters" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Microspikes a thkg:Equipment .
+entity:equipment_Microspikes a thkg:Equipment ;
+    thkg:has_description "Light crampons for icy or snowy paths." ;
+    thkg:has_name "Microspikes" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Sun_cream a thkg:Equipment .
+entity:equipment_Sun_cream a thkg:Equipment ;
+    thkg:has_description "High-protection sunscreen." ;
+    thkg:has_name "Sun cream" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Sun_hat a thkg:Equipment .
+entity:equipment_Sun_hat a thkg:Equipment ;
+    thkg:has_name "Sun hat" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Sunglasses a thkg:Equipment .
+entity:equipment_Sunglasses a thkg:Equipment ;
+    thkg:has_name "Sunglasses" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
 entity:point_of_interest_node_10011056020 a thkg:PointOfInterest .
 
@@ -65509,25 +65627,52 @@ entity:car_park_way_88073998 a thkg:CarPark .
 
 entity:car_park_way_945686235 a thkg:CarPark .
 
-entity:equipment_Base_layer a thkg:Equipment .
+entity:equipment_Base_layer a thkg:Equipment ;
+    thkg:has_description "Breathable layer next to the skin, the first of several layers." ;
+    thkg:has_name "Base layer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_First_aid_kit a thkg:Equipment .
+entity:equipment_First_aid_kit a thkg:Equipment ;
+    thkg:has_name "First aid kit" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Food a thkg:Equipment .
+entity:equipment_Food a thkg:Equipment ;
+    thkg:has_name "Food" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Map_or_charged_phone a thkg:Equipment .
+entity:equipment_Map_or_charged_phone a thkg:Equipment ;
+    thkg:has_description "Topographic map, or a phone with offline maps and a power bank." ;
+    thkg:has_name "Map or charged phone" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Warm_hat a thkg:Equipment .
+entity:equipment_Warm_hat a thkg:Equipment ;
+    thkg:has_name "Warm hat" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:municipality_022018 a thkg:Municipality .
+entity:municipality_022018 a thkg:Municipality ;
+    thkg:has_istat_code "022018" ;
+    thkg:has_name "Bocenago" .
 
-entity:municipality_022043 a thkg:Municipality .
+entity:municipality_022043 a thkg:Municipality ;
+    thkg:has_istat_code "022043" ;
+    thkg:has_name "Carzano" .
 
-entity:municipality_022045 a thkg:Municipality .
+entity:municipality_022045 a thkg:Municipality ;
+    thkg:has_istat_code "022045" ;
+    thkg:has_name "Castel Condino" .
 
-entity:municipality_022112 a thkg:Municipality .
+entity:municipality_022112 a thkg:Municipality ;
+    thkg:has_istat_code "022112" ;
+    thkg:has_name "Massimeno" .
 
-entity:municipality_022216 a thkg:Municipality .
+entity:municipality_022216 a thkg:Municipality ;
+    thkg:has_istat_code "022216" ;
+    thkg:has_name "Vignola Falesina" .
 
 entity:point_of_interest_node_1023263783 a thkg:PointOfInterest .
 
@@ -66124,25 +66269,49 @@ entity:car_park_way_907693536 a thkg:CarPark .
 
 entity:car_park_way_96586128 a thkg:CarPark .
 
-entity:equipment_Small_backpack a thkg:Equipment .
+entity:equipment_Small_backpack a thkg:Equipment ;
+    thkg:has_description "For water, food and spare layers." ;
+    thkg:has_name "Small backpack" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
 
-entity:equipment_Trekking_poles a thkg:Equipment .
+entity:equipment_Trekking_poles a thkg:Equipment ;
+    thkg:has_description "Help on steep, slippery or snowy ground." ;
+    thkg:has_name "Trekking poles" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
 
-entity:municipality_022049 a thkg:Municipality .
+entity:municipality_022049 a thkg:Municipality ;
+    thkg:has_istat_code "022049" ;
+    thkg:has_name "Castelnuovo" .
 
-entity:municipality_022059 a thkg:Municipality .
+entity:municipality_022059 a thkg:Municipality ;
+    thkg:has_istat_code "022059" ;
+    thkg:has_name "Cinte Tesino" .
 
-entity:municipality_022068 a thkg:Municipality .
+entity:municipality_022068 a thkg:Municipality ;
+    thkg:has_istat_code "022068" ;
+    thkg:has_name "Croviana" .
 
-entity:municipality_022071 a thkg:Municipality .
+entity:municipality_022071 a thkg:Municipality ;
+    thkg:has_istat_code "022071" ;
+    thkg:has_name "Dambel" .
 
-entity:municipality_022078 a thkg:Municipality .
+entity:municipality_022078 a thkg:Municipality ;
+    thkg:has_istat_code "022078" ;
+    thkg:has_name "Drena" .
 
-entity:municipality_022109 a thkg:Municipality .
+entity:municipality_022109 a thkg:Municipality ;
+    thkg:has_istat_code "022109" ;
+    thkg:has_name "Lusérn - Luserna" .
 
-entity:municipality_022165 a thkg:Municipality .
+entity:municipality_022165 a thkg:Municipality ;
+    thkg:has_istat_code "022165" ;
+    thkg:has_name "Samone" .
 
-entity:municipality_022195 a thkg:Municipality .
+entity:municipality_022195 a thkg:Municipality ;
+    thkg:has_istat_code "022195" ;
+    thkg:has_name "Terzolas" .
 
 entity:point_of_interest_node_10168639260 a thkg:PointOfInterest .
 
@@ -66250,19 +66419,41 @@ entity:car_park_way_482334441 a thkg:CarPark .
 
 entity:car_park_way_715516641 a thkg:CarPark .
 
-entity:equipment_Gloves a thkg:Equipment .
+entity:equipment_Gloves a thkg:Equipment ;
+    thkg:has_description "Warm gloves in the cold; on via ferratas, gloves for the cables." ;
+    thkg:has_name "Gloves" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Hiking_boots a thkg:Equipment .
+entity:equipment_Hiking_boots a thkg:Equipment ;
+    thkg:has_description "Boots with ankle support and a grippy sole; waterproof ones after rain." ;
+    thkg:has_name "Hiking boots" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Warm_mid-layer a thkg:Equipment .
+entity:equipment_Warm_mid-layer a thkg:Equipment ;
+    thkg:has_description "Fleece or light insulating jacket." ;
+    thkg:has_name "Warm mid-layer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:equipment_Water a thkg:Equipment .
+entity:equipment_Water a thkg:Equipment ;
+    thkg:has_description "A water bottle; extra water on hot days." ;
+    thkg:has_name "Water" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
 
-entity:municipality_022015 a thkg:Municipality .
+entity:municipality_022015 a thkg:Municipality ;
+    thkg:has_istat_code "022015" ;
+    thkg:has_name "Bieno" .
 
-entity:municipality_022129 a thkg:Municipality .
+entity:municipality_022129 a thkg:Municipality ;
+    thkg:has_istat_code "022129" ;
+    thkg:has_name "Novaledo" .
 
-entity:municipality_022157 a thkg:Municipality .
+entity:municipality_022157 a thkg:Municipality ;
+    thkg:has_istat_code "022157" ;
+    thkg:has_name "Ronchi Valsugana" .
 
 entity:point_of_interest_node_1137267025 a thkg:PointOfInterest .
 
@@ -67620,17 +67811,29 @@ entity:forecast_location_f911c3d8-7545-4738-96bc-2f7859674fb8 a thkg:ForecastLoc
     thkg:has_name "Fiavé" ;
     thkg:has_type "municipality" .
 
-entity:municipality_022021 a thkg:Municipality .
+entity:municipality_022021 a thkg:Municipality ;
+    thkg:has_istat_code "022021" ;
+    thkg:has_name "Bondone" .
 
-entity:municipality_022130 a thkg:Municipality .
+entity:municipality_022130 a thkg:Municipality ;
+    thkg:has_istat_code "022130" ;
+    thkg:has_name "Ospedaletto" .
 
-entity:municipality_022134 a thkg:Municipality .
+entity:municipality_022134 a thkg:Municipality ;
+    thkg:has_istat_code "022134" ;
+    thkg:has_name "Panchià" .
 
-entity:municipality_022173 a thkg:Municipality .
+entity:municipality_022173 a thkg:Municipality ;
+    thkg:has_istat_code "022173" ;
+    thkg:has_name "Sfruz" .
 
-entity:municipality_022189 a thkg:Municipality .
+entity:municipality_022189 a thkg:Municipality ;
+    thkg:has_istat_code "022189" ;
+    thkg:has_name "Telve di Sopra" .
 
-entity:municipality_022237 a thkg:Municipality .
+entity:municipality_022237 a thkg:Municipality ;
+    thkg:has_istat_code "022237" ;
+    thkg:has_name "Amblar-Don" .
 
 entity:point_of_interest_way_61972114 a thkg:PointOfInterest .
 
@@ -67644,13 +67847,21 @@ entity:transit_line_extra_urban_96 a thkg:TransitLine .
 
 entity:transit_line_urban_610 a thkg:TransitLine .
 
-entity:municipality_022002 a thkg:Municipality .
+entity:municipality_022002 a thkg:Municipality ;
+    thkg:has_istat_code "022002" ;
+    thkg:has_name "Albiano" .
 
-entity:municipality_022029 a thkg:Municipality .
+entity:municipality_022029 a thkg:Municipality ;
+    thkg:has_istat_code "022029" ;
+    thkg:has_name "Caderzone Terme" .
 
-entity:municipality_022164 a thkg:Municipality .
+entity:municipality_022164 a thkg:Municipality ;
+    thkg:has_istat_code "022164" ;
+    thkg:has_name "Sagron Mis" .
 
-entity:municipality_022190 a thkg:Municipality .
+entity:municipality_022190 a thkg:Municipality ;
+    thkg:has_istat_code "022190" ;
+    thkg:has_name "Tenna" .
 
 entity:transit_line_extra_urban_604 a thkg:TransitLine .
 
@@ -67708,19 +67919,35 @@ entity:weather_station_T0423 a thkg:WeatherStation ;
     thkg:has_station_code "T0423"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:equipment_Waterproof_and_windproof_jacket a thkg:Equipment .
+entity:equipment_Waterproof_and_windproof_jacket a thkg:Equipment ;
+    thkg:has_description "Protection from rain and wind, carried even when the sun shines." ;
+    thkg:has_name "Waterproof and windproof jacket" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
 
-entity:municipality_022026 a thkg:Municipality .
+entity:municipality_022026 a thkg:Municipality ;
+    thkg:has_istat_code "022026" ;
+    thkg:has_name "Bresimo" .
 
-entity:municipality_022032 a thkg:Municipality .
+entity:municipality_022032 a thkg:Municipality ;
+    thkg:has_istat_code "022032" ;
+    thkg:has_name "Calceranica al Lago" .
 
-entity:municipality_022060 a thkg:Municipality .
+entity:municipality_022060 a thkg:Municipality ;
+    thkg:has_istat_code "022060" ;
+    thkg:has_name "Cis" .
 
-entity:municipality_022128 a thkg:Municipality .
+entity:municipality_022128 a thkg:Municipality ;
+    thkg:has_istat_code "022128" ;
+    thkg:has_name "Nomi" .
 
-entity:municipality_022180 a thkg:Municipality .
+entity:municipality_022180 a thkg:Municipality ;
+    thkg:has_istat_code "022180" ;
+    thkg:has_name "Spormaggiore" .
 
-entity:municipality_022202 a thkg:Municipality .
+entity:municipality_022202 a thkg:Municipality ;
+    thkg:has_istat_code "022202" ;
+    thkg:has_name "Torcegno" .
 
 entity:transit_line_extra_urban_159 a thkg:TransitLine .
 
@@ -67752,15 +67979,25 @@ entity:weather_station_T0407 a thkg:WeatherStation ;
     thkg:has_station_code "T0407"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022036 a thkg:Municipality .
+entity:municipality_022036 a thkg:Municipality ;
+    thkg:has_istat_code "022036" ;
+    thkg:has_name "Campitello di Fassa" .
 
-entity:municipality_022052 a thkg:Municipality .
+entity:municipality_022052 a thkg:Municipality ;
+    thkg:has_istat_code "022052" ;
+    thkg:has_name "Cavedago" .
 
-entity:municipality_022106 a thkg:Municipality .
+entity:municipality_022106 a thkg:Municipality ;
+    thkg:has_istat_code "022106" ;
+    thkg:has_name "Livo" .
 
-entity:municipality_022159 a thkg:Municipality .
+entity:municipality_022159 a thkg:Municipality ;
+    thkg:has_istat_code "022159" ;
+    thkg:has_name "Ronzone" .
 
-entity:municipality_022160 a thkg:Municipality .
+entity:municipality_022160 a thkg:Municipality ;
+    thkg:has_istat_code "022160" ;
+    thkg:has_name "Roveré della Luna" .
 
 entity:transit_line_extra_urban_330 a thkg:TransitLine .
 
@@ -67826,19 +68063,33 @@ entity:weather_station_T0415 a thkg:WeatherStation ;
     thkg:has_station_code "T0415"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022005 a thkg:Municipality .
+entity:municipality_022005 a thkg:Municipality ;
+    thkg:has_istat_code "022005" ;
+    thkg:has_name "Andalo" .
 
-entity:municipality_022051 a thkg:Municipality .
+entity:municipality_022051 a thkg:Municipality ;
+    thkg:has_istat_code "022051" ;
+    thkg:has_name "Cavareno" .
 
-entity:municipality_022064 a thkg:Municipality .
+entity:municipality_022064 a thkg:Municipality ;
+    thkg:has_istat_code "022064" ;
+    thkg:has_name "Commezzadura" .
 
-entity:municipality_022138 a thkg:Municipality .
+entity:municipality_022138 a thkg:Municipality ;
+    thkg:has_istat_code "022138" ;
+    thkg:has_name "Pelugo" .
 
-entity:municipality_022181 a thkg:Municipality .
+entity:municipality_022181 a thkg:Municipality ;
+    thkg:has_istat_code "022181" ;
+    thkg:has_name "Sporminore" .
 
-entity:municipality_022184 a thkg:Municipality .
+entity:municipality_022184 a thkg:Municipality ;
+    thkg:has_istat_code "022184" ;
+    thkg:has_name "Strembo" .
 
-entity:municipality_022226 a thkg:Municipality .
+entity:municipality_022226 a thkg:Municipality ;
+    thkg:has_istat_code "022226" ;
+    thkg:has_name "Ziano di Fiemme" .
 
 entity:transit_line_extra_urban_328 a thkg:TransitLine .
 
@@ -67948,19 +68199,33 @@ entity:weather_station_T0422 a thkg:WeatherStation ;
     thkg:has_station_code "T0422"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022040 a thkg:Municipality .
+entity:municipality_022040 a thkg:Municipality ;
+    thkg:has_istat_code "022040" ;
+    thkg:has_name "Capriana" .
 
-entity:municipality_022042 a thkg:Municipality .
+entity:municipality_022042 a thkg:Municipality ;
+    thkg:has_istat_code "022042" ;
+    thkg:has_name "Carisolo" .
 
-entity:municipality_022081 a thkg:Municipality .
+entity:municipality_022081 a thkg:Municipality ;
+    thkg:has_istat_code "022081" ;
+    thkg:has_name "Fai della Paganella" .
 
-entity:municipality_022124 a thkg:Municipality .
+entity:municipality_022124 a thkg:Municipality ;
+    thkg:has_istat_code "022124" ;
+    thkg:has_name "Nago-Torbole" .
 
-entity:municipality_022169 a thkg:Municipality .
+entity:municipality_022169 a thkg:Municipality ;
+    thkg:has_istat_code "022169" ;
+    thkg:has_name "Sanzeno" .
 
-entity:municipality_022176 a thkg:Municipality .
+entity:municipality_022176 a thkg:Municipality ;
+    thkg:has_istat_code "022176" ;
+    thkg:has_name "Soraga di Fassa" .
 
-entity:municipality_022251 a thkg:Municipality .
+entity:municipality_022251 a thkg:Municipality ;
+    thkg:has_istat_code "022251" ;
+    thkg:has_name "Terre d'Adige" .
 
 entity:transit_line_extra_urban_164 a thkg:TransitLine .
 
@@ -68102,19 +68367,33 @@ entity:weather_station_T0450 a thkg:WeatherStation ;
     thkg:has_station_code "T0450"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022037 a thkg:Municipality .
+entity:municipality_022037 a thkg:Municipality ;
+    thkg:has_istat_code "022037" ;
+    thkg:has_name "Campodenno" .
 
-entity:municipality_022074 a thkg:Municipality .
+entity:municipality_022074 a thkg:Municipality ;
+    thkg:has_istat_code "022074" ;
+    thkg:has_name "Denno" .
 
-entity:municipality_022093 a thkg:Municipality .
+entity:municipality_022093 a thkg:Municipality ;
+    thkg:has_istat_code "022093" ;
+    thkg:has_name "Giustino" .
 
-entity:municipality_022108 a thkg:Municipality .
+entity:municipality_022108 a thkg:Municipality ;
+    thkg:has_istat_code "022108" ;
+    thkg:has_name "Lona-Lases" .
 
-entity:municipality_022131 a thkg:Municipality .
+entity:municipality_022131 a thkg:Municipality ;
+    thkg:has_istat_code "022131" ;
+    thkg:has_name "Ossana" .
 
-entity:municipality_022162 a thkg:Municipality .
+entity:municipality_022162 a thkg:Municipality ;
+    thkg:has_istat_code "022162" ;
+    thkg:has_name "Ruffré-Mendola" .
 
-entity:municipality_022242 a thkg:Municipality .
+entity:municipality_022242 a thkg:Municipality ;
+    thkg:has_istat_code "022242" ;
+    thkg:has_name "Contà" .
 
 entity:transit_line_urban_623 a thkg:TransitLine .
 
@@ -68286,25 +68565,45 @@ entity:weather_station_T0469 a thkg:WeatherStation ;
     thkg:has_station_code "T0469"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022003 a thkg:Municipality .
+entity:municipality_022003 a thkg:Municipality ;
+    thkg:has_istat_code "022003" ;
+    thkg:has_name "Aldeno" .
 
-entity:municipality_022033 a thkg:Municipality .
+entity:municipality_022033 a thkg:Municipality ;
+    thkg:has_istat_code "022033" ;
+    thkg:has_name "Caldes" .
 
-entity:municipality_022048 a thkg:Municipality .
+entity:municipality_022048 a thkg:Municipality ;
+    thkg:has_istat_code "022048" ;
+    thkg:has_name "Castello Tesino" .
 
-entity:municipality_022085 a thkg:Municipality .
+entity:municipality_022085 a thkg:Municipality ;
+    thkg:has_istat_code "022085" ;
+    thkg:has_name "Fierozzo - Vlarotz" .
 
-entity:municipality_022089 a thkg:Municipality .
+entity:municipality_022089 a thkg:Municipality ;
+    thkg:has_istat_code "022089" ;
+    thkg:has_name "Fornace" .
 
-entity:municipality_022091 a thkg:Municipality .
+entity:municipality_022091 a thkg:Municipality ;
+    thkg:has_istat_code "022091" ;
+    thkg:has_name "Garniga Terme" .
 
-entity:municipality_022095 a thkg:Municipality .
+entity:municipality_022095 a thkg:Municipality ;
+    thkg:has_istat_code "022095" ;
+    thkg:has_name "Grigno" .
 
-entity:municipality_022113 a thkg:Municipality .
+entity:municipality_022113 a thkg:Municipality ;
+    thkg:has_istat_code "022113" ;
+    thkg:has_name "Mazzin" .
 
-entity:municipality_022137 a thkg:Municipality .
+entity:municipality_022137 a thkg:Municipality ;
+    thkg:has_istat_code "022137" ;
+    thkg:has_name "Pellizzano" .
 
-entity:municipality_022171 a thkg:Municipality .
+entity:municipality_022171 a thkg:Municipality ;
+    thkg:has_istat_code "022171" ;
+    thkg:has_name "Scurelle" .
 
 entity:transit_line_extra_urban_309 a thkg:TransitLine .
 
@@ -68440,7 +68739,9 @@ entity:weather_station_T0425 a thkg:WeatherStation ;
     thkg:has_station_code "T0425"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022155 a thkg:Municipality .
+entity:municipality_022155 a thkg:Municipality ;
+    thkg:has_istat_code "022155" ;
+    thkg:has_name "Romeno" .
 
 entity:transit_line_extra_urban_132 a thkg:TransitLine .
 
@@ -68526,13 +68827,21 @@ entity:weather_station_T0454 a thkg:WeatherStation ;
     thkg:has_station_code "T0454"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022058 a thkg:Municipality .
+entity:municipality_022058 a thkg:Municipality ;
+    thkg:has_istat_code "022058" ;
+    thkg:has_name "Cimone" .
 
-entity:municipality_022170 a thkg:Municipality .
+entity:municipality_022170 a thkg:Municipality ;
+    thkg:has_istat_code "022170" ;
+    thkg:has_name "Sarnonico" .
 
-entity:municipality_022172 a thkg:Municipality .
+entity:municipality_022172 a thkg:Municipality ;
+    thkg:has_istat_code "022172" ;
+    thkg:has_name "Segonzano" .
 
-entity:municipality_022209 a thkg:Municipality .
+entity:municipality_022209 a thkg:Municipality ;
+    thkg:has_istat_code "022209" ;
+    thkg:has_name "Valfloriana" .
 
 entity:transit_line_extra_urban_167 a thkg:TransitLine .
 
@@ -68568,7 +68877,9 @@ entity:weather_station_T0403 a thkg:WeatherStation ;
     thkg:has_station_code "T0403"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022239 a thkg:Municipality .
+entity:municipality_022239 a thkg:Municipality ;
+    thkg:has_istat_code "022239" ;
+    thkg:has_name "Borgo Lares" .
 
 entity:transit_line_extra_urban_106 a thkg:TransitLine .
 
@@ -68646,17 +68957,29 @@ entity:weather_station_T0443 a thkg:WeatherStation ;
     thkg:has_station_code "T0443"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022133 a thkg:Municipality .
+entity:municipality_022133 a thkg:Municipality ;
+    thkg:has_istat_code "022133" ;
+    thkg:has_name "Palù del Fersina - Palai en Bersntol" .
 
-entity:municipality_022135 a thkg:Municipality .
+entity:municipality_022135 a thkg:Municipality ;
+    thkg:has_istat_code "022135" ;
+    thkg:has_name "Ronzo-Chienis" .
 
-entity:municipality_022156 a thkg:Municipality .
+entity:municipality_022156 a thkg:Municipality ;
+    thkg:has_istat_code "022156" ;
+    thkg:has_name "Roncegno Terme" .
 
-entity:municipality_022163 a thkg:Municipality .
+entity:municipality_022163 a thkg:Municipality ;
+    thkg:has_istat_code "022163" ;
+    thkg:has_name "Rumo" .
 
-entity:municipality_022168 a thkg:Municipality .
+entity:municipality_022168 a thkg:Municipality ;
+    thkg:has_istat_code "022168" ;
+    thkg:has_name "Sant'Orsola Terme" .
 
-entity:municipality_022253 a thkg:Municipality .
+entity:municipality_022253 a thkg:Municipality ;
+    thkg:has_istat_code "022253" ;
+    thkg:has_name "Novella" .
 
 entity:transit_line_extra_urban_552 a thkg:TransitLine .
 
@@ -68712,9 +69035,13 @@ entity:weather_station_T0402 a thkg:WeatherStation ;
     thkg:has_station_code "T0402"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022144 a thkg:Municipality .
+entity:municipality_022144 a thkg:Municipality ;
+    thkg:has_istat_code "022144" ;
+    thkg:has_name "Pomarolo" .
 
-entity:municipality_022234 a thkg:Municipality .
+entity:municipality_022234 a thkg:Municipality ;
+    thkg:has_istat_code "022234" ;
+    thkg:has_name "Pieve di Bono-Prezzo" .
 
 entity:transit_line_extra_urban_343 a thkg:TransitLine .
 
@@ -68754,9 +69081,13 @@ entity:weather_station_T0414 a thkg:WeatherStation ;
     thkg:has_station_code "T0414"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022110 a thkg:Municipality .
+entity:municipality_022110 a thkg:Municipality ;
+    thkg:has_istat_code "022110" ;
+    thkg:has_name "Malé" .
 
-entity:municipality_022224 a thkg:Municipality .
+entity:municipality_022224 a thkg:Municipality ;
+    thkg:has_istat_code "022224" ;
+    thkg:has_name "Volano" .
 
 entity:transit_line_extra_urban_316 a thkg:TransitLine .
 
@@ -68778,17 +69109,29 @@ entity:weather_station_T0424 a thkg:WeatherStation ;
     thkg:has_station_code "T0424"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022035 a thkg:Municipality .
+entity:municipality_022035 a thkg:Municipality ;
+    thkg:has_istat_code "022035" ;
+    thkg:has_name "Calliano" .
 
-entity:municipality_022090 a thkg:Municipality .
+entity:municipality_022090 a thkg:Municipality ;
+    thkg:has_istat_code "022090" ;
+    thkg:has_name "Frassilongo - Garait" .
 
-entity:municipality_022092 a thkg:Municipality .
+entity:municipality_022092 a thkg:Municipality ;
+    thkg:has_istat_code "022092" ;
+    thkg:has_name "Giovo" .
 
-entity:municipality_022116 a thkg:Municipality .
+entity:municipality_022116 a thkg:Municipality ;
+    thkg:has_istat_code "022116" ;
+    thkg:has_name "Mezzocorona" .
 
-entity:municipality_022188 a thkg:Municipality .
+entity:municipality_022188 a thkg:Municipality ;
+    thkg:has_istat_code "022188" ;
+    thkg:has_name "Telve" .
 
-entity:municipality_022235 a thkg:Municipality .
+entity:municipality_022235 a thkg:Municipality ;
+    thkg:has_istat_code "022235" ;
+    thkg:has_name "Altavalle" .
 
 entity:transit_line_extra_urban_340 a thkg:TransitLine .
 
@@ -68802,9 +69145,13 @@ entity:weather_station_10PM a thkg:WeatherStation ;
     thkg:has_station_code "10PM"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022241 a thkg:Municipality .
+entity:municipality_022241 a thkg:Municipality ;
+    thkg:has_istat_code "022241" ;
+    thkg:has_name "Cembra Lisignago" .
 
-entity:municipality_022244 a thkg:Municipality .
+entity:municipality_022244 a thkg:Municipality ;
+    thkg:has_istat_code "022244" ;
+    thkg:has_name "Porte di Rendena" .
 
 entity:weather_station_T0384 a thkg:WeatherStation ;
     thkg:has_altitude 2035 ;
@@ -68814,11 +69161,17 @@ entity:weather_station_T0384 a thkg:WeatherStation ;
     thkg:has_station_code "T0384"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022097 a thkg:Municipality .
+entity:municipality_022097 a thkg:Municipality ;
+    thkg:has_istat_code "022097" ;
+    thkg:has_name "Imer" .
 
-entity:municipality_022179 a thkg:Municipality .
+entity:municipality_022179 a thkg:Municipality ;
+    thkg:has_istat_code "022179" ;
+    thkg:has_name "Spiazzo" .
 
-entity:municipality_022199 a thkg:Municipality .
+entity:municipality_022199 a thkg:Municipality ;
+    thkg:has_istat_code "022199" ;
+    thkg:has_name "Tione di Trento" .
 
 entity:transit_line_extra_urban_184 a thkg:TransitLine .
 
@@ -68830,9 +69183,13 @@ entity:weather_station_22CI a thkg:WeatherStation ;
     thkg:has_station_code "22CI"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022117 a thkg:Municipality .
+entity:municipality_022117 a thkg:Municipality ;
+    thkg:has_istat_code "022117" ;
+    thkg:has_name "Mezzolombardo" .
 
-entity:municipality_022127 a thkg:Municipality .
+entity:municipality_022127 a thkg:Municipality ;
+    thkg:has_istat_code "022127" ;
+    thkg:has_name "Nogaredo" .
 
 entity:transit_line_extra_urban_551 a thkg:TransitLine .
 
@@ -68844,23 +69201,37 @@ entity:weather_station_T0096 a thkg:WeatherStation ;
     thkg:has_station_code "T0096"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022115 a thkg:Municipality .
+entity:municipality_022115 a thkg:Municipality ;
+    thkg:has_istat_code "022115" ;
+    thkg:has_name "Mezzano" .
 
-entity:municipality_022177 a thkg:Municipality .
+entity:municipality_022177 a thkg:Municipality ;
+    thkg:has_istat_code "022177" ;
+    thkg:has_name "Sover" .
 
 entity:transit_line_extra_urban_188 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_67 a thkg:TransitLine .
 
-entity:municipality_022017 a thkg:Municipality .
+entity:municipality_022017 a thkg:Municipality ;
+    thkg:has_istat_code "022017" ;
+    thkg:has_name "Bleggio Superiore" .
 
-entity:municipality_022034 a thkg:Municipality .
+entity:municipality_022034 a thkg:Municipality ;
+    thkg:has_istat_code "022034" ;
+    thkg:has_name "Caldonazzo" .
 
-entity:municipality_022079 a thkg:Municipality .
+entity:municipality_022079 a thkg:Municipality ;
+    thkg:has_istat_code "022079" ;
+    thkg:has_name "Dro" .
 
-entity:municipality_022196 a thkg:Municipality .
+entity:municipality_022196 a thkg:Municipality ;
+    thkg:has_istat_code "022196" ;
+    thkg:has_name "Tesero" .
 
-entity:municipality_022232 a thkg:Municipality .
+entity:municipality_022232 a thkg:Municipality ;
+    thkg:has_istat_code "022232" ;
+    thkg:has_name "Valdaone" .
 
 entity:transit_line_extra_urban_368 a thkg:TransitLine .
 
@@ -68880,37 +69251,63 @@ entity:weather_station_T0200 a thkg:WeatherStation ;
     thkg:has_station_code "T0200"^^xsd:string ;
     thkg:has_type "weather"^^xsd:string .
 
-entity:municipality_022013 a thkg:Municipality .
+entity:municipality_022013 a thkg:Municipality ;
+    thkg:has_istat_code "022013" ;
+    thkg:has_name "Besenello" .
 
-entity:municipality_022047 a thkg:Municipality .
+entity:municipality_022047 a thkg:Municipality ;
+    thkg:has_istat_code "022047" ;
+    thkg:has_name "Castello-Molina di Fiemme" .
 
-entity:municipality_022098 a thkg:Municipality .
+entity:municipality_022098 a thkg:Municipality ;
+    thkg:has_istat_code "022098" ;
+    thkg:has_name "Isera" .
 
-entity:municipality_022142 a thkg:Municipality .
+entity:municipality_022142 a thkg:Municipality ;
+    thkg:has_istat_code "022142" ;
+    thkg:has_name "Pieve Tesino" .
 
-entity:municipality_022233 a thkg:Municipality .
+entity:municipality_022233 a thkg:Municipality ;
+    thkg:has_istat_code "022233" ;
+    thkg:has_name "Dimaro Folgarida" .
 
-entity:municipality_022243 a thkg:Municipality .
+entity:municipality_022243 a thkg:Municipality ;
+    thkg:has_istat_code "022243" ;
+    thkg:has_name "Madruzzo" .
 
 entity:transit_line_urban_570 a thkg:TransitLine .
 
-entity:municipality_022102 a thkg:Municipality .
+entity:municipality_022102 a thkg:Municipality ;
+    thkg:has_istat_code "022102" ;
+    thkg:has_name "Lavarone" .
 
-entity:municipality_022167 a thkg:Municipality .
+entity:municipality_022167 a thkg:Municipality ;
+    thkg:has_istat_code "022167" ;
+    thkg:has_name "San Michele all'Adige" .
 
-entity:municipality_022231 a thkg:Municipality .
+entity:municipality_022231 a thkg:Municipality ;
+    thkg:has_istat_code "022231" ;
+    thkg:has_name "San Lorenzo Dorsino" .
 
 entity:transit_line_extra_urban_334 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_357 a thkg:TransitLine .
 
-entity:municipality_022050 a thkg:Municipality .
+entity:municipality_022050 a thkg:Municipality ;
+    thkg:has_istat_code "022050" ;
+    thkg:has_name "Cavalese" .
 
-entity:municipality_022062 a thkg:Municipality .
+entity:municipality_022062 a thkg:Municipality ;
+    thkg:has_istat_code "022062" ;
+    thkg:has_name "Cles" .
 
-entity:municipality_022114 a thkg:Municipality .
+entity:municipality_022114 a thkg:Municipality ;
+    thkg:has_istat_code "022114" ;
+    thkg:has_name "Mezzana" .
 
-entity:municipality_022120 a thkg:Municipality .
+entity:municipality_022120 a thkg:Municipality ;
+    thkg:has_istat_code "022120" ;
+    thkg:has_name "Molveno" .
 
 entity:weather_station_37VW a thkg:WeatherStation ;
     thkg:has_altitude 1040 ;
@@ -68920,11 +69317,17 @@ entity:weather_station_37VW a thkg:WeatherStation ;
     thkg:has_station_code "37VW"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022022 a thkg:Municipality .
+entity:municipality_022022 a thkg:Municipality ;
+    thkg:has_istat_code "022022" ;
+    thkg:has_name "Borgo Valsugana" .
 
-entity:municipality_022083 a thkg:Municipality .
+entity:municipality_022083 a thkg:Municipality ;
+    thkg:has_istat_code "022083" ;
+    thkg:has_name "Fiavé" .
 
-entity:municipality_022238 a thkg:Municipality .
+entity:municipality_022238 a thkg:Municipality ;
+    thkg:has_istat_code "022238" ;
+    thkg:has_name "Borgo Chiese" .
 
 entity:transit_line_extra_urban_117 a thkg:TransitLine .
 
@@ -68940,11 +69343,17 @@ entity:weather_station_25TO a thkg:WeatherStation ;
     thkg:has_station_code "25TO"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022011 a thkg:Municipality .
+entity:municipality_022011 a thkg:Municipality ;
+    thkg:has_istat_code "022011" ;
+    thkg:has_name "Bedollo" .
 
-entity:municipality_022191 a thkg:Municipality .
+entity:municipality_022191 a thkg:Municipality ;
+    thkg:has_istat_code "022191" ;
+    thkg:has_name "Tenno" .
 
-entity:municipality_022249 a thkg:Municipality .
+entity:municipality_022249 a thkg:Municipality ;
+    thkg:has_istat_code "022249" ;
+    thkg:has_name "Ville d'Anaunia" .
 
 entity:transit_line_extra_urban_397 a thkg:TransitLine .
 
@@ -68952,15 +69361,23 @@ entity:transit_line_extra_urban_717 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_98 a thkg:TransitLine .
 
-entity:municipality_022213 a thkg:Municipality .
+entity:municipality_022213 a thkg:Municipality ;
+    thkg:has_istat_code "022213" ;
+    thkg:has_name "Vermiglio" .
 
-entity:municipality_022246 a thkg:Municipality .
+entity:municipality_022246 a thkg:Municipality ;
+    thkg:has_istat_code "022246" ;
+    thkg:has_name "Sella Giudicarie" .
 
 entity:transit_line_extra_urban_364 a thkg:TransitLine .
 
-entity:municipality_022009 a thkg:Municipality .
+entity:municipality_022009 a thkg:Municipality ;
+    thkg:has_istat_code "022009" ;
+    thkg:has_name "Baselga di Piné" .
 
-entity:municipality_022254 a thkg:Municipality .
+entity:municipality_022254 a thkg:Municipality ;
+    thkg:has_istat_code "022254" ;
+    thkg:has_name "Ville di Fiemme" .
 
 entity:transit_line_extra_urban_401 a thkg:TransitLine .
 
@@ -68972,11 +69389,17 @@ entity:weather_station_29FL a thkg:WeatherStation ;
     thkg:has_station_code "29FL"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022136 a thkg:Municipality .
+entity:municipality_022136 a thkg:Municipality ;
+    thkg:has_istat_code "022136" ;
+    thkg:has_name "Peio" .
 
-entity:municipality_022200 a thkg:Municipality .
+entity:municipality_022200 a thkg:Municipality ;
+    thkg:has_istat_code "022200" ;
+    thkg:has_name "Ton" .
 
-entity:municipality_022252 a thkg:Municipality .
+entity:municipality_022252 a thkg:Municipality ;
+    thkg:has_istat_code "022252" ;
+    thkg:has_name "Borgo d'Anaunia" .
 
 entity:transit_line_extra_urban_155 a thkg:TransitLine .
 
@@ -68984,11 +69407,17 @@ entity:transit_line_extra_urban_300 a thkg:TransitLine .
 
 entity:transit_line_urban_626 a thkg:TransitLine .
 
-entity:municipality_022053 a thkg:Municipality .
+entity:municipality_022053 a thkg:Municipality ;
+    thkg:has_istat_code "022053" ;
+    thkg:has_name "Cavedine" .
 
-entity:municipality_022104 a thkg:Municipality .
+entity:municipality_022104 a thkg:Municipality ;
+    thkg:has_istat_code "022104" ;
+    thkg:has_name "Levico Terme" .
 
-entity:municipality_022182 a thkg:Municipality .
+entity:municipality_022182 a thkg:Municipality ;
+    thkg:has_istat_code "022182" ;
+    thkg:has_name "Stenico" .
 
 entity:transit_line_extra_urban_136 a thkg:TransitLine .
 
@@ -69002,15 +69431,21 @@ entity:transit_line_extra_urban_526 a thkg:TransitLine .
 
 entity:transit_line_urban_601 a thkg:TransitLine .
 
-entity:municipality_022118 a thkg:Municipality .
+entity:municipality_022118 a thkg:Municipality ;
+    thkg:has_istat_code "022118" ;
+    thkg:has_name "Moena" .
 
 entity:transit_line_extra_urban_60 a thkg:TransitLine .
 
 entity:transit_line_urban_613 a thkg:TransitLine .
 
-entity:municipality_022150 a thkg:Municipality .
+entity:municipality_022150 a thkg:Municipality ;
+    thkg:has_istat_code "022150" ;
+    thkg:has_name "Rabbi" .
 
-entity:municipality_022247 a thkg:Municipality .
+entity:municipality_022247 a thkg:Municipality ;
+    thkg:has_istat_code "022247" ;
+    thkg:has_name "Tre Ville" .
 
 entity:transit_line_extra_urban_151 a thkg:TransitLine .
 
@@ -69034,9 +69469,13 @@ entity:weather_station_49VA a thkg:WeatherStation ;
     thkg:has_station_code "49VA"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022183 a thkg:Municipality .
+entity:municipality_022183 a thkg:Municipality ;
+    thkg:has_istat_code "022183" ;
+    thkg:has_name "Storo" .
 
-entity:municipality_022193 a thkg:Municipality .
+entity:municipality_022193 a thkg:Municipality ;
+    thkg:has_istat_code "022193" ;
+    thkg:has_name "Terragnolo" .
 
 entity:transit_line_extra_urban_311 a thkg:TransitLine .
 
@@ -69048,9 +69487,13 @@ entity:transit_line_urban_478 a thkg:TransitLine .
 
 entity:transit_line_urban_568 a thkg:TransitLine .
 
-entity:municipality_022061 a thkg:Municipality .
+entity:municipality_022061 a thkg:Municipality ;
+    thkg:has_istat_code "022061" ;
+    thkg:has_name "Civezzano" .
 
-entity:municipality_022240 a thkg:Municipality .
+entity:municipality_022240 a thkg:Municipality ;
+    thkg:has_istat_code "022240" ;
+    thkg:has_name "Castel Ivano" .
 
 entity:transit_line_extra_urban_169 a thkg:TransitLine .
 
@@ -69060,7 +69503,9 @@ entity:transit_line_extra_urban_352 a thkg:TransitLine .
 
 entity:transit_line_urban_425 a thkg:TransitLine .
 
-entity:municipality_022007 a thkg:Municipality .
+entity:municipality_022007 a thkg:Municipality ;
+    thkg:has_istat_code "022007" ;
+    thkg:has_name "Avio" .
 
 entity:transit_line_urban_607 a thkg:TransitLine .
 
@@ -69080,7 +69525,9 @@ entity:transit_line_extra_urban_703 a thkg:TransitLine .
 
 entity:transit_line_urban_484 a thkg:TransitLine .
 
-entity:municipality_022228 a thkg:Municipality .
+entity:municipality_022228 a thkg:Municipality ;
+    thkg:has_istat_code "022228" ;
+    thkg:has_name "Comano Terme" .
 
 entity:transit_line_extra_urban_73 a thkg:TransitLine .
 
@@ -69092,7 +69539,9 @@ entity:transit_line_urban_563 a thkg:TransitLine .
 
 entity:transit_line_urban_566 a thkg:TransitLine .
 
-entity:municipality_022236 a thkg:Municipality .
+entity:municipality_022236 a thkg:Municipality ;
+    thkg:has_istat_code "022236" ;
+    thkg:has_name "Altopiano della Vigolana" .
 
 entity:transit_line_extra_urban_108 a thkg:TransitLine .
 
@@ -69100,9 +69549,13 @@ entity:transit_line_extra_urban_161 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_194 a thkg:TransitLine .
 
-entity:municipality_022039 a thkg:Municipality .
+entity:municipality_022039 a thkg:Municipality ;
+    thkg:has_istat_code "022039" ;
+    thkg:has_name "Canazei" .
 
-entity:municipality_022147 a thkg:Municipality .
+entity:municipality_022147 a thkg:Municipality ;
+    thkg:has_istat_code "022147" ;
+    thkg:has_name "Predazzo" .
 
 entity:transit_line_extra_urban_177 a thkg:TransitLine .
 
@@ -69120,21 +69573,33 @@ entity:transit_line_urban_400 a thkg:TransitLine .
 
 entity:transit_line_urban_538 a thkg:TransitLine .
 
-entity:municipality_022222 a thkg:Municipality .
+entity:municipality_022222 a thkg:Municipality ;
+    thkg:has_istat_code "022222" ;
+    thkg:has_name "Villa Lagarina" .
 
 entity:transit_line_extra_urban_130 a thkg:TransitLine .
 
-entity:municipality_022025 a thkg:Municipality .
+entity:municipality_022025 a thkg:Municipality ;
+    thkg:has_istat_code "022025" ;
+    thkg:has_name "Brentonico" .
 
-entity:municipality_022203 a thkg:Municipality .
+entity:municipality_022203 a thkg:Municipality ;
+    thkg:has_istat_code "022203" ;
+    thkg:has_name "Trambileno" .
 
-entity:municipality_022038 a thkg:Municipality .
+entity:municipality_022038 a thkg:Municipality ;
+    thkg:has_istat_code "022038" ;
+    thkg:has_name "Canal San Bovo" .
 
-entity:municipality_022230 a thkg:Municipality .
+entity:municipality_022230 a thkg:Municipality ;
+    thkg:has_istat_code "022230" ;
+    thkg:has_name "Predaia" .
 
 entity:transit_line_urban_624 a thkg:TransitLine .
 
-entity:municipality_022250 a thkg:Municipality .
+entity:municipality_022250 a thkg:Municipality ;
+    thkg:has_istat_code "022250" ;
+    thkg:has_name "San Giovanni di Fassa - Sèn Jan" .
 
 entity:weather_station_11AN a thkg:WeatherStation ;
     thkg:has_altitude 1047 ;
@@ -69154,11 +69619,15 @@ entity:transit_line_extra_urban_203 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_522 a thkg:TransitLine .
 
-entity:municipality_022087 a thkg:Municipality .
+entity:municipality_022087 a thkg:Municipality ;
+    thkg:has_istat_code "022087" ;
+    thkg:has_name "Folgaria" .
 
 entity:transit_line_extra_urban_220 a thkg:TransitLine .
 
-entity:municipality_022123 a thkg:Municipality .
+entity:municipality_022123 a thkg:Municipality ;
+    thkg:has_istat_code "022123" ;
+    thkg:has_name "Mori" .
 
 entity:transit_line_urban_598 a thkg:TransitLine .
 
@@ -69176,13 +69645,19 @@ entity:weather_station_21MB a thkg:WeatherStation ;
     thkg:has_station_code "21MB"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022006 a thkg:Municipality .
+entity:municipality_022006 a thkg:Municipality ;
+    thkg:has_istat_code "022006" ;
+    thkg:has_name "Arco" .
 
-entity:municipality_022248 a thkg:Municipality .
+entity:municipality_022248 a thkg:Municipality ;
+    thkg:has_istat_code "022248" ;
+    thkg:has_name "Vallelaghi" .
 
 entity:transit_line_extra_urban_123 a thkg:TransitLine .
 
-entity:municipality_022210 a thkg:Municipality .
+entity:municipality_022210 a thkg:Municipality ;
+    thkg:has_istat_code "022210" ;
+    thkg:has_name "Vallarsa" .
 
 entity:transit_line_extra_urban_181 a thkg:TransitLine .
 
@@ -69195,7 +69670,9 @@ entity:forecast_location_1a2ebde1-ff88-463f-8acb-83c99969b1c3 a thkg:ForecastLoc
     thkg:has_name "Gruppi dell'Adamello e della Presanella" ;
     thkg:has_type "mountain_area" .
 
-entity:municipality_022143 a thkg:Municipality .
+entity:municipality_022143 a thkg:Municipality ;
+    thkg:has_istat_code "022143" ;
+    thkg:has_name "Pinzolo" .
 
 entity:transit_line_extra_urban_215 a thkg:TransitLine .
 
@@ -69205,7 +69682,9 @@ entity:transit_line_extra_urban_186 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_618 a thkg:TransitLine .
 
-entity:municipality_022001 a thkg:Municipality .
+entity:municipality_022001 a thkg:Municipality ;
+    thkg:has_istat_code "022001" ;
+    thkg:has_name "Ala" .
 
 entity:transit_line_extra_urban_116 a thkg:TransitLine .
 
@@ -69226,7 +69705,9 @@ entity:weather_station_9PTA a thkg:WeatherStation ;
     thkg:has_station_code "9PTA"^^xsd:string ;
     thkg:has_type "snow"^^xsd:string .
 
-entity:municipality_022153 a thkg:Municipality .
+entity:municipality_022153 a thkg:Municipality ;
+    thkg:has_istat_code "022153" ;
+    thkg:has_name "Riva del Garda" .
 
 entity:transit_line_extra_urban_494 a thkg:TransitLine .
 
@@ -69246,7 +69727,10 @@ entity:transit_line_extra_urban_55 a thkg:TransitLine .
 
 entity:transit_line_urban_402 a thkg:TransitLine .
 
-entity:incline_category_gentle a thkg:InclineCategory .
+entity:incline_category_gentle a thkg:InclineCategory ;
+    thkg:has_max_ascent 500 ;
+    thkg:has_max_gradient 100 ;
+    thkg:has_name "gentle" .
 
 entity:transit_line_extra_urban_507 a thkg:TransitLine .
 
@@ -69260,15 +69744,21 @@ entity:transit_line_urban_541 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_196 a thkg:TransitLine .
 
-entity:municipality_022229 a thkg:Municipality .
+entity:municipality_022229 a thkg:Municipality ;
+    thkg:has_istat_code "022229" ;
+    thkg:has_name "Ledro" .
 
 entity:transit_line_extra_urban_200 a thkg:TransitLine .
 
-entity:municipality_022245 a thkg:Municipality .
+entity:municipality_022245 a thkg:Municipality ;
+    thkg:has_istat_code "022245" ;
+    thkg:has_name "Primiero San Martino di Castrozza" .
 
 entity:transit_line_extra_urban_120 a thkg:TransitLine .
 
-entity:municipality_022103 a thkg:Municipality .
+entity:municipality_022103 a thkg:Municipality ;
+    thkg:has_istat_code "022103" ;
+    thkg:has_name "Lavis" .
 
 entity:forecast_location_47675c3a-a3bf-4768-ac0a-d03468732aa7 a thkg:ForecastLocation ;
     thkg:has_latitude 46.208 ;
@@ -69324,7 +69814,9 @@ entity:transit_line_extra_urban_157 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_634 a thkg:TransitLine .
 
-entity:municipality_022139 a thkg:Municipality .
+entity:municipality_022139 a thkg:Municipality ;
+    thkg:has_istat_code "022139" ;
+    thkg:has_name "Pergine Valsugana" .
 
 entity:transit_line_urban_580 a thkg:TransitLine .
 
@@ -69340,7 +69832,10 @@ entity:transit_line_urban_590 a thkg:TransitLine .
 
 entity:transit_line_extra_urban_110 a thkg:TransitLine .
 
-entity:incline_category_moderate a thkg:InclineCategory .
+entity:incline_category_moderate a thkg:InclineCategory ;
+    thkg:has_max_ascent 1000 ;
+    thkg:has_max_gradient 150 ;
+    thkg:has_name "moderate" .
 
 entity:transit_line_urban_396 a thkg:TransitLine .
 
@@ -69353,9 +69848,14 @@ entity:forecast_location_14438ac2-9c39-474b-a239-8389a125035f a thkg:ForecastLoc
     thkg:has_name "Lagorai, Dolomiti di Fiemme e di Fassa" ;
     thkg:has_type "mountain_area" .
 
-entity:incline_category_steep a thkg:InclineCategory .
+entity:incline_category_steep a thkg:InclineCategory ;
+    thkg:has_name "steep" .
 
-entity:municipality_022161 a thkg:Municipality .
+entity:municipality_022161 a thkg:Municipality ;
+    thkg:has_istat_code "022161" ;
+    thkg:has_name "Rovereto" .
 
-entity:municipality_022205 a thkg:Municipality .
+entity:municipality_022205 a thkg:Municipality ;
+    thkg:has_istat_code "022205" ;
+    thkg:has_name "Trento" .
 

@@ -1,0 +1,11 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:experience_level_beginner a thkg:ExperienceLevel ;
+    thkg:has_description "Little or no experience of mountain trails: tourist and hiking trails." ;
+    thkg:has_name "beginner" .
+
+entity:experience_level_experienced a thkg:ExperienceLevel ;
+    thkg:has_description "Sure-footed and used to mountain terrain: all trails, including expert trails and via ferratas." ;
+    thkg:has_name "experienced" .
+

@@ -1,0 +1,667 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:municipality_022001 a thkg:Municipality ;
+    thkg:has_istat_code "022001" ;
+    thkg:has_name "Ala" .
+
+entity:municipality_022002 a thkg:Municipality ;
+    thkg:has_istat_code "022002" ;
+    thkg:has_name "Albiano" .
+
+entity:municipality_022003 a thkg:Municipality ;
+    thkg:has_istat_code "022003" ;
+    thkg:has_name "Aldeno" .
+
+entity:municipality_022005 a thkg:Municipality ;
+    thkg:has_istat_code "022005" ;
+    thkg:has_name "Andalo" .
+
+entity:municipality_022006 a thkg:Municipality ;
+    thkg:has_istat_code "022006" ;
+    thkg:has_name "Arco" .
+
+entity:municipality_022007 a thkg:Municipality ;
+    thkg:has_istat_code "022007" ;
+    thkg:has_name "Avio" .
+
+entity:municipality_022009 a thkg:Municipality ;
+    thkg:has_istat_code "022009" ;
+    thkg:has_name "Baselga di Piné" .
+
+entity:municipality_022011 a thkg:Municipality ;
+    thkg:has_istat_code "022011" ;
+    thkg:has_name "Bedollo" .
+
+entity:municipality_022013 a thkg:Municipality ;
+    thkg:has_istat_code "022013" ;
+    thkg:has_name "Besenello" .
+
+entity:municipality_022015 a thkg:Municipality ;
+    thkg:has_istat_code "022015" ;
+    thkg:has_name "Bieno" .
+
+entity:municipality_022017 a thkg:Municipality ;
+    thkg:has_istat_code "022017" ;
+    thkg:has_name "Bleggio Superiore" .
+
+entity:municipality_022018 a thkg:Municipality ;
+    thkg:has_istat_code "022018" ;
+    thkg:has_name "Bocenago" .
+
+entity:municipality_022021 a thkg:Municipality ;
+    thkg:has_istat_code "022021" ;
+    thkg:has_name "Bondone" .
+
+entity:municipality_022022 a thkg:Municipality ;
+    thkg:has_istat_code "022022" ;
+    thkg:has_name "Borgo Valsugana" .
+
+entity:municipality_022025 a thkg:Municipality ;
+    thkg:has_istat_code "022025" ;
+    thkg:has_name "Brentonico" .
+
+entity:municipality_022026 a thkg:Municipality ;
+    thkg:has_istat_code "022026" ;
+    thkg:has_name "Bresimo" .
+
+entity:municipality_022029 a thkg:Municipality ;
+    thkg:has_istat_code "022029" ;
+    thkg:has_name "Caderzone Terme" .
+
+entity:municipality_022032 a thkg:Municipality ;
+    thkg:has_istat_code "022032" ;
+    thkg:has_name "Calceranica al Lago" .
+
+entity:municipality_022033 a thkg:Municipality ;
+    thkg:has_istat_code "022033" ;
+    thkg:has_name "Caldes" .
+
+entity:municipality_022034 a thkg:Municipality ;
+    thkg:has_istat_code "022034" ;
+    thkg:has_name "Caldonazzo" .
+
+entity:municipality_022035 a thkg:Municipality ;
+    thkg:has_istat_code "022035" ;
+    thkg:has_name "Calliano" .
+
+entity:municipality_022036 a thkg:Municipality ;
+    thkg:has_istat_code "022036" ;
+    thkg:has_name "Campitello di Fassa" .
+
+entity:municipality_022037 a thkg:Municipality ;
+    thkg:has_istat_code "022037" ;
+    thkg:has_name "Campodenno" .
+
+entity:municipality_022038 a thkg:Municipality ;
+    thkg:has_istat_code "022038" ;
+    thkg:has_name "Canal San Bovo" .
+
+entity:municipality_022039 a thkg:Municipality ;
+    thkg:has_istat_code "022039" ;
+    thkg:has_name "Canazei" .
+
+entity:municipality_022040 a thkg:Municipality ;
+    thkg:has_istat_code "022040" ;
+    thkg:has_name "Capriana" .
+
+entity:municipality_022042 a thkg:Municipality ;
+    thkg:has_istat_code "022042" ;
+    thkg:has_name "Carisolo" .
+
+entity:municipality_022043 a thkg:Municipality ;
+    thkg:has_istat_code "022043" ;
+    thkg:has_name "Carzano" .
+
+entity:municipality_022045 a thkg:Municipality ;
+    thkg:has_istat_code "022045" ;
+    thkg:has_name "Castel Condino" .
+
+entity:municipality_022047 a thkg:Municipality ;
+    thkg:has_istat_code "022047" ;
+    thkg:has_name "Castello-Molina di Fiemme" .
+
+entity:municipality_022048 a thkg:Municipality ;
+    thkg:has_istat_code "022048" ;
+    thkg:has_name "Castello Tesino" .
+
+entity:municipality_022049 a thkg:Municipality ;
+    thkg:has_istat_code "022049" ;
+    thkg:has_name "Castelnuovo" .
+
+entity:municipality_022050 a thkg:Municipality ;
+    thkg:has_istat_code "022050" ;
+    thkg:has_name "Cavalese" .
+
+entity:municipality_022051 a thkg:Municipality ;
+    thkg:has_istat_code "022051" ;
+    thkg:has_name "Cavareno" .
+
+entity:municipality_022052 a thkg:Municipality ;
+    thkg:has_istat_code "022052" ;
+    thkg:has_name "Cavedago" .
+
+entity:municipality_022053 a thkg:Municipality ;
+    thkg:has_istat_code "022053" ;
+    thkg:has_name "Cavedine" .
+
+entity:municipality_022054 a thkg:Municipality ;
+    thkg:has_istat_code "022054" ;
+    thkg:has_name "Cavizzana" .
+
+entity:municipality_022058 a thkg:Municipality ;
+    thkg:has_istat_code "022058" ;
+    thkg:has_name "Cimone" .
+
+entity:municipality_022059 a thkg:Municipality ;
+    thkg:has_istat_code "022059" ;
+    thkg:has_name "Cinte Tesino" .
+
+entity:municipality_022060 a thkg:Municipality ;
+    thkg:has_istat_code "022060" ;
+    thkg:has_name "Cis" .
+
+entity:municipality_022061 a thkg:Municipality ;
+    thkg:has_istat_code "022061" ;
+    thkg:has_name "Civezzano" .
+
+entity:municipality_022062 a thkg:Municipality ;
+    thkg:has_istat_code "022062" ;
+    thkg:has_name "Cles" .
+
+entity:municipality_022064 a thkg:Municipality ;
+    thkg:has_istat_code "022064" ;
+    thkg:has_name "Commezzadura" .
+
+entity:municipality_022068 a thkg:Municipality ;
+    thkg:has_istat_code "022068" ;
+    thkg:has_name "Croviana" .
+
+entity:municipality_022071 a thkg:Municipality ;
+    thkg:has_istat_code "022071" ;
+    thkg:has_name "Dambel" .
+
+entity:municipality_022074 a thkg:Municipality ;
+    thkg:has_istat_code "022074" ;
+    thkg:has_name "Denno" .
+
+entity:municipality_022078 a thkg:Municipality ;
+    thkg:has_istat_code "022078" ;
+    thkg:has_name "Drena" .
+
+entity:municipality_022079 a thkg:Municipality ;
+    thkg:has_istat_code "022079" ;
+    thkg:has_name "Dro" .
+
+entity:municipality_022081 a thkg:Municipality ;
+    thkg:has_istat_code "022081" ;
+    thkg:has_name "Fai della Paganella" .
+
+entity:municipality_022083 a thkg:Municipality ;
+    thkg:has_istat_code "022083" ;
+    thkg:has_name "Fiavé" .
+
+entity:municipality_022085 a thkg:Municipality ;
+    thkg:has_istat_code "022085" ;
+    thkg:has_name "Fierozzo - Vlarotz" .
+
+entity:municipality_022087 a thkg:Municipality ;
+    thkg:has_istat_code "022087" ;
+    thkg:has_name "Folgaria" .
+
+entity:municipality_022089 a thkg:Municipality ;
+    thkg:has_istat_code "022089" ;
+    thkg:has_name "Fornace" .
+
+entity:municipality_022090 a thkg:Municipality ;
+    thkg:has_istat_code "022090" ;
+    thkg:has_name "Frassilongo - Garait" .
+
+entity:municipality_022091 a thkg:Municipality ;
+    thkg:has_istat_code "022091" ;
+    thkg:has_name "Garniga Terme" .
+
+entity:municipality_022092 a thkg:Municipality ;
+    thkg:has_istat_code "022092" ;
+    thkg:has_name "Giovo" .
+
+entity:municipality_022093 a thkg:Municipality ;
+    thkg:has_istat_code "022093" ;
+    thkg:has_name "Giustino" .
+
+entity:municipality_022095 a thkg:Municipality ;
+    thkg:has_istat_code "022095" ;
+    thkg:has_name "Grigno" .
+
+entity:municipality_022097 a thkg:Municipality ;
+    thkg:has_istat_code "022097" ;
+    thkg:has_name "Imer" .
+
+entity:municipality_022098 a thkg:Municipality ;
+    thkg:has_istat_code "022098" ;
+    thkg:has_name "Isera" .
+
+entity:municipality_022102 a thkg:Municipality ;
+    thkg:has_istat_code "022102" ;
+    thkg:has_name "Lavarone" .
+
+entity:municipality_022103 a thkg:Municipality ;
+    thkg:has_istat_code "022103" ;
+    thkg:has_name "Lavis" .
+
+entity:municipality_022104 a thkg:Municipality ;
+    thkg:has_istat_code "022104" ;
+    thkg:has_name "Levico Terme" .
+
+entity:municipality_022106 a thkg:Municipality ;
+    thkg:has_istat_code "022106" ;
+    thkg:has_name "Livo" .
+
+entity:municipality_022108 a thkg:Municipality ;
+    thkg:has_istat_code "022108" ;
+    thkg:has_name "Lona-Lases" .
+
+entity:municipality_022109 a thkg:Municipality ;
+    thkg:has_istat_code "022109" ;
+    thkg:has_name "Lusérn - Luserna" .
+
+entity:municipality_022110 a thkg:Municipality ;
+    thkg:has_istat_code "022110" ;
+    thkg:has_name "Malé" .
+
+entity:municipality_022112 a thkg:Municipality ;
+    thkg:has_istat_code "022112" ;
+    thkg:has_name "Massimeno" .
+
+entity:municipality_022113 a thkg:Municipality ;
+    thkg:has_istat_code "022113" ;
+    thkg:has_name "Mazzin" .
+
+entity:municipality_022114 a thkg:Municipality ;
+    thkg:has_istat_code "022114" ;
+    thkg:has_name "Mezzana" .
+
+entity:municipality_022115 a thkg:Municipality ;
+    thkg:has_istat_code "022115" ;
+    thkg:has_name "Mezzano" .
+
+entity:municipality_022116 a thkg:Municipality ;
+    thkg:has_istat_code "022116" ;
+    thkg:has_name "Mezzocorona" .
+
+entity:municipality_022117 a thkg:Municipality ;
+    thkg:has_istat_code "022117" ;
+    thkg:has_name "Mezzolombardo" .
+
+entity:municipality_022118 a thkg:Municipality ;
+    thkg:has_istat_code "022118" ;
+    thkg:has_name "Moena" .
+
+entity:municipality_022120 a thkg:Municipality ;
+    thkg:has_istat_code "022120" ;
+    thkg:has_name "Molveno" .
+
+entity:municipality_022123 a thkg:Municipality ;
+    thkg:has_istat_code "022123" ;
+    thkg:has_name "Mori" .
+
+entity:municipality_022124 a thkg:Municipality ;
+    thkg:has_istat_code "022124" ;
+    thkg:has_name "Nago-Torbole" .
+
+entity:municipality_022127 a thkg:Municipality ;
+    thkg:has_istat_code "022127" ;
+    thkg:has_name "Nogaredo" .
+
+entity:municipality_022128 a thkg:Municipality ;
+    thkg:has_istat_code "022128" ;
+    thkg:has_name "Nomi" .
+
+entity:municipality_022129 a thkg:Municipality ;
+    thkg:has_istat_code "022129" ;
+    thkg:has_name "Novaledo" .
+
+entity:municipality_022130 a thkg:Municipality ;
+    thkg:has_istat_code "022130" ;
+    thkg:has_name "Ospedaletto" .
+
+entity:municipality_022131 a thkg:Municipality ;
+    thkg:has_istat_code "022131" ;
+    thkg:has_name "Ossana" .
+
+entity:municipality_022133 a thkg:Municipality ;
+    thkg:has_istat_code "022133" ;
+    thkg:has_name "Palù del Fersina - Palai en Bersntol" .
+
+entity:municipality_022134 a thkg:Municipality ;
+    thkg:has_istat_code "022134" ;
+    thkg:has_name "Panchià" .
+
+entity:municipality_022135 a thkg:Municipality ;
+    thkg:has_istat_code "022135" ;
+    thkg:has_name "Ronzo-Chienis" .
+
+entity:municipality_022136 a thkg:Municipality ;
+    thkg:has_istat_code "022136" ;
+    thkg:has_name "Peio" .
+
+entity:municipality_022137 a thkg:Municipality ;
+    thkg:has_istat_code "022137" ;
+    thkg:has_name "Pellizzano" .
+
+entity:municipality_022138 a thkg:Municipality ;
+    thkg:has_istat_code "022138" ;
+    thkg:has_name "Pelugo" .
+
+entity:municipality_022139 a thkg:Municipality ;
+    thkg:has_istat_code "022139" ;
+    thkg:has_name "Pergine Valsugana" .
+
+entity:municipality_022142 a thkg:Municipality ;
+    thkg:has_istat_code "022142" ;
+    thkg:has_name "Pieve Tesino" .
+
+entity:municipality_022143 a thkg:Municipality ;
+    thkg:has_istat_code "022143" ;
+    thkg:has_name "Pinzolo" .
+
+entity:municipality_022144 a thkg:Municipality ;
+    thkg:has_istat_code "022144" ;
+    thkg:has_name "Pomarolo" .
+
+entity:municipality_022147 a thkg:Municipality ;
+    thkg:has_istat_code "022147" ;
+    thkg:has_name "Predazzo" .
+
+entity:municipality_022150 a thkg:Municipality ;
+    thkg:has_istat_code "022150" ;
+    thkg:has_name "Rabbi" .
+
+entity:municipality_022153 a thkg:Municipality ;
+    thkg:has_istat_code "022153" ;
+    thkg:has_name "Riva del Garda" .
+
+entity:municipality_022155 a thkg:Municipality ;
+    thkg:has_istat_code "022155" ;
+    thkg:has_name "Romeno" .
+
+entity:municipality_022156 a thkg:Municipality ;
+    thkg:has_istat_code "022156" ;
+    thkg:has_name "Roncegno Terme" .
+
+entity:municipality_022157 a thkg:Municipality ;
+    thkg:has_istat_code "022157" ;
+    thkg:has_name "Ronchi Valsugana" .
+
+entity:municipality_022159 a thkg:Municipality ;
+    thkg:has_istat_code "022159" ;
+    thkg:has_name "Ronzone" .
+
+entity:municipality_022160 a thkg:Municipality ;
+    thkg:has_istat_code "022160" ;
+    thkg:has_name "Roveré della Luna" .
+
+entity:municipality_022161 a thkg:Municipality ;
+    thkg:has_istat_code "022161" ;
+    thkg:has_name "Rovereto" .
+
+entity:municipality_022162 a thkg:Municipality ;
+    thkg:has_istat_code "022162" ;
+    thkg:has_name "Ruffré-Mendola" .
+
+entity:municipality_022163 a thkg:Municipality ;
+    thkg:has_istat_code "022163" ;
+    thkg:has_name "Rumo" .
+
+entity:municipality_022164 a thkg:Municipality ;
+    thkg:has_istat_code "022164" ;
+    thkg:has_name "Sagron Mis" .
+
+entity:municipality_022165 a thkg:Municipality ;
+    thkg:has_istat_code "022165" ;
+    thkg:has_name "Samone" .
+
+entity:municipality_022167 a thkg:Municipality ;
+    thkg:has_istat_code "022167" ;
+    thkg:has_name "San Michele all'Adige" .
+
+entity:municipality_022168 a thkg:Municipality ;
+    thkg:has_istat_code "022168" ;
+    thkg:has_name "Sant'Orsola Terme" .
+
+entity:municipality_022169 a thkg:Municipality ;
+    thkg:has_istat_code "022169" ;
+    thkg:has_name "Sanzeno" .
+
+entity:municipality_022170 a thkg:Municipality ;
+    thkg:has_istat_code "022170" ;
+    thkg:has_name "Sarnonico" .
+
+entity:municipality_022171 a thkg:Municipality ;
+    thkg:has_istat_code "022171" ;
+    thkg:has_name "Scurelle" .
+
+entity:municipality_022172 a thkg:Municipality ;
+    thkg:has_istat_code "022172" ;
+    thkg:has_name "Segonzano" .
+
+entity:municipality_022173 a thkg:Municipality ;
+    thkg:has_istat_code "022173" ;
+    thkg:has_name "Sfruz" .
+
+entity:municipality_022176 a thkg:Municipality ;
+    thkg:has_istat_code "022176" ;
+    thkg:has_name "Soraga di Fassa" .
+
+entity:municipality_022177 a thkg:Municipality ;
+    thkg:has_istat_code "022177" ;
+    thkg:has_name "Sover" .
+
+entity:municipality_022179 a thkg:Municipality ;
+    thkg:has_istat_code "022179" ;
+    thkg:has_name "Spiazzo" .
+
+entity:municipality_022180 a thkg:Municipality ;
+    thkg:has_istat_code "022180" ;
+    thkg:has_name "Spormaggiore" .
+
+entity:municipality_022181 a thkg:Municipality ;
+    thkg:has_istat_code "022181" ;
+    thkg:has_name "Sporminore" .
+
+entity:municipality_022182 a thkg:Municipality ;
+    thkg:has_istat_code "022182" ;
+    thkg:has_name "Stenico" .
+
+entity:municipality_022183 a thkg:Municipality ;
+    thkg:has_istat_code "022183" ;
+    thkg:has_name "Storo" .
+
+entity:municipality_022184 a thkg:Municipality ;
+    thkg:has_istat_code "022184" ;
+    thkg:has_name "Strembo" .
+
+entity:municipality_022188 a thkg:Municipality ;
+    thkg:has_istat_code "022188" ;
+    thkg:has_name "Telve" .
+
+entity:municipality_022189 a thkg:Municipality ;
+    thkg:has_istat_code "022189" ;
+    thkg:has_name "Telve di Sopra" .
+
+entity:municipality_022190 a thkg:Municipality ;
+    thkg:has_istat_code "022190" ;
+    thkg:has_name "Tenna" .
+
+entity:municipality_022191 a thkg:Municipality ;
+    thkg:has_istat_code "022191" ;
+    thkg:has_name "Tenno" .
+
+entity:municipality_022193 a thkg:Municipality ;
+    thkg:has_istat_code "022193" ;
+    thkg:has_name "Terragnolo" .
+
+entity:municipality_022195 a thkg:Municipality ;
+    thkg:has_istat_code "022195" ;
+    thkg:has_name "Terzolas" .
+
+entity:municipality_022196 a thkg:Municipality ;
+    thkg:has_istat_code "022196" ;
+    thkg:has_name "Tesero" .
+
+entity:municipality_022199 a thkg:Municipality ;
+    thkg:has_istat_code "022199" ;
+    thkg:has_name "Tione di Trento" .
+
+entity:municipality_022200 a thkg:Municipality ;
+    thkg:has_istat_code "022200" ;
+    thkg:has_name "Ton" .
+
+entity:municipality_022202 a thkg:Municipality ;
+    thkg:has_istat_code "022202" ;
+    thkg:has_name "Torcegno" .
+
+entity:municipality_022203 a thkg:Municipality ;
+    thkg:has_istat_code "022203" ;
+    thkg:has_name "Trambileno" .
+
+entity:municipality_022205 a thkg:Municipality ;
+    thkg:has_istat_code "022205" ;
+    thkg:has_name "Trento" .
+
+entity:municipality_022209 a thkg:Municipality ;
+    thkg:has_istat_code "022209" ;
+    thkg:has_name "Valfloriana" .
+
+entity:municipality_022210 a thkg:Municipality ;
+    thkg:has_istat_code "022210" ;
+    thkg:has_name "Vallarsa" .
+
+entity:municipality_022213 a thkg:Municipality ;
+    thkg:has_istat_code "022213" ;
+    thkg:has_name "Vermiglio" .
+
+entity:municipality_022216 a thkg:Municipality ;
+    thkg:has_istat_code "022216" ;
+    thkg:has_name "Vignola Falesina" .
+
+entity:municipality_022222 a thkg:Municipality ;
+    thkg:has_istat_code "022222" ;
+    thkg:has_name "Villa Lagarina" .
+
+entity:municipality_022224 a thkg:Municipality ;
+    thkg:has_istat_code "022224" ;
+    thkg:has_name "Volano" .
+
+entity:municipality_022226 a thkg:Municipality ;
+    thkg:has_istat_code "022226" ;
+    thkg:has_name "Ziano di Fiemme" .
+
+entity:municipality_022228 a thkg:Municipality ;
+    thkg:has_istat_code "022228" ;
+    thkg:has_name "Comano Terme" .
+
+entity:municipality_022229 a thkg:Municipality ;
+    thkg:has_istat_code "022229" ;
+    thkg:has_name "Ledro" .
+
+entity:municipality_022230 a thkg:Municipality ;
+    thkg:has_istat_code "022230" ;
+    thkg:has_name "Predaia" .
+
+entity:municipality_022231 a thkg:Municipality ;
+    thkg:has_istat_code "022231" ;
+    thkg:has_name "San Lorenzo Dorsino" .
+
+entity:municipality_022232 a thkg:Municipality ;
+    thkg:has_istat_code "022232" ;
+    thkg:has_name "Valdaone" .
+
+entity:municipality_022233 a thkg:Municipality ;
+    thkg:has_istat_code "022233" ;
+    thkg:has_name "Dimaro Folgarida" .
+
+entity:municipality_022234 a thkg:Municipality ;
+    thkg:has_istat_code "022234" ;
+    thkg:has_name "Pieve di Bono-Prezzo" .
+
+entity:municipality_022235 a thkg:Municipality ;
+    thkg:has_istat_code "022235" ;
+    thkg:has_name "Altavalle" .
+
+entity:municipality_022236 a thkg:Municipality ;
+    thkg:has_istat_code "022236" ;
+    thkg:has_name "Altopiano della Vigolana" .
+
+entity:municipality_022237 a thkg:Municipality ;
+    thkg:has_istat_code "022237" ;
+    thkg:has_name "Amblar-Don" .
+
+entity:municipality_022238 a thkg:Municipality ;
+    thkg:has_istat_code "022238" ;
+    thkg:has_name "Borgo Chiese" .
+
+entity:municipality_022239 a thkg:Municipality ;
+    thkg:has_istat_code "022239" ;
+    thkg:has_name "Borgo Lares" .
+
+entity:municipality_022240 a thkg:Municipality ;
+    thkg:has_istat_code "022240" ;
+    thkg:has_name "Castel Ivano" .
+
+entity:municipality_022241 a thkg:Municipality ;
+    thkg:has_istat_code "022241" ;
+    thkg:has_name "Cembra Lisignago" .
+
+entity:municipality_022242 a thkg:Municipality ;
+    thkg:has_istat_code "022242" ;
+    thkg:has_name "Contà" .
+
+entity:municipality_022243 a thkg:Municipality ;
+    thkg:has_istat_code "022243" ;
+    thkg:has_name "Madruzzo" .
+
+entity:municipality_022244 a thkg:Municipality ;
+    thkg:has_istat_code "022244" ;
+    thkg:has_name "Porte di Rendena" .
+
+entity:municipality_022245 a thkg:Municipality ;
+    thkg:has_istat_code "022245" ;
+    thkg:has_name "Primiero San Martino di Castrozza" .
+
+entity:municipality_022246 a thkg:Municipality ;
+    thkg:has_istat_code "022246" ;
+    thkg:has_name "Sella Giudicarie" .
+
+entity:municipality_022247 a thkg:Municipality ;
+    thkg:has_istat_code "022247" ;
+    thkg:has_name "Tre Ville" .
+
+entity:municipality_022248 a thkg:Municipality ;
+    thkg:has_istat_code "022248" ;
+    thkg:has_name "Vallelaghi" .
+
+entity:municipality_022249 a thkg:Municipality ;
+    thkg:has_istat_code "022249" ;
+    thkg:has_name "Ville d'Anaunia" .
+
+entity:municipality_022250 a thkg:Municipality ;
+    thkg:has_istat_code "022250" ;
+    thkg:has_name "San Giovanni di Fassa - Sèn Jan" .
+
+entity:municipality_022251 a thkg:Municipality ;
+    thkg:has_istat_code "022251" ;
+    thkg:has_name "Terre d'Adige" .
+
+entity:municipality_022252 a thkg:Municipality ;
+    thkg:has_istat_code "022252" ;
+    thkg:has_name "Borgo d'Anaunia" .
+
+entity:municipality_022253 a thkg:Municipality ;
+    thkg:has_istat_code "022253" ;
+    thkg:has_name "Novella" .
+
+entity:municipality_022254 a thkg:Municipality ;
+    thkg:has_istat_code "022254" ;
+    thkg:has_name "Ville di Fiemme" .
+

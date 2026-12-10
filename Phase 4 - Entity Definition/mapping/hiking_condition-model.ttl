@@ -1,0 +1,778 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9givuf5x1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "hiking_condition.csv" ;
+	km-dev:modelPublicationTime "1796926863845"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"source\"}],[{\"columnName\":\"description\"}],[{\"columnName\":\"season\"}],[{\"columnName\":\"time_window\"}],[{\"columnName\":\"threshold\"}],[{\"columnName\":\"operator\"}],[{\"columnName\":\"variable\"}],[{\"columnName\":\"name\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"source\"}],[{\"columnName\":\"description\"}],[{\"columnName\":\"season\"}],[{\"columnName\":\"iri\"}],[{\"columnName\":\"time_window\"}],[{\"columnName\":\"threshold\"}],[{\"columnName\":\"operator\"}],[{\"columnName\":\"variable\"}],[{\"columnName\":\"name\"}]]" ;
+	km-dev:hasModelLabel "hiking_condition.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\r\\nreturn \\\"http://knowdive.disi.unitn.it/entity#hiking_condition_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"name\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:HikingCondition1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"name\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_name\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"name\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"variable\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_variable\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"variable\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"variable\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"operator\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_operator\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"operator\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"operator\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"threshold\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_threshold\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"threshold\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"threshold\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"time_window\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_time_window\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"time_window\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"time_window\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"season\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_season\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"season\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"season\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"description\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_description\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"description\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"description\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"source\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#HikingCondition\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#HikingCondition1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_source\",
+                    \"DomainLabel\": \"thkg:HikingCondition1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"source\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"source\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    }
+]""" .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d a rr:TriplesMap .
+
+_:node1k9givuf5x1 km-dev:hasTriplesMap km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x2 rr:tableName "hiking_condition.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasLogicalTable _:node1k9givuf5x2 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:logicalTable _:node1k9givuf5x2 ;
+	rr:subjectMap _:node1k9givuf5x3 .
+
+_:node1k9givuf5x1 km-dev:hasSubjectMap _:node1k9givuf5x3 .
+
+_:node1k9givuf5x3 km-dev:isPartOfMapping _:node1k9givuf5x1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#HikingCondition1" ;
+	rr:class thkg:HikingCondition ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_c57fc0a3-ea69-40ff-a091-eca3c19923bc rr:predicate thkg:has_source .
+
+_:node1k9givuf5x4 rr:column "source" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x4 .
+
+km-dev:PredicateObjectMap_c57fc0a3-ea69-40ff-a091-eca3c19923bc rr:objectMap _:node1k9givuf5x4 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_c57fc0a3-ea69-40ff-a091-eca3c19923bc .
+
+km-dev:PredicateObjectMap_c57fc0a3-ea69-40ff-a091-eca3c19923bc a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c57fc0a3-ea69-40ff-a091-eca3c19923bc .
+
+km-dev:PredicateObjectMap_65cce5d9-0945-4daf-abe2-2853265ad89f rr:predicate thkg:has_description .
+
+_:node1k9givuf5x5 rr:column "description" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x5 .
+
+km-dev:PredicateObjectMap_65cce5d9-0945-4daf-abe2-2853265ad89f rr:objectMap _:node1k9givuf5x5 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_65cce5d9-0945-4daf-abe2-2853265ad89f .
+
+km-dev:PredicateObjectMap_65cce5d9-0945-4daf-abe2-2853265ad89f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_65cce5d9-0945-4daf-abe2-2853265ad89f .
+
+km-dev:PredicateObjectMap_17f657a8-dc4b-4a62-8b23-15b6874ba2ab rr:predicate thkg:has_season .
+
+_:node1k9givuf5x6 rr:column "season" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x6 .
+
+km-dev:PredicateObjectMap_17f657a8-dc4b-4a62-8b23-15b6874ba2ab rr:objectMap _:node1k9givuf5x6 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_17f657a8-dc4b-4a62-8b23-15b6874ba2ab .
+
+km-dev:PredicateObjectMap_17f657a8-dc4b-4a62-8b23-15b6874ba2ab a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_17f657a8-dc4b-4a62-8b23-15b6874ba2ab .
+
+km-dev:PredicateObjectMap_370d9d5e-d9ef-4994-8463-09ad22d8c582 rr:predicate thkg:has_time_window .
+
+_:node1k9givuf5x7 rr:column "time_window" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x7 .
+
+km-dev:PredicateObjectMap_370d9d5e-d9ef-4994-8463-09ad22d8c582 rr:objectMap _:node1k9givuf5x7 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_370d9d5e-d9ef-4994-8463-09ad22d8c582 .
+
+km-dev:PredicateObjectMap_370d9d5e-d9ef-4994-8463-09ad22d8c582 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_370d9d5e-d9ef-4994-8463-09ad22d8c582 .
+
+km-dev:PredicateObjectMap_54f60150-ce3e-4fa1-8ed8-75e8994b9411 rr:predicate thkg:has_threshold .
+
+_:node1k9givuf5x8 rr:column "threshold" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x8 .
+
+km-dev:PredicateObjectMap_54f60150-ce3e-4fa1-8ed8-75e8994b9411 rr:objectMap _:node1k9givuf5x8 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_54f60150-ce3e-4fa1-8ed8-75e8994b9411 .
+
+km-dev:PredicateObjectMap_54f60150-ce3e-4fa1-8ed8-75e8994b9411 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_54f60150-ce3e-4fa1-8ed8-75e8994b9411 .
+
+km-dev:PredicateObjectMap_3d30dd75-3898-4133-bf26-093c4ede1451 rr:predicate thkg:has_operator .
+
+_:node1k9givuf5x9 rr:column "operator" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x9 .
+
+km-dev:PredicateObjectMap_3d30dd75-3898-4133-bf26-093c4ede1451 rr:objectMap _:node1k9givuf5x9 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_3d30dd75-3898-4133-bf26-093c4ede1451 .
+
+km-dev:PredicateObjectMap_3d30dd75-3898-4133-bf26-093c4ede1451 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_3d30dd75-3898-4133-bf26-093c4ede1451 .
+
+km-dev:PredicateObjectMap_cc5c7d75-64d6-4433-b57a-07778875141f rr:predicate thkg:has_variable .
+
+_:node1k9givuf5x10 rr:column "variable" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x10 .
+
+km-dev:PredicateObjectMap_cc5c7d75-64d6-4433-b57a-07778875141f rr:objectMap _:node1k9givuf5x10 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_cc5c7d75-64d6-4433-b57a-07778875141f .
+
+km-dev:PredicateObjectMap_cc5c7d75-64d6-4433-b57a-07778875141f a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_cc5c7d75-64d6-4433-b57a-07778875141f .
+
+km-dev:PredicateObjectMap_6156b8a6-350b-4368-be57-3a099c9b0003 rr:predicate thkg:has_name .
+
+_:node1k9givuf5x11 rr:column "name" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasObjectMap _:node1k9givuf5x11 .
+
+km-dev:PredicateObjectMap_6156b8a6-350b-4368-be57-3a099c9b0003 rr:objectMap _:node1k9givuf5x11 .
+
+km-dev:TriplesMap_c91f04be-1d5c-4950-b951-2931e2f9a28d rr:predicateObjectMap km-dev:PredicateObjectMap_6156b8a6-350b-4368-be57-3a099c9b0003 .
+
+km-dev:PredicateObjectMap_6156b8a6-350b-4368-be57-3a099c9b0003 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9givuf5x1 .
+
+_:node1k9givuf5x1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_6156b8a6-350b-4368-be57-3a099c9b0003 .

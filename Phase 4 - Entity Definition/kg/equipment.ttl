@@ -1,0 +1,139 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:equipment_Backpack_cover a thkg:Equipment ;
+    thkg:has_name "Backpack cover" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Base_layer a thkg:Equipment ;
+    thkg:has_description "Breathable layer next to the skin, the first of several layers." ;
+    thkg:has_name "Base layer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_First_aid_kit a thkg:Equipment ;
+    thkg:has_name "First aid kit" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Food a thkg:Equipment ;
+    thkg:has_name "Food" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Gaiters a thkg:Equipment ;
+    thkg:has_description "Keep mud and water out of the boots." ;
+    thkg:has_name "Gaiters" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Gloves a thkg:Equipment ;
+    thkg:has_description "Warm gloves in the cold; on via ferratas, gloves for the cables." ;
+    thkg:has_name "Gloves" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Harness a thkg:Equipment ;
+    thkg:has_name "Harness" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Head_torch a thkg:Equipment ;
+    thkg:has_description "With a spare battery, for short days or delays." ;
+    thkg:has_name "Head torch" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Helmet a thkg:Equipment ;
+    thkg:has_description "Against falling rocks on via ferratas and exposed rocky sections." ;
+    thkg:has_name "Helmet" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Hiking_boots a thkg:Equipment ;
+    thkg:has_description "Boots with ankle support and a grippy sole; waterproof ones after rain." ;
+    thkg:has_name "Hiking boots" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Map_or_charged_phone a thkg:Equipment ;
+    thkg:has_description "Topographic map, or a phone with offline maps and a power bank." ;
+    thkg:has_name "Map or charged phone" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Microspikes a thkg:Equipment ;
+    thkg:has_description "Light crampons for icy or snowy paths." ;
+    thkg:has_name "Microspikes" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Small_backpack a thkg:Equipment ;
+    thkg:has_description "For water, food and spare layers." ;
+    thkg:has_name "Small backpack" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Spare_socks a thkg:Equipment ;
+    thkg:has_name "Spare socks" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Sturdy_shoes_with_good_grip a thkg:Equipment ;
+    thkg:has_description "Closed shoes with a grippy sole, enough on easy paths." ;
+    thkg:has_name "Sturdy shoes with good grip" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Sun_cream a thkg:Equipment ;
+    thkg:has_description "High-protection sunscreen." ;
+    thkg:has_name "Sun cream" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Sun_hat a thkg:Equipment ;
+    thkg:has_name "Sun hat" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Sunglasses a thkg:Equipment ;
+    thkg:has_name "Sunglasses" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Trekking_poles a thkg:Equipment ;
+    thkg:has_description "Help on steep, slippery or snowy ground." ;
+    thkg:has_name "Trekking poles" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Via_ferrata_set a thkg:Equipment ;
+    thkg:has_description "Certified kit with shock-absorbing lanyards and carabiners." ;
+    thkg:has_name "Via ferrata set" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Warm_hat a thkg:Equipment ;
+    thkg:has_name "Warm hat" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Warm_mid-layer a thkg:Equipment ;
+    thkg:has_description "Fleece or light insulating jacket." ;
+    thkg:has_name "Warm mid-layer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+
+entity:equipment_Water a thkg:Equipment ;
+    thkg:has_description "A water bottle; extra water on hot days." ;
+    thkg:has_name "Water" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_type "gear" .
+
+entity:equipment_Waterproof_and_windproof_jacket a thkg:Equipment ;
+    thkg:has_description "Protection from rain and wind, carried even when the sun shines." ;
+    thkg:has_name "Waterproof and windproof jacket" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" ;
+    thkg:has_type "clothing" .
+

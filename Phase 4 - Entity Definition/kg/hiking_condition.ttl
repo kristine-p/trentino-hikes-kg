@@ -1,0 +1,95 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+entity:hiking_condition_freezing_on_trail a thkg:HikingCondition ;
+    thkg:has_description "Freezing temperatures are forecast on the highest part of the trail: watch out for ice." ;
+    thkg:has_name "freezing_on_trail" ;
+    thkg:has_operator "<" ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "freezing_level - max_altitude" .
+
+entity:hiking_condition_hot_day a thkg:HikingCondition ;
+    thkg:has_description "Hot day: bring extra water and start early." ;
+    thkg:has_name "hot_day" ;
+    thkg:has_operator ">=" ;
+    thkg:has_season "summer" ;
+    thkg:has_source "Team decision; Nichols (2014) – Heat-related illness in sports and exercise, Current Reviews in Musculoskeletal Medicine 7(4): 355–365" ;
+    thkg:has_threshold 28.0 ;
+    thkg:has_variable "max_temperature" .
+
+entity:hiking_condition_rain_likely a thkg:HikingCondition ;
+    thkg:has_description "Rain is likely on the day of the hike." ;
+    thkg:has_name "rain_likely" ;
+    thkg:has_operator ">=" ;
+    thkg:has_season "any" ;
+    thkg:has_source "US National Weather Service – Forecast terms; Visit Trentino – Caution in the mountains, handbook" ;
+    thkg:has_threshold 60.0 ;
+    thkg:has_variable "precipitation_probability" .
+
+entity:hiking_condition_recent_heavy_rain a thkg:HikingCondition ;
+    thkg:has_description "It has rained a lot in the last 3 days: the trail may be muddy and slippery." ;
+    thkg:has_name "recent_heavy_rain" ;
+    thkg:has_operator ">=" ;
+    thkg:has_season "any" ;
+    thkg:has_source "ISTAT – Glossario dati meteoclimatici (climate indices)" ;
+    thkg:has_threshold 20.0 ;
+    thkg:has_time_window 3 ;
+    thkg:has_variable "precipitation_total" .
+
+entity:hiking_condition_snow_on_ground a thkg:HikingCondition ;
+    thkg:has_description "There is snow on the ground near this trail: expect snow or ice on the path." ;
+    thkg:has_name "snow_on_ground" ;
+    thkg:has_operator ">" ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "snow_depth" .
+
+entity:hiking_condition_snow_on_trail a thkg:HikingCondition ;
+    thkg:has_description "Snowfall is forecast down to below the top of the trail: bring microspikes if it may be icy." ;
+    thkg:has_name "snow_on_trail" ;
+    thkg:has_operator "<" ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "snow_level - max_altitude" .
+
+entity:hiking_condition_spring_autumn_clothing a thkg:HikingCondition ;
+    thkg:has_description "Mornings and evenings are cold and days are short: bring a warm layer and a head torch." ;
+    thkg:has_name "spring_autumn_clothing" ;
+    thkg:has_season "spring_autumn" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs; Team decision" .
+
+entity:hiking_condition_strong_wind a thkg:HikingCondition ;
+    thkg:has_description "Strong gusts are forecast: be careful on ridges and exposed sections." ;
+    thkg:has_name "strong_wind" ;
+    thkg:has_operator ">=" ;
+    thkg:has_season "any" ;
+    thkg:has_source "ARPAE Emilia-Romagna – Scala Beaufort della forza del vento" ;
+    thkg:has_threshold 50.0 ;
+    thkg:has_variable "wind_gust" .
+
+entity:hiking_condition_summer_clothing a thkg:HikingCondition ;
+    thkg:has_description "Dress in layers: the weather changes quickly in the mountains." ;
+    thkg:has_name "summer_clothing" ;
+    thkg:has_season "summer" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, FAQs" .
+
+entity:hiking_condition_valley_frost a thkg:HikingCondition ;
+    thkg:has_description "Frost is forecast in the valley: low parts of the trail may be icy in the morning." ;
+    thkg:has_name "valley_frost" ;
+    thkg:has_operator "<" ;
+    thkg:has_season "any" ;
+    thkg:has_source "Team decision" ;
+    thkg:has_threshold 0.0 ;
+    thkg:has_variable "min_temperature" .
+
+entity:hiking_condition_winter_clothing a thkg:HikingCondition ;
+    thkg:has_description "Dress in layers and protect yourself from cold and wind." ;
+    thkg:has_name "winter_clothing" ;
+    thkg:has_season "winter" ;
+    thkg:has_source "Visit Trentino – Caution in the mountains, winter FAQs; Visit Trentino – Caution in the mountains, FAQs" .
+

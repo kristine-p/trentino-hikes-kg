@@ -1,0 +1,17 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+entity:incline_category_gentle a thkg:InclineCategory ;
+    thkg:has_max_ascent 500 ;
+    thkg:has_max_gradient 100 ;
+    thkg:has_name "gentle" .
+
+entity:incline_category_moderate a thkg:InclineCategory ;
+    thkg:has_max_ascent 1000 ;
+    thkg:has_max_gradient 150 ;
+    thkg:has_name "moderate" .
+
+entity:incline_category_steep a thkg:InclineCategory ;
+    thkg:has_name "steep" .
+
