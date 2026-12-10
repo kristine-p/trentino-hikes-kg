@@ -126,7 +126,8 @@ twice. The example is the pilot, `difficulty_level.csv`.
 
 1. **Import the teleology**: Import → From File →
    `Phase 3 - Knowledge Definition/knowledge/trentino_hikes_kg_teleology.owl`
-   (the teleology, not the knowledge teleontology). Once per Karma session.
+   (the teleology, not the knowledge teleontology). Once per Karma session: after a restart
+   Karma has forgotten it, and the class list in the semantic type dialog shows only `owl:Thing`.
 2. **Import the table**: Import → From File → the CSV. Keep comma, `"`, header row 1,
    data from row 2, UTF-8; set **Rows to import to 0** (all rows; the default stops at 10,000).
 3. **IRI column**: menu of the identifier column → PyTransform, new column `iri`:
@@ -156,6 +157,14 @@ twice. The example is the pilot, `difficulty_level.csv`.
      not in the Commands list on the left; setting the type yourself replaces it.
    - The result is one node per entity with a `uri` link to its IRI column and one link per
      value column; the IRI column itself gives no value.
+   - **Links** (an object property in an etype table, or a link file): make a second IRI
+     column for the target with the target's prefix (an empty cell must give `""`, so that no
+     link is made), give it "uri of Class" with a new node of the target class (e.g.
+     `Municipality1 (add)`), then click the first node → **Add Outgoing Link** → the target
+     node and the property (e.g. `has_municipality`). Karma does not always draw this link
+     itself: without it the two nodes are separate trees and the link is missing in the RDF.
+     Leave the original key column of the target without a type. The target node also gives
+     a type triple for each target (the same as in the target's own table; the merge keeps one).
 5. **Publish**, from the menu next to the worksheet name:
    - Publish → RDF: writes `publish/RDF/<worksheet>.ttl`, useful to look at the triples.
    - Publish → Model, with the graph `http://knowdive.disi.unitn.it/models/<table>` in
@@ -187,7 +196,8 @@ The check, on the merged KG, against the teleology:
 
 - **errors** (exit status 1): a class or property not in the teleology; a subject outside the
   entity namespace or with other characters in its local name; an entity with more than one
-  type; a value whose datatype differs from the range; an empty value; an object property
+  type; a value whose datatype differs from the range or that is not valid for it (e.g. `1.5` as
+  `xsd:integer`); an empty value; an object property
   pointing outside the entity namespace, at an IRI without the prefix of its range, or at an
   entity of another type than the range; a subject outside the domain; more than one value
   for a functional property; an etype table that gives a different number of entities than
@@ -206,5 +216,8 @@ applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 |---|---|---|
 | `difficulty_level` | Ayush | done (pilot) |
 | the 12 other etypes without weather | Kristine | |
-| `weather_station`, `daily_observation`, `forecast_location`, `weather_forecast` | Ayush | |
+| `weather_station` | Ayush | done |
+| `forecast_location` | Ayush | done |
+| `daily_observation` | Ayush | done |
+| `weather_forecast` | Ayush | done |
 | the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | |

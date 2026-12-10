@@ -1,0 +1,1290 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9g3qslvx1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "weather_forecast.csv" ;
+	km-dev:modelPublicationTime "1796910969534"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"precipitation_probability\"}],[{\"columnName\":\"precipitation\"}],[{\"columnName\":\"snow_level\"}],[{\"columnName\":\"fresh_snow\"}],[{\"columnName\":\"max_temperature\"}],[{\"columnName\":\"min_temperature\"}],[{\"columnName\":\"issue_date\"}],[{\"columnName\":\"forecast_location\"}],[{\"columnName\":\"wind_gust\"}],[{\"columnName\":\"freezing_level\"}],[{\"columnName\":\"altitude_level\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"sky_condition\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"precipitation_probability\"}],[{\"columnName\":\"precipitation\"}],[{\"columnName\":\"snow_level\"}],[{\"columnName\":\"fresh_snow\"}],[{\"columnName\":\"max_temperature\"}],[{\"columnName\":\"min_temperature\"}],[{\"columnName\":\"issue_date\"}],[{\"columnName\":\"wind_gust\"}],[{\"columnName\":\"freezing_level\"}],[{\"columnName\":\"altitude_level\"}],[{\"columnName\":\"date\"}],[{\"columnName\":\"sky_condition\"}],[{\"columnName\":\"location_iri\"}],[{\"columnName\":\"iri\"}]]" ;
+	km-dev:hasModelLabel "weather_forecast.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"forecast_location\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nkey = \\\"_\\\".join(v for v in [getValue(\\\"forecast_location\\\"), getValue(\\\"date\\\"), getValue(\\\"altitude_level\\\")] if v)\\nreturn \\\"http://knowdive.disi.unitn.it/entity#weather_forecast_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", key)\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"forecast_location\\\"}]},{\\\"value\\\":[{\\\"columnName\\\":\\\"altitude_level\\\"}]},{\\\"value\\\":[{\\\"columnName\\\":\\\"date\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"forecast_location\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"location_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#forecast_location_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"forecast_location\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"forecast_location\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"location_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"date\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_date\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:date\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"date\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"date\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"altitude_level\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_altitude_level\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"altitude_level\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"altitude_level\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"issue_date\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_issue_date\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:dateTime\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"issue_date\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"issue_date\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"min_temperature\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_min_temperature\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"min_temperature\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"min_temperature\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"max_temperature\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_max_temperature\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"max_temperature\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"max_temperature\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"precipitation\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_precipitation\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:decimal\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"precipitation\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"precipitation\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"precipitation_probability\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_precipitation_probability\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"precipitation_probability\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"precipitation_probability\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"fresh_snow\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_fresh_snow\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"fresh_snow\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"fresh_snow\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"snow_level\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_snow_level\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"snow_level\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"snow_level\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"freezing_level\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_freezing_level\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"freezing_level\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"freezing_level\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"wind_gust\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_wind_gust\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"xsd:integer\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"wind_gust\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"wind_gust\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetSemanticTypeCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"sky_condition\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://knowdive.disi.unitn.it/etype#has_sky_condition\",
+                    \"DomainLabel\": \"thkg:WeatherForecast1\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"sky_condition\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"sky_condition\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"location_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:ForecastLocation1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"location_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"location_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_forecast_location\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#ForecastLocation\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#WeatherForecast\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 a rr:TriplesMap .
+
+_:node1k9g3qslvx1 km-dev:hasTriplesMap km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx2 rr:tableName "weather_forecast.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasLogicalTable _:node1k9g3qslvx2 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:logicalTable _:node1k9g3qslvx2 ;
+	rr:subjectMap _:node1k9g3qslvx3 .
+
+_:node1k9g3qslvx1 km-dev:hasSubjectMap _:node1k9g3qslvx3 .
+
+_:node1k9g3qslvx3 km-dev:isPartOfMapping _:node1k9g3qslvx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherForecast1" ;
+	rr:class thkg:WeatherForecast ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_3170444a-e7e8-4cb3-a965-ab20ea1e0822 rr:predicate thkg:has_forecast_location .
+
+km-dev:RefObjectMap_b92510ee-8ce8-4517-bab3-e77ae47f2146 a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_be29e669-aa0a-43ff-a7c7-90443366fe4a ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap km-dev:RefObjectMap_b92510ee-8ce8-4517-bab3-e77ae47f2146 .
+
+km-dev:PredicateObjectMap_3170444a-e7e8-4cb3-a965-ab20ea1e0822 rr:objectMap km-dev:RefObjectMap_b92510ee-8ce8-4517-bab3-e77ae47f2146 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_3170444a-e7e8-4cb3-a965-ab20ea1e0822 .
+
+km-dev:PredicateObjectMap_3170444a-e7e8-4cb3-a965-ab20ea1e0822 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_3170444a-e7e8-4cb3-a965-ab20ea1e0822 .
+
+km-dev:PredicateObjectMap_0dedcc2e-28c3-413b-b950-30ad22d1ef53 rr:predicate thkg:has_precipitation_probability .
+
+_:node1k9g3qslvx4 rr:column "precipitation_probability" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx4 .
+
+km-dev:PredicateObjectMap_0dedcc2e-28c3-413b-b950-30ad22d1ef53 rr:objectMap _:node1k9g3qslvx4 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_0dedcc2e-28c3-413b-b950-30ad22d1ef53 .
+
+km-dev:PredicateObjectMap_0dedcc2e-28c3-413b-b950-30ad22d1ef53 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_0dedcc2e-28c3-413b-b950-30ad22d1ef53 .
+
+km-dev:PredicateObjectMap_c22119c8-06e9-4a76-903c-0180113b1d78 rr:predicate thkg:has_precipitation .
+
+_:node1k9g3qslvx5 rr:column "precipitation" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx5 .
+
+km-dev:PredicateObjectMap_c22119c8-06e9-4a76-903c-0180113b1d78 rr:objectMap _:node1k9g3qslvx5 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_c22119c8-06e9-4a76-903c-0180113b1d78 .
+
+km-dev:PredicateObjectMap_c22119c8-06e9-4a76-903c-0180113b1d78 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_c22119c8-06e9-4a76-903c-0180113b1d78 .
+
+km-dev:PredicateObjectMap_a5e9f81c-cfe6-4855-9788-68c91cadba88 rr:predicate thkg:has_snow_level .
+
+_:node1k9g3qslvx6 rr:column "snow_level" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx6 .
+
+km-dev:PredicateObjectMap_a5e9f81c-cfe6-4855-9788-68c91cadba88 rr:objectMap _:node1k9g3qslvx6 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_a5e9f81c-cfe6-4855-9788-68c91cadba88 .
+
+km-dev:PredicateObjectMap_a5e9f81c-cfe6-4855-9788-68c91cadba88 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_a5e9f81c-cfe6-4855-9788-68c91cadba88 .
+
+km-dev:PredicateObjectMap_7928d291-83d3-4eef-a70b-c8bc08dc56b4 rr:predicate thkg:has_fresh_snow .
+
+_:node1k9g3qslvx7 rr:column "fresh_snow" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx7 .
+
+km-dev:PredicateObjectMap_7928d291-83d3-4eef-a70b-c8bc08dc56b4 rr:objectMap _:node1k9g3qslvx7 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_7928d291-83d3-4eef-a70b-c8bc08dc56b4 .
+
+km-dev:PredicateObjectMap_7928d291-83d3-4eef-a70b-c8bc08dc56b4 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7928d291-83d3-4eef-a70b-c8bc08dc56b4 .
+
+km-dev:PredicateObjectMap_b8faf2f9-3620-4ee5-89c7-fac3cbc58c37 rr:predicate thkg:has_max_temperature .
+
+_:node1k9g3qslvx8 rr:column "max_temperature" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx8 .
+
+km-dev:PredicateObjectMap_b8faf2f9-3620-4ee5-89c7-fac3cbc58c37 rr:objectMap _:node1k9g3qslvx8 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_b8faf2f9-3620-4ee5-89c7-fac3cbc58c37 .
+
+km-dev:PredicateObjectMap_b8faf2f9-3620-4ee5-89c7-fac3cbc58c37 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_b8faf2f9-3620-4ee5-89c7-fac3cbc58c37 .
+
+km-dev:PredicateObjectMap_18478374-8b22-4f36-8db6-31126ba33463 rr:predicate thkg:has_min_temperature .
+
+_:node1k9g3qslvx9 rr:column "min_temperature" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#decimal" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx9 .
+
+km-dev:PredicateObjectMap_18478374-8b22-4f36-8db6-31126ba33463 rr:objectMap _:node1k9g3qslvx9 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_18478374-8b22-4f36-8db6-31126ba33463 .
+
+km-dev:PredicateObjectMap_18478374-8b22-4f36-8db6-31126ba33463 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_18478374-8b22-4f36-8db6-31126ba33463 .
+
+km-dev:PredicateObjectMap_8c50bf51-cdd2-4c8c-aee7-909c8ba938cb rr:predicate thkg:has_issue_date .
+
+_:node1k9g3qslvx10 rr:column "issue_date" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#dateTime" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx10 .
+
+km-dev:PredicateObjectMap_8c50bf51-cdd2-4c8c-aee7-909c8ba938cb rr:objectMap _:node1k9g3qslvx10 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_8c50bf51-cdd2-4c8c-aee7-909c8ba938cb .
+
+km-dev:PredicateObjectMap_8c50bf51-cdd2-4c8c-aee7-909c8ba938cb a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_8c50bf51-cdd2-4c8c-aee7-909c8ba938cb .
+
+km-dev:PredicateObjectMap_dc957a3b-4944-4852-9e7a-9c13b250f4b8 rr:predicate thkg:has_wind_gust .
+
+_:node1k9g3qslvx11 rr:column "wind_gust" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx11 .
+
+km-dev:PredicateObjectMap_dc957a3b-4944-4852-9e7a-9c13b250f4b8 rr:objectMap _:node1k9g3qslvx11 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_dc957a3b-4944-4852-9e7a-9c13b250f4b8 .
+
+km-dev:PredicateObjectMap_dc957a3b-4944-4852-9e7a-9c13b250f4b8 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_dc957a3b-4944-4852-9e7a-9c13b250f4b8 .
+
+km-dev:PredicateObjectMap_fca380d1-f63b-45a7-9b76-d5597785d269 rr:predicate thkg:has_freezing_level .
+
+_:node1k9g3qslvx12 rr:column "freezing_level" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx12 .
+
+km-dev:PredicateObjectMap_fca380d1-f63b-45a7-9b76-d5597785d269 rr:objectMap _:node1k9g3qslvx12 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_fca380d1-f63b-45a7-9b76-d5597785d269 .
+
+km-dev:PredicateObjectMap_fca380d1-f63b-45a7-9b76-d5597785d269 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_fca380d1-f63b-45a7-9b76-d5597785d269 .
+
+km-dev:PredicateObjectMap_ef1df652-922e-4160-add2-3ba2c02a7ed0 rr:predicate thkg:has_altitude_level .
+
+_:node1k9g3qslvx13 rr:column "altitude_level" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#integer" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx13 .
+
+km-dev:PredicateObjectMap_ef1df652-922e-4160-add2-3ba2c02a7ed0 rr:objectMap _:node1k9g3qslvx13 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_ef1df652-922e-4160-add2-3ba2c02a7ed0 .
+
+km-dev:PredicateObjectMap_ef1df652-922e-4160-add2-3ba2c02a7ed0 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_ef1df652-922e-4160-add2-3ba2c02a7ed0 .
+
+km-dev:PredicateObjectMap_d41edc47-cd1d-4619-be2d-8a90285b7a4a rr:predicate thkg:has_date .
+
+_:node1k9g3qslvx14 rr:column "date" ;
+	a rr:ObjectMap ;
+	rr:datatype "http://www.w3.org/2001/XMLSchema#date" ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx14 .
+
+km-dev:PredicateObjectMap_d41edc47-cd1d-4619-be2d-8a90285b7a4a rr:objectMap _:node1k9g3qslvx14 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_d41edc47-cd1d-4619-be2d-8a90285b7a4a .
+
+km-dev:PredicateObjectMap_d41edc47-cd1d-4619-be2d-8a90285b7a4a a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_d41edc47-cd1d-4619-be2d-8a90285b7a4a .
+
+km-dev:PredicateObjectMap_f579bbd6-6d3d-4378-b897-6bba44fef704 rr:predicate thkg:has_sky_condition .
+
+_:node1k9g3qslvx15 rr:column "sky_condition" ;
+	a rr:ObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasObjectMap _:node1k9g3qslvx15 .
+
+km-dev:PredicateObjectMap_f579bbd6-6d3d-4378-b897-6bba44fef704 rr:objectMap _:node1k9g3qslvx15 .
+
+km-dev:TriplesMap_b3080466-9425-4706-a129-8ba3f9c95c64 rr:predicateObjectMap km-dev:PredicateObjectMap_f579bbd6-6d3d-4378-b897-6bba44fef704 .
+
+km-dev:PredicateObjectMap_f579bbd6-6d3d-4378-b897-6bba44fef704 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_f579bbd6-6d3d-4378-b897-6bba44fef704 .
+
+km-dev:TriplesMap_be29e669-aa0a-43ff-a7c7-90443366fe4a a rr:TriplesMap .
+
+_:node1k9g3qslvx1 km-dev:hasTriplesMap km-dev:TriplesMap_be29e669-aa0a-43ff-a7c7-90443366fe4a .
+
+km-dev:TriplesMap_be29e669-aa0a-43ff-a7c7-90443366fe4a km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx16 rr:tableName "weather_forecast.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g3qslvx1 .
+
+_:node1k9g3qslvx1 km-dev:hasLogicalTable _:node1k9g3qslvx16 .
+
+km-dev:TriplesMap_be29e669-aa0a-43ff-a7c7-90443366fe4a rr:logicalTable _:node1k9g3qslvx16 ;
+	rr:subjectMap _:node1k9g3qslvx17 .
+
+_:node1k9g3qslvx1 km-dev:hasSubjectMap _:node1k9g3qslvx17 .
+
+_:node1k9g3qslvx17 km-dev:isPartOfMapping _:node1k9g3qslvx1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#ForecastLocation1" ;
+	rr:class thkg:ForecastLocation ;
+	rr:template "{location_iri}" .

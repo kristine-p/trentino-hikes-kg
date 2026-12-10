@@ -1,0 +1,1380 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+entity:weather_station_10MS a thkg:WeatherStation ;
+    thkg:has_altitude 1985 ;
+    thkg:has_latitude 46.347123 ;
+    thkg:has_longitude 11.551903 ;
+    thkg:has_name "PAMPEAGO - MONSORNO"^^xsd:string ;
+    thkg:has_station_code "10MS"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_10NT a thkg:WeatherStation ;
+    thkg:has_altitude 2080 ;
+    thkg:has_latitude 46.334485 ;
+    thkg:has_longitude 11.554464 ;
+    thkg:has_name "PAMPEAGO TRESCA"^^xsd:string ;
+    thkg:has_station_code "10NT"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_10PM a thkg:WeatherStation ;
+    thkg:has_altitude 1760 ;
+    thkg:has_latitude 46.342396 ;
+    thkg:has_longitude 11.539623 ;
+    thkg:has_name "PAMPEAGO"^^xsd:string ;
+    thkg:has_station_code "10PM"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_11AN a thkg:WeatherStation ;
+    thkg:has_altitude 1047 ;
+    thkg:has_latitude 46.171456 ;
+    thkg:has_longitude 11.001019 ;
+    thkg:has_name "ANDALO"^^xsd:string ;
+    thkg:has_station_code "11AN"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_12FO a thkg:WeatherStation ;
+    thkg:has_altitude 1360 ;
+    thkg:has_latitude 45.918647 ;
+    thkg:has_longitude 11.206076 ;
+    thkg:has_name "FOLGARIA - PASSO SOMMO"^^xsd:string ;
+    thkg:has_station_code "12FO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_13PR a thkg:WeatherStation ;
+    thkg:has_altitude 1675 ;
+    thkg:has_latitude 46.340311 ;
+    thkg:has_longitude 11.575774 ;
+    thkg:has_name "PREDAZZO GARDONÈ"^^xsd:string ;
+    thkg:has_station_code "13PR"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_14PO a thkg:WeatherStation ;
+    thkg:has_altitude 1365 ;
+    thkg:has_latitude 46.427249 ;
+    thkg:has_longitude 11.699031 ;
+    thkg:has_name "POZZA DI FASSA"^^xsd:string ;
+    thkg:has_station_code "14PO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_15TR a thkg:WeatherStation ;
+    thkg:has_altitude 1550 ;
+    thkg:has_latitude 45.841667 ;
+    thkg:has_longitude 10.684144 ;
+    thkg:has_name "TREMALZO"^^xsd:string ;
+    thkg:has_station_code "15TR"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_16PT a thkg:WeatherStation ;
+    thkg:has_altitude 1608 ;
+    thkg:has_latitude 46.116677 ;
+    thkg:has_longitude 11.663267 ;
+    thkg:has_name "PASSO BROCON - MALGA MARANDE"^^xsd:string ;
+    thkg:has_station_code "16PT"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_17CA a thkg:WeatherStation ;
+    thkg:has_altitude 915 ;
+    thkg:has_latitude 46.20067 ;
+    thkg:has_longitude 11.671338 ;
+    thkg:has_name "CAORIA"^^xsd:string ;
+    thkg:has_station_code "17CA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_18CL a thkg:WeatherStation ;
+    thkg:has_altitude 1588 ;
+    thkg:has_latitude 46.201605 ;
+    thkg:has_longitude 11.788655 ;
+    thkg:has_name "LAGO DI CALAITA"^^xsd:string ;
+    thkg:has_station_code "18CL"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_18SB a thkg:WeatherStation ;
+    thkg:has_altitude 1150 ;
+    thkg:has_latitude 46.170573 ;
+    thkg:has_longitude 11.774545 ;
+    thkg:has_name "MASI LOZEN"^^xsd:string ;
+    thkg:has_station_code "18SB"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_19PF a thkg:WeatherStation ;
+    thkg:has_altitude 1170 ;
+    thkg:has_latitude 45.758897 ;
+    thkg:has_longitude 11.174829 ;
+    thkg:has_name "VALLARSA PIAN FUGAZZE"^^xsd:string ;
+    thkg:has_station_code "19PF"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_1PEI a thkg:WeatherStation ;
+    thkg:has_altitude 1985 ;
+    thkg:has_latitude 46.370399 ;
+    thkg:has_longitude 10.662712 ;
+    thkg:has_name "PEJO TARLENTA"^^xsd:string ;
+    thkg:has_station_code "1PEI"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_20BA a thkg:WeatherStation ;
+    thkg:has_altitude 1320 ;
+    thkg:has_latitude 46.147425 ;
+    thkg:has_longitude 11.4589 ;
+    thkg:has_name "MALGA BAESSA"^^xsd:string ;
+    thkg:has_station_code "20BA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_21MB a thkg:WeatherStation ;
+    thkg:has_altitude 1780 ;
+    thkg:has_latitude 46.052904 ;
+    thkg:has_longitude 10.514122 ;
+    thkg:has_name "MALGA BISSINA"^^xsd:string ;
+    thkg:has_station_code "21MB"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_22CI a thkg:WeatherStation ;
+    thkg:has_altitude 2145 ;
+    thkg:has_latitude 46.44599 ;
+    thkg:has_longitude 11.769081 ;
+    thkg:has_name "CANAZEI CIAMPAC"^^xsd:string ;
+    thkg:has_station_code "22CI"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_23MC a thkg:WeatherStation ;
+    thkg:has_altitude 2015 ;
+    thkg:has_latitude 46.227263 ;
+    thkg:has_longitude 10.801528 ;
+    thkg:has_name "MADONNA DI CAMPIGLIO - PANCUGOLO"^^xsd:string ;
+    thkg:has_station_code "23MC"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_23PL a thkg:WeatherStation ;
+    thkg:has_altitude 2084 ;
+    thkg:has_latitude 46.249695 ;
+    thkg:has_longitude 10.813895 ;
+    thkg:has_name "CAMPIGLIO - PRADALAGO"^^xsd:string ;
+    thkg:has_station_code "23PL"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_24NO a thkg:WeatherStation ;
+    thkg:has_altitude 1020 ;
+    thkg:has_latitude 46.138718 ;
+    thkg:has_longitude 11.839286 ;
+    thkg:has_name "VAL NOANA DIGA"^^xsd:string ;
+    thkg:has_station_code "24NO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_25TO a thkg:WeatherStation ;
+    thkg:has_altitude 1880 ;
+    thkg:has_latitude 46.262565 ;
+    thkg:has_longitude 10.596828 ;
+    thkg:has_name "PASSO TONALE SCUOLA PAT"^^xsd:string ;
+    thkg:has_station_code "25TO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_26SP a thkg:WeatherStation ;
+    thkg:has_altitude 1980 ;
+    thkg:has_latitude 46.384177 ;
+    thkg:has_longitude 11.795139 ;
+    thkg:has_name "PASSO SAN PELLEGRINO"^^xsd:string ;
+    thkg:has_station_code "26SP"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_27CM a thkg:WeatherStation ;
+    thkg:has_altitude 1975 ;
+    thkg:has_latitude 46.433041 ;
+    thkg:has_longitude 11.663027 ;
+    thkg:has_name "VIGO DI FASSA CIAMPEDIE"^^xsd:string ;
+    thkg:has_station_code "27CM"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_28RM a thkg:WeatherStation ;
+    thkg:has_altitude 1100 ;
+    thkg:has_latitude 46.45385 ;
+    thkg:has_longitude 11.008492 ;
+    thkg:has_name "RUMO"^^xsd:string ;
+    thkg:has_station_code "28RM"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_29FL a thkg:WeatherStation ;
+    thkg:has_altitude 1890 ;
+    thkg:has_latitude 46.290174 ;
+    thkg:has_longitude 10.846682 ;
+    thkg:has_name "FOLGARIDA MALGHET AUT"^^xsd:string ;
+    thkg:has_station_code "29FL"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_2RAB a thkg:WeatherStation ;
+    thkg:has_altitude 1335 ;
+    thkg:has_latitude 46.409579 ;
+    thkg:has_longitude 10.803199 ;
+    thkg:has_name "RABBI"^^xsd:string ;
+    thkg:has_station_code "2RAB"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_30PN a thkg:WeatherStation ;
+    thkg:has_altitude 2735 ;
+    thkg:has_latitude 46.228093 ;
+    thkg:has_longitude 10.578733 ;
+    thkg:has_name "PRESENA"^^xsd:string ;
+    thkg:has_station_code "30PN"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_31RO a thkg:WeatherStation ;
+    thkg:has_altitude 2012 ;
+    thkg:has_latitude 46.29792 ;
+    thkg:has_longitude 11.787124 ;
+    thkg:has_name "PASSO ROLLE"^^xsd:string ;
+    thkg:has_station_code "31RO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_34FE a thkg:WeatherStation ;
+    thkg:has_altitude 2100 ;
+    thkg:has_latitude 46.457613 ;
+    thkg:has_longitude 11.866076 ;
+    thkg:has_name "PASSO FEDAIA"^^xsd:string ;
+    thkg:has_station_code "34FE"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_34PD a thkg:WeatherStation ;
+    thkg:has_altitude 1007 ;
+    thkg:has_latitude 46.037083 ;
+    thkg:has_longitude 10.795736 ;
+    thkg:has_name "PASSO DURONE"^^xsd:string ;
+    thkg:has_station_code "34PD"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_35VC a thkg:WeatherStation ;
+    thkg:has_altitude 1880 ;
+    thkg:has_latitude 46.261433 ;
+    thkg:has_longitude 11.761506 ;
+    thkg:has_name "MALGA VAL CIGOLERA"^^xsd:string ;
+    thkg:has_station_code "35VC"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_36RT a thkg:WeatherStation ;
+    thkg:has_altitude 1650 ;
+    thkg:has_latitude 46.049765 ;
+    thkg:has_longitude 10.611615 ;
+    thkg:has_name "RIFUGIO TRIVENA"^^xsd:string ;
+    thkg:has_station_code "36RT"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_37VW a thkg:WeatherStation ;
+    thkg:has_altitude 1040 ;
+    thkg:has_latitude 46.198931 ;
+    thkg:has_longitude 11.868612 ;
+    thkg:has_name "VILLA WELSPERG"^^xsd:string ;
+    thkg:has_station_code "37VW"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_38CV a thkg:WeatherStation ;
+    thkg:has_altitude 1877 ;
+    thkg:has_latitude 46.271282 ;
+    thkg:has_longitude 11.817057 ;
+    thkg:has_name "COL VERDE"^^xsd:string ;
+    thkg:has_station_code "38CV"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_39BE a thkg:WeatherStation ;
+    thkg:has_altitude 2121 ;
+    thkg:has_latitude 46.484856 ;
+    thkg:has_longitude 11.800709 ;
+    thkg:has_name "BELVEDERE - SAS BECE' (CANAZEI)"^^xsd:string ;
+    thkg:has_station_code "39BE"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_3PIN a thkg:WeatherStation ;
+    thkg:has_altitude 1885 ;
+    thkg:has_latitude 46.172263 ;
+    thkg:has_longitude 10.812237 ;
+    thkg:has_name "PINZOLO - GRUAL"^^xsd:string ;
+    thkg:has_station_code "3PIN"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_40MZ a thkg:WeatherStation ;
+    thkg:has_altitude 1798 ;
+    thkg:has_latitude 46.1494 ;
+    thkg:has_longitude 11.028398 ;
+    thkg:has_name "PAGANELLA - MALGA ZAMBANA"^^xsd:string ;
+    thkg:has_station_code "40MZ"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_40PA a thkg:WeatherStation ;
+    thkg:has_altitude 1790 ;
+    thkg:has_latitude 46.143008 ;
+    thkg:has_longitude 11.021504 ;
+    thkg:has_name "PAGANELLA"^^xsd:string ;
+    thkg:has_station_code "40PA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_41GR a thkg:WeatherStation ;
+    thkg:has_altitude 2265 ;
+    thkg:has_latitude 46.217725 ;
+    thkg:has_longitude 10.889758 ;
+    thkg:has_name "GROSTE'"^^xsd:string ;
+    thkg:has_station_code "41GR"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_42LU a thkg:WeatherStation ;
+    thkg:has_altitude 2050 ;
+    thkg:has_latitude 46.346281 ;
+    thkg:has_longitude 11.682069 ;
+    thkg:has_name "LUSIA"^^xsd:string ;
+    thkg:has_station_code "42LU"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_43BU a thkg:WeatherStation ;
+    thkg:has_altitude 2060 ;
+    thkg:has_latitude 46.430363 ;
+    thkg:has_longitude 11.723802 ;
+    thkg:has_name "BUFFAURE"^^xsd:string ;
+    thkg:has_station_code "43BU"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_44DO a thkg:WeatherStation ;
+    thkg:has_altitude 1430 ;
+    thkg:has_latitude 45.758567 ;
+    thkg:has_longitude 10.881764 ;
+    thkg:has_name "DOSSIOLI-PRA ALPESINA"^^xsd:string ;
+    thkg:has_station_code "44DO"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_45VB a thkg:WeatherStation ;
+    thkg:has_altitude 1861 ;
+    thkg:has_latitude 46.139334 ;
+    thkg:has_longitude 11.021515 ;
+    thkg:has_name "PAGANELLA - VALLE BIANCA"^^xsd:string ;
+    thkg:has_station_code "45VB"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_46VE a thkg:WeatherStation ;
+    thkg:has_altitude 1280 ;
+    thkg:has_latitude 46.297523 ;
+    thkg:has_longitude 10.689368 ;
+    thkg:has_name "VERMIGLIO"^^xsd:string ;
+    thkg:has_station_code "46VE"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_48MZ a thkg:WeatherStation ;
+    thkg:has_altitude 1610 ;
+    thkg:has_latitude 45.807558 ;
+    thkg:has_longitude 11.058163 ;
+    thkg:has_name "MALGA ZUGNA"^^xsd:string ;
+    thkg:has_station_code "48MZ"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_49VA a thkg:WeatherStation ;
+    thkg:has_altitude 1670 ;
+    thkg:has_latitude 46.037414 ;
+    thkg:has_longitude 11.060217 ;
+    thkg:has_name "MONTE BONDONE VASON-PALON"^^xsd:string ;
+    thkg:has_station_code "49VA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_4SMC a thkg:WeatherStation ;
+    thkg:has_altitude 1465 ;
+    thkg:has_latitude 46.261623 ;
+    thkg:has_longitude 11.796306 ;
+    thkg:has_name "SAN MARTINO DI CASTROZZA"^^xsd:string ;
+    thkg:has_station_code "4SMC"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_50MA a thkg:WeatherStation ;
+    thkg:has_altitude 2925 ;
+    thkg:has_latitude 46.437449 ;
+    thkg:has_longitude 11.878395 ;
+    thkg:has_name "MARMOLADA"^^xsd:string ;
+    thkg:has_station_code "50MA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_51PJ a thkg:WeatherStation ;
+    thkg:has_altitude 2960 ;
+    thkg:has_latitude 46.384176 ;
+    thkg:has_longitude 10.631957 ;
+    thkg:has_name "Pejo 3000 Crozzi Taviela"^^xsd:string ;
+    thkg:has_station_code "51PJ"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_5PSV a thkg:WeatherStation ;
+    thkg:has_altitude 1320 ;
+    thkg:has_latitude 45.782962 ;
+    thkg:has_longitude 10.910676 ;
+    thkg:has_name "PASSO SAN VALENTINO"^^xsd:string ;
+    thkg:has_station_code "5PSV"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_60TN a thkg:WeatherStation ;
+    thkg:has_altitude 194 ;
+    thkg:has_latitude 46.07194 ;
+    thkg:has_longitude 11.120948 ;
+    thkg:has_name "TRENTO CITTA'"^^xsd:string ;
+    thkg:has_station_code "60TN"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_6BON a thkg:WeatherStation ;
+    thkg:has_altitude 1495 ;
+    thkg:has_latitude 46.013652 ;
+    thkg:has_longitude 11.054878 ;
+    thkg:has_name "BONDONE VIOTE"^^xsd:string ;
+    thkg:has_station_code "6BON"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_7PVA a thkg:WeatherStation ;
+    thkg:has_altitude 2045 ;
+    thkg:has_latitude 46.33947 ;
+    thkg:has_longitude 11.801232 ;
+    thkg:has_name "PASSO VALLES"^^xsd:string ;
+    thkg:has_station_code "7PVA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_8PAN a thkg:WeatherStation ;
+    thkg:has_altitude 1535 ;
+    thkg:has_latitude 46.30952 ;
+    thkg:has_longitude 11.747503 ;
+    thkg:has_name "PANEVEGGIO"^^xsd:string ;
+    thkg:has_station_code "8PAN"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_9PTA a thkg:WeatherStation ;
+    thkg:has_altitude 1775 ;
+    thkg:has_latitude 46.050179 ;
+    thkg:has_longitude 11.319889 ;
+    thkg:has_name "PANAROTTA"^^xsd:string ;
+    thkg:has_station_code "9PTA"^^xsd:string ;
+    thkg:has_type "snow"^^xsd:string .
+
+entity:weather_station_T0008 a thkg:WeatherStation ;
+    thkg:has_altitude 1540 ;
+    thkg:has_latitude 46.3095 ;
+    thkg:has_longitude 11.7475 ;
+    thkg:has_name "Paneveggio (campo neve)"^^xsd:string ;
+    thkg:has_station_code "T0008"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0009 a thkg:WeatherStation ;
+    thkg:has_altitude 805 ;
+    thkg:has_latitude 45.9701 ;
+    thkg:has_longitude 11.2342 ;
+    thkg:has_name "Centa San Nicolo'"^^xsd:string ;
+    thkg:has_station_code "T0009"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0010 a thkg:WeatherStation ;
+    thkg:has_altitude 502 ;
+    thkg:has_latitude 46.0106 ;
+    thkg:has_longitude 11.3051 ;
+    thkg:has_name "Levico (Terme)"^^xsd:string ;
+    thkg:has_station_code "T0010"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0014 a thkg:WeatherStation ;
+    thkg:has_altitude 925 ;
+    thkg:has_latitude 46.1158 ;
+    thkg:has_longitude 11.4945 ;
+    thkg:has_name "Telve (Pontarso)"^^xsd:string ;
+    thkg:has_station_code "T0014"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0015 a thkg:WeatherStation ;
+    thkg:has_altitude 843 ;
+    thkg:has_latitude 46.0811 ;
+    thkg:has_longitude 11.5572 ;
+    thkg:has_name "Bieno"^^xsd:string ;
+    thkg:has_station_code "T0015"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0024 a thkg:WeatherStation ;
+    thkg:has_altitude 1322 ;
+    thkg:has_latitude 46.1959 ;
+    thkg:has_longitude 11.9157 ;
+    thkg:has_name "Passo Cereda"^^xsd:string ;
+    thkg:has_station_code "T0024"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0027 a thkg:WeatherStation ;
+    thkg:has_altitude 1030 ;
+    thkg:has_latitude 46.1387 ;
+    thkg:has_longitude 11.8393 ;
+    thkg:has_name "Val Noana (Diga)"^^xsd:string ;
+    thkg:has_station_code "T0027"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0030 a thkg:WeatherStation ;
+    thkg:has_altitude 750 ;
+    thkg:has_latitude 46.1496 ;
+    thkg:has_longitude 11.7348 ;
+    thkg:has_name "Canal San Bovo"^^xsd:string ;
+    thkg:has_station_code "T0030"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0032 a thkg:WeatherStation ;
+    thkg:has_altitude 1155 ;
+    thkg:has_latitude 45.9403 ;
+    thkg:has_longitude 11.2537 ;
+    thkg:has_name "Lavarone (Chiesa)"^^xsd:string ;
+    thkg:has_station_code "T0032"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0059 a thkg:WeatherStation ;
+    thkg:has_altitude 1608 ;
+    thkg:has_latitude 46.2606 ;
+    thkg:has_longitude 11.5976 ;
+    thkg:has_name "Ziano Di Fiemme (Malga Sadole)"^^xsd:string ;
+    thkg:has_station_code "T0059"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0063 a thkg:WeatherStation ;
+    thkg:has_altitude 1800 ;
+    thkg:has_latitude 46.3366 ;
+    thkg:has_longitude 10.6139 ;
+    thkg:has_name "Pian Palu' (Diga)"^^xsd:string ;
+    thkg:has_station_code "T0063"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0065 a thkg:WeatherStation ;
+    thkg:has_altitude 2600 ;
+    thkg:has_latitude 46.4226 ;
+    thkg:has_longitude 10.6991 ;
+    thkg:has_name "Careser (Diga)"^^xsd:string ;
+    thkg:has_station_code "T0065"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0066 a thkg:WeatherStation ;
+    thkg:has_altitude 2895 ;
+    thkg:has_latitude 46.423 ;
+    thkg:has_longitude 10.715 ;
+    thkg:has_name "Cima Cavaion"^^xsd:string ;
+    thkg:has_station_code "T0066"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0071 a thkg:WeatherStation ;
+    thkg:has_altitude 905 ;
+    thkg:has_latitude 46.3133 ;
+    thkg:has_longitude 10.7959 ;
+    thkg:has_name "Mezzana"^^xsd:string ;
+    thkg:has_station_code "T0071"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0074 a thkg:WeatherStation ;
+    thkg:has_altitude 720 ;
+    thkg:has_latitude 46.3516 ;
+    thkg:has_longitude 10.9184 ;
+    thkg:has_name "Male'"^^xsd:string ;
+    thkg:has_station_code "T0074"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0076 a thkg:WeatherStation ;
+    thkg:has_altitude 1132 ;
+    thkg:has_latitude 46.4014 ;
+    thkg:has_longitude 10.8495 ;
+    thkg:has_name "Rabbi (San Bernardo)"^^xsd:string ;
+    thkg:has_station_code "T0076"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0082 a thkg:WeatherStation ;
+    thkg:has_altitude 1315 ;
+    thkg:has_latitude 46.4192 ;
+    thkg:has_longitude 11.1893 ;
+    thkg:has_name "Passo Mendola"^^xsd:string ;
+    thkg:has_station_code "T0082"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0088 a thkg:WeatherStation ;
+    thkg:has_altitude 838 ;
+    thkg:has_latitude 46.3207 ;
+    thkg:has_longitude 11.1014 ;
+    thkg:has_name "Tres"^^xsd:string ;
+    thkg:has_station_code "T0088"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0092 a thkg:WeatherStation ;
+    thkg:has_altitude 2063 ;
+    thkg:has_latitude 46.459 ;
+    thkg:has_longitude 11.8629 ;
+    thkg:has_name "Pian Fedaia (Diga)"^^xsd:string ;
+    thkg:has_station_code "T0092"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0094 a thkg:WeatherStation ;
+    thkg:has_altitude 1750 ;
+    thkg:has_latitude 46.4045 ;
+    thkg:has_longitude 11.6136 ;
+    thkg:has_name "Passo Costalunga"^^xsd:string ;
+    thkg:has_station_code "T0094"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0096 a thkg:WeatherStation ;
+    thkg:has_altitude 1205 ;
+    thkg:has_latitude 46.3836 ;
+    thkg:has_longitude 11.6647 ;
+    thkg:has_name "Moena (Diga Pezze')"^^xsd:string ;
+    thkg:has_station_code "T0096"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0101 a thkg:WeatherStation ;
+    thkg:has_altitude 205 ;
+    thkg:has_latitude 46.1568 ;
+    thkg:has_longitude 11.0791 ;
+    thkg:has_name "Zambana (Idrovora)"^^xsd:string ;
+    thkg:has_station_code "T0101"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0103 a thkg:WeatherStation ;
+    thkg:has_altitude 2012 ;
+    thkg:has_latitude 46.2979 ;
+    thkg:has_longitude 11.7871 ;
+    thkg:has_name "Passo Rolle"^^xsd:string ;
+    thkg:has_station_code "T0103"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0104 a thkg:WeatherStation ;
+    thkg:has_altitude 2032 ;
+    thkg:has_latitude 46.3384 ;
+    thkg:has_longitude 11.7998 ;
+    thkg:has_name "Passo Valles"^^xsd:string ;
+    thkg:has_station_code "T0104"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0117 a thkg:WeatherStation ;
+    thkg:has_altitude 780 ;
+    thkg:has_latitude 46.1366 ;
+    thkg:has_longitude 11.1832 ;
+    thkg:has_name "Albiano (Cave Di Porfido)"^^xsd:string ;
+    thkg:has_station_code "T0117"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0118 a thkg:WeatherStation ;
+    thkg:has_altitude 652 ;
+    thkg:has_latitude 46.1704 ;
+    thkg:has_longitude 11.2177 ;
+    thkg:has_name "Cembra"^^xsd:string ;
+    thkg:has_station_code "T0118"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0129 a thkg:WeatherStation ;
+    thkg:has_altitude 312 ;
+    thkg:has_latitude 46.0718 ;
+    thkg:has_longitude 11.1357 ;
+    thkg:has_name "Trento (Laste)"^^xsd:string ;
+    thkg:has_station_code "T0129"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0135 a thkg:WeatherStation ;
+    thkg:has_altitude 194 ;
+    thkg:has_latitude 46.0956 ;
+    thkg:has_longitude 11.1014 ;
+    thkg:has_name "Trento (Roncafort)"^^xsd:string ;
+    thkg:has_station_code "T0135"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0139 a thkg:WeatherStation ;
+    thkg:has_altitude 925 ;
+    thkg:has_latitude 46.1071 ;
+    thkg:has_longitude 11.3022 ;
+    thkg:has_name "Sant'Orsola Terme"^^xsd:string ;
+    thkg:has_station_code "T0139"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0146 a thkg:WeatherStation ;
+    thkg:has_altitude 182 ;
+    thkg:has_latitude 45.968 ;
+    thkg:has_longitude 11.0912 ;
+    thkg:has_name "Aldeno (San Zeno)"^^xsd:string ;
+    thkg:has_station_code "T0146"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0147 a thkg:WeatherStation ;
+    thkg:has_altitude 203 ;
+    thkg:has_latitude 45.8963 ;
+    thkg:has_longitude 11.044 ;
+    thkg:has_name "Rovereto"^^xsd:string ;
+    thkg:has_station_code "T0147"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0148 a thkg:WeatherStation ;
+    thkg:has_altitude 800 ;
+    thkg:has_latitude 45.8796 ;
+    thkg:has_longitude 11.1511 ;
+    thkg:has_name "Terragnolo (Piazza)"^^xsd:string ;
+    thkg:has_station_code "T0148"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0151 a thkg:WeatherStation ;
+    thkg:has_altitude 230 ;
+    thkg:has_latitude 45.8553 ;
+    thkg:has_longitude 10.9314 ;
+    thkg:has_name "Mori (Loppio)"^^xsd:string ;
+    thkg:has_station_code "T0151"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0153 a thkg:WeatherStation ;
+    thkg:has_altitude 692 ;
+    thkg:has_latitude 45.7392 ;
+    thkg:has_longitude 11.0655 ;
+    thkg:has_name "Ala (Ronchi)"^^xsd:string ;
+    thkg:has_station_code "T0153"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0167 a thkg:WeatherStation ;
+    thkg:has_altitude 2084 ;
+    thkg:has_latitude 46.2497 ;
+    thkg:has_longitude 10.8139 ;
+    thkg:has_name "Pradalago (Rifugio Viviani)"^^xsd:string ;
+    thkg:has_station_code "T0167"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0169 a thkg:WeatherStation ;
+    thkg:has_altitude 2258 ;
+    thkg:has_latitude 46.2177 ;
+    thkg:has_longitude 10.8898 ;
+    thkg:has_name "Monte Groste' (Rifugio Graffer)"^^xsd:string ;
+    thkg:has_station_code "T0169"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0175 a thkg:WeatherStation ;
+    thkg:has_altitude 760 ;
+    thkg:has_latitude 46.1565 ;
+    thkg:has_longitude 10.7575 ;
+    thkg:has_name "Pinzolo"^^xsd:string ;
+    thkg:has_station_code "T0175"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0177 a thkg:WeatherStation ;
+    thkg:has_altitude 1148 ;
+    thkg:has_latitude 46.032 ;
+    thkg:has_longitude 10.6406 ;
+    thkg:has_name "Val di Breguzzo (Ponte Arno')"^^xsd:string ;
+    thkg:has_station_code "T0177"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0179 a thkg:WeatherStation ;
+    thkg:has_altitude 533 ;
+    thkg:has_latitude 46.0411 ;
+    thkg:has_longitude 10.7309 ;
+    thkg:has_name "Tione"^^xsd:string ;
+    thkg:has_station_code "T0179"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0182 a thkg:WeatherStation ;
+    thkg:has_altitude 955 ;
+    thkg:has_latitude 46.0591 ;
+    thkg:has_longitude 10.7517 ;
+    thkg:has_name "Montagne (Larzana)"^^xsd:string ;
+    thkg:has_station_code "T0182"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0189 a thkg:WeatherStation ;
+    thkg:has_altitude 252 ;
+    thkg:has_latitude 46.0652 ;
+    thkg:has_longitude 10.9803 ;
+    thkg:has_name "Santa Massenza (Centrale)"^^xsd:string ;
+    thkg:has_station_code "T0189"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0193 a thkg:WeatherStation ;
+    thkg:has_altitude 90 ;
+    thkg:has_latitude 45.8701 ;
+    thkg:has_longitude 10.8774 ;
+    thkg:has_name "Torbole (Belvedere)"^^xsd:string ;
+    thkg:has_station_code "T0193"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0200 a thkg:WeatherStation ;
+    thkg:has_altitude 415 ;
+    thkg:has_latitude 45.9191 ;
+    thkg:has_longitude 10.8313 ;
+    thkg:has_name "Tenno"^^xsd:string ;
+    thkg:has_station_code "T0200"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0210 a thkg:WeatherStation ;
+    thkg:has_altitude 1121 ;
+    thkg:has_latitude 45.9153 ;
+    thkg:has_longitude 11.1644 ;
+    thkg:has_name "Folgaria"^^xsd:string ;
+    thkg:has_station_code "T0210"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0212 a thkg:WeatherStation ;
+    thkg:has_altitude 561 ;
+    thkg:has_latitude 46.2196 ;
+    thkg:has_longitude 11.0469 ;
+    thkg:has_name "Spormaggiore"^^xsd:string ;
+    thkg:has_station_code "T0212"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0226 a thkg:WeatherStation ;
+    thkg:has_altitude 1900 ;
+    thkg:has_latitude 46.1673 ;
+    thkg:has_longitude 11.3515 ;
+    thkg:has_name "Monte Ruioch (Rifugio Tonini)"^^xsd:string ;
+    thkg:has_station_code "T0226"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0227 a thkg:WeatherStation ;
+    thkg:has_altitude 1900 ;
+    thkg:has_latitude 46.2504 ;
+    thkg:has_longitude 11.4915 ;
+    thkg:has_name "Cermis (Casere)"^^xsd:string ;
+    thkg:has_station_code "T0227"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0229 a thkg:WeatherStation ;
+    thkg:has_altitude 2050 ;
+    thkg:has_latitude 46.4909 ;
+    thkg:has_longitude 11.6576 ;
+    thkg:has_name "Campitello (Malga Do Col D'Aura)"^^xsd:string ;
+    thkg:has_station_code "T0229"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0236 a thkg:WeatherStation ;
+    thkg:has_altitude 958 ;
+    thkg:has_latitude 46.3907 ;
+    thkg:has_longitude 11.1189 ;
+    thkg:has_name "Romeno"^^xsd:string ;
+    thkg:has_station_code "T0236"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0308 a thkg:WeatherStation ;
+    thkg:has_altitude 2635 ;
+    thkg:has_latitude 46.4308 ;
+    thkg:has_longitude 10.7066 ;
+    thkg:has_name "Careser Alla Baia"^^xsd:string ;
+    thkg:has_station_code "T0308"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0354 a thkg:WeatherStation ;
+    thkg:has_altitude 1560 ;
+    thkg:has_latitude 45.8417 ;
+    thkg:has_longitude 10.6841 ;
+    thkg:has_name "Tremalzo"^^xsd:string ;
+    thkg:has_station_code "T0354"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0355 a thkg:WeatherStation ;
+    thkg:has_altitude 1610 ;
+    thkg:has_latitude 46.1167 ;
+    thkg:has_longitude 11.6633 ;
+    thkg:has_name "Passo Brocon"^^xsd:string ;
+    thkg:has_station_code "T0355"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0357 a thkg:WeatherStation ;
+    thkg:has_altitude 2100 ;
+    thkg:has_latitude 46.3563 ;
+    thkg:has_longitude 10.8607 ;
+    thkg:has_name "Male' (Bivacco Marinelli)"^^xsd:string ;
+    thkg:has_station_code "T0357"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0360 a thkg:WeatherStation ;
+    thkg:has_altitude 1875 ;
+    thkg:has_latitude 46.2626 ;
+    thkg:has_longitude 10.5968 ;
+    thkg:has_name "Passo Tonale"^^xsd:string ;
+    thkg:has_station_code "T0360"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0364 a thkg:WeatherStation ;
+    thkg:has_altitude 2715 ;
+    thkg:has_latitude 46.2288 ;
+    thkg:has_longitude 10.5787 ;
+    thkg:has_name "Vermiglio (Capanna Presena)"^^xsd:string ;
+    thkg:has_station_code "T0364"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0365 a thkg:WeatherStation ;
+    thkg:has_altitude 3015 ;
+    thkg:has_latitude 46.22 ;
+    thkg:has_longitude 10.5835 ;
+    thkg:has_name "Cima Presena"^^xsd:string ;
+    thkg:has_station_code "T0365"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0366 a thkg:WeatherStation ;
+    thkg:has_altitude 1585 ;
+    thkg:has_latitude 46.3644 ;
+    thkg:has_longitude 10.6778 ;
+    thkg:has_name "Peio"^^xsd:string ;
+    thkg:has_station_code "T0366"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0367 a thkg:WeatherStation ;
+    thkg:has_altitude 958 ;
+    thkg:has_latitude 46.2848 ;
+    thkg:has_longitude 11.4517 ;
+    thkg:has_name "Cavalese"^^xsd:string ;
+    thkg:has_station_code "T0367"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0368 a thkg:WeatherStation ;
+    thkg:has_altitude 1490 ;
+    thkg:has_latitude 46.0137 ;
+    thkg:has_longitude 11.0549 ;
+    thkg:has_name "Monte Bondone (Viote)"^^xsd:string ;
+    thkg:has_station_code "T0368"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0369 a thkg:WeatherStation ;
+    thkg:has_altitude 1360 ;
+    thkg:has_latitude 45.9186 ;
+    thkg:has_longitude 11.2061 ;
+    thkg:has_name "Passo Sommo"^^xsd:string ;
+    thkg:has_station_code "T0369"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0371 a thkg:WeatherStation ;
+    thkg:has_altitude 705 ;
+    thkg:has_latitude 46.1394 ;
+    thkg:has_longitude 11.2234 ;
+    thkg:has_name "Lases (frana)"^^xsd:string ;
+    thkg:has_station_code "T0371"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0372 a thkg:WeatherStation ;
+    thkg:has_altitude 2960 ;
+    thkg:has_latitude 46.3842 ;
+    thkg:has_longitude 10.632 ;
+    thkg:has_name "Peio (Crozzi Taviela)"^^xsd:string ;
+    thkg:has_station_code "T0372"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0373 a thkg:WeatherStation ;
+    thkg:has_altitude 1785 ;
+    thkg:has_latitude 46.0529 ;
+    thkg:has_longitude 10.5141 ;
+    thkg:has_name "Daone (Malga Bissina)"^^xsd:string ;
+    thkg:has_station_code "T0373"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0374 a thkg:WeatherStation ;
+    thkg:has_altitude 1620 ;
+    thkg:has_latitude 45.8076 ;
+    thkg:has_longitude 11.0582 ;
+    thkg:has_name "Rovereto (Malga Zugna)"^^xsd:string ;
+    thkg:has_station_code "T0374"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0379 a thkg:WeatherStation ;
+    thkg:has_altitude 282 ;
+    thkg:has_latitude 45.9839 ;
+    thkg:has_longitude 10.9413 ;
+    thkg:has_name "Dro (Marocche)"^^xsd:string ;
+    thkg:has_station_code "T0379"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0380 a thkg:WeatherStation ;
+    thkg:has_altitude 1945 ;
+    thkg:has_latitude 46.3409 ;
+    thkg:has_longitude 10.6126 ;
+    thkg:has_name "Pian Palu' (Malga Giumella)"^^xsd:string ;
+    thkg:has_station_code "T0380"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0381 a thkg:WeatherStation ;
+    thkg:has_altitude 737 ;
+    thkg:has_latitude 45.7803 ;
+    thkg:has_longitude 11.1228 ;
+    thkg:has_name "Vallarsa (Parrocchia)"^^xsd:string ;
+    thkg:has_station_code "T0381"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0382 a thkg:WeatherStation ;
+    thkg:has_altitude 1894 ;
+    thkg:has_latitude 46.1723 ;
+    thkg:has_longitude 10.8118 ;
+    thkg:has_name "Dos Del Sabion (Monte Grual)"^^xsd:string ;
+    thkg:has_station_code "T0382"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0383 a thkg:WeatherStation ;
+    thkg:has_altitude 835 ;
+    thkg:has_latitude 46.1416 ;
+    thkg:has_longitude 10.9575 ;
+    thkg:has_name "Molveno"^^xsd:string ;
+    thkg:has_station_code "T0383"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0384 a thkg:WeatherStation ;
+    thkg:has_altitude 2035 ;
+    thkg:has_latitude 46.1749 ;
+    thkg:has_longitude 11.4399 ;
+    thkg:has_name "Passo Manghen"^^xsd:string ;
+    thkg:has_station_code "T0384"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0389 a thkg:WeatherStation ;
+    thkg:has_altitude 1000 ;
+    thkg:has_latitude 46.2979 ;
+    thkg:has_longitude 11.5982 ;
+    thkg:has_name "Predazzo"^^xsd:string ;
+    thkg:has_station_code "T0389"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0392 a thkg:WeatherStation ;
+    thkg:has_altitude 410 ;
+    thkg:has_latitude 46.058 ;
+    thkg:has_longitude 11.4775 ;
+    thkg:has_name "Telve"^^xsd:string ;
+    thkg:has_station_code "T0392"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0393 a thkg:WeatherStation ;
+    thkg:has_altitude 385 ;
+    thkg:has_latitude 45.8468 ;
+    thkg:has_longitude 10.5624 ;
+    thkg:has_name "Storo"^^xsd:string ;
+    thkg:has_station_code "T0393"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0396 a thkg:WeatherStation ;
+    thkg:has_altitude 2595 ;
+    thkg:has_latitude 46.1864 ;
+    thkg:has_longitude 10.565 ;
+    thkg:has_name "Sarca di Val Genova al Ghiacciaio del Mandrone"^^xsd:string ;
+    thkg:has_station_code "T0396"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0397 a thkg:WeatherStation ;
+    thkg:has_altitude 655 ;
+    thkg:has_latitude 46.3612 ;
+    thkg:has_longitude 11.0399 ;
+    thkg:has_name "Cles (Maso Maiano)"^^xsd:string ;
+    thkg:has_station_code "T0397"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0399 a thkg:WeatherStation ;
+    thkg:has_altitude 910 ;
+    thkg:has_latitude 46.4377 ;
+    thkg:has_longitude 11.1296 ;
+    thkg:has_name "Fondo"^^xsd:string ;
+    thkg:has_station_code "T0399"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0401 a thkg:WeatherStation ;
+    thkg:has_altitude 85 ;
+    thkg:has_latitude 45.9104 ;
+    thkg:has_longitude 10.8871 ;
+    thkg:has_name "Arco (Bruttagosto)"^^xsd:string ;
+    thkg:has_station_code "T0401"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0402 a thkg:WeatherStation ;
+    thkg:has_altitude 710 ;
+    thkg:has_latitude 45.8956 ;
+    thkg:has_longitude 10.725 ;
+    thkg:has_name "Bezzecca (Spessa)"^^xsd:string ;
+    thkg:has_station_code "T0402"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0403 a thkg:WeatherStation ;
+    thkg:has_altitude 2150 ;
+    thkg:has_latitude 46.446 ;
+    thkg:has_longitude 11.7692 ;
+    thkg:has_name "Canazei (Ciampac)"^^xsd:string ;
+    thkg:has_station_code "T0403"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0404 a thkg:WeatherStation ;
+    thkg:has_altitude 2606 ;
+    thkg:has_latitude 46.4436 ;
+    thkg:has_longitude 11.8808 ;
+    thkg:has_name "Marmolada (Sas Del Mul)"^^xsd:string ;
+    thkg:has_station_code "T0404"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0405 a thkg:WeatherStation ;
+    thkg:has_altitude 170 ;
+    thkg:has_latitude 45.7861 ;
+    thkg:has_longitude 11.0238 ;
+    thkg:has_name "Ala (Maso Le Pozze)"^^xsd:string ;
+    thkg:has_station_code "T0405"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0406 a thkg:WeatherStation ;
+    thkg:has_altitude 1790 ;
+    thkg:has_latitude 46.143 ;
+    thkg:has_longitude 11.0215 ;
+    thkg:has_name "Paganella (Malga Terlago)"^^xsd:string ;
+    thkg:has_station_code "T0406"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0407 a thkg:WeatherStation ;
+    thkg:has_altitude 1345 ;
+    thkg:has_latitude 45.9799 ;
+    thkg:has_longitude 11.5902 ;
+    thkg:has_name "Grigno (Barricata)"^^xsd:string ;
+    thkg:has_station_code "T0407"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0408 a thkg:WeatherStation ;
+    thkg:has_altitude 204 ;
+    thkg:has_latitude 46.1873 ;
+    thkg:has_longitude 11.1044 ;
+    thkg:has_name "Mezzolombardo (Maso Delle Part)"^^xsd:string ;
+    thkg:has_station_code "T0408"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0409 a thkg:WeatherStation ;
+    thkg:has_altitude 498 ;
+    thkg:has_latitude 46.0619 ;
+    thkg:has_longitude 11.2443 ;
+    thkg:has_name "Pergine Valsugana"^^xsd:string ;
+    thkg:has_station_code "T0409"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0410 a thkg:WeatherStation ;
+    thkg:has_altitude 897 ;
+    thkg:has_latitude 45.9715 ;
+    thkg:has_longitude 10.5631 ;
+    thkg:has_name "Daone (Pracul)"^^xsd:string ;
+    thkg:has_station_code "T0410"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0411 a thkg:WeatherStation ;
+    thkg:has_altitude 1203 ;
+    thkg:has_latitude 46.0809 ;
+    thkg:has_longitude 10.6607 ;
+    thkg:has_name "Villa Rendena (Rifugio Gork)"^^xsd:string ;
+    thkg:has_station_code "T0411"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0412 a thkg:WeatherStation ;
+    thkg:has_altitude 1695 ;
+    thkg:has_latitude 45.9713 ;
+    thkg:has_longitude 10.742 ;
+    thkg:has_name "Zuclo (Malga Casinot)"^^xsd:string ;
+    thkg:has_station_code "T0412"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0413 a thkg:WeatherStation ;
+    thkg:has_altitude 1888 ;
+    thkg:has_latitude 46.1334 ;
+    thkg:has_longitude 10.8814 ;
+    thkg:has_name "Val D'Ambiez"^^xsd:string ;
+    thkg:has_station_code "T0413"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0414 a thkg:WeatherStation ;
+    thkg:has_altitude 685 ;
+    thkg:has_latitude 46.0663 ;
+    thkg:has_longitude 10.9113 ;
+    thkg:has_name "San Lorenzo In Banale (Pergoletti)"^^xsd:string ;
+    thkg:has_station_code "T0414"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0415 a thkg:WeatherStation ;
+    thkg:has_altitude 1815 ;
+    thkg:has_latitude 46.4331 ;
+    thkg:has_longitude 10.8893 ;
+    thkg:has_name "Bresimo (Malga Bordolona)"^^xsd:string ;
+    thkg:has_station_code "T0415"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0417 a thkg:WeatherStation ;
+    thkg:has_altitude 1100 ;
+    thkg:has_latitude 46.4539 ;
+    thkg:has_longitude 11.0085 ;
+    thkg:has_name "Rumo (Lanza)"^^xsd:string ;
+    thkg:has_station_code "T0417"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0418 a thkg:WeatherStation ;
+    thkg:has_altitude 1815 ;
+    thkg:has_latitude 46.51 ;
+    thkg:has_longitude 11.0436 ;
+    thkg:has_name "Castelfondo (Malga Castrin)"^^xsd:string ;
+    thkg:has_station_code "T0418"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0419 a thkg:WeatherStation ;
+    thkg:has_altitude 1045 ;
+    thkg:has_latitude 46.1989 ;
+    thkg:has_longitude 11.8657 ;
+    thkg:has_name "Tonadico (Castelpietra)"^^xsd:string ;
+    thkg:has_station_code "T0419"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0420 a thkg:WeatherStation ;
+    thkg:has_altitude 640 ;
+    thkg:has_latitude 46.1547 ;
+    thkg:has_longitude 11.8126 ;
+    thkg:has_name "Mezzano"^^xsd:string ;
+    thkg:has_station_code "T0420"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0421 a thkg:WeatherStation ;
+    thkg:has_altitude 803 ;
+    thkg:has_latitude 46.192 ;
+    thkg:has_longitude 11.6839 ;
+    thkg:has_name "Caoria"^^xsd:string ;
+    thkg:has_station_code "T0421"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0422 a thkg:WeatherStation ;
+    thkg:has_altitude 1435 ;
+    thkg:has_latitude 46.1335 ;
+    thkg:has_longitude 11.5999 ;
+    thkg:has_name "Pieve Tesino (Malga Sorgazza)"^^xsd:string ;
+    thkg:has_station_code "T0422"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0423 a thkg:WeatherStation ;
+    thkg:has_altitude 238 ;
+    thkg:has_latitude 46.0063 ;
+    thkg:has_longitude 11.6568 ;
+    thkg:has_name "Grigno"^^xsd:string ;
+    thkg:has_station_code "T0423"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0424 a thkg:WeatherStation ;
+    thkg:has_altitude 1710 ;
+    thkg:has_latitude 46.096 ;
+    thkg:has_longitude 11.4023 ;
+    thkg:has_name "Ronchi Valsugana (Malga Casapinello)"^^xsd:string ;
+    thkg:has_station_code "T0424"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0425 a thkg:WeatherStation ;
+    thkg:has_altitude 1170 ;
+    thkg:has_latitude 45.759 ;
+    thkg:has_longitude 11.1748 ;
+    thkg:has_name "Passo Pian Delle Fugazze"^^xsd:string ;
+    thkg:has_station_code "T0425"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0426 a thkg:WeatherStation ;
+    thkg:has_altitude 877 ;
+    thkg:has_latitude 46.1475 ;
+    thkg:has_longitude 10.7755 ;
+    thkg:has_name "Giustino (frana)"^^xsd:string ;
+    thkg:has_station_code "T0426"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0427 a thkg:WeatherStation ;
+    thkg:has_altitude 1368 ;
+    thkg:has_latitude 46.3019 ;
+    thkg:has_longitude 10.8652 ;
+    thkg:has_name "Folgarida Alta"^^xsd:string ;
+    thkg:has_station_code "T0427"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0428 a thkg:WeatherStation ;
+    thkg:has_altitude 525 ;
+    thkg:has_latitude 45.941 ;
+    thkg:has_longitude 10.6429 ;
+    thkg:has_name "Pieve Di Bono"^^xsd:string ;
+    thkg:has_station_code "T0428"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0429 a thkg:WeatherStation ;
+    thkg:has_altitude 1605 ;
+    thkg:has_latitude 46.2006 ;
+    thkg:has_longitude 11.7935 ;
+    thkg:has_name "Lago Di Calaita"^^xsd:string ;
+    thkg:has_station_code "T0429"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0431 a thkg:WeatherStation ;
+    thkg:has_altitude 1055 ;
+    thkg:has_latitude 46.2631 ;
+    thkg:has_longitude 11.3363 ;
+    thkg:has_name "Capriana"^^xsd:string ;
+    thkg:has_station_code "T0431"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0432 a thkg:WeatherStation ;
+    thkg:has_altitude 956 ;
+    thkg:has_latitude 46.0061 ;
+    thkg:has_longitude 11.3793 ;
+    thkg:has_name "Val Sella (Montagnola)"^^xsd:string ;
+    thkg:has_station_code "T0432"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0433 a thkg:WeatherStation ;
+    thkg:has_altitude 1418 ;
+    thkg:has_latitude 46.1814 ;
+    thkg:has_longitude 10.6348 ;
+    thkg:has_name "Val Genova (Malga Caret)"^^xsd:string ;
+    thkg:has_station_code "T0433"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0435 a thkg:WeatherStation ;
+    thkg:has_altitude 1775 ;
+    thkg:has_latitude 46.2449 ;
+    thkg:has_longitude 10.8344 ;
+    thkg:has_name "Pinzolo (Malga Zeledria)"^^xsd:string ;
+    thkg:has_station_code "T0435"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0436 a thkg:WeatherStation ;
+    thkg:has_altitude 2577 ;
+    thkg:has_latitude 46.1725 ;
+    thkg:has_longitude 10.8906 ;
+    thkg:has_name "Ragoli (Rifugio Alimonta)"^^xsd:string ;
+    thkg:has_station_code "T0436"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0437 a thkg:WeatherStation ;
+    thkg:has_altitude 1465 ;
+    thkg:has_latitude 46.4783 ;
+    thkg:has_longitude 11.7669 ;
+    thkg:has_name "Canazei (Gries)"^^xsd:string ;
+    thkg:has_station_code "T0437"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0443 a thkg:WeatherStation ;
+    thkg:has_altitude 727 ;
+    thkg:has_latitude 45.824 ;
+    thkg:has_longitude 10.9598 ;
+    thkg:has_name "Brentonico (Santa Caterina)"^^xsd:string ;
+    thkg:has_station_code "T0443"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0444 a thkg:WeatherStation ;
+    thkg:has_altitude 2720 ;
+    thkg:has_latitude 46.2551 ;
+    thkg:has_longitude 11.8717 ;
+    thkg:has_name "Ghiacciaio di Fradusta"^^xsd:string ;
+    thkg:has_station_code "T0444"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0450 a thkg:WeatherStation ;
+    thkg:has_altitude 1470 ;
+    thkg:has_latitude 46.2616 ;
+    thkg:has_longitude 11.7963 ;
+    thkg:has_name "San Martino di Castrozza"^^xsd:string ;
+    thkg:has_station_code "T0450"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0454 a thkg:WeatherStation ;
+    thkg:has_altitude 255 ;
+    thkg:has_latitude 46.0644 ;
+    thkg:has_longitude 11.1374 ;
+    thkg:has_name "Trento (Liceo Galilei)"^^xsd:string ;
+    thkg:has_station_code "T0454"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0469 a thkg:WeatherStation ;
+    thkg:has_altitude 801 ;
+    thkg:has_latitude 46.0569 ;
+    thkg:has_longitude 11.6299 ;
+    thkg:has_name "Castello Tesino (Le Parti)"^^xsd:string ;
+    thkg:has_station_code "T0469"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0473 a thkg:WeatherStation ;
+    thkg:has_altitude 3093 ;
+    thkg:has_latitude 46.4513 ;
+    thkg:has_longitude 10.7183 ;
+    thkg:has_name "Ghiacciaio Del Careser"^^xsd:string ;
+    thkg:has_station_code "T0473"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
+entity:weather_station_T0994 a thkg:WeatherStation ;
+    thkg:has_altitude 1280 ;
+    thkg:has_latitude 46.3036 ;
+    thkg:has_longitude 10.8591 ;
+    thkg:has_name "Folgarida Bassa"^^xsd:string ;
+    thkg:has_station_code "T0994"^^xsd:string ;
+    thkg:has_type "weather"^^xsd:string .
+
