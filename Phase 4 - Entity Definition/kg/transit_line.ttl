@@ -1,0 +1,993 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:transit_line_extra_urban_1 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:1" ;
+    thkg:has_long_name "Cavalese-Predazzo-Moena-Canazei-Penia" ;
+    thkg:has_short_name "B101" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_102 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:102" ;
+    thkg:has_long_name "S.Martino di Castrozza-Fiera di Primiero-Feltre" ;
+    thkg:has_short_name "B501" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_106 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:106" ;
+    thkg:has_long_name "Canal S.Bovo - Ronco Fosse - Ronco Chiesa" ;
+    thkg:has_short_name "B504" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_108 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:108" ;
+    thkg:has_long_name "Trento-Borgo Valsugana-Arten-Feltre" ;
+    thkg:has_short_name "B512" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_110 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:110" ;
+    thkg:has_long_name "Trento-Besenello-Calliano-Rovereto" ;
+    thkg:has_short_name "B301" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_116 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:116" ;
+    thkg:has_long_name "Fiera di Primiero-Imer-Canal S.Bovo-Caoria" ;
+    thkg:has_short_name "B506" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_117 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:117" ;
+    thkg:has_long_name "Cavalese - Daiano - Varena" ;
+    thkg:has_short_name "B112" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_120 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:120" ;
+    thkg:has_long_name "Trento - Civezzano - Sover - Cavalese" ;
+    thkg:has_short_name "B103" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_123 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:123" ;
+    thkg:has_long_name "Trento-Borgo V.-Arten-Fiera di P.-S. Martino C." ;
+    thkg:has_short_name "B514" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_130 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:130" ;
+    thkg:has_long_name "Predazzo-P.sso Rolle-Fiera di P." ;
+    thkg:has_short_name "B122" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_132 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:132" ;
+    thkg:has_long_name "Borgo Valsugana -Roncegno Terme -Ronchi" ;
+    thkg:has_short_name "B409" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_134 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:134" ;
+    thkg:has_long_name "Trento-Vezzano-Sarche-Dro-Arco-Riva" ;
+    thkg:has_short_name "B205" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_136 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:136" ;
+    thkg:has_long_name "Cavalese - Daiano - Carano - Tesero - Cavalese" ;
+    thkg:has_short_name "B113" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_138 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:138" ;
+    thkg:has_long_name "Baselga di Pinè - Faida" ;
+    thkg:has_short_name "B404" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_151 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:151" ;
+    thkg:has_long_name "Trento - Civezzano - S.Agnese - Bosco" ;
+    thkg:has_short_name "B116" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_153 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:153" ;
+    thkg:has_long_name "Riva del Garda-Tenno-Fiave'-Ponte Arche" ;
+    thkg:has_short_name "B211" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_155 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:155" ;
+    thkg:has_long_name "Ponte Arche-S.Croce-Cavrasto-Bivedo" ;
+    thkg:has_short_name "B210" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_157 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:157" ;
+    thkg:has_long_name "Tione-Pieve di Bono-Storo-Baitoni-Ponte Caffaro" ;
+    thkg:has_short_name "B215" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_159 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:159" ;
+    thkg:has_long_name "Ponte Arche-Lundo" ;
+    thkg:has_short_name "B209" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_161 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:161" ;
+    thkg:has_long_name "Ponte Arche-S.Lorenzo in B.-Molveno" ;
+    thkg:has_short_name "B208" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_164 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:164" ;
+    thkg:has_long_name "Pieve di Bono-Castel Condino-Por" ;
+    thkg:has_short_name "B213" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_167 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:167" ;
+    thkg:has_long_name "Pieve di Bono-Praso-Daone" ;
+    thkg:has_short_name "B212" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_169 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:169" ;
+    thkg:has_long_name "Borgo Valsugana -Carzano -Strigno -Samone" ;
+    thkg:has_short_name "B406" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_171 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:171" ;
+    thkg:has_long_name "Riva-Pregasina-Bezzecca-Storo-Pieve di Bono" ;
+    thkg:has_short_name "B214" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_175 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:175" ;
+    thkg:has_long_name "Trento-Vezzano Apt-Vigo Cavedine-Riva del Garda" ;
+    thkg:has_short_name "B204" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_177 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:177" ;
+    thkg:has_long_name "Pergine-Kamauz-Frassilongo-S.Felice F.-Hacleri" ;
+    thkg:has_short_name "B418" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_179 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:179" ;
+    thkg:has_long_name "Pergine -Canezza -Viarago -S.Orsola -Palù" ;
+    thkg:has_short_name "B417" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_181 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:181" ;
+    thkg:has_long_name "Trento -Ravina -Mattarello -Aldeno -Garniga Terme" ;
+    thkg:has_short_name "B302" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_184 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:184" ;
+    thkg:has_long_name "Borgo Valsugana - Telve - Torcegno" ;
+    thkg:has_short_name "B407" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_186 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:186" ;
+    thkg:has_long_name "Trento-V.Vattaro-Centa-Carbonare-Lavarone-Luserna" ;
+    thkg:has_short_name "B303" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_188 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:188" ;
+    thkg:has_long_name "Pergine Vals.-Ischia-Tenna-Levico Terme" ;
+    thkg:has_short_name "B423" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_194 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:194" ;
+    thkg:has_long_name "Rovereto-Villa-Nomi-Aldeno" ;
+    thkg:has_short_name "B311" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_196 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:196" ;
+    thkg:has_long_name "Rovereto-Calliano-Folgaria-Lavarone" ;
+    thkg:has_short_name "B306" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_198 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:198" ;
+    thkg:has_long_name "Rovereto-Terragnolo-Serrada-Folgaria" ;
+    thkg:has_short_name "B315" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_200 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:200" ;
+    thkg:has_long_name "Rovereto-Mori-Chizzola-Cornè-Ala-Avio" ;
+    thkg:has_short_name "B307" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_203 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:203" ;
+    thkg:has_long_name "Rovereto-Riva-Obra di Vallarsa-Ometto" ;
+    thkg:has_short_name "B314" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_215 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:215" ;
+    thkg:has_long_name "Rovereto-Pozzacchio-Raossi-P.Vallarsa-P.Fugazze" ;
+    thkg:has_short_name "B312" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_220 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:220" ;
+    thkg:has_long_name "Rovereto-Mori-S.Felice-Ronzo Chienis" ;
+    thkg:has_short_name "B310" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_227 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:227" ;
+    thkg:has_long_name "Caoria-Canal S.Bovo-Feltre" ;
+    thkg:has_short_name "B507" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_229 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:229" ;
+    thkg:has_long_name "Trento-Ciago-Monte Terlago-Ranzo-Margone" ;
+    thkg:has_short_name "B230" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_231 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:231" ;
+    thkg:has_long_name "Rovereto-Mori-Brentonico-Saccone" ;
+    thkg:has_short_name "B305" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_233 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:233" ;
+    thkg:has_long_name "Besagno-Crosano-Cornè-Saccone" ;
+    thkg:has_short_name "B319" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_235 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:235" ;
+    thkg:has_long_name "Valle S.Felice-Manzano-Nomesino" ;
+    thkg:has_short_name "B318" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_248 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:248" ;
+    thkg:has_long_name "Caoria-Fiera P.-Passo Cereda-Sagron-Agordo" ;
+    thkg:has_short_name "B503" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_3 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:3" ;
+    thkg:has_long_name "Trento -  Cembra - Capriana - Cavalese" ;
+    thkg:has_short_name "B102" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_300 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:300" ;
+    thkg:has_long_name "Pergine - Civezzano" ;
+    thkg:has_short_name "B115" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_309 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:309" ;
+    thkg:has_long_name "Pergine Vals.-Masetti-Assizzi-Vignola-Falesina" ;
+    thkg:has_short_name "B425" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_311 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:311" ;
+    thkg:has_long_name "Siror - Fiera di Primiero - Imer - Masi Imer" ;
+    thkg:has_short_name "B511" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_316 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:316" ;
+    thkg:has_long_name "Moena-Passo  S.Pellegrino-Falcade" ;
+    thkg:has_short_name "B123" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_322 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:322" ;
+    thkg:has_long_name "Vigo Cavedine - Masi di Vigo Cavedine" ;
+    thkg:has_short_name "B218" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_324 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:324" ;
+    thkg:has_long_name "Malè - Rabbi Bagni - Somrabbi" ;
+    thkg:has_short_name "B640" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_326 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:326" ;
+    thkg:has_long_name "Malè - Folgarida - Madonna di Campiglio" ;
+    thkg:has_short_name "B642" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_328 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:328" ;
+    thkg:has_long_name "Pellizzano - Menas" ;
+    thkg:has_short_name "B644" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_330 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:330" ;
+    thkg:has_long_name "Malè - Bolentina" ;
+    thkg:has_short_name "B641" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_332 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:332" ;
+    thkg:has_long_name "Malè-Mezzana-Fucine-Vermiglio-Passo Tonale" ;
+    thkg:has_short_name "B646" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_334 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:334" ;
+    thkg:has_long_name "Malè - Mezzana - Marilleva 1400" ;
+    thkg:has_short_name "B643" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_336 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:336" ;
+    thkg:has_long_name "Mezzana-Fucine-Cogolo-Peio" ;
+    thkg:has_short_name "B645" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_340 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:340" ;
+    thkg:has_long_name "Mezzolombardo - Roverè della Luna" ;
+    thkg:has_short_name "B107" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_343 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:343" ;
+    thkg:has_long_name "Mezzocorona Ferrovia - S.Michele - Faedo Pineta" ;
+    thkg:has_short_name "B106" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_345 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:345" ;
+    thkg:has_long_name "Trento-Mezzocorona-Fai d/Paganella-Andalo-Molveno" ;
+    thkg:has_short_name "B611" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_352 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:352" ;
+    thkg:has_long_name "FERROVIA TRENTO - MALE' - MEZZANA" ;
+    thkg:has_short_name "R35" ;
+    thkg:has_type "rail" .
+
+entity:transit_line_extra_urban_354 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:354" ;
+    thkg:has_long_name "Cles - Mechel" ;
+    thkg:has_short_name "B624" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_357 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:357" ;
+    thkg:has_long_name "Cles - Livo - Bresimo - Lanza di Rumo" ;
+    thkg:has_short_name "B634" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_364 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:364" ;
+    thkg:has_long_name "Cles - Revò - Castelfondo - Fondo" ;
+    thkg:has_short_name "B632" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_366 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:366" ;
+    thkg:has_long_name "Mezzolombardo-Campodenno-Denno-Cles" ;
+    thkg:has_short_name "B620" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_368 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:368" ;
+    thkg:has_long_name "Cles - Dermulo - Coredo - Smarano - Sfruz" ;
+    thkg:has_short_name "B627" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_371 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:371" ;
+    thkg:has_long_name "Fondo - Tret" ;
+    thkg:has_short_name "B631" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_375 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:375" ;
+    thkg:has_long_name "Cles -Dermulo -Dambel -Don -Fondo -P.Mendola" ;
+    thkg:has_short_name "B630" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_378 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:378" ;
+    thkg:has_long_name "Cles - Mostizzolo - Cis" ;
+    thkg:has_short_name "B633" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_395 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:395" ;
+    thkg:has_long_name "Mezzolombardo - Vigo di Ton -  Toss" ;
+    thkg:has_short_name "B615" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_397 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:397" ;
+    thkg:has_long_name "Cles - Pavillo - Tuenno - Nanno - Portolo" ;
+    thkg:has_short_name "B623" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_401 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:401" ;
+    thkg:has_long_name "Mollaro - Priò - Vervò - Tres" ;
+    thkg:has_short_name "B625" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_417 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:417" ;
+    thkg:has_long_name "Linea 3 integrata:Nago-Torbole-Riva-Arco-Bolognano" ;
+    thkg:has_short_name "B863" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_420 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:420" ;
+    thkg:has_long_name "Linea 1: Riva -Varone -Arco -S.Giorgio-Brione-Riva" ;
+    thkg:has_short_name "B861" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_423 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:423" ;
+    thkg:has_long_name "Linea 2: Riva-Brione-S.Giorgio-Arco-Varone-Riva" ;
+    thkg:has_short_name "B862" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_494 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:494" ;
+    thkg:has_long_name "Trento - Pergine - Baselga di Pinè - Montesover" ;
+    thkg:has_short_name "B403" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_503 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:503" ;
+    thkg:has_long_name "Rovereto-Ala-Masi d'Avio-Avio-Rovereto" ;
+    thkg:has_short_name "B335" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_507 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:507" ;
+    thkg:has_long_name "Rovereto-Ala-Sabbionara-Avio-Masi-Rovereto" ;
+    thkg:has_short_name "B334" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_520 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:520" ;
+    thkg:has_long_name "Trento-Pergine V.-Levico T.-Borgo V." ;
+    thkg:has_short_name "B401" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_522 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:522" ;
+    thkg:has_long_name "Borgo V.- Strigno - Castello Tesino" ;
+    thkg:has_short_name "B405" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_526 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:526" ;
+    thkg:has_long_name "Pergine-Calceranica-Bosentino-V.Vattaro" ;
+    thkg:has_short_name "B329" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_549 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:549" ;
+    thkg:has_long_name "Linea 1 Pergine Valsugana - Madrano - Nogarè" ;
+    thkg:has_short_name "B461" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_55 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:55" ;
+    thkg:has_long_name "Trento-S.Michele a/A-Salorno-Egna-Ora-Cavalese" ;
+    thkg:has_short_name "B104" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_551 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:551" ;
+    thkg:has_long_name "Linea 2 Pergine-Zivignago-Canezza-Viarago-Serso" ;
+    thkg:has_short_name "B462" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_552 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:552" ;
+    thkg:has_long_name "Linea 6 Pergine Valsugana-Costasavina-Roncogno" ;
+    thkg:has_short_name "B466" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_554 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:554" ;
+    thkg:has_long_name "Linea 4 Pergine Valsugana - Ischia" ;
+    thkg:has_short_name "B464" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_556 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:556" ;
+    thkg:has_long_name "Linea 3 Pergine Valsugana-Masetti-Assizzi-Zava" ;
+    thkg:has_short_name "B463" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_562 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:562" ;
+    thkg:has_long_name "Linea 5 Pergine V-Susà-S.Vito-Canale-S.Caterina" ;
+    thkg:has_short_name "B465" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_567 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:567" ;
+    thkg:has_long_name "Trento-Pergine-Caldonazzo-Monterovere-Luserna" ;
+    thkg:has_short_name "B328" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_580 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:580" ;
+    thkg:has_long_name "Ala-Ronchi di Ala-Ponzolotti" ;
+    thkg:has_short_name "B336" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_60 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:60" ;
+    thkg:has_long_name "Verla - Valternigo - Palu' di Giovo" ;
+    thkg:has_short_name "B105" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_604 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:604" ;
+    thkg:has_long_name "Cavalese Autostazione - Ospedale" ;
+    thkg:has_short_name "B120" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_618 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:618" ;
+    thkg:has_long_name "Caoria-Imer-Fiera di Primiero-Voltago-Agordo" ;
+    thkg:has_short_name "B503" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_63 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:63" ;
+    thkg:has_long_name "Montesover - Sover" ;
+    thkg:has_short_name "B121" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_634 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:634" ;
+    thkg:has_long_name "Rovereto-Mori-Riva-Arco-Bolognano" ;
+    thkg:has_short_name "B332" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_636 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:636" ;
+    thkg:has_long_name "Tione-Pinzolo-Madonna di C.-C.C.Magno" ;
+    thkg:has_short_name "B231" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_638 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:638" ;
+    thkg:has_long_name "AAM: Ora-S.Lugano-Castello di Fiemme-Cavalese" ;
+    thkg:has_short_name "B140" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_640 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:640" ;
+    thkg:has_long_name "Linea 8: Pergine I.-Ospedale Villa Rosa-Zivignago" ;
+    thkg:has_short_name "B468" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_647 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:647" ;
+    thkg:has_long_name "Siror - Fiera  P. - Imer - Canal S.B." ;
+    thkg:has_short_name "B511" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_65 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:65" ;
+    thkg:has_long_name "Cavalese - Masi di Cavalese" ;
+    thkg:has_short_name "B109" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_665 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:665" ;
+    thkg:has_long_name "Riva del Garda-Deva-Pranzo-Campi" ;
+    thkg:has_short_name "B221" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_67 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:67" ;
+    thkg:has_long_name "Cavalese - Carano - Villaggio Veronza" ;
+    thkg:has_short_name "B111" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_672 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:672" ;
+    thkg:has_long_name "Riva del Garda-Deva-Pranzo-Campi" ;
+    thkg:has_short_name "B869" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_687 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:687" ;
+    thkg:has_long_name "SU Vallelaghi: Terlago-M.Terlago-Ciago-Lon-Vezzano" ;
+    thkg:has_short_name "B261" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_69 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:69" ;
+    thkg:has_long_name "Trento - Nogarè - Baselga di Pinè -Montesover" ;
+    thkg:has_short_name "B402" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_7 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:7" ;
+    thkg:has_long_name "Casatta di Valfloriana - Palu' - Sicina" ;
+    thkg:has_short_name "B114" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_703 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:703" ;
+    thkg:has_long_name "Trento-Lavis-Zambana-Nave S.Rocco-Mezzolombardo" ;
+    thkg:has_short_name "B621" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_71 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:71" ;
+    thkg:has_long_name "Trento-Vezzano-Sarche-Tione" ;
+    thkg:has_short_name "B201" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_713 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:713" ;
+    thkg:has_long_name "Trento-Dermulo-Cles-Malè" ;
+    thkg:has_short_name "B601" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_717 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:717" ;
+    thkg:has_long_name "Servizio sostitutivo treno-Andata" ;
+    thkg:has_short_name "B450" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_73 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:73" ;
+    thkg:has_long_name "Tione-Bolbeno-Ragoli-Montagne" ;
+    thkg:has_short_name "B216" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_76 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:76" ;
+    thkg:has_long_name "Trento-Sardagna-Candriai-Vaneze-Vason-Viote" ;
+    thkg:has_short_name "B202" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_78 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:78" ;
+    thkg:has_long_name "Vezzano-Ciago-Ranzo-Margone" ;
+    thkg:has_short_name "B203" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_80 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:80" ;
+    thkg:has_long_name "Trento-Cadine-Sopramonte-Terlago-MTerlago" ;
+    thkg:has_short_name "B206" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_84 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:84" ;
+    thkg:has_long_name "Centrale - Regnana" ;
+    thkg:has_short_name "B429" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_86 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:86" ;
+    thkg:has_long_name "Borgo Valsugana - Olle" ;
+    thkg:has_short_name "B408" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_90 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:90" ;
+    thkg:has_long_name "Levico Terme - Barco - S.Giuliana - Lochere" ;
+    thkg:has_short_name "B415" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_92 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:92" ;
+    thkg:has_long_name "Baselga di Pinè - S.Mauro" ;
+    thkg:has_short_name "B431" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_94 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:94" ;
+    thkg:has_long_name "Brusago-Valcava" ;
+    thkg:has_short_name "B413" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_96 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:96" ;
+    thkg:has_long_name "Bedollo-Svaldi" ;
+    thkg:has_short_name "B428" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_extra_urban_98 a thkg:TransitLine ;
+    thkg:has_gtfs_id "extra_urban:98" ;
+    thkg:has_long_name "Borgo Valsugana - Tezze - Primolano" ;
+    thkg:has_short_name "B410" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_396 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:396" ;
+    thkg:has_long_name "Cortesano Gardolo P.Dante Villazzano 3" ;
+    thkg:has_short_name "3" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_400 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:400" ;
+    thkg:has_long_name "Piazza Dante P.Fiera Povo Oltrecastello" ;
+    thkg:has_short_name "5" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_402 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:402" ;
+    thkg:has_long_name "Canova Melta Piazza Dante Gocciadoro" ;
+    thkg:has_short_name "7" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_404 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:404" ;
+    thkg:has_long_name "Centochiavi Piazza Dante Mattarello" ;
+    thkg:has_short_name "8" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_406 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:406" ;
+    thkg:has_long_name "P.Dante S.Donà Cognola Villamontagna" ;
+    thkg:has_short_name "9" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_408 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:408" ;
+    thkg:has_long_name "P.Dante Martignano Cognola / Montevaccino" ;
+    thkg:has_short_name "10" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_425 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:425" ;
+    thkg:has_long_name "Dogana Ftm Via Brennero Gardolo Spini" ;
+    thkg:has_short_name "11" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_466 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:466" ;
+    thkg:has_long_name "P.Dante Rosmini S.Rocco Povo Polo Soc." ;
+    thkg:has_short_name "13" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_478 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:478" ;
+    thkg:has_long_name "Dogana Ftm Interporto Spini Di Gardolo" ;
+    thkg:has_short_name "15" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_484 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:484" ;
+    thkg:has_long_name "Centochiavi Martignano Cognola Povo" ;
+    thkg:has_short_name "16" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_512 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:512" ;
+    thkg:has_long_name "Moietto Rosmini Campana Dei Caduti" ;
+    thkg:has_short_name "7" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_531 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:531" ;
+    thkg:has_long_name "Funivia Trento Sardagna" ;
+    thkg:has_short_name "Fu" ;
+    thkg:has_type "cable_car" .
+
+entity:transit_line_urban_533 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:533" ;
+    thkg:has_long_name "Rsa \"S.Bart.\" \"Angeli Custodi\" Laste" ;
+    thkg:has_short_name "C" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_535 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:535" ;
+    thkg:has_long_name "P.Dante P.Fiera Università Mesiano Povo" ;
+    thkg:has_short_name "5/" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_536 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:536" ;
+    thkg:has_long_name "Ospedale P.Dante Sopramonte" ;
+    thkg:has_short_name "1" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_538 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:538" ;
+    thkg:has_long_name "Piedic. Stazione Osp.S.Chiara Regione Piedic." ;
+    thkg:has_short_name "2" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_539 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:539" ;
+    thkg:has_long_name "Gardolo Roncafort Stazione V.Deg. Mad.Bianca" ;
+    thkg:has_short_name "4" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_541 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:541" ;
+    thkg:has_long_name "Vela P.Dante Villazzano Grotta" ;
+    thkg:has_short_name "6" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_562 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:562" ;
+    thkg:has_long_name "Brione Cesari Ospedale Podesta' Brione" ;
+    thkg:has_short_name "A" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_563 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:563" ;
+    thkg:has_long_name "Ossario Osp. S.Giorgio Osp. Ossario" ;
+    thkg:has_short_name "B" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_566 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:566" ;
+    thkg:has_long_name "Via Magazol S.Giorgio Cornacalda" ;
+    thkg:has_short_name "AB" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_568 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:568" ;
+    thkg:has_long_name "Gardolo Gardolo Di Mezzo E Spini" ;
+    thkg:has_short_name "G" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_570 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:570" ;
+    thkg:has_long_name "Povo Borino Celva Passo Cimirlo" ;
+    thkg:has_short_name "CM" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_578 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:578" ;
+    thkg:has_long_name "(Volano) Bettini Staz. Lizzana Marco" ;
+    thkg:has_short_name "1" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_580 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:580" ;
+    thkg:has_long_name "Costa Corso Rosmini S.Giorgio/Ospedale" ;
+    thkg:has_short_name "6" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_582 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:582" ;
+    thkg:has_long_name "Nomi Villa Lagarina Stazione Mori" ;
+    thkg:has_short_name "2" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_590 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:590" ;
+    thkg:has_long_name "03 Peders. Brione Stazione Isera (Lenzima)" ;
+    thkg:has_short_name "3" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_592 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:592" ;
+    thkg:has_long_name "Villa Lag. Brione Staz. Isera Lenzima" ;
+    thkg:has_short_name "4" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_594 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:594" ;
+    thkg:has_long_name "Ospedale Stazione Isera Villa Lagar." ;
+    thkg:has_short_name "5" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_598 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:598" ;
+    thkg:has_long_name "Volano Besen. Call. Nomi Pomarolo" ;
+    thkg:has_short_name "V" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_601 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:601" ;
+    thkg:has_long_name "Castellano Molini Villa Lagarina" ;
+    thkg:has_short_name "P" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_602 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:602" ;
+    thkg:has_long_name "Savignano Pomarolo" ;
+    thkg:has_short_name "S" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_607 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:607" ;
+    thkg:has_long_name "01 Lavis Pressano Nave S.Felice Sorni" ;
+    thkg:has_short_name "L1" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_610 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:610" ;
+    thkg:has_long_name "03 Lavis Stazione Fs" ;
+    thkg:has_short_name "L3" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_612 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:612" ;
+    thkg:has_long_name "04 Lavis Zona Industriale Lavis" ;
+    thkg:has_short_name "L4" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_613 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:613" ;
+    thkg:has_long_name "02 Lavis Pressano Masi Sp.131 Sorni" ;
+    thkg:has_short_name "L2" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_615 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:615" ;
+    thkg:has_long_name "P.Dante V.Cervara Montevaccino" ;
+    thkg:has_short_name "M" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_621 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:621" ;
+    thkg:has_long_name "Zuffo Via Rosmini Italcementi" ;
+    thkg:has_short_name "N" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_623 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:623" ;
+    thkg:has_long_name "Stazione Buc M.Baldo Muse Regione" ;
+    thkg:has_short_name "19" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_624 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:624" ;
+    thkg:has_long_name "P.Dante V.Ghiaie Ravina Romagnano" ;
+    thkg:has_short_name "12" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_626 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:626" ;
+    thkg:has_long_name "P.Dante Via Sanseverino Belvedere" ;
+    thkg:has_short_name "14" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_629 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:629" ;
+    thkg:has_long_name "Dogana Ftm V.Bolzano Lavis Lavis Ftm" ;
+    thkg:has_short_name "17" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_634 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:634" ;
+    thkg:has_long_name "P.Dante Ospedale V.Fersina Lidorno" ;
+    thkg:has_short_name "18" ;
+    thkg:has_type "bus" .
+
+entity:transit_line_urban_636 a thkg:TransitLine ;
+    thkg:has_gtfs_id "urban:636" ;
+    thkg:has_long_name "Stazione Fs Clinica Solatrix" ;
+    thkg:has_short_name "C" ;
+    thkg:has_type "bus" .
+
