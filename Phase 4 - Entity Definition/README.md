@@ -59,8 +59,8 @@ Scope: all 32 tables (17 etype tables and 4 link files in `data/cleaned/`, 11 li
 
 Karma (Web-Karma 2.5.x) is no longer maintained (the repository was archived in April 2025)
 and must be built from source with Java 8 and Maven. It needs about 2.5 GB (with the Maven
-cache) and 5 to 10 minutes. The macOS steps were tested on macOS 27 on Apple Silicon (M3);
-the Windows steps follow the same build but were not tested on a Windows machine.
+cache) and 5 to 10 minutes. The macOS steps were tested on macOS 27 on Apple Silicon (M3),
+the Windows steps on Windows 11 in Command Prompt (Maven 3.10.3, build about 3 minutes).
 
 Recent Maven (3.9+) stops on a duplicate dependency in Karma: after cloning, open
 `Web-Karma/karma-jsonld/pom.xml` and delete the second of the two identical `commons-io` 2.7
@@ -86,30 +86,37 @@ Recent Maven (3.9+) stops on a duplicate dependency in Karma: after cloning, ope
    JAVA_HOME=$(/usr/libexec/java_home -v 1.8) mvn jetty:run
    ```
 
-### Windows (PowerShell)
+### Windows (Command Prompt)
 
-1. Java 8 next to your usual Java: `winget install Azul.Zulu.8.JDK`, or the MSI installer of
-   Zulu 8 from azul.com. It installs to `C:\Program Files\Zulu\zulu-8` (check the folder name).
-2. Maven: download the "Binary zip archive" from https://maven.apache.org/download.cgi, unzip it
-   (e.g. to `C:\Tools\apache-maven-3.9.x`) and add its `bin` folder to the `Path`
-   (Settings → System → About → Advanced system settings → Environment Variables).
-   Open a new PowerShell and check with `mvn -v`.
-3. Download, fix the pom (above), build. `$env:JAVA_HOME` only applies to this PowerShell
-   window, so Java 8 is used for Karma and nothing else changes:
+1. Java 8: `winget install Azul.Zulu.8.JDK` (answer `Y` to the source agreements), or the MSI
+   installer of Zulu 8 from azul.com. It installs to `C:\Program Files\Zulu\zulu-8` (check the
+   folder name) and adds its `bin` folder to the `Path`, so `java` is then Java 8.
+2. Maven: download the "Binary zip archive" from https://maven.apache.org/download.cgi and
+   unzip it to a folder outside the repository, e.g. `C:\Users\<you>\Tools`. Add its `bin`
+   folder (e.g. `C:\Users\<you>\Tools\apache-maven-3.10.3\bin`) to the `Path`: Start →
+   "Edit environment variables for your account" → `Path` (upper list) → Edit → New.
+   Changes to the `Path` are seen only by windows opened afterwards: open a new Command Prompt
+   and check with `mvn -v`.
+3. Download, fix the pom (above), build. `set JAVA_HOME` only applies to this window:
    ```
-   $env:JAVA_HOME = "C:\Program Files\Zulu\zulu-8"
-   git clone --depth 1 https://github.com/usc-isi-i2/Web-Karma.git $HOME\Web-Karma
-   cd $HOME\Web-Karma
-   mvn clean install "-Dmaven.test.skip=true"
+   set JAVA_HOME=C:\Program Files\Zulu\zulu-8
+   cd %USERPROFILE%
+   git clone --depth 1 https://github.com/usc-isi-i2/Web-Karma.git
+   cd Web-Karma
+   notepad karma-jsonld\pom.xml
+   mvn clean install -Dmaven.test.skip=true
    cd karma-offline
-   mvn install -P shaded "-Dmaven.test.skip=true"
+   mvn install -P shaded -Dmaven.test.skip=true
    ```
-   (The quotes around `-D...` keep PowerShell from splitting the argument.)
-4. Start the web interface (in a new window, set `$env:JAVA_HOME` again first):
+   (`notepad` opens the pom for the fix; save and close it before the build.)
+4. Start the web interface (in a new window, `set JAVA_HOME` again first):
    ```
-   cd $HOME\Web-Karma\karma-web
+   cd %USERPROFILE%\Web-Karma\karma-web
    mvn jetty:run
    ```
+
+In PowerShell the same steps work with `$env:JAVA_HOME = "C:\Program Files\Zulu\zulu-8"`,
+`$HOME` instead of `%USERPROFILE%` and quotes around `"-Dmaven.test.skip=true"`.
 
 ### Both
 
@@ -144,6 +151,8 @@ twice. The example is the pilot, `difficulty_level.csv`.
    For a link file, make one IRI column per side, each with the prefix of the etype of that
    side (e.g. `trailhead_` and `car_park_`; see the IRI rules above).
 4. **Semantic types**: click the dot above each column (or column menu → Set Semantic Type).
+   - In the dialog, each row has a box on the left (select the row), a round button
+     (**Primary**) and a box on the right (**Provenance**: leave it empty).
    - The IRI column: row "uri of Class" → Edit → the class, e.g. `DifficultyLevel`
      (it appears as `DifficultyLevel1 (add)` the first time). Tick the row and Primary, Save.
    - Every other column: row "Property of Class" → Edit → the class node **already made**
@@ -165,14 +174,38 @@ twice. The example is the pilot, `difficulty_level.csv`.
      itself: without it the two nodes are separate trees and the link is missing in the RDF.
      Leave the original key column of the target without a type. The target node also gives
      a type triple for each target (the same as in the target's own table; the merge keeps one).
+     Two links to the same class need two nodes: in `trail.csv`, `start_point` →
+     `Trailhead1` with `has_start_point` and `end_point` → `Trailhead2` with `has_end_point`.
+     PyTransform of a target IRI column, e.g. `start_point` of `trail.csv`:
+     ```python
+     import re
+     v = getValue("start_point")
+     if v == "":
+         return ""
+     return "http://knowdive.disi.unitn.it/entity#trailhead_" + re.sub(r"[^A-Za-z0-9_-]", "_", v)
+     ```
+   - Karma's drawing of the graph can be out of date (a node shown apart from its column with
+     a light-blue dot although the type is set). The semantic type dialog of the column and the
+     counts of `build_kg.py` show what is really mapped.
 5. **Publish**, from the menu next to the worksheet name:
-   - Publish → RDF: writes `publish/RDF/<worksheet>.ttl`, useful to look at the triples.
+   - Publish → RDF (optional): writes `publish/RDF/<worksheet>.ttl`, useful to look at the
+     triples; it also asks for a graph of Karma's internal store. Not needed for the KG.
    - Publish → Model, with the graph `http://knowdive.disi.unitn.it/models/<table>` in
      "Create New Graph" (Karma's suggestion `http://localhost/worksheets/<table>.csv` is
      refused as "Invalid Url format for context"). It writes
      `publish/R2RML/<table>.csv-model.ttl` and a summary `publish/REPORT/<table>.csv.md`
      (PyTransforms and semantic types, useful for the report).
-6. Copy the model to `mapping/<table>-model.ttl` and run `build_kg.py` for that table.
+6. Copy the model to `mapping/<table>-model.ttl` and run `build_kg.py` for that table, from the
+   repository root. On Windows (Command Prompt):
+   ```
+   copy "%USERPROFILE%\Web-Karma\karma-web\src\main\webapp\publish\R2RML\<table>.csv-model.ttl" "Phase 4 - Entity Definition\mapping\<table>-model.ttl"
+   python "Phase 4 - Entity Definition\build_kg.py" <table>
+   ```
+   On macOS:
+   ```
+   cp ~/Web-Karma/karma-web/src/main/webapp/publish/R2RML/<table>.csv-model.ttl "Phase 4 - Entity Definition/mapping/<table>-model.ttl"
+   python "Phase 4 - Entity Definition/build_kg.py" <table>
+   ```
 
 ### Link files
 
@@ -208,8 +241,11 @@ For each table the script prints the rows of the CSV, the entities and the tripl
 Java is found with `KARMA_JAVA` (path of the `java` executable), `/usr/libexec/java_home -v 1.8`
 on macOS, `JAVA_HOME` or `java`, in this order; the jar with `KARMA_OFFLINE_JAR`, by default
 the path above. Building Karma needs Java 8, but the batch tool also ran on Java 21 in the
-pilot (same 16 triples), so on Windows the default `java` should work; if not, point
-`KARMA_JAVA` at Java 8: `$env:KARMA_JAVA = "C:\Program Files\Zulu\zulu-8\bin\java.exe"`.
+pilot (same 16 triples). On Windows the Zulu installer puts Java 8 on the `Path`, so `java` works
+in windows opened after the install; in an older window ("FileNotFoundError: [WinError 2]"),
+open a new one or point `KARMA_JAVA` at Java 8:
+`set KARMA_JAVA=C:\Program Files\Zulu\zulu-8\bin\java.exe`
+(PowerShell: `$env:KARMA_JAVA = "C:\Program Files\Zulu\zulu-8\bin\java.exe"`).
 The output files are sorted, so they only change in git when the triples change.
 
 The check, on the merged KG, against the teleology:
@@ -237,7 +273,7 @@ applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 | Table | Who | Status |
 |---|---|---|
 | `difficulty_level` | Ayush | done (pilot) |
-| the 12 other etypes without weather | Kristine | |
+| `experience_level`, `municipality`, `incline_category`, `equipment`, `hiking_condition`, `transit_line`, `transport_stop`, `car_park`, `point_of_interest`, `lift`, `trailhead`, `trail` | Kristine | done |
 | `weather_station` | Ayush | done |
 | `forecast_location` | Ayush | done |
 | `daily_observation` | Ayush | done |
