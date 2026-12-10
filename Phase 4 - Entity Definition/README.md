@@ -223,9 +223,11 @@ The check, on the merged KG, against the teleology:
   for a functional property; an etype table that gives a different number of entities than
   its CSV has rows (two identifiers that become the same IRI after the replacement, or an
   empty identifier), or entities without the prefix of the table;
-- **links to or from an entity without a type**: warnings while some tables have no output in
-  `kg/` yet (the script lists them), errors once every table is mapped, since the IRI is then
-  wrong or the entity is missing from its table.
+- **links to or from an entity that its etype table does not create**: every subject and object
+  of an object property must be an entity of its class in `kg/<etype>.ttl`. A type alone is not
+  enough, since a link file also types both ends of each link. An error when that etype table
+  is mapped (a wrong IRI on one side, or a row missing in the table), a warning, one per etype
+  table with the number of entities, while the table has no output in `kg/` yet.
 
 Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
 applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
