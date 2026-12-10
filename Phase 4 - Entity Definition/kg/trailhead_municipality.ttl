@@ -1,0 +1,3508 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:trailhead_TH-45_70457-11_11924 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_70996-10_98809 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_71856-11_03866 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_71918-11_14142 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_71926-10_85554 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_72393-10_99405 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_72536-11_12874 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_72947-11_12153 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_73041-11_07617 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_73162-10_97438 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_73267-10_93070 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_73468-10_91496 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_73718-11_10329 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_73787-11_13739 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_73865-11_16014 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_73891-10_95281 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_73895-11_06684 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_74307-11_17090 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_74313-11_10075 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_74318-11_14374 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_74424-11_11795 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_74699-11_17618 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_74772-10_91442 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_74955-11_16961 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75263-11_11878 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75313-11_01668 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_75533-11_16029 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75557-11_01910 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_75577-11_11710 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75578-11_14421 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75718-11_00727 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_75781-11_14478 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_75798-10_93062 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_76069-10_92271 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_76423-10_94142 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022007 .
+
+entity:trailhead_TH-45_76662-10_93407 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_76937-10_96600 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_77029-11_00124 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_77305-10_90352 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_77620-11_08450 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_77830-11_08463 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_77943-10_94347 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_78024-10_88326 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_78095-11_10442 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_78098-11_01587 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022001 .
+
+entity:trailhead_TH-45_78248-11_12134 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_78328-10_90690 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_78819-11_17573 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_79457-11_11958 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_79907-10_92025 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_79920-10_91389 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_80770-11_11956 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_80783-11_05837 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022161 .
+
+entity:trailhead_TH-45_81058-10_89069 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_81464-11_12466 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_81566-11_07839 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_81614-11_10159 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_81676-11_09478 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022210 .
+
+entity:trailhead_TH-45_82241-10_91915 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_82294-10_93889 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022025 .
+
+entity:trailhead_TH-45_82394-11_11727 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_82670-10_90657 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_82717-11_14456 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_82959-10_59279 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_83097-11_20435 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_83187-11_20502 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_83352-11_17093 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_83533-11_08247 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_83568-11_11310 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_83669-10_69026 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_84039-11_18981 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_84132-11_01194 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022161 .
+
+entity:trailhead_TH-45_84231-10_58430 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_84357-10_68152 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_84469-10_61099 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_84839-10_82236 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_85394-10_97961 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_85458-11_09806 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_85652-11_08712 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022203 .
+
+entity:trailhead_TH-45_85786-10_98051 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_85959-10_97830 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_86047-11_19637 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_86055-10_69799 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86515-11_17634 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_86544-10_83066 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86584-10_80700 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86606-10_62102 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86612-10_96389 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_86615-10_78892 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86633-10_74524 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86769-10_81194 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_86893-10_54941 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_86935-10_87636 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022124 .
+
+entity:trailhead_TH-45_86976-10_63897 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87041-10_83294 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87075-10_81911 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87107-10_81569 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87154-10_82496 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87168-10_77908 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87367-10_51949 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_87481-10_82112 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_87645-11_20337 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_87743-11_21134 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_87870-10_88883 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022124 .
+
+entity:trailhead_TH-45_87923-11_15180 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_88042-10_82240 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88060-10_62166 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_88085-10_75078 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88116-10_82403 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88153-10_75175 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88192-10_96193 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_88205-10_83367 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_88341-10_97103 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_88434-10_97650 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_88457-11_13381 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_88473-10_82075 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88488-10_81787 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88521-10_97015 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_88571-10_81814 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88631-10_80494 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88633-10_83517 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_88645-10_94588 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_88665-10_73114 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88701-10_83790 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_88722-11_15622 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_88851-10_80160 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88881-10_73128 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88886-10_94900 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_88892-10_77607 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_88904-10_64381 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_89044-11_15374 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_89204-11_13443 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022193 .
+
+entity:trailhead_TH-45_89307-10_98065 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022123 .
+
+entity:trailhead_TH-45_89359-10_82628 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_89436-10_67441 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_89490-11_08581 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022161 .
+
+entity:trailhead_TH-45_89604-11_11965 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022161 .
+
+entity:trailhead_TH-45_89608-10_83508 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_89612-10_94103 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_89638-10_71816 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_89857-10_97428 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_89961-10_60326 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_90031-11_11492 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022161 .
+
+entity:trailhead_TH-45_90081-10_78376 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_90144-10_55446 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_90170-10_50916 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022183 .
+
+entity:trailhead_TH-45_90181-10_99934 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022098 .
+
+entity:trailhead_TH-45_90508-11_13336 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_90640-10_54189 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_90739-10_97782 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_90983-10_71496 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_91095-10_64890 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_91119-10_76566 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_91162-10_83812 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_91268-10_73024 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_91335-10_72642 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_91360-10_90963 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_91393-10_85633 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_91605-11_17189 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_91730-10_84747 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_91752-11_16598 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_92051-11_25821 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_92096-10_96197 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92127-10_84180 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_92171-11_32441 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022109 .
+
+entity:trailhead_TH-45_92196-10_88402 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92199-11_29824 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_92215-10_97112 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022135 .
+
+entity:trailhead_TH-45_92260-10_78760 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_92298-11_28779 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_92313-10_69925 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_92356-10_72165 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_92533-10_86046 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92665-10_76877 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022153 .
+
+entity:trailhead_TH-45_92685-10_89982 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92726-10_89139 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92727-10_99784 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022222 .
+
+entity:trailhead_TH-45_92733-10_76705 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_92749-10_73099 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_92758-11_12150 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_92789-10_97941 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022222 .
+
+entity:trailhead_TH-45_92812-10_76605 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_92816-11_29988 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_92946-10_88853 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_92997-11_30198 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_93128-10_89644 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_93163-10_69242 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93196-10_58502 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022045 .
+
+entity:trailhead_TH-45_93223-10_76391 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93235-10_68235 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93263-10_76294 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93284-10_83820 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_93429-11_22653 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_93475-10_73503 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93485-10_94825 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_93489-11_30843 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_93667-10_79221 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_93714-10_97006 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_93802-10_83705 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_93867-10_69846 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_93890-11_14315 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_93943-11_11283 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_94061-10_51353 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022238 .
+
+entity:trailhead_TH-45_94095-11_18656 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_94101-11_25115 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_94101-11_27131 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_94185-10_70314 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_94200-10_67751 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022234 .
+
+entity:trailhead_TH-45_94276-10_71483 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_94403-10_74275 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_94500-10_66688 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022234 .
+
+entity:trailhead_TH-45_94621-10_86672 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_94648-11_18475 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_94730-11_01447 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022222 .
+
+entity:trailhead_TH-45_94798-11_20569 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_94986-11_20987 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_95106-11_26220 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_95262-11_10923 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022035 .
+
+entity:trailhead_TH-45_95346-10_52312 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_95489-11_12422 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_95506-11_23925 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022087 .
+
+entity:trailhead_TH-45_95717-11_15212 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_95738-11_19718 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_95794-10_73668 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022229 .
+
+entity:trailhead_TH-45_95881-10_82976 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022191 .
+
+entity:trailhead_TH-45_95922-10_48678 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_95941-11_20353 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_95948-11_12204 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022035 .
+
+entity:trailhead_TH-45_96143-11_29741 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_96220-11_23597 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_96262-10_52233 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_96330-11_19234 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_96338-11_29782 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_96383-11_07311 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022003 .
+
+entity:trailhead_TH-45_96390-10_90764 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022079 .
+
+entity:trailhead_TH-45_96391-11_27900 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_96441-11_27120 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022102 .
+
+entity:trailhead_TH-45_96448-10_83098 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_96495-10_92575 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022079 .
+
+entity:trailhead_TH-45_96536-10_81142 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_96547-11_29481 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_96556-11_26687 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_96688-11_23902 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_96705-10_99901 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022053 .
+
+entity:trailhead_TH-45_96845-10_87991 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_96854-10_76938 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_96882-11_31818 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-45_96944-11_18586 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_97000-10_75160 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022239 .
+
+entity:trailhead_TH-45_97037-10_77846 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_97067-10_81561 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_97069-11_22285 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_97079-11_17950 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_97100-11_18595 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_97213-10_46748 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_97249-11_17337 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_97378-11_19740 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_97381-10_55601 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_97462-10_60596 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-45_97471-10_82033 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_97472-10_85991 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-45_97616-11_28678 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_97694-11_09156 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022003 .
+
+entity:trailhead_TH-45_97695-10_54044 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-45_97721-10_88784 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022006 .
+
+entity:trailhead_TH-45_97839-11_08901 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022003 .
+
+entity:trailhead_TH-45_97853-11_16795 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_97894-10_98114 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022053 .
+
+entity:trailhead_TH-45_97927-11_02906 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022053 .
+
+entity:trailhead_TH-45_98069-11_15578 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022013 .
+
+entity:trailhead_TH-45_98074-11_06447 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022058 .
+
+entity:trailhead_TH-45_98075-10_73282 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022239 .
+
+entity:trailhead_TH-45_98104-11_15977 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_98151-11_28343 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_98199-11_36740 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-45_98282-11_20550 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_98375-11_26659 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_98412-10_79724 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-45_98701-11_08443 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022091 .
+
+entity:trailhead_TH-45_98857-11_30095 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_98892-11_26546 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022034 .
+
+entity:trailhead_TH-45_98892-11_37450 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_98906-11_03088 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022053 .
+
+entity:trailhead_TH-45_98961-11_12270 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-45_98997-10_62941 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-45_99055-11_37508 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_99067-11_31714 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-45_99121-11_03969 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-45_99137-11_16815 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-45_99156-10_75260 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022239 .
+
+entity:trailhead_TH-45_99444-11_43685 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_99571-11_42220 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_99608-11_04450 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-45_99608-11_40018 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_99666-10_75136 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-45_99813-11_46807 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-45_99990-10_85865 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022083 .
+
+entity:trailhead_TH-46_00119-11_47995 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_00243-10_90285 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_00335-11_19716 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_00365-11_03187 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_00376-11_19569 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_00403-11_13039 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_00444-11_33544 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-46_00463-10_82087 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_00532-11_13389 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_00582-11_19222 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_00604-11_37867 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_00619-11_40299 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_00661-10_81079 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_00861-10_51290 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_00906-11_42434 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_00915-10_51526 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_00950-11_43584 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_00972-11_62543 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022095 .
+
+entity:trailhead_TH-46_01003-11_42498 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_01079-11_19857 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_01120-11_30243 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-46_01199-10_88597 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_01351-11_08353 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022091 .
+
+entity:trailhead_TH-46_01384-11_08598 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022091 .
+
+entity:trailhead_TH-46_01446-11_05128 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022091 .
+
+entity:trailhead_TH-46_01461-10_81091 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_01574-11_42707 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_01774-11_10601 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_01781-10_94199 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022079 .
+
+entity:trailhead_TH-46_01784-10_77822 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_01984-10_72553 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022239 .
+
+entity:trailhead_TH-46_02045-11_45779 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_02061-10_91370 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_02067-11_04222 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_02179-10_61298 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-46_02268-11_07469 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022091 .
+
+entity:trailhead_TH-46_02311-10_91458 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_02377-11_16407 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_02484-11_15934 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_02680-11_05896 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_02820-11_16510 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_02870-10_83018 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_02883-10_88314 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_02887-10_91668 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_02985-10_92453 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_03030-11_18531 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_03047-11_19892 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022236 .
+
+entity:trailhead_TH-46_03138-10_92764 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_03282-10_94613 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022079 .
+
+entity:trailhead_TH-46_03312-11_09716 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_03363-10_79972 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_03455-10_72566 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022199 .
+
+entity:trailhead_TH-46_03505-10_72217 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022199 .
+
+entity:trailhead_TH-46_03615-10_79686 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022017 .
+
+entity:trailhead_TH-46_03630-11_15419 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_03656-10_89424 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_03761-11_10740 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_03988-11_15896 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_03999-10_63206 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-46_04056-11_46467 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022022 .
+
+entity:trailhead_TH-46_04135-11_30922 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-46_04160-11_03739 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_04166-10_56744 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_04238-11_31254 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022104 .
+
+entity:trailhead_TH-46_04270-10_75009 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_04329-11_18752 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_04462-11_10549 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_04576-11_15128 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_04718-10_93832 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022243 .
+
+entity:trailhead_TH-46_04801-10_88852 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_04819-10_67481 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022199 .
+
+entity:trailhead_TH-46_04890-10_61634 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-46_04938-11_21894 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022139 .
+
+entity:trailhead_TH-46_04943-11_32942 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022139 .
+
+entity:trailhead_TH-46_04969-10_93830 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022243 .
+
+entity:trailhead_TH-46_05002-10_61230 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-46_05049-11_31729 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022139 .
+
+entity:trailhead_TH-46_05104-11_22343 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022139 .
+
+entity:trailhead_TH-46_05121-11_65475 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_05135-11_07360 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_05138-10_51134 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_05201-11_17085 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_05218-10_85417 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_05259-11_35934 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022156 .
+
+entity:trailhead_TH-46_05291-11_65477 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_05318-10_51355 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_05391-11_34159 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022129 .
+
+entity:trailhead_TH-46_05553-11_60051 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022059 .
+
+entity:trailhead_TH-46_05627-10_96697 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022243 .
+
+entity:trailhead_TH-46_05664-11_53457 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_05731-10_87236 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_05753-11_33815 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022090 .
+
+entity:trailhead_TH-46_05766-10_50582 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_05860-10_75128 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_05888-10_59637 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022246 .
+
+entity:trailhead_TH-46_05902-10_63862 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022199 .
+
+entity:trailhead_TH-46_05903-10_97722 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022243 .
+
+entity:trailhead_TH-46_05960-11_54942 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_05998-11_55128 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_05999-10_94062 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_06107-10_75184 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_06147-10_54565 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_06176-10_48927 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_06368-10_94318 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_06491-11_09752 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_06501-10_84803 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_06659-10_89488 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_06687-11_12105 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_06760-11_18465 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_06789-11_25734 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022139 .
+
+entity:trailhead_TH-46_06893-11_60708 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_07007-10_89413 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_07008-11_58599 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_07021-11_05492 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07083-10_62492 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_07100-11_11281 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07104-10_54080 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_07108-11_05944 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07114-11_59171 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_07153-10_58436 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_07168-11_18922 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07176-10_76425 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_07176-11_17676 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07199-11_06067 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07201-10_84512 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_07301-11_16251 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07376-10_92445 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_07586-11_46661 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_07609-11_61058 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_07672-10_90865 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_07701-11_14202 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_07731-10_74540 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_07744-11_40250 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022156 .
+
+entity:trailhead_TH-46_07814-11_00107 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_07841-11_18195 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022061 .
+
+entity:trailhead_TH-46_07874-10_66750 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_07951-10_61261 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_07959-11_19428 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022061 .
+
+entity:trailhead_TH-46_08181-10_64231 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_08193-11_56601 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022015 .
+
+entity:trailhead_TH-46_08214-11_10198 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_08351-11_50881 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_08354-10_55846 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_08411-11_15606 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_08416-10_89011 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_08434-10_56253 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_08450-10_73023 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022138 .
+
+entity:trailhead_TH-46_08492-11_14778 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_08608-11_15969 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_08889-11_16149 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_08918-10_88651 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_08971-11_60066 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_09061-11_16898 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_09085-11_41842 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022157 .
+
+entity:trailhead_TH-46_09165-11_18328 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022061 .
+
+entity:trailhead_TH-46_09233-11_61709 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_09298-10_99876 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_09403-11_36586 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022156 .
+
+entity:trailhead_TH-46_09590-11_60286 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_09605-11_12837 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_09649-10_60131 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022244 .
+
+entity:trailhead_TH-46_09685-10_93694 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_09737-11_00151 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_09805-11_14330 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_09826-10_69874 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_09865-11_14207 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_09867-11_05850 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_09876-11_01899 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_09984-11_38150 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022202 .
+
+entity:trailhead_TH-46_10059-11_42525 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022202 .
+
+entity:trailhead_TH-46_10343-11_61848 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_10396-10_85300 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_10418-11_43097 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022189 .
+
+entity:trailhead_TH-46_10436-10_66200 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_10512-11_37698 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022202 .
+
+entity:trailhead_TH-46_10587-11_04988 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_10629-10_56450 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_10630-11_36480 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022085 .
+
+entity:trailhead_TH-46_10754-10_62595 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022138 .
+
+entity:trailhead_TH-46_10756-10_74061 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_10803-11_55463 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_10813-11_30258 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022168 .
+
+entity:trailhead_TH-46_10841-11_14275 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_10918-10_61470 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022138 .
+
+entity:trailhead_TH-46_11153-11_04536 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_11186-11_36577 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022085 .
+
+entity:trailhead_TH-46_11250-11_04688 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_11432-10_89027 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_11495-10_98227 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_11564-11_36203 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022085 .
+
+entity:trailhead_TH-46_11578-10_80853 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_11598-11_52248 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_11628-11_66125 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_11656-10_70251 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_11772-11_20745 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022089 .
+
+entity:trailhead_TH-46_11788-11_15752 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022061 .
+
+entity:trailhead_TH-46_11806-11_39497 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_11879-11_68761 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_11921-11_60800 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_12012-11_19325 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022089 .
+
+entity:trailhead_TH-46_12089-11_08273 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_12101-11_35433 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022085 .
+
+entity:trailhead_TH-46_12206-11_39865 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_12208-11_54961 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022240 .
+
+entity:trailhead_TH-46_12213-11_62318 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_12299-10_88368 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_12340-10_62903 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022138 .
+
+entity:trailhead_TH-46_12373-11_44033 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022189 .
+
+entity:trailhead_TH-46_12418-11_80384 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022097 .
+
+entity:trailhead_TH-46_12505-10_62000 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022138 .
+
+entity:trailhead_TH-46_12570-11_48032 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_12583-11_18180 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022061 .
+
+entity:trailhead_TH-46_12833-11_75441 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_12916-11_26392 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022009 .
+
+entity:trailhead_TH-46_12970-11_39794 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_12972-11_35238 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_12982-10_75797 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022029 .
+
+entity:trailhead_TH-46_12984-10_76002 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022029 .
+
+entity:trailhead_TH-46_13005-11_59145 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_13013-10_88008 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_13171-11_36236 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_13216-11_28921 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022009 .
+
+entity:trailhead_TH-46_13233-11_39215 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_13242-11_38848 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_13282-11_41844 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022189 .
+
+entity:trailhead_TH-46_13368-10_96935 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_13458-11_24914 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022009 .
+
+entity:trailhead_TH-46_13522-11_31169 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022168 .
+
+entity:trailhead_TH-46_13556-11_74929 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_13601-10_91403 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_13652-11_30571 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022168 .
+
+entity:trailhead_TH-46_13727-10_97064 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_13751-11_11774 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_13752-11_82129 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_13789-10_95778 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_13792-11_11877 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_13823-10_69310 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_13824-11_12314 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022205 .
+
+entity:trailhead_TH-46_13833-11_04107 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022248 .
+
+entity:trailhead_TH-46_13922-11_85710 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_13975-10_79503 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022112 .
+
+entity:trailhead_TH-46_13989-11_11207 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022103 .
+
+entity:trailhead_TH-46_14041-11_86200 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_14082-11_20967 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022089 .
+
+entity:trailhead_TH-46_14105-10_77316 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022112 .
+
+entity:trailhead_TH-46_14158-11_46832 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_14207-10_91681 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_14218-10_96651 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_14225-11_30060 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022011 .
+
+entity:trailhead_TH-46_14260-10_86952 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_14335-11_51231 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_14337-11_19509 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022002 .
+
+entity:trailhead_TH-46_14368-11_79630 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022097 .
+
+entity:trailhead_TH-46_14394-11_78261 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022097 .
+
+entity:trailhead_TH-46_14398-11_19357 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022002 .
+
+entity:trailhead_TH-46_14511-11_51425 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_14599-10_96787 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_14696-11_56088 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_14713-10_56868 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022232 .
+
+entity:trailhead_TH-46_14721-11_84612 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_14723-11_77137 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022097 .
+
+entity:trailhead_TH-46_14760-11_75791 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_14792-11_45817 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_14830-11_73507 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_14872-10_68225 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_14877-11_51945 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_14896-10_84609 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_14923-10_94960 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_14975-11_39881 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_15053-10_84762 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_15078-11_79848 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022097 .
+
+entity:trailhead_TH-46_15129-11_37858 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_15223-10_76646 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_15236-10_81400 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022228 .
+
+entity:trailhead_TH-46_15268-11_58817 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022059 .
+
+entity:trailhead_TH-46_15278-11_81289 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_15282-11_37894 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022133 .
+
+entity:trailhead_TH-46_15363-11_43948 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_15423-10_89884 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022231 .
+
+entity:trailhead_TH-46_15594-11_73316 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_15651-10_97776 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_15730-11_80675 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_15732-10_81539 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_15739-10_82911 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_15748-10_80669 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_15792-10_95375 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_15912-11_29007 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022011 .
+
+entity:trailhead_TH-46_15951-11_37168 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022009 .
+
+entity:trailhead_TH-46_15970-10_81363 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022182 .
+
+entity:trailhead_TH-46_15974-11_33085 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022011 .
+
+entity:trailhead_TH-46_16072-11_30232 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022011 .
+
+entity:trailhead_TH-46_16073-11_18703 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_16084-10_94762 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_16123-10_92614 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_16132-10_99850 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022005 .
+
+entity:trailhead_TH-46_16175-11_52943 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_16183-11_48033 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_16337-11_75191 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_16402-11_61159 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_16420-10_59299 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022184 .
+
+entity:trailhead_TH-46_16485-11_06299 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022251 .
+
+entity:trailhead_TH-46_16491-10_93469 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_16497-11_74625 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_16565-10_69735 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_16572-11_78302 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_16631-11_35367 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022009 .
+
+entity:trailhead_TH-46_16672-10_95861 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_16693-11_43549 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_16694-10_66621 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022184 .
+
+entity:trailhead_TH-46_16732-11_43610 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_16735-10_78645 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_16737-11_79427 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_16833-11_78463 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_16850-10_56505 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_16862-11_42379 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_16895-10_72094 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_16935-11_39249 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022209 .
+
+entity:trailhead_TH-46_17000-11_44866 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_17038-11_53953 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_17101-11_29185 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022011 .
+
+entity:trailhead_TH-46_17132-11_00050 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022005 .
+
+entity:trailhead_TH-46_17170-11_44375 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_17194-10_89552 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_17261-11_43596 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022188 .
+
+entity:trailhead_TH-46_17285-10_75481 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_17344-11_44104 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_17369-11_22342 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_17416-11_43971 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_17437-11_28694 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022172 .
+
+entity:trailhead_TH-46_17446-11_82553 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_17450-10_79997 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_17512-11_55024 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022171 .
+
+entity:trailhead_TH-46_17559-11_41633 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_17577-11_42881 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_17617-11_22157 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_17626-11_61166 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_17636-11_15693 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022092 .
+
+entity:trailhead_TH-46_17659-11_60529 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_17710-11_83800 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_17721-10_63757 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022184 .
+
+entity:trailhead_TH-46_17797-10_74131 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_17935-11_74181 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_17942-10_94532 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_17983-10_76039 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_18083-10_90589 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_18085-10_92785 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022120 .
+
+entity:trailhead_TH-46_18127-11_43886 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_18229-11_47249 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_18248-11_84138 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_18284-11_78613 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_18293-11_05859 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022081 .
+
+entity:trailhead_TH-46_18305-11_80074 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_18472-11_94099 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022164 .
+
+entity:trailhead_TH-46_18529-11_35022 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022108 .
+
+entity:trailhead_TH-46_18534-11_84732 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_18645-10_56492 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_18648-10_77120 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_18708-11_07454 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022081 .
+
+entity:trailhead_TH-46_18723-10_96744 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022180 .
+
+entity:trailhead_TH-46_18765-11_83028 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_18786-11_90747 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_18875-10_82751 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_18970-11_54889 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022142 .
+
+entity:trailhead_TH-46_19024-11_18639 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_19067-11_94181 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022164 .
+
+entity:trailhead_TH-46_19183-11_89010 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_19214-10_69599 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_19259-11_90192 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_19285-11_90423 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_19353-11_13284 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022167 .
+
+entity:trailhead_TH-46_19361-11_42039 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_19447-11_75758 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_19591-10_62387 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022184 .
+
+entity:trailhead_TH-46_19631-11_48171 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_19684-11_67923 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_19723-11_20525 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_19752-10_59656 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_19782-11_16844 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022167 .
+
+entity:trailhead_TH-46_19782-11_67028 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_19875-10_78598 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_19931-10_60611 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_19960-10_82717 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_20128-11_37905 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022209 .
+
+entity:trailhead_TH-46_20168-11_07252 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_20232-11_79022 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_20237-11_02903 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022180 .
+
+entity:trailhead_TH-46_20250-10_57134 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_20394-11_08497 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_20534-10_73417 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_20558-11_83337 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_20609-11_07402 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_20637-11_23245 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022235 .
+
+entity:trailhead_TH-46_20638-10_72524 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_20716-11_32694 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022177 .
+
+entity:trailhead_TH-46_20791-11_34521 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022177 .
+
+entity:trailhead_TH-46_20913-10_71095 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022093 .
+
+entity:trailhead_TH-46_20990-11_42544 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022047 .
+
+entity:trailhead_TH-46_21068-11_84539 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_21082-11_63795 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_21087-11_09093 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_21118-10_62302 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022184 .
+
+entity:trailhead_TH-46_21290-10_75396 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_21296-11_19185 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022092 .
+
+entity:trailhead_TH-46_21332-11_87585 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_21340-11_09044 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_21373-11_70026 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_21386-11_79611 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_21427-11_21891 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022241 .
+
+entity:trailhead_TH-46_21500-10_96420 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022180 .
+
+entity:trailhead_TH-46_21558-11_62400 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_21592-11_16276 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022167 .
+
+entity:trailhead_TH-46_21608-11_62354 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022048 .
+
+entity:trailhead_TH-46_21661-11_11843 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_21694-11_32725 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022177 .
+
+entity:trailhead_TH-46_21738-10_57679 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022179 .
+
+entity:trailhead_TH-46_21743-11_15335 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022167 .
+
+entity:trailhead_TH-46_21937-10_57800 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_21966-10_88902 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_22002-10_58493 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_22024-10_73743 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_22087-11_34484 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022177 .
+
+entity:trailhead_TH-46_22158-10_73430 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_22217-11_27161 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022235 .
+
+entity:trailhead_TH-46_22320-11_19911 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022092 .
+
+entity:trailhead_TH-46_22370-10_75364 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_22492-11_12283 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_22507-11_74195 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022115 .
+
+entity:trailhead_TH-46_22583-11_16501 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022167 .
+
+entity:trailhead_TH-46_22608-10_80117 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_22638-11_07331 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022117 .
+
+entity:trailhead_TH-46_22657-11_84669 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_22687-11_09716 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_22736-10_79040 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_22770-11_09631 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_22844-10_70877 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022042 .
+
+entity:trailhead_TH-46_22872-10_92391 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_22890-11_09671 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_22904-11_85749 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_22957-11_10300 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_23068-10_82639 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_23079-11_12652 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022116 .
+
+entity:trailhead_TH-46_23085-10_82907 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_23137-11_29884 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022235 .
+
+entity:trailhead_TH-46_23146-11_06962 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_23293-10_64323 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_23370-11_91522 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_23379-10_97288 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022037 .
+
+entity:trailhead_TH-46_23429-11_33193 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022177 .
+
+entity:trailhead_TH-46_23489-11_25176 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022235 .
+
+entity:trailhead_TH-46_23505-11_86012 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_23701-11_90297 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_23740-11_03122 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022181 .
+
+entity:trailhead_TH-46_23744-11_56972 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022226 .
+
+entity:trailhead_TH-46_23856-11_58468 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022226 .
+
+entity:trailhead_TH-46_23929-10_58087 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_24151-10_80164 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24173-11_08330 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_24330-10_91875 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_24500-10_84292 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24513-10_83499 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24575-11_06788 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_24582-10_76887 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24635-10_75773 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24642-11_10839 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_24662-10_77858 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24680-10_85625 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022247 .
+
+entity:trailhead_TH-46_24685-11_11185 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_24766-11_02416 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022037 .
+
+entity:trailhead_TH-46_24816-10_79852 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24833-10_70415 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_24919-10_78186 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24923-10_81410 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_24954-11_17123 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022160 .
+
+entity:trailhead_TH-46_24973-11_79770 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_25088-10_80000 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_25089-11_66625 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_25229-10_79494 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_25237-10_71466 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_25314-10_65693 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_25458-11_80037 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_25547-10_73726 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_25666-11_45352 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022050 .
+
+entity:trailhead_TH-46_25710-11_66519 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_25717-11_77332 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_25761-11_69189 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022038 .
+
+entity:trailhead_TH-46_25794-11_51384 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_25826-10_58252 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_25923-10_58448 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_26018-11_54970 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022134 .
+
+entity:trailhead_TH-46_26044-11_59886 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022226 .
+
+entity:trailhead_TH-46_26071-10_60814 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_26130-11_79150 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_26186-11_76017 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_26206-11_70982 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_26221-11_62778 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_26274-11_33972 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022040 .
+
+entity:trailhead_TH-46_26292-10_64445 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_26397-10_94772 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_26423-10_70983 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_26423-10_85991 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_26470-11_83307 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_26495-11_08666 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_26498-10_95440 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_26523-10_73372 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_26633-11_09494 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_26681-10_98650 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022074 .
+
+entity:trailhead_TH-46_26734-10_59079 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_26734-11_83928 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_26765-11_75135 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_26875-11_34904 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022040 .
+
+entity:trailhead_TH-46_26885-11_11261 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_27065-11_82835 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_27081-11_11110 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_27088-11_77358 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_27097-11_32526 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022040 .
+
+entity:trailhead_TH-46_27165-10_93196 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_27251-11_09119 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_27341-11_10307 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022200 .
+
+entity:trailhead_TH-46_27389-10_76142 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_27408-10_82354 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022143 .
+
+entity:trailhead_TH-46_27488-10_70860 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_27495-10_65034 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_27549-11_04805 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022074 .
+
+entity:trailhead_TH-46_27600-10_63443 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_27646-10_89776 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_27660-10_65989 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_28047-10_87374 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_28118-11_76659 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_28661-10_80924 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022114 .
+
+entity:trailhead_TH-46_28700-11_56120 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022226 .
+
+entity:trailhead_TH-46_28809-11_14007 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_28894-11_53888 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022134 .
+
+entity:trailhead_TH-46_28954-11_79849 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_28977-11_64576 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_28979-10_67163 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_28981-11_32333 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022040 .
+
+entity:trailhead_TH-46_29090-10_86639 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_29096-10_88028 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_29261-10_76618 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_29293-11_61726 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_29405-10_91994 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_29531-10_76418 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_29581-11_77592 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_29634-10_86279 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_29648-11_60680 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_29706-10_74237 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_29834-11_16300 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_29874-11_80428 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_30016-10_70425 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_30241-10_80885 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022114 .
+
+entity:trailhead_TH-46_30256-11_73473 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_30274-11_60399 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_30647-11_62948 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_30702-11_82367 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_30724-10_67193 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_30752-11_11899 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_30822-10_66293 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022213 .
+
+entity:trailhead_TH-46_30885-11_47835 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_30885-11_49228 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_30932-11_63636 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_30963-11_74830 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_30973-11_44727 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_30978-11_48594 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_31015-11_02275 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022242 .
+
+entity:trailhead_TH-46_31026-11_59543 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_31186-10_74149 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022131 .
+
+entity:trailhead_TH-46_31238-11_60237 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_31507-10_88014 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_31662-11_47779 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_31703-11_56679 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022226 .
+
+entity:trailhead_TH-46_31792-11_59979 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_31934-11_54391 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_32046-11_10190 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_32089-11_06714 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_32097-11_48377 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_32148-10_80888 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022114 .
+
+entity:trailhead_TH-46_32205-10_95247 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_32225-11_59622 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_32379-11_50440 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_32464-10_88221 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_32544-11_53298 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_32739-11_78364 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_32950-10_71852 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_33021-10_59924 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_33509-10_61377 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_33569-10_88603 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022233 .
+
+entity:trailhead_TH-46_33615-10_78098 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022114 .
+
+entity:trailhead_TH-46_33861-11_01851 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_33886-11_06293 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_33976-10_55859 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_34047-11_46449 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_34112-11_05358 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022249 .
+
+entity:trailhead_TH-46_34113-11_46510 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_34147-11_54887 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_34222-10_73185 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_34232-11_12710 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022173 .
+
+entity:trailhead_TH-46_34472-11_55901 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_34513-11_13203 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_34546-10_57695 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_34575-11_51226 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022196 .
+
+entity:trailhead_TH-46_34618-10_70163 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_34660-11_20193 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_34678-11_75832 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_34743-10_88297 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022110 .
+
+entity:trailhead_TH-46_34830-11_00005 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_34841-10_62777 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_34857-10_84404 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022064 .
+
+entity:trailhead_TH-46_34877-11_08881 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_34932-11_62778 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_35083-10_64679 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_35138-11_76163 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_35178-10_69315 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_35190-10_51909 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_35191-10_88050 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022110 .
+
+entity:trailhead_TH-46_35204-10_91204 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022110 .
+
+entity:trailhead_TH-46_35245-11_48616 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_35373-10_68841 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_35414-10_80088 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022114 .
+
+entity:trailhead_TH-46_35467-11_49274 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022254 .
+
+entity:trailhead_TH-46_35705-10_64253 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022137 .
+
+entity:trailhead_TH-46_35758-10_69980 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_35760-11_77401 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022245 .
+
+entity:trailhead_TH-46_35891-11_68959 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_36084-11_75785 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_36116-10_92596 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022195 .
+
+entity:trailhead_TH-46_36145-10_67135 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_36330-10_92079 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022110 .
+
+entity:trailhead_TH-46_36348-10_67412 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_36447-11_11057 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_36471-11_07269 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022169 .
+
+entity:trailhead_TH-46_36605-11_69484 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_36829-11_01794 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_36880-11_10665 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022230 .
+
+entity:trailhead_TH-46_37100-10_59581 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_37102-11_17917 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022237 .
+
+entity:trailhead_TH-46_37215-11_65439 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37245-11_19640 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022237 .
+
+entity:trailhead_TH-46_37259-10_87857 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_37270-11_00153 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_37353-11_64804 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37366-11_02827 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022062 .
+
+entity:trailhead_TH-46_37420-10_71765 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_37475-11_75199 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37675-11_67176 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37704-11_10568 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022155 .
+
+entity:trailhead_TH-46_37721-11_69851 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37792-11_65679 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37834-11_79413 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_37856-11_60855 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_38015-11_56542 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_38039-10_65946 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_38157-11_58070 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022147 .
+
+entity:trailhead_TH-46_38365-10_73878 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_38379-10_63118 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_38847-10_63892 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_39018-10_91777 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022110 .
+
+entity:trailhead_TH-46_39030-10_78418 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_39082-11_64733 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022176 .
+
+entity:trailhead_TH-46_39084-11_78011 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_39139-11_66869 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022176 .
+
+entity:trailhead_TH-46_39196-10_64576 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_39281-11_70959 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_39368-11_66699 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022176 .
+
+entity:trailhead_TH-46_39448-11_74050 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_39543-11_14560 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022237 .
+
+entity:trailhead_TH-46_39702-11_76266 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_39775-11_72694 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_39801-11_66386 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022176 .
+
+entity:trailhead_TH-46_39837-11_66715 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022176 .
+
+entity:trailhead_TH-46_39914-10_63594 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_40001-11_00408 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022060 .
+
+entity:trailhead_TH-46_40028-10_79304 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_40161-10_84409 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_40229-11_64326 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40249-11_77606 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022118 .
+
+entity:trailhead_TH-46_40369-11_69050 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40405-11_61264 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40416-11_69597 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40425-11_60922 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40426-11_70915 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40428-11_61338 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40456-11_60828 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_40468-10_69829 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_40473-10_78864 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_40549-10_91555 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022026 .
+
+entity:trailhead_TH-46_40615-11_14604 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022051 .
+
+entity:trailhead_TH-46_40727-10_83575 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_40771-10_80892 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_40989-11_70922 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_41171-10_95674 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022026 .
+
+entity:trailhead_TH-46_41635-11_71393 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_41673-11_71932 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_41675-11_71621 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_41677-11_20736 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022162 .
+
+entity:trailhead_TH-46_41717-11_69788 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_41727-10_77638 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_41858-10_94468 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022026 .
+
+entity:trailhead_TH-46_41990-11_63009 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42034-11_67333 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42054-11_68153 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42066-11_70417 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42255-11_15759 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022159 .
+
+entity:trailhead_TH-46_42329-11_17713 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022170 .
+
+entity:trailhead_TH-46_42499-11_65435 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42748-11_68292 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42821-11_62400 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42833-11_69722 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42851-11_67049 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42954-11_81587 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42969-11_69285 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_42999-11_68578 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_43033-10_87569 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022026 .
+
+entity:trailhead_TH-46_43370-11_66437 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_43629-11_14752 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_43685-10_66587 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022136 .
+
+entity:trailhead_TH-46_43724-11_69153 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_43866-11_71777 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_43889-11_68397 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_43942-11_13647 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_43946-11_21659 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022170 .
+
+entity:trailhead_TH-46_43963-11_03175 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022163 .
+
+entity:trailhead_TH-46_43976-11_13465 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_43984-11_61934 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_44386-11_14129 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_44525-11_64042 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_44542-11_77176 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_44775-11_69152 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_45126-11_00696 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022163 .
+
+entity:trailhead_TH-46_45421-11_10820 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022253 .
+
+entity:trailhead_TH-46_45438-11_13722 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_45475-11_01249 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022163 .
+
+entity:trailhead_TH-46_45537-11_14399 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_45637-10_96261 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022163 .
+
+entity:trailhead_TH-46_45723-11_78782 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_45726-11_70051 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_45742-11_86477 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_45763-11_80809 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_45966-11_63202 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022250 .
+
+entity:trailhead_TH-46_46057-10_75184 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_46098-11_88696 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_46174-11_88444 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_46188-11_78300 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_46378-11_68467 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_46389-11_86239 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_46695-10_93791 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022163 .
+
+entity:trailhead_TH-46_46740-11_86930 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_46812-11_73101 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_46815-11_21004 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022159 .
+
+entity:trailhead_TH-46_46982-11_86686 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_47003-11_72834 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_47221-11_87173 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_47245-10_72903 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022150 .
+
+entity:trailhead_TH-46_47256-11_86847 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_47550-11_10581 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_47628-11_77104 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_47730-11_66401 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_47782-11_76427 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_47808-11_74078 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022036 .
+
+entity:trailhead_TH-46_48063-11_68204 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022113 .
+
+entity:trailhead_TH-46_49059-11_70749 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022036 .
+
+entity:trailhead_TH-46_49664-11_75123 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022036 .
+
+entity:trailhead_TH-46_49751-11_65360 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022036 .
+
+entity:trailhead_TH-46_49912-11_79096 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50028-11_80775 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50177-11_81233 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50660-11_75719 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50680-11_78856 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50795-11_76809 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_50868-11_80194 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_51000-11_05190 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_51215-11_04920 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022252 .
+
+entity:trailhead_TH-46_51494-11_79091 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_52150-11_82175 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:trailhead_TH-46_52398-11_81923 a thkg:Trailhead ;
+    thkg:has_municipality entity:municipality_022039 .
+
+entity:municipality_022015 a thkg:Municipality .
+
+entity:municipality_022045 a thkg:Municipality .
+
+entity:municipality_022050 a thkg:Municipality .
+
+entity:municipality_022051 a thkg:Municipality .
+
+entity:municipality_022058 a thkg:Municipality .
+
+entity:municipality_022060 a thkg:Municipality .
+
+entity:municipality_022064 a thkg:Municipality .
+
+entity:municipality_022090 a thkg:Municipality .
+
+entity:municipality_022095 a thkg:Municipality .
+
+entity:municipality_022098 a thkg:Municipality .
+
+entity:municipality_022103 a thkg:Municipality .
+
+entity:municipality_022108 a thkg:Municipality .
+
+entity:municipality_022109 a thkg:Municipality .
+
+entity:municipality_022129 a thkg:Municipality .
+
+entity:municipality_022155 a thkg:Municipality .
+
+entity:municipality_022157 a thkg:Municipality .
+
+entity:municipality_022160 a thkg:Municipality .
+
+entity:municipality_022162 a thkg:Municipality .
+
+entity:municipality_022169 a thkg:Municipality .
+
+entity:municipality_022172 a thkg:Municipality .
+
+entity:municipality_022173 a thkg:Municipality .
+
+entity:municipality_022181 a thkg:Municipality .
+
+entity:municipality_022195 a thkg:Municipality .
+
+entity:municipality_022242 a thkg:Municipality .
+
+entity:municipality_022251 a thkg:Municipality .
+
+entity:municipality_022253 a thkg:Municipality .
+
+entity:municipality_022002 a thkg:Municipality .
+
+entity:municipality_022005 a thkg:Municipality .
+
+entity:municipality_022029 a thkg:Municipality .
+
+entity:municipality_022035 a thkg:Municipality .
+
+entity:municipality_022037 a thkg:Municipality .
+
+entity:municipality_022059 a thkg:Municipality .
+
+entity:municipality_022074 a thkg:Municipality .
+
+entity:municipality_022081 a thkg:Municipality .
+
+entity:municipality_022112 a thkg:Municipality .
+
+entity:municipality_022124 a thkg:Municipality .
+
+entity:municipality_022134 a thkg:Municipality .
+
+entity:municipality_022159 a thkg:Municipality .
+
+entity:municipality_022164 a thkg:Municipality .
+
+entity:municipality_022170 a thkg:Municipality .
+
+entity:municipality_022209 a thkg:Municipality .
+
+entity:municipality_022234 a thkg:Municipality .
+
+entity:municipality_022003 a thkg:Municipality .
+
+entity:municipality_022089 a thkg:Municipality .
+
+entity:municipality_022092 a thkg:Municipality .
+
+entity:municipality_022156 a thkg:Municipality .
+
+entity:municipality_022168 a thkg:Municipality .
+
+entity:municipality_022180 a thkg:Municipality .
+
+entity:municipality_022189 a thkg:Municipality .
+
+entity:municipality_022202 a thkg:Municipality .
+
+entity:municipality_022222 a thkg:Municipality .
+
+entity:municipality_022237 a thkg:Municipality .
+
+entity:municipality_022026 a thkg:Municipality .
+
+entity:municipality_022036 a thkg:Municipality .
+
+entity:municipality_022040 a thkg:Municipality .
+
+entity:municipality_022053 a thkg:Municipality .
+
+entity:municipality_022079 a thkg:Municipality .
+
+entity:municipality_022085 a thkg:Municipality .
+
+entity:municipality_022199 a thkg:Municipality .
+
+entity:municipality_022235 a thkg:Municipality .
+
+entity:municipality_022239 a thkg:Municipality .
+
+entity:municipality_022243 a thkg:Municipality .
+
+entity:municipality_022009 a thkg:Municipality .
+
+entity:municipality_022011 a thkg:Municipality .
+
+entity:municipality_022061 a thkg:Municipality .
+
+entity:municipality_022091 a thkg:Municipality .
+
+entity:municipality_022097 a thkg:Municipality .
+
+entity:municipality_022110 a thkg:Municipality .
+
+entity:municipality_022114 a thkg:Municipality .
+
+entity:municipality_022138 a thkg:Municipality .
+
+entity:municipality_022139 a thkg:Municipality .
+
+entity:municipality_022161 a thkg:Municipality .
+
+entity:municipality_022163 a thkg:Municipality .
+
+entity:municipality_022167 a thkg:Municipality .
+
+entity:municipality_022176 a thkg:Municipality .
+
+entity:municipality_022177 a thkg:Municipality .
+
+entity:municipality_022184 a thkg:Municipality .
+
+entity:municipality_022226 a thkg:Municipality .
+
+entity:municipality_022062 a thkg:Municipality .
+
+entity:municipality_022113 a thkg:Municipality .
+
+entity:municipality_022117 a thkg:Municipality .
+
+entity:municipality_022131 a thkg:Municipality .
+
+entity:municipality_022137 a thkg:Municipality .
+
+entity:municipality_022183 a thkg:Municipality .
+
+entity:municipality_022191 a thkg:Municipality .
+
+entity:municipality_022238 a thkg:Municipality .
+
+entity:municipality_022240 a thkg:Municipality .
+
+entity:municipality_022241 a thkg:Municipality .
+
+entity:municipality_022244 a thkg:Municipality .
+
+entity:municipality_022093 a thkg:Municipality .
+
+entity:municipality_022104 a thkg:Municipality .
+
+entity:municipality_022116 a thkg:Municipality .
+
+entity:municipality_022123 a thkg:Municipality .
+
+entity:municipality_022196 a thkg:Municipality .
+
+entity:municipality_022246 a thkg:Municipality .
+
+entity:municipality_022249 a thkg:Municipality .
+
+entity:municipality_022007 a thkg:Municipality .
+
+entity:municipality_022017 a thkg:Municipality .
+
+entity:municipality_022042 a thkg:Municipality .
+
+entity:municipality_022083 a thkg:Municipality .
+
+entity:municipality_022171 a thkg:Municipality .
+
+entity:municipality_022193 a thkg:Municipality .
+
+entity:municipality_022203 a thkg:Municipality .
+
+entity:municipality_022233 a thkg:Municipality .
+
+entity:municipality_022034 a thkg:Municipality .
+
+entity:municipality_022047 a thkg:Municipality .
+
+entity:municipality_022048 a thkg:Municipality .
+
+entity:municipality_022133 a thkg:Municipality .
+
+entity:municipality_022135 a thkg:Municipality .
+
+entity:municipality_022252 a thkg:Municipality .
+
+entity:municipality_022254 a thkg:Municipality .
+
+entity:municipality_022013 a thkg:Municipality .
+
+entity:municipality_022102 a thkg:Municipality .
+
+entity:municipality_022153 a thkg:Municipality .
+
+entity:municipality_022182 a thkg:Municipality .
+
+entity:municipality_022247 a thkg:Municipality .
+
+entity:municipality_022025 a thkg:Municipality .
+
+entity:municipality_022087 a thkg:Municipality .
+
+entity:municipality_022150 a thkg:Municipality .
+
+entity:municipality_022200 a thkg:Municipality .
+
+entity:municipality_022230 a thkg:Municipality .
+
+entity:municipality_022115 a thkg:Municipality .
+
+entity:municipality_022179 a thkg:Municipality .
+
+entity:municipality_022228 a thkg:Municipality .
+
+entity:municipality_022248 a thkg:Municipality .
+
+entity:municipality_022038 a thkg:Municipality .
+
+entity:municipality_022142 a thkg:Municipality .
+
+entity:municipality_022188 a thkg:Municipality .
+
+entity:municipality_022006 a thkg:Municipality .
+
+entity:municipality_022022 a thkg:Municipality .
+
+entity:municipality_022118 a thkg:Municipality .
+
+entity:municipality_022120 a thkg:Municipality .
+
+entity:municipality_022231 a thkg:Municipality .
+
+entity:municipality_022147 a thkg:Municipality .
+
+entity:municipality_022001 a thkg:Municipality .
+
+entity:municipality_022213 a thkg:Municipality .
+
+entity:municipality_022232 a thkg:Municipality .
+
+entity:municipality_022210 a thkg:Municipality .
+
+entity:municipality_022236 a thkg:Municipality .
+
+entity:municipality_022136 a thkg:Municipality .
+
+entity:municipality_022143 a thkg:Municipality .
+
+entity:municipality_022039 a thkg:Municipality .
+
+entity:municipality_022250 a thkg:Municipality .
+
+entity:municipality_022245 a thkg:Municipality .
+
+entity:municipality_022205 a thkg:Municipality .
+
+entity:municipality_022229 a thkg:Municipality .
+

@@ -174,6 +174,26 @@ twice. The example is the pilot, `difficulty_level.csv`.
      (PyTransforms and semantic types, useful for the report).
 6. Copy the model to `mapping/<table>-model.ttl` and run `build_kg.py` for that table.
 
+### Link files
+
+The 15 link files all have the same shape: column 1 is the key of the subject, column 2 the key
+of the target, and the file is named `<subject etype>_<column 2>`; the property is
+`has_<column 2>` and the target class its range in the teleology. Two were mapped in Karma
+(`difficulty_level_required_equipment` from `data/cleaned/` and `lift_trailhead_at_top` from
+`data/linked/`): two PyTransforms (`iri` and `target_iri`), "uri of Class" on both, and Add
+Outgoing Link with the property; the original key columns have no type. The other 13 models are
+copies of the first one with the names replaced, written by
+
+```
+python "Phase 4 - Entity Definition/make_link_models.py"           # only models that are missing
+python "Phase 4 - Entity Definition/make_link_models.py" --force   # rewrite the generated ones
+```
+
+They are normal Karma models: worksheet history and R2RML, so a CSV imported in Karma with
+Apply R2RML Model shows the same graph as a hand-made one. The two models made in Karma are
+never overwritten. For all 15 files the links in `kg/` are exactly the (subject, target) pairs
+of the CSV rows, and the two made in Karma give the same triples as Publish → RDF.
+
 ## Build and check the KG
 
 From the repository root, in the project environment (README "Setup"; uses `rdflib`):
@@ -203,9 +223,11 @@ The check, on the merged KG, against the teleology:
   for a functional property; an etype table that gives a different number of entities than
   its CSV has rows (two identifiers that become the same IRI after the replacement, or an
   empty identifier), or entities without the prefix of the table;
-- **links to or from an entity without a type**: warnings while some tables have no output in
-  `kg/` yet (the script lists them), errors once every table is mapped, since the IRI is then
-  wrong or the entity is missing from its table.
+- **links to or from an entity that its etype table does not create**: every subject and object
+  of an object property must be an entity of its class in `kg/<etype>.ttl`. A type alone is not
+  enough, since a link file also types both ends of each link. An error when that etype table
+  is mapped (a wrong IRI on one side, or a row missing in the table), a warning, one per etype
+  table with the number of entities, while the table has no output in `kg/` yet.
 
 Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
 applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
@@ -220,4 +242,4 @@ applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 | `forecast_location` | Ayush | done |
 | `daily_observation` | Ayush | done |
 | `weather_forecast` | Ayush | done |
-| the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | |
+| the 4 link files of `data/cleaned/` (`difficulty_level_required_equipment`, `experience_level_suitable_difficulty_level`, `hiking_condition_recommended_equipment`, `transport_stop_transit_line`) and the 11 of `data/linked/` | Ayush | done (2 in Karma, 13 with `make_link_models.py`) |

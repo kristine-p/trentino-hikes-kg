@@ -1,0 +1,21 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:experience_level_beginner a thkg:ExperienceLevel ;
+    thkg:has_suitable_difficulty_level entity:difficulty_level_E,
+        entity:difficulty_level_T .
+
+entity:experience_level_experienced a thkg:ExperienceLevel ;
+    thkg:has_suitable_difficulty_level entity:difficulty_level_E,
+        entity:difficulty_level_EE,
+        entity:difficulty_level_EEA,
+        entity:difficulty_level_T .
+
+entity:difficulty_level_EE a thkg:DifficultyLevel .
+
+entity:difficulty_level_EEA a thkg:DifficultyLevel .
+
+entity:difficulty_level_E a thkg:DifficultyLevel .
+
+entity:difficulty_level_T a thkg:DifficultyLevel .
+

@@ -1,0 +1,367 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix km-dev: <http://isi.edu/integration/karma/dev#> .
+
+_:node1k9g4ajuix1 a km-dev:R2RMLMapping ;
+	km-dev:sourceName "trail_nearest_weather_station.csv" ;
+	km-dev:modelPublicationTime "1796911484882"^^xsd:long ;
+	km-dev:modelVersion "1.7" ;
+	km-dev:hasInputColumns "[[{\"columnName\":\"nearest_weather_station\"}],[{\"columnName\":\"osm_id\"}]]" ;
+	km-dev:hasOutputColumns "[[{\"columnName\":\"target_iri\"}],[{\"columnName\":\"iri\"}]]" ;
+	km-dev:hasModelLabel "trail_nearest_weather_station.csv" ;
+	km-dev:hasBaseURI "http://localhost:8080/source/" ;
+	km-dev:hasWorksheetHistory """[
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"osm_id\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#trail_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"osm_id\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"osm_id\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SubmitPythonTransformationCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"nearest_weather_station\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"newColumnName\",
+                \"type\": \"other\",
+                \"value\": \"target_iri\"
+            },
+            {
+                \"name\": \"transformationCode\",
+                \"type\": \"other\",
+                \"value\": \"import re\\nreturn \\\"http://knowdive.disi.unitn.it/entity#weather_station_\\\" + re.sub(r\\\"[^A-Za-z0-9_-]\\\", \\\"_\\\", getValue(\\\"nearest_weather_station\\\"))\"
+            },
+            {
+                \"name\": \"errorDefaultValue\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"isJSONOutput\",
+                \"type\": \"other\",
+                \"value\": \"false\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"nearest_weather_station\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"Transformation\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Trail\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#Trail1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#Trail\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#Trail1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:Trail1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"SetMetaPropertyCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"hNodeId\",
+                \"type\": \"hNodeId\",
+                \"value\": [{\"columnName\": \"target_iri\"}]
+            },
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"selectionName\",
+                \"type\": \"other\",
+                \"value\": \"DEFAULT_TEST\"
+            },
+            {
+                \"name\": \"metaPropertyName\",
+                \"type\": \"other\",
+                \"value\": \"isUriOfClass\"
+            },
+            {
+                \"name\": \"metaPropertyUri\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherStation\"
+            },
+            {
+                \"name\": \"metaPropertyId\",
+                \"type\": \"other\",
+                \"value\": \"http://knowdive.disi.unitn.it/etype#WeatherStation1\"
+            },
+            {
+                \"name\": \"SemanticTypesArray\",
+                \"type\": \"other\",
+                \"value\": [{
+                    \"DomainUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation\",
+                    \"DomainId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation1\",
+                    \"isPrimary\": true,
+                    \"isProvenance\": false,
+                    \"FullType\": \"http://isi.edu/integration/karma/dev#classLink\",
+                    \"DomainLabel\": \"thkg:WeatherStation1 (add)\"
+                }]
+            },
+            {
+                \"name\": \"trainAndShowUpdates\",
+                \"type\": \"other\",
+                \"value\": true
+            },
+            {
+                \"name\": \"rdfLiteralType\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"language\",
+                \"type\": \"other\",
+                \"value\": \"\"
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[{\\\"value\\\":[{\\\"columnName\\\":\\\"target_iri\\\"}]}]\"
+            }
+        ],
+        \"tags\": [\"SemanticType\"]
+    },
+    {
+        \"commandName\": \"AddLinkCommand\",
+        \"model\": \"new\",
+        \"inputParameters\": [
+            {
+                \"name\": \"worksheetId\",
+                \"type\": \"worksheetId\",
+                \"value\": \"W\"
+            },
+            {
+                \"name\": \"edge\",
+                \"type\": \"other\",
+                \"value\": {
+                    \"edgeTargetId\": \"http://knowdive.disi.unitn.it/etype#WeatherStation1\",
+                    \"edgeId\": \"http://knowdive.disi.unitn.it/etype#has_nearest_weather_station\",
+                    \"edgeTargetUri\": \"http://knowdive.disi.unitn.it/etype#WeatherStation\",
+                    \"edgeSourceId\": \"http://knowdive.disi.unitn.it/etype#Trail1\",
+                    \"edgeSourceUri\": \"http://knowdive.disi.unitn.it/etype#Trail\"
+                }
+            },
+            {
+                \"name\": \"inputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            },
+            {
+                \"name\": \"outputColumns\",
+                \"type\": \"hNodeIdList\",
+                \"value\": \"[]\"
+            }
+        ],
+        \"tags\": [\"Modeling\"]
+    }
+]""" .
+
+km-dev:TriplesMap_87219654-918b-50a3-9ce8-8bbe3e162eac a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_87219654-918b-50a3-9ce8-8bbe3e162eac .
+
+km-dev:TriplesMap_87219654-918b-50a3-9ce8-8bbe3e162eac km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix2 rr:tableName "trail_nearest_weather_station.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix2 .
+
+km-dev:TriplesMap_87219654-918b-50a3-9ce8-8bbe3e162eac rr:logicalTable _:node1k9g4ajuix2 ;
+	rr:subjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix3 .
+
+_:node1k9g4ajuix3 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#Trail1" ;
+	rr:class thkg:Trail ;
+	rr:template "{iri}" ;
+	a km-dev:steinerTreeRootNode .
+
+km-dev:PredicateObjectMap_7f13c439-eb6c-59d2-abcf-e36186eb5f34 rr:predicate thkg:has_nearest_weather_station .
+
+km-dev:RefObjectMap_30104294-5df8-5a00-aea2-982607ccde7f a rr:RefObjectMap , rr:ObjectMap ;
+	rr:parentTriplesMap km-dev:TriplesMap_45964bfe-a868-5a1e-b65f-be5f049b38de ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasObjectMap km-dev:RefObjectMap_30104294-5df8-5a00-aea2-982607ccde7f .
+
+km-dev:PredicateObjectMap_7f13c439-eb6c-59d2-abcf-e36186eb5f34 rr:objectMap km-dev:RefObjectMap_30104294-5df8-5a00-aea2-982607ccde7f .
+
+km-dev:TriplesMap_87219654-918b-50a3-9ce8-8bbe3e162eac rr:predicateObjectMap km-dev:PredicateObjectMap_7f13c439-eb6c-59d2-abcf-e36186eb5f34 .
+
+km-dev:PredicateObjectMap_7f13c439-eb6c-59d2-abcf-e36186eb5f34 a rr:PredicateObjectMap ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasPredicateObjectMap km-dev:PredicateObjectMap_7f13c439-eb6c-59d2-abcf-e36186eb5f34 .
+
+km-dev:TriplesMap_45964bfe-a868-5a1e-b65f-be5f049b38de a rr:TriplesMap .
+
+_:node1k9g4ajuix1 km-dev:hasTriplesMap km-dev:TriplesMap_45964bfe-a868-5a1e-b65f-be5f049b38de .
+
+km-dev:TriplesMap_45964bfe-a868-5a1e-b65f-be5f049b38de km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix4 rr:tableName "trail_nearest_weather_station.csv" ;
+	a rr:LogicalTable ;
+	km-dev:isPartOfMapping _:node1k9g4ajuix1 .
+
+_:node1k9g4ajuix1 km-dev:hasLogicalTable _:node1k9g4ajuix4 .
+
+km-dev:TriplesMap_45964bfe-a868-5a1e-b65f-be5f049b38de rr:logicalTable _:node1k9g4ajuix4 ;
+	rr:subjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix1 km-dev:hasSubjectMap _:node1k9g4ajuix5 .
+
+_:node1k9g4ajuix5 km-dev:isPartOfMapping _:node1k9g4ajuix1 ;
+	a rr:SubjectMap ;
+	km-dev:alignmentNodeId "http://knowdive.disi.unitn.it/etype#WeatherStation1" ;
+	rr:class thkg:WeatherStation ;
+	rr:template "{target_iri}" .

@@ -1,0 +1,3241 @@
+@prefix entity: <http://knowdive.disi.unitn.it/entity#> .
+@prefix thkg: <http://knowdive.disi.unitn.it/etype#> .
+
+entity:trailhead_TH-45_73267-10_93070 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1921 .
+
+entity:trailhead_TH-45_73891-10_95281 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1916,
+        entity:transport_stop_extra_urban_4196,
+        entity:transport_stop_extra_urban_4994,
+        entity:transport_stop_extra_urban_5088,
+        entity:transport_stop_extra_urban_5459 .
+
+entity:trailhead_TH-45_73895-11_06684 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4726,
+        entity:transport_stop_extra_urban_4786,
+        entity:transport_stop_extra_urban_5013 .
+
+entity:trailhead_TH-45_75313-11_01668 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4724 .
+
+entity:trailhead_TH-45_75557-11_01910 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4724 .
+
+entity:trailhead_TH-45_75577-11_11710 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2035 .
+
+entity:trailhead_TH-45_75578-11_14421 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2086,
+        entity:transport_stop_extra_urban_2087 .
+
+entity:trailhead_TH-45_75718-11_00727 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3869,
+        entity:transport_stop_extra_urban_4229,
+        entity:transport_stop_extra_urban_4730,
+        entity:transport_stop_extra_urban_4788 .
+
+entity:trailhead_TH-45_75781-11_14478 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2086,
+        entity:transport_stop_extra_urban_2087 .
+
+entity:trailhead_TH-45_77029-11_00124 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2007,
+        entity:transport_stop_extra_urban_2008,
+        entity:transport_stop_extra_urban_2009 .
+
+entity:trailhead_TH-45_77943-10_94347 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3497 .
+
+entity:trailhead_TH-45_78095-11_10442 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2031 .
+
+entity:trailhead_TH-45_78098-11_01587 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1905,
+        entity:transport_stop_extra_urban_1906,
+        entity:transport_stop_extra_urban_1907,
+        entity:transport_stop_extra_urban_4276,
+        entity:transport_stop_extra_urban_4277,
+        entity:transport_stop_extra_urban_4278 .
+
+entity:trailhead_TH-45_78248-11_12134 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2073,
+        entity:transport_stop_extra_urban_2074 .
+
+entity:trailhead_TH-45_79907-10_92025 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2786 .
+
+entity:trailhead_TH-45_79920-10_91389 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2786 .
+
+entity:trailhead_TH-45_81566-11_07839 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2028 .
+
+entity:trailhead_TH-45_81676-11_09478 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2062,
+        entity:transport_stop_extra_urban_2063,
+        entity:transport_stop_extra_urban_2766,
+        entity:transport_stop_extra_urban_5254 .
+
+entity:trailhead_TH-45_83533-11_08247 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1891,
+        entity:transport_stop_extra_urban_3382 .
+
+entity:trailhead_TH-45_84132-11_01194 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1898,
+        entity:transport_stop_extra_urban_1899,
+        entity:transport_stop_extra_urban_4268,
+        entity:transport_stop_extra_urban_4269,
+        entity:transport_stop_extra_urban_4270,
+        entity:transport_stop_urban_1298,
+        entity:transport_stop_urban_1299,
+        entity:transport_stop_urban_1300,
+        entity:transport_stop_urban_1301,
+        entity:transport_stop_urban_1302,
+        entity:transport_stop_urban_1303,
+        entity:transport_stop_urban_1304,
+        entity:transport_stop_urban_2849,
+        entity:transport_stop_urban_2850 .
+
+entity:trailhead_TH-45_84231-10_58430 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1728 .
+
+entity:trailhead_TH-45_84839-10_82236 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1702 .
+
+entity:trailhead_TH-45_85394-10_97961 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1135,
+        entity:transport_stop_extra_urban_1173,
+        entity:transport_stop_extra_urban_1174,
+        entity:transport_stop_extra_urban_3437,
+        entity:transport_stop_urban_2245,
+        entity:transport_stop_urban_2248,
+        entity:transport_stop_urban_2824,
+        entity:transport_stop_urban_3099,
+        entity:transport_stop_urban_3108 .
+
+entity:trailhead_TH-45_85652-11_08712 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1880,
+        entity:transport_stop_extra_urban_1881,
+        entity:transport_stop_extra_urban_1884,
+        entity:transport_stop_extra_urban_1885 .
+
+entity:trailhead_TH-45_85786-10_98051 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1174,
+        entity:transport_stop_urban_3099 .
+
+entity:trailhead_TH-45_86515-11_17634 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1983,
+        entity:transport_stop_extra_urban_1985,
+        entity:transport_stop_extra_urban_2784,
+        entity:transport_stop_extra_urban_2829 .
+
+entity:trailhead_TH-45_86584-10_80700 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1701,
+        entity:transport_stop_extra_urban_1703,
+        entity:transport_stop_extra_urban_1735,
+        entity:transport_stop_extra_urban_4418 .
+
+entity:trailhead_TH-45_86612-10_96389 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2105 .
+
+entity:trailhead_TH-45_86615-10_78892 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1704 .
+
+entity:trailhead_TH-45_86769-10_81194 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1701 .
+
+entity:trailhead_TH-45_86935-10_87636 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1141,
+        entity:transport_stop_extra_urban_2238 .
+
+entity:trailhead_TH-45_87168-10_77908 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1705,
+        entity:transport_stop_extra_urban_1734,
+        entity:transport_stop_extra_urban_3134 .
+
+entity:trailhead_TH-45_87870-10_88883 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1140,
+        entity:transport_stop_extra_urban_1171 .
+
+entity:trailhead_TH-45_87923-11_15180 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1978,
+        entity:transport_stop_extra_urban_1979,
+        entity:transport_stop_extra_urban_1980,
+        entity:transport_stop_extra_urban_1988,
+        entity:transport_stop_extra_urban_3401,
+        entity:transport_stop_extra_urban_4925,
+        entity:transport_stop_extra_urban_5847,
+        entity:transport_stop_extra_urban_5848 .
+
+entity:trailhead_TH-45_88085-10_75078 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1708,
+        entity:transport_stop_extra_urban_1731 .
+
+entity:trailhead_TH-45_88153-10_75175 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1708,
+        entity:transport_stop_extra_urban_1731 .
+
+entity:trailhead_TH-45_88457-11_13381 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1991,
+        entity:transport_stop_extra_urban_1992 .
+
+entity:trailhead_TH-45_88645-10_94588 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2100,
+        entity:transport_stop_extra_urban_2101 .
+
+entity:trailhead_TH-45_88665-10_73114 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1709 .
+
+entity:trailhead_TH-45_88701-10_83790 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2311 .
+
+entity:trailhead_TH-45_88722-11_15622 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1993,
+        entity:transport_stop_extra_urban_1998,
+        entity:transport_stop_extra_urban_5278 .
+
+entity:trailhead_TH-45_88881-10_73128 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1709,
+        entity:transport_stop_extra_urban_4030 .
+
+entity:trailhead_TH-45_88886-10_94900 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2099,
+        entity:transport_stop_extra_urban_2100,
+        entity:transport_stop_extra_urban_2101,
+        entity:transport_stop_extra_urban_5353 .
+
+entity:trailhead_TH-45_89044-11_15374 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1993,
+        entity:transport_stop_extra_urban_1998,
+        entity:transport_stop_extra_urban_5278 .
+
+entity:trailhead_TH-45_89436-10_67441 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1723,
+        entity:transport_stop_extra_urban_1736 .
+
+entity:trailhead_TH-45_89490-11_08581 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_2242 .
+
+entity:trailhead_TH-45_89608-10_83508 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5699 .
+
+entity:trailhead_TH-45_89612-10_94103 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4847 .
+
+entity:trailhead_TH-45_89638-10_71816 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1711,
+        entity:transport_stop_extra_urban_2287,
+        entity:transport_stop_extra_urban_3138,
+        entity:transport_stop_extra_urban_5916 .
+
+entity:trailhead_TH-45_89961-10_60326 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5275,
+        entity:transport_stop_extra_urban_6144 .
+
+entity:trailhead_TH-45_90181-10_99934 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_2267,
+        entity:transport_stop_urban_2660,
+        entity:transport_stop_urban_2662 .
+
+entity:trailhead_TH-45_90508-11_13336 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2356 .
+
+entity:trailhead_TH-45_91162-10_83812 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1526,
+        entity:transport_stop_extra_urban_1527,
+        entity:transport_stop_extra_urban_1545,
+        entity:transport_stop_extra_urban_2310,
+        entity:transport_stop_extra_urban_3161,
+        entity:transport_stop_extra_urban_6262,
+        entity:transport_stop_extra_urban_6404,
+        entity:transport_stop_extra_urban_6405 .
+
+entity:trailhead_TH-45_91268-10_73024 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1714,
+        entity:transport_stop_extra_urban_1715,
+        entity:transport_stop_extra_urban_2286,
+        entity:transport_stop_extra_urban_4376 .
+
+entity:trailhead_TH-45_91335-10_72642 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1714,
+        entity:transport_stop_extra_urban_1715,
+        entity:transport_stop_extra_urban_2286,
+        entity:transport_stop_extra_urban_4376 .
+
+entity:trailhead_TH-45_91393-10_85633 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1764,
+        entity:transport_stop_extra_urban_4060,
+        entity:transport_stop_extra_urban_5395 .
+
+entity:trailhead_TH-45_91605-11_17189 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1941,
+        entity:transport_stop_extra_urban_2825,
+        entity:transport_stop_extra_urban_4302 .
+
+entity:trailhead_TH-45_91730-10_84747 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1523,
+        entity:transport_stop_extra_urban_1546,
+        entity:transport_stop_extra_urban_6405 .
+
+entity:trailhead_TH-45_91752-11_16598 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1940,
+        entity:transport_stop_extra_urban_1941 .
+
+entity:trailhead_TH-45_92171-11_32441 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1850 .
+
+entity:trailhead_TH-45_92196-10_88402 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1758,
+        entity:transport_stop_extra_urban_4041,
+        entity:transport_stop_extra_urban_4069,
+        entity:transport_stop_extra_urban_4738 .
+
+entity:trailhead_TH-45_92685-10_89982 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1161,
+        entity:transport_stop_extra_urban_1162,
+        entity:transport_stop_extra_urban_1474 .
+
+entity:trailhead_TH-45_92726-10_89139 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1162,
+        entity:transport_stop_extra_urban_1474 .
+
+entity:trailhead_TH-45_92758-11_12150 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1934,
+        entity:transport_stop_extra_urban_4195 .
+
+entity:trailhead_TH-45_93128-10_89644 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1471 .
+
+entity:trailhead_TH-45_93429-11_22653 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1831,
+        entity:transport_stop_extra_urban_5010,
+        entity:transport_stop_extra_urban_5237 .
+
+entity:trailhead_TH-45_93943-11_11283 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1118,
+        entity:transport_stop_extra_urban_1119,
+        entity:transport_stop_extra_urban_1185,
+        entity:transport_stop_extra_urban_6129,
+        entity:transport_stop_urban_2909,
+        entity:transport_stop_urban_2911 .
+
+entity:trailhead_TH-45_94101-11_25115 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1838,
+        entity:transport_stop_extra_urban_2810 .
+
+entity:trailhead_TH-45_94101-11_27131 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1843,
+        entity:transport_stop_extra_urban_1845,
+        entity:transport_stop_extra_urban_5065,
+        entity:transport_stop_extra_urban_5090 .
+
+entity:trailhead_TH-45_94730-11_01447 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_2362,
+        entity:transport_stop_urban_2369 .
+
+entity:trailhead_TH-45_94798-11_20569 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1830 .
+
+entity:trailhead_TH-45_94986-11_20987 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1829,
+        entity:transport_stop_extra_urban_1830 .
+
+entity:trailhead_TH-45_95106-11_26220 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1840,
+        entity:transport_stop_extra_urban_1841 .
+
+entity:trailhead_TH-45_95262-11_10923 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2281,
+        entity:transport_stop_extra_urban_6128 .
+
+entity:trailhead_TH-45_96143-11_29741 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1848 .
+
+entity:trailhead_TH-45_96220-11_23597 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4857 .
+
+entity:trailhead_TH-45_96338-11_29782 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1848 .
+
+entity:trailhead_TH-45_96390-10_90764 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1467 .
+
+entity:trailhead_TH-45_96495-10_92575 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1757 .
+
+entity:trailhead_TH-45_96536-10_81142 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1517,
+        entity:transport_stop_extra_urban_1547 .
+
+entity:trailhead_TH-45_97069-11_22285 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1827 .
+
+entity:trailhead_TH-45_97471-10_82033 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6385,
+        entity:transport_stop_extra_urban_6386 .
+
+entity:trailhead_TH-45_97694-11_09156 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1777,
+        entity:transport_stop_extra_urban_5277,
+        entity:transport_stop_extra_urban_5824 .
+
+entity:trailhead_TH-45_97839-11_08901 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1777,
+        entity:transport_stop_extra_urban_5277,
+        entity:transport_stop_extra_urban_5824 .
+
+entity:trailhead_TH-45_97894-10_98114 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1749,
+        entity:transport_stop_extra_urban_1750,
+        entity:transport_stop_extra_urban_1752,
+        entity:transport_stop_extra_urban_2278,
+        entity:transport_stop_extra_urban_2800 .
+
+entity:trailhead_TH-45_98074-11_06447 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1787,
+        entity:transport_stop_extra_urban_1788,
+        entity:transport_stop_extra_urban_1789,
+        entity:transport_stop_extra_urban_1790,
+        entity:transport_stop_extra_urban_2353,
+        entity:transport_stop_extra_urban_2354,
+        entity:transport_stop_extra_urban_2355 .
+
+entity:trailhead_TH-45_98701-11_08443 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1793 .
+
+entity:trailhead_TH-45_98857-11_30095 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2214,
+        entity:transport_stop_extra_urban_2215,
+        entity:transport_stop_extra_urban_2216 .
+
+entity:trailhead_TH-45_98961-11_12270 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1115,
+        entity:transport_stop_extra_urban_6126 .
+
+entity:trailhead_TH-45_99067-11_31714 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2223,
+        entity:transport_stop_extra_urban_5903,
+        entity:transport_stop_extra_urban_956,
+        entity:transport_stop_extra_urban_957 .
+
+entity:trailhead_TH-45_99990-10_85865 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3172,
+        entity:transport_stop_extra_urban_5236 .
+
+entity:trailhead_TH-46_00335-11_19716 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1817 .
+
+entity:trailhead_TH-46_00376-11_19569 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1817,
+        entity:transport_stop_extra_urban_6293 .
+
+entity:trailhead_TH-46_00403-11_13039 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1114,
+        entity:transport_stop_extra_urban_1187,
+        entity:transport_stop_extra_urban_5483,
+        entity:transport_stop_extra_urban_5484,
+        entity:transport_stop_urban_119,
+        entity:transport_stop_urban_125,
+        entity:transport_stop_urban_128,
+        entity:transport_stop_urban_2815,
+        entity:transport_stop_urban_2950,
+        entity:transport_stop_urban_2951,
+        entity:transport_stop_urban_2952,
+        entity:transport_stop_urban_2953,
+        entity:transport_stop_urban_2954 .
+
+entity:trailhead_TH-46_00444-11_33544 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_941 .
+
+entity:trailhead_TH-46_00532-11_13389 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_119,
+        entity:transport_stop_urban_2949,
+        entity:transport_stop_urban_2950,
+        entity:transport_stop_urban_2951,
+        entity:transport_stop_urban_2952 .
+
+entity:trailhead_TH-46_00582-11_19222 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1817,
+        entity:transport_stop_extra_urban_6293 .
+
+entity:trailhead_TH-46_01120-11_30243 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3645,
+        entity:transport_stop_extra_urban_4388,
+        entity:transport_stop_extra_urban_5103,
+        entity:transport_stop_extra_urban_5332,
+        entity:transport_stop_extra_urban_6320,
+        entity:transport_stop_extra_urban_939 .
+
+entity:trailhead_TH-46_01199-10_88597 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1648 .
+
+entity:trailhead_TH-46_01351-11_08353 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1796,
+        entity:transport_stop_extra_urban_1798 .
+
+entity:trailhead_TH-46_01384-11_08598 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1798 .
+
+entity:trailhead_TH-46_01461-10_81091 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1567,
+        entity:transport_stop_extra_urban_1568,
+        entity:transport_stop_extra_urban_2273 .
+
+entity:trailhead_TH-46_01774-11_10601 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1782,
+        entity:transport_stop_extra_urban_1799,
+        entity:transport_stop_urban_203,
+        entity:transport_stop_urban_204,
+        entity:transport_stop_urban_205,
+        entity:transport_stop_urban_206,
+        entity:transport_stop_urban_207,
+        entity:transport_stop_urban_208,
+        entity:transport_stop_urban_211,
+        entity:transport_stop_urban_212,
+        entity:transport_stop_urban_2404 .
+
+entity:trailhead_TH-46_01781-10_94199 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1459 .
+
+entity:trailhead_TH-46_02067-11_04222 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5239,
+        entity:transport_stop_extra_urban_877 .
+
+entity:trailhead_TH-46_02870-10_83018 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1571,
+        entity:transport_stop_extra_urban_1572 .
+
+entity:trailhead_TH-46_02883-10_88314 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1643,
+        entity:transport_stop_extra_urban_1644,
+        entity:transport_stop_extra_urban_1646,
+        entity:transport_stop_extra_urban_1647 .
+
+entity:trailhead_TH-46_03282-10_94613 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1458 .
+
+entity:trailhead_TH-46_03455-10_72566 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2315,
+        entity:transport_stop_extra_urban_3213,
+        entity:transport_stop_extra_urban_5964,
+        entity:transport_stop_extra_urban_757 .
+
+entity:trailhead_TH-46_03505-10_72217 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5964,
+        entity:transport_stop_extra_urban_757 .
+
+entity:trailhead_TH-46_03656-10_89424 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1645 .
+
+entity:trailhead_TH-46_03761-11_10740 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_192,
+        entity:transport_stop_urban_193,
+        entity:transport_stop_urban_196,
+        entity:transport_stop_urban_197,
+        entity:transport_stop_urban_198,
+        entity:transport_stop_urban_199,
+        entity:transport_stop_urban_2437 .
+
+entity:trailhead_TH-46_04056-11_46467 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_947,
+        entity:transport_stop_extra_urban_948,
+        entity:transport_stop_extra_urban_949 .
+
+entity:trailhead_TH-46_04270-10_75009 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6090,
+        entity:transport_stop_extra_urban_746,
+        entity:transport_stop_extra_urban_752,
+        entity:transport_stop_extra_urban_852,
+        entity:transport_stop_extra_urban_853,
+        entity:transport_stop_extra_urban_856 .
+
+entity:trailhead_TH-46_04462-11_10549 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_198,
+        entity:transport_stop_urban_199,
+        entity:transport_stop_urban_3 .
+
+entity:trailhead_TH-46_04576-11_15128 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_376,
+        entity:transport_stop_urban_377,
+        entity:transport_stop_urban_473,
+        entity:transport_stop_urban_474,
+        entity:transport_stop_urban_69,
+        entity:transport_stop_urban_70,
+        entity:transport_stop_urban_71 .
+
+entity:trailhead_TH-46_04718-10_93832 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_740 .
+
+entity:trailhead_TH-46_04801-10_88852 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1649,
+        entity:transport_stop_extra_urban_1684 .
+
+entity:trailhead_TH-46_04938-11_21894 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1107,
+        entity:transport_stop_extra_urban_4541 .
+
+entity:trailhead_TH-46_05104-11_22343 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1107 .
+
+entity:trailhead_TH-46_05135-11_07360 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4020,
+        entity:transport_stop_extra_urban_4834,
+        entity:transport_stop_extra_urban_871,
+        entity:transport_stop_extra_urban_872 .
+
+entity:trailhead_TH-46_05218-10_85417 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1652,
+        entity:transport_stop_extra_urban_1653,
+        entity:transport_stop_extra_urban_1681,
+        entity:transport_stop_extra_urban_1682 .
+
+entity:trailhead_TH-46_05627-10_96697 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6081,
+        entity:transport_stop_extra_urban_737 .
+
+entity:trailhead_TH-46_05664-11_53457 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2212 .
+
+entity:trailhead_TH-46_05731-10_87236 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1655,
+        entity:transport_stop_extra_urban_1678,
+        entity:transport_stop_extra_urban_1680 .
+
+entity:trailhead_TH-46_05860-10_75128 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_891 .
+
+entity:trailhead_TH-46_05903-10_97722 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6083,
+        entity:transport_stop_extra_urban_6084,
+        entity:transport_stop_extra_urban_736 .
+
+entity:trailhead_TH-46_05999-10_94062 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_900 .
+
+entity:trailhead_TH-46_06107-10_75184 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_891 .
+
+entity:trailhead_TH-46_06368-10_94318 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_900 .
+
+entity:trailhead_TH-46_06491-11_09752 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2820,
+        entity:transport_stop_extra_urban_844,
+        entity:transport_stop_urban_2940 .
+
+entity:trailhead_TH-46_06659-10_89488 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1660,
+        entity:transport_stop_extra_urban_1661,
+        entity:transport_stop_extra_urban_1675,
+        entity:transport_stop_extra_urban_3192 .
+
+entity:trailhead_TH-46_06687-11_12105 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1,
+        entity:transport_stop_extra_urban_1190,
+        entity:transport_stop_extra_urban_1807,
+        entity:transport_stop_extra_urban_3967,
+        entity:transport_stop_extra_urban_532,
+        entity:transport_stop_extra_urban_537,
+        entity:transport_stop_extra_urban_6326,
+        entity:transport_stop_urban_165,
+        entity:transport_stop_urban_166,
+        entity:transport_stop_urban_2405,
+        entity:transport_stop_urban_2409,
+        entity:transport_stop_urban_2424,
+        entity:transport_stop_urban_2426,
+        entity:transport_stop_urban_2520,
+        entity:transport_stop_urban_3104,
+        entity:transport_stop_urban_404,
+        entity:transport_stop_urban_405,
+        entity:transport_stop_urban_406,
+        entity:transport_stop_urban_407,
+        entity:transport_stop_urban_410,
+        entity:transport_stop_urban_443,
+        entity:transport_stop_urban_444 .
+
+entity:trailhead_TH-46_06760-11_18465 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_2524,
+        entity:transport_stop_urban_2525,
+        entity:transport_stop_urban_2535,
+        entity:transport_stop_urban_3119,
+        entity:transport_stop_urban_3120,
+        entity:transport_stop_urban_3121 .
+
+entity:trailhead_TH-46_06789-11_25734 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4164,
+        entity:transport_stop_extra_urban_4495,
+        entity:transport_stop_extra_urban_677,
+        entity:transport_stop_extra_urban_678 .
+
+entity:trailhead_TH-46_06893-11_60708 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1277,
+        entity:transport_stop_extra_urban_5736,
+        entity:transport_stop_extra_urban_992,
+        entity:transport_stop_extra_urban_993,
+        entity:transport_stop_extra_urban_998 .
+
+entity:trailhead_TH-46_07007-10_89413 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1660,
+        entity:transport_stop_extra_urban_1662,
+        entity:transport_stop_extra_urban_3192 .
+
+entity:trailhead_TH-46_07008-11_58599 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_991 .
+
+entity:trailhead_TH-46_07021-11_05492 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2373,
+        entity:transport_stop_extra_urban_4957,
+        entity:transport_stop_urban_229,
+        entity:transport_stop_urban_235,
+        entity:transport_stop_urban_236,
+        entity:transport_stop_urban_237 .
+
+entity:trailhead_TH-46_07100-11_11281 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1,
+        entity:transport_stop_extra_urban_3967,
+        entity:transport_stop_extra_urban_6326,
+        entity:transport_stop_extra_urban_6327,
+        entity:transport_stop_extra_urban_723,
+        entity:transport_stop_urban_171,
+        entity:transport_stop_urban_172,
+        entity:transport_stop_urban_2409,
+        entity:transport_stop_urban_2424,
+        entity:transport_stop_urban_2426,
+        entity:transport_stop_urban_269,
+        entity:transport_stop_urban_2713,
+        entity:transport_stop_urban_2939,
+        entity:transport_stop_urban_2973,
+        entity:transport_stop_urban_3104,
+        entity:transport_stop_urban_3105,
+        entity:transport_stop_urban_3154,
+        entity:transport_stop_urban_329,
+        entity:transport_stop_urban_330,
+        entity:transport_stop_urban_431,
+        entity:transport_stop_urban_432,
+        entity:transport_stop_urban_433,
+        entity:transport_stop_urban_434 .
+
+entity:trailhead_TH-46_07108-11_05944 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2373,
+        entity:transport_stop_extra_urban_2374,
+        entity:transport_stop_extra_urban_4954,
+        entity:transport_stop_extra_urban_4955,
+        entity:transport_stop_extra_urban_4957,
+        entity:transport_stop_urban_113,
+        entity:transport_stop_urban_229,
+        entity:transport_stop_urban_234,
+        entity:transport_stop_urban_235,
+        entity:transport_stop_urban_236,
+        entity:transport_stop_urban_237,
+        entity:transport_stop_urban_2501 .
+
+entity:trailhead_TH-46_07114-11_59171 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_991 .
+
+entity:trailhead_TH-46_07168-11_18922 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_3120 .
+
+entity:trailhead_TH-46_07176-11_17676 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_2525,
+        entity:transport_stop_urban_2526,
+        entity:transport_stop_urban_2527,
+        entity:transport_stop_urban_2534,
+        entity:transport_stop_urban_2535,
+        entity:transport_stop_urban_3121 .
+
+entity:trailhead_TH-46_07199-11_06067 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2372,
+        entity:transport_stop_extra_urban_2373,
+        entity:transport_stop_extra_urban_2374,
+        entity:transport_stop_extra_urban_4954,
+        entity:transport_stop_extra_urban_4955,
+        entity:transport_stop_extra_urban_4957,
+        entity:transport_stop_urban_113,
+        entity:transport_stop_urban_229,
+        entity:transport_stop_urban_230,
+        entity:transport_stop_urban_231,
+        entity:transport_stop_urban_234,
+        entity:transport_stop_urban_235,
+        entity:transport_stop_urban_236,
+        entity:transport_stop_urban_237 .
+
+entity:trailhead_TH-46_07301-11_16251 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_161,
+        entity:transport_stop_urban_243,
+        entity:transport_stop_urban_244 .
+
+entity:trailhead_TH-46_07586-11_46661 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5248 .
+
+entity:trailhead_TH-46_07672-10_90865 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1663,
+        entity:transport_stop_extra_urban_1664,
+        entity:transport_stop_extra_urban_1674 .
+
+entity:trailhead_TH-46_07701-11_14202 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_21,
+        entity:transport_stop_urban_22,
+        entity:transport_stop_urban_23,
+        entity:transport_stop_urban_24,
+        entity:transport_stop_urban_25,
+        entity:transport_stop_urban_2505,
+        entity:transport_stop_urban_26,
+        entity:transport_stop_urban_27,
+        entity:transport_stop_urban_28,
+        entity:transport_stop_urban_29,
+        entity:transport_stop_urban_490,
+        entity:transport_stop_urban_491 .
+
+entity:trailhead_TH-46_07814-11_00107 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3079,
+        entity:transport_stop_extra_urban_3080,
+        entity:transport_stop_extra_urban_3944,
+        entity:transport_stop_extra_urban_3971,
+        entity:transport_stop_extra_urban_6229,
+        entity:transport_stop_extra_urban_729 .
+
+entity:trailhead_TH-46_07959-11_19428 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_580,
+        entity:transport_stop_extra_urban_610 .
+
+entity:trailhead_TH-46_08214-11_10198 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_724,
+        entity:transport_stop_urban_158,
+        entity:transport_stop_urban_255,
+        entity:transport_stop_urban_256,
+        entity:transport_stop_urban_2780,
+        entity:transport_stop_urban_2801,
+        entity:transport_stop_urban_3096 .
+
+entity:trailhead_TH-46_08411-11_15606 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_19,
+        entity:transport_stop_urban_20,
+        entity:transport_stop_urban_248,
+        entity:transport_stop_urban_249,
+        entity:transport_stop_urban_250,
+        entity:transport_stop_urban_251,
+        entity:transport_stop_urban_252,
+        entity:transport_stop_urban_253,
+        entity:transport_stop_urban_477 .
+
+entity:trailhead_TH-46_08608-11_15969 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_250,
+        entity:transport_stop_urban_251,
+        entity:transport_stop_urban_477,
+        entity:transport_stop_urban_478,
+        entity:transport_stop_urban_479 .
+
+entity:trailhead_TH-46_08889-11_16149 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_477 .
+
+entity:trailhead_TH-46_09165-11_18328 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2174,
+        entity:transport_stop_extra_urban_2193,
+        entity:transport_stop_extra_urban_5746,
+        entity:transport_stop_extra_urban_616 .
+
+entity:trailhead_TH-46_09605-11_12837 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_109,
+        entity:transport_stop_urban_110,
+        entity:transport_stop_urban_111,
+        entity:transport_stop_urban_112 .
+
+entity:trailhead_TH-46_09685-10_93694 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1665,
+        entity:transport_stop_extra_urban_1673 .
+
+entity:trailhead_TH-46_09867-11_05850 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4963,
+        entity:transport_stop_extra_urban_4964 .
+
+entity:trailhead_TH-46_09876-11_01899 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4791,
+        entity:transport_stop_extra_urban_831,
+        entity:transport_stop_extra_urban_832,
+        entity:transport_stop_extra_urban_833 .
+
+entity:trailhead_TH-46_10756-10_74061 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5131,
+        entity:transport_stop_extra_urban_770,
+        entity:transport_stop_extra_urban_819 .
+
+entity:trailhead_TH-46_10813-11_30258 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_691,
+        entity:transport_stop_extra_urban_693,
+        entity:transport_stop_extra_urban_703 .
+
+entity:trailhead_TH-46_10841-11_14275 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_151,
+        entity:transport_stop_urban_152,
+        entity:transport_stop_urban_153,
+        entity:transport_stop_urban_154,
+        entity:transport_stop_urban_155,
+        entity:transport_stop_urban_156,
+        entity:transport_stop_urban_157 .
+
+entity:trailhead_TH-46_11153-11_04536 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5808,
+        entity:transport_stop_extra_urban_837,
+        entity:transport_stop_extra_urban_838 .
+
+entity:trailhead_TH-46_11250-11_04688 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_838 .
+
+entity:trailhead_TH-46_11772-11_20745 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5734,
+        entity:transport_stop_extra_urban_636,
+        entity:transport_stop_extra_urban_637 .
+
+entity:trailhead_TH-46_12972-11_35238 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2811,
+        entity:transport_stop_extra_urban_4297,
+        entity:transport_stop_extra_urban_701,
+        entity:transport_stop_extra_urban_702 .
+
+entity:trailhead_TH-46_12982-10_75797 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5970,
+        entity:transport_stop_extra_urban_774,
+        entity:transport_stop_extra_urban_775 .
+
+entity:trailhead_TH-46_12984-10_76002 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5970,
+        entity:transport_stop_extra_urban_5971,
+        entity:transport_stop_extra_urban_774,
+        entity:transport_stop_extra_urban_775 .
+
+entity:trailhead_TH-46_13171-11_36236 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2807,
+        entity:transport_stop_extra_urban_2811 .
+
+entity:trailhead_TH-46_13368-10_96935 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1672 .
+
+entity:trailhead_TH-46_13458-11_24914 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1483,
+        entity:transport_stop_extra_urban_590 .
+
+entity:trailhead_TH-46_13727-10_97064 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1672,
+        entity:transport_stop_extra_urban_5551 .
+
+entity:trailhead_TH-46_13751-11_11774 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_224,
+        entity:transport_stop_urban_3024,
+        entity:transport_stop_urban_3110,
+        entity:transport_stop_urban_3112,
+        entity:transport_stop_urban_78,
+        entity:transport_stop_urban_79 .
+
+entity:trailhead_TH-46_13792-11_11877 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_224,
+        entity:transport_stop_urban_3110,
+        entity:transport_stop_urban_3112,
+        entity:transport_stop_urban_78 .
+
+entity:trailhead_TH-46_13824-11_12314 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_urban_224 .
+
+entity:trailhead_TH-46_13989-11_11207 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_131,
+        entity:transport_stop_extra_urban_2528,
+        entity:transport_stop_extra_urban_4,
+        entity:transport_stop_extra_urban_73,
+        entity:transport_stop_extra_urban_83,
+        entity:transport_stop_extra_urban_84,
+        entity:transport_stop_urban_3014,
+        entity:transport_stop_urban_3016,
+        entity:transport_stop_urban_3017,
+        entity:transport_stop_urban_3018,
+        entity:transport_stop_urban_3023,
+        entity:transport_stop_urban_3024,
+        entity:transport_stop_urban_3110,
+        entity:transport_stop_urban_3112,
+        entity:transport_stop_urban_3113,
+        entity:transport_stop_urban_3114,
+        entity:transport_stop_urban_3118,
+        entity:transport_stop_urban_77,
+        entity:transport_stop_urban_78,
+        entity:transport_stop_urban_79,
+        entity:transport_stop_urban_80 .
+
+entity:trailhead_TH-46_14218-10_96651 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1669,
+        entity:transport_stop_extra_urban_1670,
+        entity:transport_stop_extra_urban_1671,
+        entity:transport_stop_extra_urban_2293,
+        entity:transport_stop_extra_urban_2546,
+        entity:transport_stop_extra_urban_2547,
+        entity:transport_stop_extra_urban_5266 .
+
+entity:trailhead_TH-46_14337-11_19509 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_641,
+        entity:transport_stop_extra_urban_642,
+        entity:transport_stop_extra_urban_643 .
+
+entity:trailhead_TH-46_14368-11_79630 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5667 .
+
+entity:trailhead_TH-46_14394-11_78261 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1063,
+        entity:transport_stop_extra_urban_1085 .
+
+entity:trailhead_TH-46_14398-11_19357 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_641,
+        entity:transport_stop_extra_urban_642,
+        entity:transport_stop_extra_urban_643 .
+
+entity:trailhead_TH-46_14599-10_96787 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2546,
+        entity:transport_stop_extra_urban_2831 .
+
+entity:trailhead_TH-46_14760-11_75791 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1237,
+        entity:transport_stop_extra_urban_1238 .
+
+entity:trailhead_TH-46_14830-11_73507 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1221,
+        entity:transport_stop_extra_urban_1227,
+        entity:transport_stop_extra_urban_3916,
+        entity:transport_stop_extra_urban_3950,
+        entity:transport_stop_extra_urban_3951,
+        entity:transport_stop_extra_urban_4153 .
+
+entity:trailhead_TH-46_15078-11_79848 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1061,
+        entity:transport_stop_extra_urban_1062,
+        entity:transport_stop_extra_urban_1087,
+        entity:transport_stop_extra_urban_4850,
+        entity:transport_stop_extra_urban_6065 .
+
+entity:trailhead_TH-46_15223-10_76646 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_777,
+        entity:transport_stop_extra_urban_816 .
+
+entity:trailhead_TH-46_15278-11_81289 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1059,
+        entity:transport_stop_extra_urban_1089 .
+
+entity:trailhead_TH-46_15594-11_73316 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1093,
+        entity:transport_stop_extra_urban_1239,
+        entity:transport_stop_extra_urban_4449 .
+
+entity:trailhead_TH-46_15730-11_80675 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1060,
+        entity:transport_stop_extra_urban_1088,
+        entity:transport_stop_extra_urban_2229,
+        entity:transport_stop_extra_urban_5185 .
+
+entity:trailhead_TH-46_15912-11_29007 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_595,
+        entity:transport_stop_extra_urban_608 .
+
+entity:trailhead_TH-46_16072-11_30232 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2358,
+        entity:transport_stop_extra_urban_596,
+        entity:transport_stop_extra_urban_597,
+        entity:transport_stop_extra_urban_598,
+        entity:transport_stop_extra_urban_607,
+        entity:transport_stop_extra_urban_943 .
+
+entity:trailhead_TH-46_16073-11_18703 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_128,
+        entity:transport_stop_extra_urban_4021,
+        entity:transport_stop_extra_urban_97 .
+
+entity:trailhead_TH-46_16337-11_75191 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1233,
+        entity:transport_stop_extra_urban_1234,
+        entity:transport_stop_extra_urban_4010,
+        entity:transport_stop_extra_urban_5425 .
+
+entity:trailhead_TH-46_16497-11_74625 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1232,
+        entity:transport_stop_extra_urban_1233,
+        entity:transport_stop_extra_urban_4010,
+        entity:transport_stop_extra_urban_4432 .
+
+entity:trailhead_TH-46_17132-11_00050 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2542 .
+
+entity:trailhead_TH-46_17369-11_22342 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_100,
+        entity:transport_stop_extra_urban_101,
+        entity:transport_stop_extra_urban_127,
+        entity:transport_stop_extra_urban_2246,
+        entity:transport_stop_extra_urban_3002,
+        entity:transport_stop_extra_urban_99 .
+
+entity:trailhead_TH-46_17446-11_82553 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1056,
+        entity:transport_stop_extra_urban_1057,
+        entity:transport_stop_extra_urban_2227,
+        entity:transport_stop_extra_urban_2232,
+        entity:transport_stop_extra_urban_5133,
+        entity:transport_stop_extra_urban_6063 .
+
+entity:trailhead_TH-46_17617-11_22157 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_100,
+        entity:transport_stop_extra_urban_101,
+        entity:transport_stop_extra_urban_126,
+        entity:transport_stop_extra_urban_127,
+        entity:transport_stop_extra_urban_2246,
+        entity:transport_stop_extra_urban_3002,
+        entity:transport_stop_extra_urban_99 .
+
+entity:trailhead_TH-46_17710-11_83800 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2230,
+        entity:transport_stop_extra_urban_2231,
+        entity:transport_stop_extra_urban_2234,
+        entity:transport_stop_extra_urban_3776 .
+
+entity:trailhead_TH-46_18248-11_84138 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1191,
+        entity:transport_stop_extra_urban_1192,
+        entity:transport_stop_extra_urban_2234 .
+
+entity:trailhead_TH-46_18534-11_84732 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1192,
+        entity:transport_stop_extra_urban_4293 .
+
+entity:trailhead_TH-46_18648-10_77120 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5973,
+        entity:transport_stop_extra_urban_781 .
+
+entity:trailhead_TH-46_18708-11_07454 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2552 .
+
+entity:trailhead_TH-46_18765-11_83028 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1052,
+        entity:transport_stop_extra_urban_1053,
+        entity:transport_stop_extra_urban_1090,
+        entity:transport_stop_extra_urban_3786,
+        entity:transport_stop_extra_urban_6059 .
+
+entity:trailhead_TH-46_19067-11_94181 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1199 .
+
+entity:trailhead_TH-46_19259-11_90192 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1195,
+        entity:transport_stop_extra_urban_4716,
+        entity:transport_stop_extra_urban_5050 .
+
+entity:trailhead_TH-46_19285-11_90423 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1195,
+        entity:transport_stop_extra_urban_5050 .
+
+entity:trailhead_TH-46_19353-11_13284 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2578,
+        entity:transport_stop_extra_urban_2847,
+        entity:transport_stop_extra_urban_2941,
+        entity:transport_stop_extra_urban_4383,
+        entity:transport_stop_extra_urban_4973,
+        entity:transport_stop_extra_urban_5,
+        entity:transport_stop_extra_urban_5077 .
+
+entity:trailhead_TH-46_19684-11_67923 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1224,
+        entity:transport_stop_extra_urban_1225,
+        entity:transport_stop_extra_urban_1226,
+        entity:transport_stop_extra_urban_1240 .
+
+entity:trailhead_TH-46_19782-11_16844 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2758 .
+
+entity:trailhead_TH-46_19782-11_67028 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1226 .
+
+entity:trailhead_TH-46_20716-11_32694 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_542,
+        entity:transport_stop_extra_urban_606 .
+
+entity:trailhead_TH-46_21087-11_09093 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2511,
+        entity:transport_stop_extra_urban_2581,
+        entity:transport_stop_extra_urban_2660,
+        entity:transport_stop_extra_urban_3809,
+        entity:transport_stop_extra_urban_4032 .
+
+entity:trailhead_TH-46_21340-11_09044 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2511,
+        entity:transport_stop_extra_urban_2531,
+        entity:transport_stop_extra_urban_2581,
+        entity:transport_stop_extra_urban_4032,
+        entity:transport_stop_extra_urban_5727 .
+
+entity:trailhead_TH-46_21661-11_11843 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2512,
+        entity:transport_stop_extra_urban_2580,
+        entity:transport_stop_extra_urban_3805 .
+
+entity:trailhead_TH-46_21694-11_32725 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2801,
+        entity:transport_stop_extra_urban_538,
+        entity:transport_stop_extra_urban_539,
+        entity:transport_stop_extra_urban_540,
+        entity:transport_stop_extra_urban_541,
+        entity:transport_stop_extra_urban_543,
+        entity:transport_stop_extra_urban_6168 .
+
+entity:trailhead_TH-46_21743-11_15335 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2368 .
+
+entity:trailhead_TH-46_23068-10_82639 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_795,
+        entity:transport_stop_extra_urban_796,
+        entity:transport_stop_extra_urban_797,
+        entity:transport_stop_extra_urban_798 .
+
+entity:trailhead_TH-46_23085-10_82907 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_795,
+        entity:transport_stop_extra_urban_796,
+        entity:transport_stop_extra_urban_798 .
+
+entity:trailhead_TH-46_23137-11_29884 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_110 .
+
+entity:trailhead_TH-46_23740-11_03122 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2694,
+        entity:transport_stop_extra_urban_5472 .
+
+entity:trailhead_TH-46_24500-10_84292 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_801,
+        entity:transport_stop_extra_urban_803 .
+
+entity:trailhead_TH-46_24513-10_83499 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_801,
+        entity:transport_stop_extra_urban_803 .
+
+entity:trailhead_TH-46_24575-11_06788 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2639,
+        entity:transport_stop_extra_urban_2643,
+        entity:transport_stop_extra_urban_3813,
+        entity:transport_stop_extra_urban_4856 .
+
+entity:trailhead_TH-46_24766-11_02416 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2696,
+        entity:transport_stop_extra_urban_4232 .
+
+entity:trailhead_TH-46_24954-11_17123 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2517,
+        entity:transport_stop_extra_urban_2518,
+        entity:transport_stop_extra_urban_4926 .
+
+entity:trailhead_TH-46_24973-11_79770 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6056 .
+
+entity:trailhead_TH-46_25458-11_80037 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1049,
+        entity:transport_stop_extra_urban_1050,
+        entity:transport_stop_extra_urban_1091,
+        entity:transport_stop_extra_urban_1092,
+        entity:transport_stop_extra_urban_2819,
+        entity:transport_stop_extra_urban_6056 .
+
+entity:trailhead_TH-46_25826-10_58252 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2463,
+        entity:transport_stop_extra_urban_2464 .
+
+entity:trailhead_TH-46_25923-10_58448 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2463,
+        entity:transport_stop_extra_urban_2464 .
+
+entity:trailhead_TH-46_26071-10_60814 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2461 .
+
+entity:trailhead_TH-46_26274-11_33972 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_111,
+        entity:transport_stop_extra_urban_112,
+        entity:transport_stop_extra_urban_113,
+        entity:transport_stop_extra_urban_2814 .
+
+entity:trailhead_TH-46_26495-11_08666 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2645,
+        entity:transport_stop_extra_urban_2646 .
+
+entity:trailhead_TH-46_26875-11_34904 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_114 .
+
+entity:trailhead_TH-46_27549-11_04805 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2676,
+        entity:transport_stop_extra_urban_4806,
+        entity:transport_stop_extra_urban_4898,
+        entity:transport_stop_extra_urban_5615 .
+
+entity:trailhead_TH-46_27660-10_65989 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4403 .
+
+entity:trailhead_TH-46_28700-11_56120 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_22,
+        entity:transport_stop_extra_urban_5056 .
+
+entity:trailhead_TH-46_28894-11_53888 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5985 .
+
+entity:trailhead_TH-46_28954-11_79849 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1210 .
+
+entity:trailhead_TH-46_29581-11_77592 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1207 .
+
+entity:trailhead_TH-46_29634-10_86279 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2423 .
+
+entity:trailhead_TH-46_30016-10_70425 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2455 .
+
+entity:trailhead_TH-46_30241-10_80885 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2467,
+        entity:transport_stop_extra_urban_2468,
+        entity:transport_stop_extra_urban_2469,
+        entity:transport_stop_extra_urban_2470,
+        entity:transport_stop_extra_urban_5624 .
+
+entity:trailhead_TH-46_30752-11_11899 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2744,
+        entity:transport_stop_extra_urban_4200,
+        entity:transport_stop_extra_urban_4678,
+        entity:transport_stop_extra_urban_5119,
+        entity:transport_stop_extra_urban_5760,
+        entity:transport_stop_extra_urban_5766 .
+
+entity:trailhead_TH-46_30963-11_74830 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_1205,
+        entity:transport_stop_extra_urban_2785 .
+
+entity:trailhead_TH-46_31015-11_02275 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2679,
+        entity:transport_stop_extra_urban_6394 .
+
+entity:trailhead_TH-46_31026-11_59543 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_24,
+        entity:transport_stop_extra_urban_3038,
+        entity:transport_stop_extra_urban_3965,
+        entity:transport_stop_extra_urban_5943,
+        entity:transport_stop_extra_urban_6341 .
+
+entity:trailhead_TH-46_31186-10_74149 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2452,
+        entity:transport_stop_extra_urban_5146 .
+
+entity:trailhead_TH-46_31238-11_60237 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_25,
+        entity:transport_stop_extra_urban_3038,
+        entity:transport_stop_extra_urban_3965,
+        entity:transport_stop_extra_urban_6341 .
+
+entity:trailhead_TH-46_31792-11_59979 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_26,
+        entity:transport_stop_extra_urban_5944,
+        entity:transport_stop_extra_urban_5945 .
+
+entity:trailhead_TH-46_32046-11_10190 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_5182 .
+
+entity:trailhead_TH-46_32089-11_06714 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2588,
+        entity:transport_stop_extra_urban_2746,
+        entity:transport_stop_extra_urban_3490,
+        entity:transport_stop_extra_urban_4844 .
+
+entity:trailhead_TH-46_32225-11_59622 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4862,
+        entity:transport_stop_extra_urban_5945 .
+
+entity:trailhead_TH-46_32464-10_88221 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_6383 .
+
+entity:trailhead_TH-46_33569-10_88603 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2415,
+        entity:transport_stop_extra_urban_2602 .
+
+entity:trailhead_TH-46_33886-11_06293 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2589,
+        entity:transport_stop_extra_urban_2684 .
+
+entity:trailhead_TH-46_34112-11_05358 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2570,
+        entity:transport_stop_extra_urban_2590,
+        entity:transport_stop_extra_urban_5491 .
+
+entity:trailhead_TH-46_34232-11_12710 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4199 .
+
+entity:trailhead_TH-46_34513-11_13203 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4199 .
+
+entity:trailhead_TH-46_34618-10_70163 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2477,
+        entity:transport_stop_extra_urban_5080 .
+
+entity:trailhead_TH-46_34743-10_88297 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2437 .
+
+entity:trailhead_TH-46_34877-11_08881 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2685,
+        entity:transport_stop_extra_urban_5064 .
+
+entity:trailhead_TH-46_34932-11_62778 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_29,
+        entity:transport_stop_extra_urban_5948 .
+
+entity:trailhead_TH-46_35178-10_69315 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2478,
+        entity:transport_stop_extra_urban_4220 .
+
+entity:trailhead_TH-46_35204-10_91204 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2385,
+        entity:transport_stop_extra_urban_2411,
+        entity:transport_stop_extra_urban_2600,
+        entity:transport_stop_extra_urban_3779,
+        entity:transport_stop_extra_urban_4720,
+        entity:transport_stop_extra_urban_5059,
+        entity:transport_stop_extra_urban_5586 .
+
+entity:trailhead_TH-46_35373-10_68841 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2478,
+        entity:transport_stop_extra_urban_4220 .
+
+entity:trailhead_TH-46_36116-10_92596 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2599,
+        entity:transport_stop_extra_urban_2780 .
+
+entity:trailhead_TH-46_36145-10_67135 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2481 .
+
+entity:trailhead_TH-46_36348-10_67412 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2481 .
+
+entity:trailhead_TH-46_36471-11_07269 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2702 .
+
+entity:trailhead_TH-46_37215-11_65439 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_31,
+        entity:transport_stop_extra_urban_32,
+        entity:transport_stop_extra_urban_5951,
+        entity:transport_stop_extra_urban_5952 .
+
+entity:trailhead_TH-46_37259-10_87857 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2389,
+        entity:transport_stop_extra_urban_2390 .
+
+entity:trailhead_TH-46_37475-11_75199 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_711 .
+
+entity:trailhead_TH-46_37704-11_10568 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2705,
+        entity:transport_stop_extra_urban_2706 .
+
+entity:trailhead_TH-46_37834-11_79413 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_713,
+        entity:transport_stop_extra_urban_714 .
+
+entity:trailhead_TH-46_39139-11_66869 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_35,
+        entity:transport_stop_extra_urban_5955 .
+
+entity:trailhead_TH-46_39368-11_66699 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_35,
+        entity:transport_stop_extra_urban_36,
+        entity:transport_stop_extra_urban_5955 .
+
+entity:trailhead_TH-46_39543-11_14560 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2728 .
+
+entity:trailhead_TH-46_39801-11_66386 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_36 .
+
+entity:trailhead_TH-46_39837-11_66715 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_36 .
+
+entity:trailhead_TH-46_40001-11_00408 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2731,
+        entity:transport_stop_extra_urban_2732 .
+
+entity:trailhead_TH-46_40161-10_84409 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2395 .
+
+entity:trailhead_TH-46_40727-10_83575 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2397,
+        entity:transport_stop_extra_urban_2398,
+        entity:transport_stop_extra_urban_3910 .
+
+entity:trailhead_TH-46_40771-10_80892 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2402,
+        entity:transport_stop_extra_urban_2403,
+        entity:transport_stop_extra_urban_2405,
+        entity:transport_stop_extra_urban_2407,
+        entity:transport_stop_extra_urban_2408,
+        entity:transport_stop_extra_urban_2409,
+        entity:transport_stop_extra_urban_3911 .
+
+entity:trailhead_TH-46_41677-11_20736 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2722,
+        entity:transport_stop_extra_urban_2723 .
+
+entity:trailhead_TH-46_42034-11_67333 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_37,
+        entity:transport_stop_extra_urban_4417,
+        entity:transport_stop_extra_urban_5934,
+        entity:transport_stop_extra_urban_5936 .
+
+entity:trailhead_TH-46_42054-11_68153 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3057,
+        entity:transport_stop_extra_urban_37,
+        entity:transport_stop_extra_urban_38,
+        entity:transport_stop_extra_urban_4312,
+        entity:transport_stop_extra_urban_4417,
+        entity:transport_stop_extra_urban_5934,
+        entity:transport_stop_extra_urban_5935,
+        entity:transport_stop_extra_urban_5936,
+        entity:transport_stop_extra_urban_5956 .
+
+entity:trailhead_TH-46_42255-11_15759 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4213,
+        entity:transport_stop_extra_urban_5756 .
+
+entity:trailhead_TH-46_42329-11_17713 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2718,
+        entity:transport_stop_extra_urban_6209 .
+
+entity:trailhead_TH-46_42748-11_68292 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_3057,
+        entity:transport_stop_extra_urban_39,
+        entity:transport_stop_extra_urban_68 .
+
+entity:trailhead_TH-46_42999-11_68578 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2616,
+        entity:transport_stop_extra_urban_39,
+        entity:transport_stop_extra_urban_5987,
+        entity:transport_stop_extra_urban_68 .
+
+entity:trailhead_TH-46_43629-11_14752 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2712,
+        entity:transport_stop_extra_urban_4686 .
+
+entity:trailhead_TH-46_43724-11_69153 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_40,
+        entity:transport_stop_extra_urban_4437,
+        entity:transport_stop_extra_urban_5957,
+        entity:transport_stop_extra_urban_5958 .
+
+entity:trailhead_TH-46_43942-11_13647 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2673,
+        entity:transport_stop_extra_urban_2674,
+        entity:transport_stop_extra_urban_2675,
+        entity:transport_stop_extra_urban_4384,
+        entity:transport_stop_extra_urban_4459,
+        entity:transport_stop_extra_urban_5113 .
+
+entity:trailhead_TH-46_43963-11_03175 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2631,
+        entity:transport_stop_extra_urban_2632 .
+
+entity:trailhead_TH-46_43976-11_13465 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2673,
+        entity:transport_stop_extra_urban_2674,
+        entity:transport_stop_extra_urban_4384,
+        entity:transport_stop_extra_urban_4459,
+        entity:transport_stop_extra_urban_5113 .
+
+entity:trailhead_TH-46_44386-11_14129 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_4459 .
+
+entity:trailhead_TH-46_45126-11_00696 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2634,
+        entity:transport_stop_extra_urban_2635,
+        entity:transport_stop_extra_urban_2636 .
+
+entity:trailhead_TH-46_45475-11_01249 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_2637 .
+
+entity:trailhead_TH-46_45723-11_78782 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_53,
+        entity:transport_stop_extra_urban_54,
+        entity:transport_stop_extra_urban_59,
+        entity:transport_stop_extra_urban_60 .
+
+entity:trailhead_TH-46_45726-11_70051 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_42,
+        entity:transport_stop_extra_urban_5960 .
+
+entity:trailhead_TH-46_46188-11_78300 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_52,
+        entity:transport_stop_extra_urban_53,
+        entity:transport_stop_extra_urban_5963,
+        entity:transport_stop_extra_urban_61 .
+
+entity:trailhead_TH-46_46812-11_73101 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_44,
+        entity:transport_stop_extra_urban_67 .
+
+entity:trailhead_TH-46_47003-11_72834 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_44,
+        entity:transport_stop_extra_urban_67 .
+
+entity:trailhead_TH-46_47628-11_77104 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_48,
+        entity:transport_stop_extra_urban_49,
+        entity:transport_stop_extra_urban_5805,
+        entity:transport_stop_extra_urban_63 .
+
+entity:trailhead_TH-46_47782-11_76427 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_46,
+        entity:transport_stop_extra_urban_47,
+        entity:transport_stop_extra_urban_64,
+        entity:transport_stop_extra_urban_65 .
+
+entity:trailhead_TH-46_47808-11_74078 a thkg:Trailhead ;
+    thkg:has_nearby_transport_stop entity:transport_stop_extra_urban_45,
+        entity:transport_stop_extra_urban_5150,
+        entity:transport_stop_extra_urban_66 .
+
+entity:transport_stop_extra_urban_1049 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1050 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1052 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1053 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1056 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1057 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1059 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1060 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1061 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1062 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1063 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1085 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1087 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1088 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1089 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1090 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1091 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1092 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1093 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_110 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_111 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1114 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1115 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1118 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1119 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_112 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_113 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1135 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_114 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1140 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1141 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1161 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1171 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1173 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1185 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1187 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1190 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1191 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1199 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1205 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1207 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1210 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1221 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1224 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1225 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1227 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1232 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1234 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1237 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1238 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1239 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1240 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_126 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1277 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_128 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_131 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1458 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1459 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1467 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1471 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1483 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1517 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1523 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1526 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1527 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1545 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1546 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1547 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1567 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1568 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1571 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1572 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1643 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1644 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1645 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1646 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1647 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1648 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1649 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1652 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1653 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1655 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1661 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1662 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1663 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1664 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1665 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1669 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1670 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1671 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1673 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1674 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1675 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1678 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1680 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1681 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1682 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1684 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1702 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1703 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1704 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1705 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1711 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1723 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1728 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1734 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1735 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1736 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1749 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1750 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1752 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1757 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1758 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1764 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1782 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1787 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1788 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1789 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1790 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1793 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1796 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1799 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1807 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1827 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1829 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1831 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1838 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1840 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1841 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1843 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1845 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1850 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1880 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1881 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1884 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1885 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1891 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1898 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1899 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1905 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1906 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1907 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1916 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1921 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1934 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1940 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1978 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1979 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1980 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1983 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1985 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1988 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1991 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1992 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2007 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2008 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2009 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2028 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2031 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2035 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2062 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2063 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2073 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2074 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2099 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2105 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2174 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2193 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_22 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2212 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2214 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2215 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2216 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2223 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2227 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2229 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2230 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2231 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2232 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2238 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2273 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2278 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2281 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2287 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2293 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2310 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2311 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2315 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2353 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2354 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2355 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2356 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2358 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2368 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2372 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2385 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2389 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2390 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2395 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2397 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2398 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_24 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2402 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2403 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2405 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2407 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2408 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2409 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2411 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2415 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2423 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2437 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2452 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2455 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2461 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2467 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2468 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2469 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2470 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2477 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_25 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2512 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2517 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2518 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2528 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2531 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2542 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2547 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2552 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2570 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2578 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2580 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2588 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2589 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2590 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2599 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_26 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2600 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2602 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2616 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2631 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2632 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2634 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2635 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2636 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2637 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2639 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2643 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2645 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2646 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2660 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2675 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2676 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2679 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2684 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2685 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2694 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2696 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2702 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2705 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2706 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2712 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2718 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2722 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2723 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2728 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2731 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2732 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2744 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2746 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2758 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2766 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2780 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2784 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2785 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2800 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2801 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2807 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2810 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2814 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2819 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2820 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2825 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2829 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2831 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2847 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_29 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2941 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3079 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3080 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_31 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3134 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3138 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3161 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3172 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_32 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3213 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3382 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3401 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3437 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3490 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3497 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3645 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3776 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3779 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3786 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_38 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3805 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3809 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3813 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3869 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3910 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3911 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3916 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3944 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3950 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3951 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3971 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_40 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4020 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4021 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4030 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4041 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4060 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4069 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4153 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4164 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4195 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4196 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_42 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4200 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4213 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4229 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4232 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4268 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4269 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4270 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4276 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4277 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4278 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4293 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4297 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4302 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4312 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4383 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4388 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4403 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4418 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4432 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4437 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4449 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4495 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_45 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4541 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_46 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4678 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4686 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_47 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4716 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4720 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4726 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4730 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4738 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4786 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4788 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4791 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_48 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4806 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4834 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4844 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4847 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4850 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4856 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4857 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4862 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4898 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_49 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4925 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4926 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4963 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4964 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4973 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4994 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5010 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5013 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5056 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5059 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5064 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5065 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5077 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5080 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5088 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5090 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5103 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5119 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5131 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5133 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5146 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5150 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5182 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5185 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_52 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5236 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5237 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5239 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5248 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5254 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5266 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5275 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_532 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5332 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5353 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_537 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_538 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_539 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5395 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_54 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_540 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_541 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_542 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5425 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_543 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5459 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5472 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5483 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5484 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5491 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5551 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5586 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5615 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5624 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5667 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5699 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5727 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5734 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5736 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5746 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5756 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5760 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5766 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_580 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5805 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5808 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5847 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5848 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_59 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_590 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5903 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5916 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5935 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5943 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5944 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5948 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_595 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5951 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5952 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5956 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5957 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5958 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_596 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5960 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5963 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_597 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5971 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5973 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_598 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5985 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5987 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_60 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6059 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_606 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6063 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6065 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_607 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_608 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6081 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6083 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6084 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6090 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_61 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_610 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6126 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6128 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6129 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6144 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_616 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6168 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6209 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6229 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6262 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_63 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6320 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6327 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_636 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_637 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6383 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6385 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6386 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6394 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_64 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6404 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_65 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_66 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_677 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_678 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_691 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_693 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_701 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_702 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_703 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_711 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_713 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_714 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_723 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_724 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_729 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_73 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_736 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_737 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_740 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_746 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_752 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_770 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_777 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_781 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_797 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_816 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_819 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_83 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_831 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_832 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_833 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_837 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_84 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_844 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_852 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_853 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_856 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_871 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_872 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_877 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_939 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_941 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_943 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_947 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_948 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_949 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_956 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_957 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_97 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_992 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_993 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_998 a thkg:TransportStop .
+
+entity:transport_stop_urban_109 a thkg:TransportStop .
+
+entity:transport_stop_urban_110 a thkg:TransportStop .
+
+entity:transport_stop_urban_111 a thkg:TransportStop .
+
+entity:transport_stop_urban_112 a thkg:TransportStop .
+
+entity:transport_stop_urban_125 a thkg:TransportStop .
+
+entity:transport_stop_urban_128 a thkg:TransportStop .
+
+entity:transport_stop_urban_1298 a thkg:TransportStop .
+
+entity:transport_stop_urban_1299 a thkg:TransportStop .
+
+entity:transport_stop_urban_1300 a thkg:TransportStop .
+
+entity:transport_stop_urban_1301 a thkg:TransportStop .
+
+entity:transport_stop_urban_1302 a thkg:TransportStop .
+
+entity:transport_stop_urban_1303 a thkg:TransportStop .
+
+entity:transport_stop_urban_1304 a thkg:TransportStop .
+
+entity:transport_stop_urban_151 a thkg:TransportStop .
+
+entity:transport_stop_urban_152 a thkg:TransportStop .
+
+entity:transport_stop_urban_153 a thkg:TransportStop .
+
+entity:transport_stop_urban_154 a thkg:TransportStop .
+
+entity:transport_stop_urban_155 a thkg:TransportStop .
+
+entity:transport_stop_urban_156 a thkg:TransportStop .
+
+entity:transport_stop_urban_157 a thkg:TransportStop .
+
+entity:transport_stop_urban_158 a thkg:TransportStop .
+
+entity:transport_stop_urban_161 a thkg:TransportStop .
+
+entity:transport_stop_urban_165 a thkg:TransportStop .
+
+entity:transport_stop_urban_166 a thkg:TransportStop .
+
+entity:transport_stop_urban_171 a thkg:TransportStop .
+
+entity:transport_stop_urban_172 a thkg:TransportStop .
+
+entity:transport_stop_urban_19 a thkg:TransportStop .
+
+entity:transport_stop_urban_192 a thkg:TransportStop .
+
+entity:transport_stop_urban_193 a thkg:TransportStop .
+
+entity:transport_stop_urban_196 a thkg:TransportStop .
+
+entity:transport_stop_urban_197 a thkg:TransportStop .
+
+entity:transport_stop_urban_20 a thkg:TransportStop .
+
+entity:transport_stop_urban_203 a thkg:TransportStop .
+
+entity:transport_stop_urban_204 a thkg:TransportStop .
+
+entity:transport_stop_urban_205 a thkg:TransportStop .
+
+entity:transport_stop_urban_206 a thkg:TransportStop .
+
+entity:transport_stop_urban_207 a thkg:TransportStop .
+
+entity:transport_stop_urban_208 a thkg:TransportStop .
+
+entity:transport_stop_urban_21 a thkg:TransportStop .
+
+entity:transport_stop_urban_211 a thkg:TransportStop .
+
+entity:transport_stop_urban_212 a thkg:TransportStop .
+
+entity:transport_stop_urban_22 a thkg:TransportStop .
+
+entity:transport_stop_urban_2242 a thkg:TransportStop .
+
+entity:transport_stop_urban_2245 a thkg:TransportStop .
+
+entity:transport_stop_urban_2248 a thkg:TransportStop .
+
+entity:transport_stop_urban_2267 a thkg:TransportStop .
+
+entity:transport_stop_urban_23 a thkg:TransportStop .
+
+entity:transport_stop_urban_230 a thkg:TransportStop .
+
+entity:transport_stop_urban_231 a thkg:TransportStop .
+
+entity:transport_stop_urban_2362 a thkg:TransportStop .
+
+entity:transport_stop_urban_2369 a thkg:TransportStop .
+
+entity:transport_stop_urban_24 a thkg:TransportStop .
+
+entity:transport_stop_urban_2404 a thkg:TransportStop .
+
+entity:transport_stop_urban_2405 a thkg:TransportStop .
+
+entity:transport_stop_urban_243 a thkg:TransportStop .
+
+entity:transport_stop_urban_2437 a thkg:TransportStop .
+
+entity:transport_stop_urban_244 a thkg:TransportStop .
+
+entity:transport_stop_urban_248 a thkg:TransportStop .
+
+entity:transport_stop_urban_249 a thkg:TransportStop .
+
+entity:transport_stop_urban_25 a thkg:TransportStop .
+
+entity:transport_stop_urban_2501 a thkg:TransportStop .
+
+entity:transport_stop_urban_2505 a thkg:TransportStop .
+
+entity:transport_stop_urban_252 a thkg:TransportStop .
+
+entity:transport_stop_urban_2520 a thkg:TransportStop .
+
+entity:transport_stop_urban_2524 a thkg:TransportStop .
+
+entity:transport_stop_urban_2526 a thkg:TransportStop .
+
+entity:transport_stop_urban_2527 a thkg:TransportStop .
+
+entity:transport_stop_urban_253 a thkg:TransportStop .
+
+entity:transport_stop_urban_2534 a thkg:TransportStop .
+
+entity:transport_stop_urban_255 a thkg:TransportStop .
+
+entity:transport_stop_urban_256 a thkg:TransportStop .
+
+entity:transport_stop_urban_26 a thkg:TransportStop .
+
+entity:transport_stop_urban_2660 a thkg:TransportStop .
+
+entity:transport_stop_urban_2662 a thkg:TransportStop .
+
+entity:transport_stop_urban_269 a thkg:TransportStop .
+
+entity:transport_stop_urban_27 a thkg:TransportStop .
+
+entity:transport_stop_urban_2713 a thkg:TransportStop .
+
+entity:transport_stop_urban_2780 a thkg:TransportStop .
+
+entity:transport_stop_urban_28 a thkg:TransportStop .
+
+entity:transport_stop_urban_2801 a thkg:TransportStop .
+
+entity:transport_stop_urban_2815 a thkg:TransportStop .
+
+entity:transport_stop_urban_2824 a thkg:TransportStop .
+
+entity:transport_stop_urban_2849 a thkg:TransportStop .
+
+entity:transport_stop_urban_2850 a thkg:TransportStop .
+
+entity:transport_stop_urban_29 a thkg:TransportStop .
+
+entity:transport_stop_urban_2909 a thkg:TransportStop .
+
+entity:transport_stop_urban_2911 a thkg:TransportStop .
+
+entity:transport_stop_urban_2939 a thkg:TransportStop .
+
+entity:transport_stop_urban_2940 a thkg:TransportStop .
+
+entity:transport_stop_urban_2949 a thkg:TransportStop .
+
+entity:transport_stop_urban_2953 a thkg:TransportStop .
+
+entity:transport_stop_urban_2954 a thkg:TransportStop .
+
+entity:transport_stop_urban_2973 a thkg:TransportStop .
+
+entity:transport_stop_urban_3 a thkg:TransportStop .
+
+entity:transport_stop_urban_3014 a thkg:TransportStop .
+
+entity:transport_stop_urban_3016 a thkg:TransportStop .
+
+entity:transport_stop_urban_3017 a thkg:TransportStop .
+
+entity:transport_stop_urban_3018 a thkg:TransportStop .
+
+entity:transport_stop_urban_3023 a thkg:TransportStop .
+
+entity:transport_stop_urban_3096 a thkg:TransportStop .
+
+entity:transport_stop_urban_3105 a thkg:TransportStop .
+
+entity:transport_stop_urban_3108 a thkg:TransportStop .
+
+entity:transport_stop_urban_3113 a thkg:TransportStop .
+
+entity:transport_stop_urban_3114 a thkg:TransportStop .
+
+entity:transport_stop_urban_3118 a thkg:TransportStop .
+
+entity:transport_stop_urban_3119 a thkg:TransportStop .
+
+entity:transport_stop_urban_3154 a thkg:TransportStop .
+
+entity:transport_stop_urban_329 a thkg:TransportStop .
+
+entity:transport_stop_urban_330 a thkg:TransportStop .
+
+entity:transport_stop_urban_376 a thkg:TransportStop .
+
+entity:transport_stop_urban_377 a thkg:TransportStop .
+
+entity:transport_stop_urban_404 a thkg:TransportStop .
+
+entity:transport_stop_urban_405 a thkg:TransportStop .
+
+entity:transport_stop_urban_406 a thkg:TransportStop .
+
+entity:transport_stop_urban_407 a thkg:TransportStop .
+
+entity:transport_stop_urban_410 a thkg:TransportStop .
+
+entity:transport_stop_urban_431 a thkg:TransportStop .
+
+entity:transport_stop_urban_432 a thkg:TransportStop .
+
+entity:transport_stop_urban_433 a thkg:TransportStop .
+
+entity:transport_stop_urban_434 a thkg:TransportStop .
+
+entity:transport_stop_urban_443 a thkg:TransportStop .
+
+entity:transport_stop_urban_444 a thkg:TransportStop .
+
+entity:transport_stop_urban_473 a thkg:TransportStop .
+
+entity:transport_stop_urban_474 a thkg:TransportStop .
+
+entity:transport_stop_urban_478 a thkg:TransportStop .
+
+entity:transport_stop_urban_479 a thkg:TransportStop .
+
+entity:transport_stop_urban_490 a thkg:TransportStop .
+
+entity:transport_stop_urban_491 a thkg:TransportStop .
+
+entity:transport_stop_urban_69 a thkg:TransportStop .
+
+entity:transport_stop_urban_70 a thkg:TransportStop .
+
+entity:transport_stop_urban_71 a thkg:TransportStop .
+
+entity:transport_stop_urban_77 a thkg:TransportStop .
+
+entity:transport_stop_urban_80 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_100 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_101 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1107 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1162 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1174 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1192 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1195 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1226 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1233 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_127 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1474 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1660 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1672 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1701 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1708 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1709 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1714 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1715 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1731 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1777 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1798 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1830 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1848 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1941 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1993 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1998 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2086 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2087 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2100 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2101 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2234 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2246 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2286 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2374 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2463 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2464 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2478 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2481 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2511 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2546 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2581 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2673 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2674 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2786 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2811 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3002 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3038 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3057 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3192 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_35 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_37 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_39 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3965 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_3967 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4010 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4032 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4199 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4220 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4376 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4384 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_44 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4417 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4724 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4954 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4955 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5050 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5113 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5277 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5278 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_53 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5824 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5934 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5936 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5945 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5955 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5964 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_5970 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6056 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6293 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6326 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6341 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_6405 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_641 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_642 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_643 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_67 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_68 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_757 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_774 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_775 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_795 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_796 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_798 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_801 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_803 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_838 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_891 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_900 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_99 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_991 a thkg:TransportStop .
+
+entity:transport_stop_urban_113 a thkg:TransportStop .
+
+entity:transport_stop_urban_119 a thkg:TransportStop .
+
+entity:transport_stop_urban_198 a thkg:TransportStop .
+
+entity:transport_stop_urban_199 a thkg:TransportStop .
+
+entity:transport_stop_urban_234 a thkg:TransportStop .
+
+entity:transport_stop_urban_2409 a thkg:TransportStop .
+
+entity:transport_stop_urban_2424 a thkg:TransportStop .
+
+entity:transport_stop_urban_2426 a thkg:TransportStop .
+
+entity:transport_stop_urban_250 a thkg:TransportStop .
+
+entity:transport_stop_urban_251 a thkg:TransportStop .
+
+entity:transport_stop_urban_2525 a thkg:TransportStop .
+
+entity:transport_stop_urban_2535 a thkg:TransportStop .
+
+entity:transport_stop_urban_2950 a thkg:TransportStop .
+
+entity:transport_stop_urban_2951 a thkg:TransportStop .
+
+entity:transport_stop_urban_2952 a thkg:TransportStop .
+
+entity:transport_stop_urban_3024 a thkg:TransportStop .
+
+entity:transport_stop_urban_3099 a thkg:TransportStop .
+
+entity:transport_stop_urban_3104 a thkg:TransportStop .
+
+entity:transport_stop_urban_3120 a thkg:TransportStop .
+
+entity:transport_stop_urban_3121 a thkg:TransportStop .
+
+entity:transport_stop_urban_79 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_1817 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_2373 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_36 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4459 a thkg:TransportStop .
+
+entity:transport_stop_extra_urban_4957 a thkg:TransportStop .
+
+entity:transport_stop_urban_224 a thkg:TransportStop .
+
+entity:transport_stop_urban_229 a thkg:TransportStop .
+
+entity:transport_stop_urban_235 a thkg:TransportStop .
+
+entity:transport_stop_urban_236 a thkg:TransportStop .
+
+entity:transport_stop_urban_237 a thkg:TransportStop .
+
+entity:transport_stop_urban_3110 a thkg:TransportStop .
+
+entity:transport_stop_urban_3112 a thkg:TransportStop .
+
+entity:transport_stop_urban_477 a thkg:TransportStop .
+
+entity:transport_stop_urban_78 a thkg:TransportStop .
+

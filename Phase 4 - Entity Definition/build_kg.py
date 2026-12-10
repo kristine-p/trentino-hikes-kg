@@ -142,13 +142,28 @@ def load_teleology():
 
 # ---------------------------------------------------------------- check
 
-def check(g, complete):
-    """Check the merged KG. complete: every table has a model, so a link to or from an entity
-    without a type is an error (a wrong IRI or a missing row), not a table still to be mapped."""
+def created_entities(classes):
+    """The entities each etype table creates: those of its class in kg/<etype>.ttl. Link files
+    also type both ends of a link (the nodes of a Karma model have a class), so a type alone does
+    not show that an entity exists. Returns {entity: table} and the etype tables in kg/."""
+    created, mapped = {}, set()
+    for cls in classes:
+        table = table_name(cls)
+        part = KG / f"{table}.ttl"
+        if part.exists():
+            mapped.add(table)
+            for e in Graph().parse(part, format="turtle").subjects(RDF.type, cls):
+                created[e] = table
+    return created, mapped
+
+
+def check(g, created, mapped):
+    """Check the merged KG. created, mapped: from created_entities(). Every subject and object
+    of an object property must be created by its own etype table: an error if that table is
+    mapped (a wrong IRI, or a row missing in the table), a warning while it is not."""
     classes, obj_props, data_props, functional, domain, rng = load_teleology()
     errors, warnings = [], []
-    untyped = errors if complete else warnings
-    later = "" if complete else " (its etype table is not mapped yet?)"
+    not_created = defaultdict(set)  # etype table -> IRIs used in links that it does not create
     types = defaultdict(set)
     for s, o in g.subject_objects(RDF.type):
         types[s].add(o)
@@ -191,18 +206,27 @@ def check(g, complete):
             prefix = str(ENTITY) + table_name(rng[p]) + "_"
             if not str(o).startswith(prefix):
                 errors.append(f"{s} {p} {o}: a link IRI takes the prefix of the target etype, {prefix}")
-            if not types[o]:
-                untyped.append(f"{p.split('#')[-1]}: object {o} has no type{later}")
+            if o not in created:
+                not_created[table_name(rng[p])].add((o, f"object of {p.split('#')[-1]}"))
         else:
             errors.append(f"{s}: property {p} is not in the teleology")
             continue
         if types[s] and not types[s] & domain[p]:
             errors.append(f"{s} {p}: subject of type {sorted(map(str, types[s]))}, not in the domain")
-        if not types[s]:
-            untyped.append(f"{p.split('#')[-1]}: subject {s} has no type{later}")
+        if p in obj_props and s not in created:
+            owner = sorted(table_name(c) for c in types[s]) or [str(s)[len(ENTITY):].rsplit("_", 1)[0]]
+            not_created[owner[0]].add((s, f"subject of {p.split('#')[-1]}"))
     for (s, p), n in per_subject.items():
         if p in functional and n > 1:
             errors.append(f"{s} {p}: {n} values for a functional property")
+    for table, iris in sorted(not_created.items()):
+        if table in mapped:
+            for e, role in sorted(iris):
+                errors.append(f"{e} ({role}) is not created by kg/{table}.ttl: wrong IRI or missing row?")
+        else:
+            example = min(str(e) for e, _ in iris)
+            warnings.append(f"{len({e for e, _ in iris})} entities used in links wait for the "
+                            f"etype table {table} (not mapped yet), e.g. {example}")
     return errors, warnings
 
 
@@ -273,13 +297,13 @@ def main():
     if missing:
         print(f"models without output in kg/ (run without --skip-karma): {', '.join(missing)}")
     unmapped = sorted(set(all_tables()) - {p.stem for p in parts})
-    complete = not unmapped
     if unmapped:
-        print(f"{len(unmapped)} tables not mapped yet, so links to entities without a type are "
-              f"warnings: {', '.join(unmapped)}")
+        print(f"{len(unmapped)} tables not mapped yet: {', '.join(unmapped)}")
 
-    errors, warnings = check(merged, complete)
-    errors += check_counts(load_teleology()[0])
+    classes = load_teleology()[0]
+    created, mapped = created_entities(classes)
+    errors, warnings = check(merged, created, mapped)
+    errors += check_counts(classes)
     print(f"\ncheck against {TELEOLOGY.relative_to(ROOT)}: {len(errors)} errors, {len(warnings)} warnings")
     if warnings:
         print("warnings:", *summarise(sorted(set(warnings))), sep="\n")
