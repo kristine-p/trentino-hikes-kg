@@ -1,0 +1,22 @@
+# CQ8  I don't have a car - how do I get to the trail from Trento by public transport (which bus or
+#      train, and which stop), and how do I get back?
+# Parameter: the trail and the town. Lines that stop in Trento and near the start (to get there),
+# and in Trento and near the end (to get back).
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?direction ?line ?line_name ?line_type
+       (GROUP_CONCAT(DISTINCT ?stop_name; separator=" | ") AS ?stops_near_trail)
+WHERE {
+  VALUES (?trail ?town) { (e:trail_relation_7643155 "Trento") }
+  VALUES (?direction ?end) { ("there: get off near the start" thkg:has_start_point) ("back: get on near the end" thkg:has_end_point) }
+  ?trail ?end ?th .
+  ?th thkg:has_nearby_transport_stop ?stop .
+  ?stop thkg:has_transit_line ?l ; thkg:has_name ?stop_name .
+  ?town_stop thkg:has_transit_line ?l ; thkg:has_municipality/thkg:has_name ?town .
+  ?l thkg:has_short_name ?line ; thkg:has_long_name ?line_name .
+  OPTIONAL { ?l thkg:has_type ?line_type }
+}
+GROUP BY ?direction ?line ?line_name ?line_type
+ORDER BY DESC(?direction) ?line

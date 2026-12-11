@@ -268,6 +268,32 @@ The check, on the merged KG, against the teleology:
 Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
 applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
 
+## Load into GraphDB
+
+We use **GraphDB Free 10.8** (GraphDB 11 needs a license key even for the Free edition; 10.8
+runs Free without one, with the same Workbench). Run it with Docker Desktop:
+
+```
+docker run -d --name graphdb --restart unless-stopped -p 7200:7200 -v graphdb-home:/opt/graphdb/home ontotext/graphdb:10.8.14
+```
+
+(or install GraphDB Desktop 10.8 from Ontotext). Then, from the repository root:
+
+```
+python "Phase 4 - Entity Definition/load_graphdb.py"
+```
+
+It creates the repository `trentino-hikes-kg` (ruleset RDFS-Plus optimized) if it does not exist
+and replaces two named graphs: `http://knowdive.disi.unitn.it/graph/teleology` (the Phase 3 OWL,
+986 triples) and `http://knowdive.disi.unitn.it/graph/kg` (`kg/trentino_hikes_kg.ttl`, 170,100
+triples). Run it again after every build. With inference the repository has 193,684 statements
+(171,086 explicit, 22,598 inferred). The Workbench is at http://localhost:7200; choose the
+repository at the top right. The SPARQL queries of the CQs are in `Evaluation/queries/`.
+
+Screenshots for the report (`Documentation/report/images/Phase4_*.png`): the repository summary,
+the graphs overview, the class hierarchy, the table and visual graph of the example trail
+(SAT 621), and the SPARQL editor with the results of CQ1, CQ6, CQ8, CQ10, CQ11 and CQ12.
+
 ## Tables
 
 | Table | Who | Status |

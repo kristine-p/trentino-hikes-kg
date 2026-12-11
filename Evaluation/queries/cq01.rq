@@ -1,0 +1,21 @@
+# CQ1  I'm an inexperienced hiker and don't like steep climbs - which trails suit me?
+# Trails whose difficulty level is suitable for a beginner and whose incline category is not steep.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?trail ?name ?difficulty ?incline ?duration_min ?length_km ?ascent_m
+WHERE {
+  e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
+  ?trail a thkg:Trail ;
+         thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level ;
+         thkg:has_incline_category ?category .
+  ?level thkg:has_cai_code ?difficulty .
+  ?category thkg:has_name ?incline .
+  FILTER (?category != e:incline_category_steep)
+  OPTIONAL { ?trail thkg:has_duration ?duration_min }
+  OPTIONAL { ?trail thkg:has_length ?length_km }
+  OPTIONAL { ?trail thkg:has_ascent ?ascent_m }
+}
+ORDER BY ?duration_min ?name

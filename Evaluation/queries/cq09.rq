@@ -1,0 +1,18 @@
+# CQ9  What equipment do I need for this trail?
+# Parameter: the trail. The equipment required by its difficulty level.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?difficulty ?equipment ?type ?description
+WHERE {
+  VALUES ?trail { e:trail_relation_7643155 }
+  ?trail thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level .
+  ?level thkg:has_cai_code ?difficulty ;
+         thkg:has_required_equipment ?eq .
+  ?eq thkg:has_name ?equipment .
+  OPTIONAL { ?eq thkg:has_type ?type }
+  OPTIONAL { ?eq thkg:has_description ?description }
+}
+ORDER BY ?type ?equipment

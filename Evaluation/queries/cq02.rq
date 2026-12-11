@@ -1,0 +1,22 @@
+# CQ2  I'm an experienced hiker - which trails match my level, and how do they compare in ascent and duration?
+# Trails of the levels suitable for an experienced hiker but not for a beginner (EE, EEA),
+# compared by ascent, duration and ascent per hour.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?trail ?name ?difficulty ?via_ferrata_grade ?ascent_m ?duration_min ?ascent_per_hour ?length_km
+WHERE {
+  e:experience_level_experienced thkg:has_suitable_difficulty_level ?level .
+  FILTER NOT EXISTS { e:experience_level_beginner thkg:has_suitable_difficulty_level ?level }
+  ?trail a thkg:Trail ;
+         thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level .
+  ?level thkg:has_cai_code ?difficulty .
+  OPTIONAL { ?trail thkg:has_via_ferrata_grade ?via_ferrata_grade }
+  OPTIONAL { ?trail thkg:has_ascent ?ascent_m }
+  OPTIONAL { ?trail thkg:has_duration ?duration_min }
+  OPTIONAL { ?trail thkg:has_length ?length_km }
+  BIND (ROUND(?ascent_m * 60 / ?duration_min) AS ?ascent_per_hour)
+}
+ORDER BY DESC(?ascent_m) ?duration_min

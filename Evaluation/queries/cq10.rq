@@ -1,0 +1,55 @@
+# CQ10  How should I dress for this trail today, given the forecast and the altitude?
+# Parameters: the trail and the day of the hike (the forecasts were issued on 6 Dec 2026).
+# Mountain forecast: the mountain area of the trail at the altitude level closest to its highest
+# point. Valley forecast: the municipality of the start. The hiking conditions of the season of
+# the day and those whose forecast rule holds give the advice and the recommended equipment.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?name ?max_altitude_m ?level_m ?sky ?mountain_min_c ?mountain_max_c ?freezing_level_m ?snow_level_m ?wind_gust_kmh
+       ?valley ?valley_min_c ?valley_max_c ?rain_probability ?condition ?value ?advice
+       (GROUP_CONCAT(?equipment_name; separator=", ") AS ?bring_or_wear)
+WHERE {
+  VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
+  ?trail thkg:has_name ?name ;
+         thkg:has_max_altitude ?max_altitude_m ;
+         thkg:has_mountain_area ?area ;
+         thkg:has_start_point/thkg:has_municipality ?municipality .
+
+  # mountain forecast at the altitude level closest to the highest point of the trail
+  ?fm thkg:has_forecast_location ?area ; thkg:has_date ?today ; thkg:has_altitude_level ?level_m ;
+      thkg:has_sky_condition ?sky ; thkg:has_min_temperature ?mountain_min_c ; thkg:has_max_temperature ?mountain_max_c ;
+      thkg:has_freezing_level ?freezing_level_m ; thkg:has_snow_level ?snow_level_m ; thkg:has_wind_gust ?wind_gust_kmh ;
+      thkg:has_precipitation_probability ?rain_probability .
+  FILTER NOT EXISTS {
+    ?other thkg:has_forecast_location ?area ; thkg:has_date ?today ; thkg:has_altitude_level ?l .
+    FILTER (ABS(?l - ?max_altitude_m) < ABS(?level_m - ?max_altitude_m)
+            || (ABS(?l - ?max_altitude_m) = ABS(?level_m - ?max_altitude_m) && ?l < ?level_m))
+  }
+  # valley forecast for the municipality where the trail starts
+  ?location thkg:has_municipality ?municipality ; thkg:has_name ?valley .
+  ?fv thkg:has_forecast_location ?location ; thkg:has_date ?today ;
+      thkg:has_min_temperature ?valley_min_c ; thkg:has_max_temperature ?valley_max_c .
+
+  # hiking conditions: the clothing of the season, and the forecast rules that hold
+  ?c a thkg:HikingCondition ; thkg:has_name ?condition ; thkg:has_season ?season ; thkg:has_description ?advice .
+  BIND (MONTH(?today) AS ?month)
+  BIND (IF(?month IN (12, 1, 2), "winter", IF(?month IN (6, 7, 8), "summer", "spring_autumn")) AS ?today_season)
+  FILTER (?season IN ("any", ?today_season))
+  OPTIONAL { ?c thkg:has_variable ?variable ; thkg:has_operator ?op ; thkg:has_threshold ?threshold }
+  FILTER (!BOUND(?variable) || ?variable IN ("precipitation_probability", "max_temperature", "min_temperature",
+          "wind_gust", "freezing_level - max_altitude", "snow_level - max_altitude"))
+  BIND (IF(?variable = "precipitation_probability", ?rain_probability,
+        IF(?variable = "max_temperature", ?valley_max_c,
+        IF(?variable = "min_temperature", ?valley_min_c,
+        IF(?variable = "wind_gust", ?wind_gust_kmh,
+        IF(?variable = "freezing_level - max_altitude", ?freezing_level_m - ?max_altitude_m,
+           ?snow_level_m - ?max_altitude_m))))) AS ?value)
+  FILTER (!BOUND(?variable) || (?op = ">=" && ?value >= ?threshold) || (?op = ">" && ?value > ?threshold)
+          || (?op = "<" && ?value < ?threshold))
+  OPTIONAL { ?c thkg:has_recommended_equipment/thkg:has_name ?equipment_name }
+}
+GROUP BY ?name ?max_altitude_m ?level_m ?sky ?mountain_min_c ?mountain_max_c ?freezing_level_m ?snow_level_m ?wind_gust_kmh
+         ?valley ?valley_min_c ?valley_max_c ?rain_probability ?condition ?value ?advice
+ORDER BY ?condition

@@ -1,0 +1,215 @@
+trail,name,difficulty,incline,duration_min,length_km,ascent_m
+http://knowdive.disi.unitn.it/entity#trail_relation_7289718,SAT 615B: Presso Pont di Serai – Coston de Valacia,E,gentle,5,0.2,14
+http://knowdive.disi.unitn.it/entity#trail_relation_7193841,SAT 402B: Villamontagna - Chiogna – Pez,T,gentle,10,0.69,28
+http://knowdive.disi.unitn.it/entity#trail_relation_7439758,SAT 239A: Lago di Cornisello Inferiore – Presso rifugio Cornisello,E,gentle,15,0.43,0
+http://knowdive.disi.unitn.it/entity#trail_relation_9959013,SAT 111A: Passo del Tonale – Ospizio San Bartolomeo,T,gentle,20,1.25,88
+http://knowdive.disi.unitn.it/entity#trail_relation_1403435,SAT 403B: Castel Vedro – Bosco Campél,E,moderate,20,1.28,136
+http://knowdive.disi.unitn.it/entity#trail_relation_3333304,SAT 427B: Galleria Motte - Strada Statale 237 del Caffaro – Quota 499,E,moderate,20,0.72,85
+http://knowdive.disi.unitn.it/entity#trail_relation_3882360,SAT 435B: Quota 1682 – Sass dell'Aquila,E,gentle,20,0.9,21
+http://knowdive.disi.unitn.it/entity#trail_relation_3228958,SAT 612B: Salin da Lon – Edicola dell'Ave Maria,E,moderate,20,0.89,100
+http://knowdive.disi.unitn.it/entity#trail_relation_2584189,SAT 701A: Stazione superiore Funivia della Rosetta – Rifugio Rosetta,E,moderate,20,0.63,3
+http://knowdive.disi.unitn.it/entity#trail_relation_7132936,SAT 297A: Località Le Tabelle – L'Eck delle Albarele,E,gentle,25,0.94,5
+http://knowdive.disi.unitn.it/entity#trail_relation_6431159,SAT 340B: Presso Rifugio La Montanara – Seghe del Mulon,E,moderate,30,1.4,5
+http://knowdive.disi.unitn.it/entity#trail_relation_7075342,SAT 409B: Passo della Croccola – Confine Provinciale TN-BZ,E,gentle,30,1.81,0
+http://knowdive.disi.unitn.it/entity#trail_relation_7634805,SAT 603B: Prà Grant – Croce di Mezzolombardo,E,moderate,30,0.69,82
+http://knowdive.disi.unitn.it/entity#trail_relation_2585526,SAT 716: Rifugio Rosetta – Passo Bettega,E,gentle,30,1.26,92
+http://knowdive.disi.unitn.it/entity#trail_relation_7590934,SAT 480A: Volta di Nò – Vandrino,E,moderate,35,1.17,150
+http://knowdive.disi.unitn.it/entity#trail_relation_6072191,SAT 173: Strada delle sette fontane – Pascolo Malga Boffetal,E,moderate,40,1.83,216
+http://knowdive.disi.unitn.it/entity#trail_relation_7064274,SAT 310B: Malga Cadinello Alta – Quota 1991,E,gentle,40,1.47,0
+http://knowdive.disi.unitn.it/entity#trail_relation_7066171,SAT 351B: Pont de Paride – Quota 1720,E,moderate,40,1.3,162
+http://knowdive.disi.unitn.it/entity#trail_relation_2174947,SAT 358B: Val del Lozen - Strada Provinciale 239 – Capitello di Sant'Antonio,E,moderate,40,1.77,213
+http://knowdive.disi.unitn.it/entity#trail_relation_7383522,SAT 141A: Quota 2236 – Passerella Torrente Noce,E,gentle,45,2.33,80
+http://knowdive.disi.unitn.it/entity#trail_relation_140470,SAT 579: Ronc - Ronch – Paradores - Val de Udai,E,gentle,45,2.14,146
+http://knowdive.disi.unitn.it/entity#trail_relation_7651870,SAT 653B: Prà da Stua - bivio strada provinciale 208 – Torrente Aviana - Val Zocchi,E,gentle,45,2.21,60
+http://knowdive.disi.unitn.it/entity#trail_relation_7456445,SAT 258A: Valle Aperta – Malga Serolo,E,moderate,50,1.8,245
+http://knowdive.disi.unitn.it/entity#trail_relation_7132938,SAT 297: Forte Belvedere – La Crosetta,E,moderate,50,2.66,0
+http://knowdive.disi.unitn.it/entity#trail_relation_7205545,SAT 480: Masi alti di Grumes - El Casèl – Rifugio Potzmauer,E,moderate,50,2.43,290
+http://knowdive.disi.unitn.it/entity#trail_relation_1082886,SAT 624B: Cresta nord-est del Monticello – Crinale nord del Parol,E,gentle,50,1.78,53
+http://knowdive.disi.unitn.it/entity#trail_relation_2584187,SAT 710A: Baita Segantini – Quota 2029,E,gentle,50,3.43,25
+http://knowdive.disi.unitn.it/entity#trail_relation_7135283,SAT 224: Bertoldi - fontana del Tomaso – Hinderloch,E,moderate,60,2.56,280
+http://knowdive.disi.unitn.it/entity#trail_relation_6432067,SAT 307B: Prà Rodont – Malga Bandalors,E,gentle,60,2.35,116
+http://knowdive.disi.unitn.it/entity#trail_relation_7187817,SAT 406B: Quaras – Centrale di Bedollo,E,gentle,60,2.95,147
+http://knowdive.disi.unitn.it/entity#trail_relation_129332,SAT 430: Montevaccino San Leonardo - chiesa – Stoi,E,moderate,60,2.3,319
+http://knowdive.disi.unitn.it/entity#trail_relation_2224048,SAT 470: Località Sat – Cresta sud-sud-est di Cima Capi,E,gentle,60,2.12,130
+http://knowdive.disi.unitn.it/entity#trail_relation_7012448,SAT 535: Salter – Doss Canestrini - Val Verdès,E,gentle,60,2.68,140
+http://knowdive.disi.unitn.it/entity#trail_relation_7340194,SAT 572: Presso Malga Varena – Quota 2020,T,gentle,60,2.91,200
+http://knowdive.disi.unitn.it/entity#trail_relation_3200505,SAT 602C: Ai Piani - Al Castagneto – Al Monte - val del Rì,E,moderate,60,3.59,370
+http://knowdive.disi.unitn.it/entity#trail_relation_7641394,SAT 615: Vallene - fontana – Fontana del Dess,E,gentle,60,3.09,45
+http://knowdive.disi.unitn.it/entity#trail_relation_12818703,SAT 728A: Poit – Falasorni,E,gentle,60,2.76,156
+http://knowdive.disi.unitn.it/entity#trail_relation_7482057,SAT 329B: Folgarida - Strada Statale 239 per Campiglio – Quota 1287,E,gentle,65,3.31,107
+http://knowdive.disi.unitn.it/entity#trail_relation_7622091,SAT 529: Dermulo - chiesa in Via del Borgo – Stazione TN-Malé,E,gentle,65,2.21,35
+http://knowdive.disi.unitn.it/entity#trail_relation_7385466,SAT 125: Dosso di San Rocco – Quota 1794,E,gentle,70,3.9,232
+http://knowdive.disi.unitn.it/entity#trail_relation_2729854,SAT 148: Malga Borcola – Passo Lucco,E,moderate,70,2.6,285
+http://knowdive.disi.unitn.it/entity#trail_relation_7142034,SAT 152: Spiazzo delle Plerche – Val Gerlano,E,gentle,70,2.91,161
+http://knowdive.disi.unitn.it/entity#trail_relation_6435066,"SAT 211B: Passerella sul Sarca D'Amola – Rifugio val d'Àmola ""Giovanni Segantini""",E,moderate,70,2.65,373
+http://knowdive.disi.unitn.it/entity#trail_relation_15066038,SAT 397B: Drio Castello – Pra Castellana,T,moderate,70,2.21,266
+http://knowdive.disi.unitn.it/entity#trail_relation_7187820,SAT 406: Presso il Mas dei Saili – Piazze,E,moderate,70,2.28,242
+http://knowdive.disi.unitn.it/entity#trail_relation_12818603,SAT 417A: Sella Giochello – Versante Nord di Cima Valdes,E,gentle,70,1.87,187
+http://knowdive.disi.unitn.it/entity#trail_relation_1436889,SAT 469: Monte Alto - Piscine – Baita Monte Pat,E,gentle,70,3.95,360
+http://knowdive.disi.unitn.it/entity#trail_relation_7200800,SAT 473: Albiano – Lago di Santa Colomba,T,gentle,70,3.28,277
+http://knowdive.disi.unitn.it/entity#trail_relation_7221853,SAT 571: Sester - frazione di Soraga – Col da la Polenta,E,moderate,70,2.41,312
+http://knowdive.disi.unitn.it/entity#trail_relation_7134436,SAT 223: Gionghi – Presso Belvedere,E,gentle,75,3.28,244
+http://knowdive.disi.unitn.it/entity#trail_relation_7065605,SAT 341B: Quota 1173 Strada della Valmaggiore – Tof Strent,E,gentle,75,3.13,259
+http://knowdive.disi.unitn.it/entity#trail_relation_7338974,SAT 348: Ristorante Malga Ces – Malga Rolle,E,gentle,75,3.88,257
+http://knowdive.disi.unitn.it/entity#trail_relation_7186805,SAT 455: Passo del Cimirlo – Busa Granda,E,gentle,75,3.3,199
+http://knowdive.disi.unitn.it/entity#trail_relation_7593417,SAT 504: Sanzeno – Coredo - Piazza Cigni,E,gentle,75,2.92,219
+http://knowdive.disi.unitn.it/entity#trail_relation_1130765,"SAT 104: Serrada – Rifugio Finonchio ""Fratelli Filzi""",T,gentle,80,4.43,319
+http://knowdive.disi.unitn.it/entity#trail_relation_3155911,SAT 153: Strada Provinciale 219 presso Camposilvano – Strada delle sette fontane,E,moderate,80,3.03,410
+http://knowdive.disi.unitn.it/entity#trail_relation_7034295,SAT 310A: Malga Valsolero di Sopra – Malga Cadinello Alta,E,gentle,80,3.91,206
+http://knowdive.disi.unitn.it/entity#trail_relation_7186608,SAT 437: Vigolo Vattaro - Sabbionare – Piani di Vigo,E,moderate,80,3.23,412
+http://knowdive.disi.unitn.it/entity#trail_relation_7643382,SAT 625: Belvedere di Ravina – Sardagna,E,moderate,80,3.19,373
+http://knowdive.disi.unitn.it/entity#trail_relation_2817223,SAT 738: Acque Nere - Val Canali – Strada Statale 347 del Passo Cereda,E,gentle,80,4.6,150
+http://knowdive.disi.unitn.it/entity#trail_relation_7132914,SAT 299: Monterovere – Sella del Cavallo,E,moderate,85,5.02,0
+http://knowdive.disi.unitn.it/entity#trail_relation_7410514,SAT 114: Malga di Brez - Malga di Monte Ori – Prà del Signor,E,gentle,90,3.92,5
+http://knowdive.disi.unitn.it/entity#trail_relation_7062560,SAT 210: Sella - parcheggio ex Hotel Legno – Eremo di San Lorenzo al Monte,E,gentle,90,3.97,385
+http://knowdive.disi.unitn.it/entity#trail_relation_7066262,SAT 322A: Lago Cadinello presso Passo del Mànghen – Pian delle Fave,E,gentle,90,3.65,141
+http://knowdive.disi.unitn.it/entity#trail_relation_2168804,SAT 346: Masi D'Imer – Gobbera,E,gentle,90,3.81,365
+http://knowdive.disi.unitn.it/entity#trail_relation_7172701,SAT 450B: Vigolo Vattaro - località Bersaglio – La Polsadora,E,moderate,90,4.03,465
+http://knowdive.disi.unitn.it/entity#trail_relation_2173982,SAT 460: Busona di Val Mattio – Monte Croce,E,moderate,90,2.54,340
+http://knowdive.disi.unitn.it/entity#trail_relation_7206238,SAT 503: Bancoline Strada Provinciale 620 – Monte Cucal,E,gentle,90,3.35,320
+http://knowdive.disi.unitn.it/entity#trail_relation_7221865,SAT 556: Barbida - Soraga – Pra de Carolina,E,moderate,90,3.55,451
+http://knowdive.disi.unitn.it/entity#trail_relation_7233541,SAT 695: Sforcela Grana – El Sforcelin,E,gentle,90,2.58,227
+http://knowdive.disi.unitn.it/entity#trail_relation_4466655,SAT 351A: Forcella di Calaita – Frate del Liro,E,gentle,100,4.09,257
+http://knowdive.disi.unitn.it/entity#trail_relation_593775,"SAT 431B: Acquaviva - Strada Statale 12 al Km 368,3 – presso Maso dei Cucchi",E,moderate,100,5.28,636
+http://knowdive.disi.unitn.it/entity#trail_relation_7200816,SAT 474: Albiano - biblioteca – Quota 984,E,gentle,100,4.99,384
+http://knowdive.disi.unitn.it/entity#trail_relation_140480,"SAT 549: Rifugio Roda di Vael – Rifugio ""Aleardo Fronza"" alle Coronelle",E,gentle,100,5.23,153
+http://knowdive.disi.unitn.it/entity#trail_relation_7222443,SAT 552: Passo Carezza – Quota 2238,E,moderate,100,4.0,555
+http://knowdive.disi.unitn.it/entity#trail_relation_1115957,"SAT 603: Malga Crocefisso – Rifugio Monzoni ""T.Taramelli""",E,moderate,100,4.03,519
+http://knowdive.disi.unitn.it/entity#trail_relation_7302579,SAT 649: Sforcela de Antersas – Piz de Selva,E,gentle,100,3.81,102
+http://knowdive.disi.unitn.it/entity#trail_relation_6033913,SAT 221: Busatti - Val D'Astico – Gionghi,E,moderate,105,4.38,546
+http://knowdive.disi.unitn.it/entity#trail_relation_6447282,SAT 357: Malga Cioca – Passo Bandalors,E,moderate,105,3.4,378
+http://knowdive.disi.unitn.it/entity#trail_relation_7177077,SAT 429: Vigolo Vattaro – Rifugio Maranza,E,gentle,105,4.69,355
+http://knowdive.disi.unitn.it/entity#trail_relation_140476,SAT 548: Parcheggio Valate - presso Passo Carezza – Rifugio Roda di Vael,E,moderate,105,3.57,523
+http://knowdive.disi.unitn.it/entity#trail_relation_7308138,SAT 732: Siror – Dagnoli - Parco Paneveggio Pale San Martino.,T,moderate,105,4.03,538
+http://knowdive.disi.unitn.it/entity#trail_relation_7391370,SAT 140B: Malga Pontevecchio – Quota 2279,E,gentle,110,5.22,500
+http://knowdive.disi.unitn.it/entity#trail_relation_7084262,SAT 391: Località Celado – presso Località Celado,E,gentle,110,4.88,257
+http://knowdive.disi.unitn.it/entity#trail_relation_7200775,SAT 471: Civezzano – Montepiano,E,moderate,110,4.3,474
+http://knowdive.disi.unitn.it/entity#trail_relation_7224935,SAT 532: Rifugio Micheluzzi – Pas de Duron - Sella Cresta Nera,E,gentle,110,5.69,365
+http://knowdive.disi.unitn.it/entity#trail_relation_7103863,SAT 602: Alba - Delba - parcheggio della funivia Cimpac – Rifugio Contrin,E,moderate,110,4.65,516
+http://knowdive.disi.unitn.it/entity#trail_relation_7131928,SAT 203: Barco – Sella - parcheggio presso ristorante Carlon,E,moderate,120,5.22,525
+http://knowdive.disi.unitn.it/entity#trail_relation_1649190,SAT 232: Rifugio Cinque Laghi – Lago Serodoli,E,gentle,120,4.16,307
+http://knowdive.disi.unitn.it/entity#trail_relation_7130176,SAT 235: Busa delle Scandole – Luserna,T,gentle,120,7.58,143
+http://knowdive.disi.unitn.it/entity#trail_relation_7426324,SAT 242: Diga di Malga Bissina – Passo di Campo,E,moderate,120,3.7,497
+http://knowdive.disi.unitn.it/entity#trail_relation_7460025,SAT 268: Strada Statale 42 del Tonale al Km 150 – Ex Forte Pozzi alti,E,gentle,120,6.28,321
+http://knowdive.disi.unitn.it/entity#trail_relation_3258778,SAT 308: Vetriolo - Piazzale delle Terme – La Bassa,E,moderate,120,3.94,524
+http://knowdive.disi.unitn.it/entity#trail_relation_7064333,SAT 311: Stalon – Forcella delle Conelle - Sensattel,E,moderate,120,5.07,644
+http://knowdive.disi.unitn.it/entity#trail_relation_7066322,SAT 323B: Località Samona – Sette Laghi,E,moderate,120,4.27,558
+http://knowdive.disi.unitn.it/entity#trail_relation_1649174,SAT 324: Val d'Agola - parcheggio – Lach sut,E,moderate,120,5.07,503
+http://knowdive.disi.unitn.it/entity#trail_relation_7035769,SAT 330: Passo Forcella – Monte Lefre,E,moderate,120,5.86,518
+http://knowdive.disi.unitn.it/entity#trail_relation_7338930,SAT 341: Quota 1068 Strada della Valmaggiore – Quota 1088 Argine Travignolo,E,gentle,120,5.45,350
+http://knowdive.disi.unitn.it/entity#trail_relation_7501777,SAT 355: Presso Malga prà del Maza al Km 12 della Strada Statale 239 – Presso Malga Scale - ruderi,T,gentle,120,5.04,153
+http://knowdive.disi.unitn.it/entity#trail_relation_7204036,SAT 416: Lisignago – Capanna Maderlina,E,gentle,120,5.27,473
+http://knowdive.disi.unitn.it/entity#trail_relation_7177042,SAT 428: Caldonazzo - presso cimitero – March - presso Rifugio Paludei,E,moderate,120,5.39,571
+http://knowdive.disi.unitn.it/entity#trail_relation_7191512,SAT 481: Grauno – Capriana,E,gentle,120,6.67,330
+http://knowdive.disi.unitn.it/entity#trail_relation_7191573,SAT 482A: Carbonare – Doi strade,E,gentle,120,5.27,219
+http://knowdive.disi.unitn.it/entity#trail_relation_3107255,"SAT 527: Cavareno - sentiero ""Dria al Fos"" – Passo Mendola",E,gentle,120,6.11,363
+http://knowdive.disi.unitn.it/entity#trail_relation_6983311,SAT 670: Mori - Vicolo Zocchel – Nomesino,E,moderate,120,4.03,583
+http://knowdive.disi.unitn.it/entity#trail_relation_2585527,SAT 712: Malga Fosse di Sopra – Quota 2222,E,gentle,120,4.27,347
+http://knowdive.disi.unitn.it/entity#trail_relation_5455172,SAT 112: Quota 1494 – ex Malga Barognol,E,gentle,130,5.89,0
+http://knowdive.disi.unitn.it/entity#trail_relation_6308418,SAT 121A: Malga Stabli - parcheggio – Alta Val de Porè,E,moderate,130,4.26,590
+http://knowdive.disi.unitn.it/entity#trail_relation_3155910,SAT 151: Strada Provinciale 219 presso Camposilvano – Rifugio Campogrosso,E,moderate,130,6.02,525
+http://knowdive.disi.unitn.it/entity#trail_relation_15061379,SAT 208A: Sella - parcheggio ex Hotel Legno – Baite Lanzola,E,moderate,130,4.29,551
+http://knowdive.disi.unitn.it/entity#trail_relation_1649192,SAT 226: Rifugio Pradalago - Viviani – Lago Serodoli,E,gentle,130,3.8,322
+http://knowdive.disi.unitn.it/entity#trail_relation_3074335,SAT 259B: Malga vacil – Passo delle Cornelle,E,gentle,130,5.02,310
+http://knowdive.disi.unitn.it/entity#trail_relation_7081742,SAT 372B: La Bassa – Rifugio Seròt,E,gentle,130,6.61,171
+http://knowdive.disi.unitn.it/entity#trail_relation_3186858,SAT 410: Ex Malga Lomasone – Calino,E,gentle,130,5.3,430
+http://knowdive.disi.unitn.it/entity#trail_relation_1608538,SAT 514: Stazione seggiovia Tresca - parcheggio – Casera vecia,E,gentle,130,5.68,295
+http://knowdive.disi.unitn.it/entity#trail_relation_3106019,"SAT 515: Ronzone - piscina, campo sportivo – Passo Mendola",E,gentle,130,6.65,303
+http://knowdive.disi.unitn.it/entity#trail_relation_2179094,SAT 629: Ponte sul Rio di Iuribrutto – Sforcela Grana - o di Iuribrutto,E,moderate,130,4.56,630
+http://knowdive.disi.unitn.it/entity#trail_relation_7308142,SAT 734: Tonadico – Fosne,E,moderate,130,4.63,613
+http://knowdive.disi.unitn.it/entity#trail_relation_3918015,SAT 136: Serrada – Bus de la Nef de la Coe,E,gentle,135,6.03,399
+http://knowdive.disi.unitn.it/entity#trail_relation_2377432,SAT 547: Pènt de Val - Vigo / Vich – Malga / Stalon de Vael,E,moderate,135,4.43,626
+http://knowdive.disi.unitn.it/entity#trail_relation_5412043,SAT 557: Passo Sella - Jouf de sela – Rifugio sassopiatto,E,gentle,135,6.86,144
+http://knowdive.disi.unitn.it/entity#trail_relation_7225188,SAT 594: Rifugio Sassopiatto – Rifugio Alpe di Tires,E,gentle,135,6.49,237
+http://knowdive.disi.unitn.it/entity#trail_relation_1028797,SAT 357: Pieve - Fiera di Primiero – Pecolet,T,gentle,140,6.66,184
+http://knowdive.disi.unitn.it/entity#trail_relation_228016,SAT 419: Oltrecastello – Passo del Cimirlo,E,moderate,140,4.24,517
+http://knowdive.disi.unitn.it/entity#trail_relation_6995190,SAT 422: San Lazzaro - presso chiesa San Lazzaro – Dolasi,E,moderate,140,5.77,655
+http://knowdive.disi.unitn.it/entity#trail_relation_6897319,SAT 472: San Lazzaro - Lavis – Boschi Val Larghe,E,moderate,140,6.49,592
+http://knowdive.disi.unitn.it/entity#trail_relation_949849,SAT 623: Passo Bordala – Presso Malga Campo di Arco,E,gentle,140,5.48,429
+http://knowdive.disi.unitn.it/entity#trail_relation_7300916,SAT 643: Meida - parcheggio telecabina Bufaure – Pènt de Chiusel,E,moderate,140,4.9,667
+http://knowdive.disi.unitn.it/entity#trail_relation_7302362,"SAT 655: Coi - Canazei - Cianacei – Colombela - Rifugio ""Carlo Valentini""",E,moderate,140,6.34,763
+http://knowdive.disi.unitn.it/entity#trail_relation_1748124,SAT 658: Pas de Sen Pelegrin – Passo Valles,E,gentle,140,6.5,301
+http://knowdive.disi.unitn.it/entity#trail_relation_7033747,SAT 329: Località Fracena – Presso Rifugio Monte Lefre,E,moderate,150,5.77,839
+http://knowdive.disi.unitn.it/entity#trail_relation_7041546,SAT 365: Spiado – Malga Ravetta di sotto,E,moderate,150,6.32,530
+http://knowdive.disi.unitn.it/entity#trail_relation_7084098,SAT 367: Val Malene - presso le case della centrale – Presso Malga Val del lago,E,moderate,150,4.23,605
+http://knowdive.disi.unitn.it/entity#trail_relation_7079059,SAT 370: Presso Battisti - Palù del Fèrsina – Malga Cagnon di sotto,E,moderate,150,4.81,647
+http://knowdive.disi.unitn.it/entity#trail_relation_2077271,SAT 462: Lènzi - frazione di Palù del Fèrsina – Stramaiolo,E,moderate,150,5.94,589
+http://knowdive.disi.unitn.it/entity#trail_relation_7191554,SAT 483: Capriana - Chiesa – Monte Corno,E,moderate,150,7.03,773
+http://knowdive.disi.unitn.it/entity#trail_relation_3106099,SAT 508: Malosco – Monte Penegal,E,moderate,150,6.79,648
+http://knowdive.disi.unitn.it/entity#trail_relation_3106070,SAT 514: Centro sci Fondo Regole – Bait del Prinz,T,gentle,150,7.31,265
+http://knowdive.disi.unitn.it/entity#trail_relation_3881931,SAT 519: Moena - Piaz Scopol – Passo Carezza,E,moderate,150,6.5,567
+http://knowdive.disi.unitn.it/entity#trail_relation_952176,SAT 531: Amblar – ex Malga di Amblar - bivacco,E,moderate,150,6.24,743
+http://knowdive.disi.unitn.it/entity#trail_relation_158566,SAT 602B: Mezzolombardo – Fai - Le Coste,E,moderate,150,5.43,715
+http://knowdive.disi.unitn.it/entity#trail_relation_4593009,"SAT 605: Penìa Pènt de la Sia – Fedaia Rifugio ""Ettore Castiglioni""",E,moderate,150,6.67,559
+http://knowdive.disi.unitn.it/entity#trail_relation_361132,"SAT 101: Giazzera – Rifugio ""Vincenzo Lancia""",E,moderate,160,6.47,707
+http://knowdive.disi.unitn.it/entity#trail_relation_3235778,SAT 157: Regola - ristorante Arnica – Prato presso Passo Castrin,T,moderate,160,7.69,537
+http://knowdive.disi.unitn.it/entity#trail_relation_7411767,SAT 202: Marilleva 1400 – Bassetta della Viga,E,moderate,160,6.26,764
+http://knowdive.disi.unitn.it/entity#trail_relation_7135376,SAT 217: Molin Novo – Lavarone frazione Chiesa,E,moderate,160,5.8,576
+http://knowdive.disi.unitn.it/entity#trail_relation_1649186,SAT 277: Madonna di Campiglio – Lago Ritort,E,moderate,160,7.11,543
+http://knowdive.disi.unitn.it/entity#trail_relation_7472738,SAT 313A: Caltron - frazione di Cles – Le Bonele - bivio per strada per Rifugio Peller,E,moderate,160,6.22,717
+http://knowdive.disi.unitn.it/entity#trail_relation_7084221,SAT 331: Località Castel dei Corni – Pieve Tesino,E,moderate,160,6.79,372
+http://knowdive.disi.unitn.it/entity#trail_relation_6449921,SAT 333: Rifugio Ghedina – Passo del Gotro,E,moderate,160,5.08,721
+http://knowdive.disi.unitn.it/entity#trail_relation_1520033,SAT 350: San Martino di Castrozza – Malga Doch - Lago di Calaita,T,gentle,160,8.59,236
+http://knowdive.disi.unitn.it/entity#trail_relation_1104559,SAT 448: Deserta – Conca di Cadria,E,moderate,160,6.5,787
+http://knowdive.disi.unitn.it/entity#trail_relation_7208030,SAT 573: La Chiusa – Passo Oclini,E,moderate,160,6.32,627
+http://knowdive.disi.unitn.it/entity#trail_relation_6412386,SAT 577: Fontanazzo di sotto - Fontanc de sot – Camerloi,E,moderate,160,6.11,818
+http://knowdive.disi.unitn.it/entity#trail_relation_2812873,"SAT 727: Rifugio Fonteghi – Rifugio ""Bruno Boz"" Malga Nevetta",E,moderate,160,6.83,618
+http://knowdive.disi.unitn.it/entity#trail_relation_2800686,SAT 728: Melai - Mezzano – Poit,E,moderate,160,6.25,629
+http://knowdive.disi.unitn.it/entity#trail_relation_7413132,SAT 204: Sant'Antonio – Lago di Barco,E,moderate,165,4.89,700
+http://knowdive.disi.unitn.it/entity#trail_relation_7461510,SAT 278: Clémp – Lago Ritort,E,moderate,165,5.67,755
+http://knowdive.disi.unitn.it/entity#trail_relation_193514,SAT 406: Ballino - chiesa – Rifugio Monte San Pietro,E,gentle,165,7.43,449
+http://knowdive.disi.unitn.it/entity#trail_relation_7581732,SAT 434: San Giacomo – Malga Pranzo,E,moderate,165,8.09,941
+http://knowdive.disi.unitn.it/entity#trail_relation_7081803,SAT 374: Malga Valtrighetta – Malga D'Ezze,E,moderate,170,4.82,684
+http://knowdive.disi.unitn.it/entity#trail_relation_7067880,SAT 408: Nassi di Cadino - Strada Statale 12 – Pineta di Faedo,E,moderate,170,6.62,587
+http://knowdive.disi.unitn.it/entity#trail_relation_1066069,"SAT 633: Val de Vic - presso San Giacomo – Rifugio Altissimo ""Damoano Chiesa""",E,moderate,170,6.57,886
+http://knowdive.disi.unitn.it/entity#trail_relation_7651358,SAT 643: Laghet – Passo di San Giovanni,E,moderate,170,7.46,698
+http://knowdive.disi.unitn.it/entity#trail_relation_1608369,SAT 201: Località Santa Giuliana - Frazione di Levico Terme – Fratesele,E,moderate,180,5.87,879
+http://knowdive.disi.unitn.it/entity#trail_relation_7158293,SAT 324: Valcava - Baita Balkofhitt – Indertol,E,moderate,180,6.42,506
+http://knowdive.disi.unitn.it/entity#trail_relation_3333319,SAT 433: Favrio – Malga di Tenno,E,moderate,180,7.66,960
+http://knowdive.disi.unitn.it/entity#trail_relation_7191637,SAT 463: Cembra - Chiesa di San Rocco – Baselga di Pinè,E,moderate,180,8.41,708
+http://knowdive.disi.unitn.it/entity#trail_relation_6740735,SAT 464: Lavis - Via del Colli - parcheggio – Monte Corona - Dos Paion,E,moderate,180,9.25,774
+http://knowdive.disi.unitn.it/entity#trail_relation_3476865,SAT 465: Balbido - frazione di Bleggio Superiore – Passo Duron,E,moderate,180,7.8,687
+http://knowdive.disi.unitn.it/entity#trail_relation_7643155,SAT 621: Sopramonte - Piazza Oveno – Centro fondo Viote,E,moderate,180,7.95,942
+http://knowdive.disi.unitn.it/entity#trail_relation_7645809,SAT 628: Sopramonte - campo sportivo – Malga di Mezzavia - o Baselga,E,moderate,180,8.23,626
+http://knowdive.disi.unitn.it/entity#trail_relation_2800685,SAT 723: Transaqua - Ormanico – Bivio strada per Passo Cereda,E,moderate,180,8.77,845
+http://knowdive.disi.unitn.it/entity#trail_relation_7411760,SAT 201: Passo Campo Carlo Magno – Val Lores,E,gentle,190,8.1,441
+http://knowdive.disi.unitn.it/entity#trail_relation_2520556,SAT 640: Capitello de Doera - presso il Lago di Cei – Bait dei Amizi,E,moderate,190,4.81,649
+http://knowdive.disi.unitn.it/entity#trail_relation_7079136,SAT 371: Desene di sopra – Presso Sasso dei Cacciatori,E,moderate,195,7.59,666
+http://knowdive.disi.unitn.it/entity#trail_relation_2579445,SAT 719: Centrale di Castel Pietra – Portela - Pedemonte,E,moderate,195,7.53,871
+http://knowdive.disi.unitn.it/entity#trail_relation_2168801,SAT 345: Gobbera – Lausen,E,moderate,200,9.12,413
+http://knowdive.disi.unitn.it/entity#trail_relation_7079038,SAT 362: Cenon – Malga Cazzorga,E,moderate,200,8.05,823
+http://knowdive.disi.unitn.it/entity#trail_relation_3438614,SAT 452: Marloc - Val dei Molini di Concei – Sella de Lomar,E,moderate,200,7.18,713
+http://knowdive.disi.unitn.it/entity#trail_relation_3108646,SAT 501: Sette Larici – Bocca di Val Calana,E,moderate,200,7.34,754
+http://knowdive.disi.unitn.it/entity#trail_relation_7458964,SAT 265: Monti Alti - Casina – Malga Zeledria,E,moderate,210,10.56,619
+http://knowdive.disi.unitn.it/entity#trail_relation_7066114,SAT 350: Manez – Malga Plan,E,moderate,210,9.44,573
+http://knowdive.disi.unitn.it/entity#trail_relation_6449923,SAT 354: Massimeno – Presso Passo Bandalors,E,moderate,210,7.3,986
+http://knowdive.disi.unitn.it/entity#trail_relation_3427656,SAT 462: Balbido - frazione di Bleggio Superiore – Malga Casina Cogorna - bivacco,E,moderate,210,7.69,961
+http://knowdive.disi.unitn.it/entity#trail_relation_7621964,SAT 524: Vervò – Cimoni,E,moderate,210,7.52,765
+http://knowdive.disi.unitn.it/entity#trail_relation_1999610,SAT 419: Piana di Pur – Tremalzo - presso Rifugio Garibaldi,E,moderate,220,9.46,973
+http://knowdive.disi.unitn.it/entity#trail_relation_1999611,SAT 456: Pieve di Ledro – Tornante strada per Bocca Caset,E,moderate,220,8.14,681
+http://knowdive.disi.unitn.it/entity#trail_relation_2168928,SAT 748: Agaon – Pass de Mura,E,moderate,220,7.27,870
+http://knowdive.disi.unitn.it/entity#trail_relation_7078910,SAT 361: Malga Baessa – Malga Cadinello alta,E,moderate,225,7.18,933
+http://knowdive.disi.unitn.it/entity#trail_relation_129320,SAT 421: Villamontagna - Piazza – Fornace - Scuole,E,gentle,225,12.04,405
+http://knowdive.disi.unitn.it/entity#trail_relation_136322,SAT 320: Rifugio Refavaie – Malga Sadole - Baita Monte Cauriol,E,moderate,230,10.87,971
+http://knowdive.disi.unitn.it/entity#trail_relation_7034585,SAT 333: Cenon di sotto - Ponte delle Rudole – Forcella Ravetta,E,moderate,230,9.91,929
+http://knowdive.disi.unitn.it/entity#trail_relation_3200368,SAT 414: Rifugio al Faggio - Val di Concei – Malga Gavardina,E,moderate,230,7.69,915
+http://knowdive.disi.unitn.it/entity#trail_relation_7300977,SAT 645: Pènt de Fontanac / ponte Avisio – Ciampac - funivia,E,moderate,230,6.85,966
+http://knowdive.disi.unitn.it/entity#trail_relation_140557,SAT 404: Miola - Parciocca – Passo del Redebus,E,moderate,240,11.55,835
+http://knowdive.disi.unitn.it/entity#trail_relation_3413542,SAT 458: Ponte del Visì – Bestem,E,moderate,240,9.08,625
+http://knowdive.disi.unitn.it/entity#trail_relation_7069517,SAT 613: Castel Toblino – Nembia,E,moderate,240,11.73,716
+http://knowdive.disi.unitn.it/entity#trail_relation_357504,SAT 637: Nago – Passo di Santa Barbara,E,moderate,240,8.48,940
+http://knowdive.disi.unitn.it/entity#trail_relation_941586,SAT 259: Faserno – Presso Passo di Brealone,E,moderate,250,11.57,792
+http://knowdive.disi.unitn.it/entity#trail_relation_2174946,SAT 358: Camp – Forcella Folga,E,gentle,255,9.35,449
+http://knowdive.disi.unitn.it/entity#trail_relation_1101173,SAT 413: Vallone dei Concoli – Rifugio Nino Pernici,E,moderate,255,10.04,620
+http://knowdive.disi.unitn.it/entity#trail_relation_4784735,SAT 450: Rango - Gneson – Pozza di Cadria,E,moderate,270,10.14,841
+http://knowdive.disi.unitn.it/entity#trail_relation_2169862,SAT 622: Moena - Pènt de Mur – Reversc de Poza - incrocio strada de la Rezila,E,moderate,270,10.15,1000
+http://knowdive.disi.unitn.it/entity#trail_relation_7260985,SAT 607: Rifugio Contrin – Pas de Sen Pelegrin,E,moderate,280,11.9,667
+http://knowdive.disi.unitn.it/entity#trail_relation_2817224,SAT 718: Rifugio Treviso – Passo Cereda,E,moderate,280,8.21,519
+http://knowdive.disi.unitn.it/entity#trail_relation_2812875,SAT 733: Rifugio Fonteghi – Località Ss-Cioss Presso Maso Vederna,E,moderate,290,11.1,714
+http://knowdive.disi.unitn.it/entity#trail_relation_7410495,SAT 147: Corte inferiore - frazione di Rumo – Malga Lavazzè,E,moderate,300,12.04,802
+http://knowdive.disi.unitn.it/entity#trail_relation_7083729,SAT 338: Val Tolvà - da divieto strada forestale Val Tolvà – Caoria - ponte Belfe,E,moderate,310,15.29,817
+http://knowdive.disi.unitn.it/entity#trail_relation_7034254,"SAT 314: Lènzi - frazione di Palù del Fèrsina – Presso Baito Fornasa Bassa, strada provinciale 31",E,moderate,330,11.86,771
+http://knowdive.disi.unitn.it/entity#trail_relation_1639749,SAT 421: Prè – Pian di Pur,E,moderate,330,14.55,776
+http://knowdive.disi.unitn.it/entity#trail_relation_2174945,SAT 347: Malga Doch - Lago di Calaita – Canal San Bovo,E,moderate,380,16.44,685
+http://knowdive.disi.unitn.it/entity#trail_relation_1658583,SAT 124: Carbonare – Passo della Borcola,E,moderate,390,18.37,926
+http://knowdive.disi.unitn.it/entity#trail_relation_5431497,SAT 516: Forno – Passo del Feudo,E,moderate,410,12.94,2

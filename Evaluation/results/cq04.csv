@@ -1,0 +1,4 @@
+lift_name,lift_type,bottom_altitude,top_altitude,trail,trail_name,difficulty,descent_m,ascent_m,duration_min
+Hubertus,gondola,1638,1763,http://knowdive.disi.unitn.it/entity#trail_relation_7221018,SAT 517: Passo Carezza - Jouf de Ciareja – Inizio Valsorda - El Forn,E,1108,521,250
+Pradel - Palon di Tovre,chair_lift,1378,1541,http://knowdive.disi.unitn.it/entity#trail_relation_6431159,SAT 340B: Presso Rifugio La Montanara – Seghe del Mulon,E,190,5,30
+Funivia Rosetta,cable_car,1970,2614,http://knowdive.disi.unitn.it/entity#trail_relation_2584189,SAT 701A: Stazione superiore Funivia della Rosetta – Rifugio Rosetta,E,78,3,20
