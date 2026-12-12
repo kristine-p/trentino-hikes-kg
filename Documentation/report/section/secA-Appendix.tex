@@ -207,6 +207,26 @@ Use the CFS above for Q1, Q3, Q4, Q5, and for each Q2 task.
   \item[i.] Other
 \end{enumerate}
 
+\subsection*{Answers -- Phase 4}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|l|c||l|c|}
+\hline
+\textbf{Question} & \textbf{Answer} & \textbf{Q2 task} & \textbf{Answer} \\ \hline
+Q1 & E & a & C \\ \hline
+Q3 & E & b & D \\ \hline
+Q4 & B & c & D \\ \hline
+Q5 & E & d & C \\ \hline
+ &  & e & C \\ \hline
+ &  & f & B \\ \hline
+ &  & g & C \\ \hline
+ &  & h & D \\ \hline
+ &  & i & D \\ \hline
+\end{tabular}
+\end{center}
+\noindent Task a: the matching was done in the earlier phases; the LLM checked on the data that no entity appears in two etype tables. Task b: the LLM proposed the identifiers and the IRI pattern after checking their uniqueness; the team decided. Task c: the LLM gave step-by-step instructions and the PyTransform code; the mappings were made and published in Karma by the team. Tasks d and e: the RDF and the R2RML models were produced by Karma; 13 link models were generated from a Karma model by a script. Task g: the LLM helped to find and correct mistakes in the Karma dialogs. Task i: review of the scripts, independent checks of the link files and query results, and the HermiT check script. Every model was checked with \texttt{build\_kg.py} against the counts expected from the data.
+
 \section*{Phase 5: Evaluation$^{+}$ Metadata}
 
 \subsection*{Common Frequency Scale (CFS)}

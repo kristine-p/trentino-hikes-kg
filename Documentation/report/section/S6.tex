@@ -1,34 +1,182 @@
 \section{Entity Definition}
-This section is dedicated to the description of the Entity Definition phase. Like in the previous section, it aims to describe the different sub activities performed by all the team members, as well as the phase outcomes produced. The division between knowledge and data activities in this section is not defined, because, in this phase the two layers are merged to form a single data structure composed by the knowledge structures defined in the last section, and the aligned dataset. The obtained result is a structured Knowledge Graph including both the two layers.
+\label{sec:entity}
 
+In the Entity Definition phase the knowledge layer and the data layer are merged into the KG. The input is the cleaned data of Phase~2 (17 etype tables and 4 link files), the 11 link files computed in Phase~3, and the teleology of Phase~3, onto which all 32 tables are mapped. We followed the three steps of the methodology, entity matching, entity identification and entity mapping, and mapped the tables with Karma. All files of this phase are in the folder \texttt{Phase 4 - Entity Definition} of the repository.
 
-\noindent Entity Definition sub activities:
+\subsection{Entity Matching}
+\label{sec:entity-matching}
+
+Most entities come from one source only, and where several sources describe the same real-world entity, the match was made in the earlier phases:
 \begin{itemize}
-    \item the first set of activities aim at merging the knowledge layer of a single dataset with the data values present within such a dataset.
-    
-    \begin{itemize}
-            \item Entity identification 
-            \item Data mapping
-    \end{itemize}
+    \item \textbf{Trails.} Each SAT trail is an OpenStreetMap hiking relation that carries the SAT number. The trail is identified by the relation, and the SAT number is kept as a value: it is not unique, since several relations carry the same number (the 620 trails with a SAT number carry 488 different numbers).
+    \item \textbf{Trailheads.} The start and end points of the trails and the trailheads at the top of the lifts are the same entities, generated in Phase~2 from their coordinates: trails that start at the same point share one trailhead, and every start and end point of a trail is a trailhead of the table.
+    \item \textbf{Municipalities.} The municipalities named by meteo.report were matched to their ISTAT codes in Phase~2; trailheads and stops were linked to the municipality whose boundary contains them in Phase~3 (Section~\ref{sec:computed-links}).
+    \item \textbf{OpenStreetMap places.} No OpenStreetMap element is at the same time a trail, a lift, a car park or a point of interest, so no entity has two etypes.
+\end{itemize}
+\noindent As a result, every real-world entity is one row of one etype table, and all files refer to it with the same key. The check of the KG (Section~\ref{sec:entity-mapping}) confirms this: every link points to an entity that its own etype table creates.
 
-    \item the second set of activities merges the knowledge and data layers considering the composition of different datasets, thus mapping multiple datasets to one single knowledge structure (the teleontology), instead of merging the mapping one dataset to its relative knowledge structure, as the producer process does.
-    
-    \begin{itemize}
-            \item Entity identification 
-            \item Data mapping
-    \end{itemize}
+\subsection{Entity Identification}
+\label{sec:entity-identification}
+
+Every entity has an IRI in the namespace \texttt{http://knowdive.disi.unitn.it/entity\#}. Its local name is the name of the etype table, an underscore and the identifier, in which every character other than a letter, a digit, \texttt{-} and \texttt{\_} is replaced by \texttt{\_}: OpenStreetMap identifiers contain a slash (\texttt{relation/129320}) and GTFS identifiers a colon (\texttt{extra\_urban:1}), which are not allowed or have another meaning in the local name of an IRI. The prefix keeps identifiers of different etypes apart, and after the replacement all identifiers of an etype are still different. Two etypes have no single identifier but an identifying set of columns, whose values are joined with \texttt{\_}; empty parts are left out. The identifier is also kept as a value of the entity (\texttt{has\_osm\_id}, \texttt{has\_gtfs\_id}, \ldots), so nothing of it is lost. Table~\ref{tab:e-identifiers} shows the identifier of each etype.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{8.4cm}|}
+\caption{Identifier or identifying set of each etype, with an example of the local name of the IRI.}\label{tab:e-identifiers}\\
+\hline
+\textbf{Etype} & \textbf{Identifier} & \textbf{Example} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype} & \textbf{Identifier} & \textbf{Example} \\ \hline
+\endhead
+Trail & \texttt{osm\_id} & \texttt{trail\_\allowbreak{}relation\_\allowbreak{}1028797} \\ \hline
+Trailhead & \texttt{identifier} & \texttt{trailhead\_\allowbreak{}TH-45\_\allowbreak{}70017-11\_\allowbreak{}07899} \\ \hline
+DifficultyLevel & \texttt{cai\_code} & \texttt{difficulty\_\allowbreak{}level\_\allowbreak{}E} \\ \hline
+ExperienceLevel & \texttt{name} & \texttt{experience\_\allowbreak{}level\_\allowbreak{}beginner} \\ \hline
+InclineCategory & \texttt{name} & \texttt{incline\_\allowbreak{}category\_\allowbreak{}gentle} \\ \hline
+Equipment & \texttt{name} & \texttt{equipment\_\allowbreak{}Backpack\_\allowbreak{}cover} \\ \hline
+Municipality & \texttt{istat\_code} & \texttt{municipality\_\allowbreak{}022001} \\ \hline
+CarPark & \texttt{osm\_id} & \texttt{car\_\allowbreak{}park\_\allowbreak{}node\_\allowbreak{}10026743983} \\ \hline
+TransportStop & \texttt{gtfs\_id} & \texttt{transport\_\allowbreak{}stop\_\allowbreak{}extra\_\allowbreak{}urban\_\allowbreak{}1} \\ \hline
+TransitLine & \texttt{gtfs\_id} & \texttt{transit\_\allowbreak{}line\_\allowbreak{}extra\_\allowbreak{}urban\_\allowbreak{}1} \\ \hline
+PointOfInterest & \texttt{osm\_id} & \texttt{point\_\allowbreak{}of\_\allowbreak{}interest\_\allowbreak{}node\_\allowbreak{}10004194015} \\ \hline
+Lift & \texttt{osm\_id} & \texttt{lift\_\allowbreak{}way\_\allowbreak{}102637383} \\ \hline
+WeatherStation & \texttt{station\_code} & \texttt{weather\_\allowbreak{}station\_\allowbreak{}10MS} \\ \hline
+DailyObservation & \texttt{weather\_station} + \texttt{date} & \texttt{daily\_\allowbreak{}observation\_\allowbreak{}10MS\_\allowbreak{}2026-11-29} \\ \hline
+WeatherForecast & \texttt{forecast\_location} + \texttt{date} + \texttt{altitude\_level} & \texttt{weather\_\allowbreak{}forecast\_\allowbreak{}14438ac2-\allowbreak{}9c39-\allowbreak{}474b-\allowbreak{}a239-\allowbreak{}8389a125035f\_\allowbreak{}2026-12-06\_\allowbreak{}1500} \\ \hline
+ForecastLocation & \texttt{meteo\_report\_id} & \texttt{forecast\_\allowbreak{}location\_\allowbreak{}022409ae-\allowbreak{}b6f4-\allowbreak{}430a-\allowbreak{}90c4-\allowbreak{}e1a07423f88b} \\ \hline
+HikingCondition & \texttt{name} & \texttt{hiking\_\allowbreak{}condition\_\allowbreak{}freezing\_\allowbreak{}on\_\allowbreak{}trail} \\ \hline
+\end{longtable}
+}
+
+\noindent The main choices were:
+\begin{itemize}
+    \item \textbf{Trail by OpenStreetMap relation, not by SAT number}, because the SAT number is not unique (Section~\ref{sec:entity-matching}).
+    \item \textbf{Weather forecast without its issue date.} Our data keeps one issue per forecast location, so location, date and altitude level identify a forecast. \emph{Weak point}: if older issues were kept, the issue date would have to join the identifying set.
+    \item \textbf{Empty parts left out.} Most forecasts of municipalities have no altitude level; their local name ends with the date instead of an empty part.
 \end{itemize}
 
-\noindent The report of the work done during this phase of the methodology, has to includes also the description of the  different choices made, with their strong and weak points. In other words the report should provide to the reader, a clear description of the reasoning conducted by all the different team members.
+\FloatBarrier
+\subsection{Entity Mapping}
+\label{sec:entity-mapping}
 
-\noindent \textbf{Qualitative Evaluation:}: A detailed description of the Entity layer evaluation over the data layer of the KG -
+Each of the 32 tables has one Karma model, an R2RML mapping saved in \texttt{mapping/}. For an etype table, we imported the teleology and the CSV file into Karma, built the IRI column with a Python transformation (PyTransform) from the identifier, set it as the IRI of its class, and assigned every other column to its data property, with the datatype of the property's range in the teleology (\texttt{xsd:integer}, \texttt{xsd:decimal}, \texttt{xsd:boolean}, \texttt{xsd:date}, \texttt{xsd:dateTime}); text values need no datatype. A column that holds the key of another entity, such as the start point of a trail, gets an IRI column of its own, built with the prefix of the target etype, a node of the target class and a link from the entity node with the object property (Figures~\ref{fig:e-karma-etype} and~\ref{fig:e-karma-trail}). A link file has two IRI columns and one object property. All 17 etype models and two link models were made in Karma; the other 13 link files have exactly the same shape, so their models were generated from the first link model by a script that only replaces the names (\texttt{make\_link\_models.py}).
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_karma_experience_level}
+\caption{Mapping of \texttt{experience\_level.csv} in Karma: the IRI column built by a PyTransform is the IRI of the class ExperienceLevel, and the columns \texttt{name} and \texttt{description} are its data properties.}
+\label{fig:e-karma-etype}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_karma_trail}
+\caption{Mapping of \texttt{trail.csv} in Karma: besides its data properties, a trail is linked to a DifficultyLevel node and to two Trailhead nodes, its start and end point.}
+\label{fig:e-karma-trail}
+\end{figure}
+
+\noindent The script \texttt{build\_kg.py} applies every model to its table with Karma's batch tool, merges the outputs into one file, \texttt{kg/trentino\_hikes\_kg.ttl}, and checks the KG against the teleology, so the KG can be rebuilt from the repository without opening Karma. The check replaces the manual corrections of the output in Prot\'eg\'e and reports as an error every class or property that is not in the teleology, every value outside the range or domain of its property or not valid for its datatype, a second value of a functional property, an etype table that gives a different number of entities than its CSV has rows, and every link to an entity that its own etype table does not create. Since Karma types both ends of a link, a type alone is not enough: the entity must be created by its etype table. The final KG passes the check without errors or warnings.
+
+\noindent In addition, \texttt{check\_reasoner.py} loads the teleology and the KG into one ontology and checks its consistency with the HermiT reasoner: the KG is consistent. HermiT does not support \texttt{xsd:date}, the datatype of \texttt{has\_date}, and ignores these values; \texttt{build\_kg.py} checks them instead. With a second value of a functional property added on purpose, HermiT finds the KG inconsistent, as expected.
+
+\FloatBarrier
+\subsection{Visualization}
+\label{sec:entity-visualization}
+
+We loaded the teleology and the KG into GraphDB Free (version 10.8) with the script \texttt{load\_graphdb.py}, as two named graphs of one repository with RDFS-Plus inference (Figures~\ref{fig:e-graphdb-repository} to~\ref{fig:e-graphdb-visual}). The repository has 193,684 statements, of which 171,086 are explicit and 22,598 inferred. The same repository is used for the SPARQL queries of the next section.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_repository}
+\caption{The repository of the KG in the GraphDB Workbench, with its explicit and inferred statements.}
+\label{fig:e-graphdb-repository}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_class_hierarchy}
+\caption{The class hierarchy in GraphDB: the 17 etypes, each circle sized by its number of entities.}
+\label{fig:e-graphdb-classes}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_trail_resource}
+\caption{The values and links of one trail (SAT 621) in GraphDB.}
+\label{fig:e-graphdb-trail}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_trail_visual_graph}
+\caption{The same trail in the visual graph of GraphDB, with its trailheads, points of interest, difficulty level, incline category, stations and mountain area.}
+\label{fig:e-graphdb-visual}
+\end{figure}
+
+\FloatBarrier
+\subsection{Qualitative Evaluation}
+\label{sec:entity-eval}
+
+\paragraph{Entities initially and finally considered.} All 17 etypes were mapped, and every row of an etype table became one entity: Table~\ref{tab:e-counts} shows the rows, entities and triples of each etype table. The 15 link files add 22,627 links. The KG has 22,358 entities and 170,100 triples.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{|l|r|r|r|}
+\hline
+\textbf{Etype table} & \textbf{Rows} & \textbf{Entities} & \textbf{Triples} \\ \hline
+CarPark & 7,043 & 7,043 & 39,427 \\ \hline
+PointOfInterest & 6,658 & 6,658 & 46,024 \\ \hline
+TransportStop & 3,973 & 3,973 & 19,865 \\ \hline
+WeatherForecast & 1,164 & 1,164 & 15,473 \\ \hline
+Trailhead & 1,106 & 1,106 & 6,583 \\ \hline
+DailyObservation & 862 & 862 & 5,956 \\ \hline
+Trail & 625 & 625 & 9,541 \\ \hline
+Lift & 207 & 207 & 2,065 \\ \hline
+ForecastLocation & 173 & 173 & 1,370 \\ \hline
+WeatherStation & 172 & 172 & 1,204 \\ \hline
+Municipality & 166 & 166 & 498 \\ \hline
+TransitLine & 165 & 165 & 825 \\ \hline
+Equipment & 24 & 24 & 112 \\ \hline
+HikingCondition & 11 & 11 & 80 \\ \hline
+DifficultyLevel & 4 & 4 & 16 \\ \hline
+InclineCategory & 3 & 3 & 10 \\ \hline
+ExperienceLevel & 2 & 2 & 6 \\ \hline
+\textbf{Total} & \textbf{22,358} & \textbf{22,358} & \textbf{149,055} \\ \hline
+\end{tabular}
+\caption{Rows, entities and triples of the etype tables. The triples include the links within a table and the types of their targets.}
+\label{tab:e-counts}
+\end{table}
+
+\paragraph{Iterations of the Karma mapping.} Table~\ref{tab:e-iterations} shows how the KG was built up; after each iteration the check of \texttt{build\_kg.py} was run on the whole KG.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{|c|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{10.0cm}|}
+\hline
+\textbf{Iteration} & \textbf{Tables} & \textbf{Result and changes} \\ \hline
+1 & DifficultyLevel (pilot) & Mapping steps, IRI rule and file names fixed; Karma's automatic suggestions of links had to be replaced. \\ \hline
+2 & 4 weather etypes & Identifying sets built with PyTransforms; the check now also rejects values that are not valid for their datatype. \\ \hline
+3 & 15 link files & Two models made in Karma, 13 generated; the check of links was changed to count only entities created by their etype table, because every link file also types both ends. \\ \hline
+4 & 12 other etypes & All counts as expected from the CSV files; two mistakes in Karma corrected before publishing (below). \\ \hline
+5 & whole KG & 0 errors, 0 warnings; consistency check with HermiT; loaded into GraphDB. \\ \hline
+\end{tabular}
+\caption{Iterations of the Karma mapping.}
+\label{tab:e-iterations}
+\end{table}
+
+\paragraph{Difficulties.}
 \begin{itemize}
-    \item How many entities initially considered? How many entities finally considered? How many entities could be modelled as the KG?
-    \item If valid, how was the knowledge graph enriched/adapted over different iterations of Karma mapping? report details in a table.
-    \item Other details/ difficulties encountered during Entity Definition via Karma.
-    \item Did you have to return to change something in the Purpose Definition and/or Language Definition and/or Knowledge Definition phase? If yes, report here.
-    \item If valid, report dataset-level formatting and transformations done in this phase?
-    \item Any remarks on LLM usage
+    \item Karma is no longer maintained and had to be built from its source code with Java~8 and Maven; a dependency listed twice in one of its build files had to be removed for recent versions of Maven.
+    \item Mistakes in Karma's dialogs are easy to make and not always visible: a column was once marked as provenance, and the end point of the trail was first given the class Trail instead of Trailhead. Karma's drawing of the graph also showed a node apart from its column although the type was set. The counts of \texttt{build\_kg.py} showed in each case what was really mapped.
+    \item Opened alone in Prot\'eg\'e, the KG file has no declarations of its properties, so Prot\'eg\'e reads its values and links as annotations, which the reasoner ignores. The reasoner therefore runs on the teleology and the KG in one file.
+    \item GraphDB~11 needs a license key also for its free edition, so we used version~10.8.
 \end{itemize}
 
-\noindent \textbf{Answer phase specific LLM questionnaire in the appendix A}
+\paragraph{Changes to the previous phases.} None: the teleology and the data were mapped unchanged.
+
+\paragraph{Dataset-level transformations.} No value was changed. The IRIs were built from the identifiers as described in Section~\ref{sec:entity-identification}, every value got the datatype of its property, and empty cells give no triple.
+
+\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used to propose the identifiers and the IRI pattern after checking them on the data, to give step-by-step instructions and the PyTransform code for the mapping in Karma, to review the scripts and to check the link files and query results independently, to write \texttt{check\_reasoner.py}, and to draft this section. The mappings were made and published in Karma by the team, and every model was checked with \texttt{build\_kg.py} against the counts expected from the data. The answers to the LLM questionnaire are given in Appendix~A.
