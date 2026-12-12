@@ -1,4 +1,6 @@
 \section{Project Design}
+% TEMPORARY: \demo marks every mention of the presentation scenario (demo mode) until the team has decided how to handle it; remove with the decision.
+\providecommand{\demo}[1]{\textcolor{red}{#1}}
 
 \subsection{Domain of Interest}
 \label{sec:domain}
@@ -8,27 +10,15 @@ The domain of interest is hiking in Trentino: the official hiking trails togethe
 The spatial scope is \textbf{Trentino}, i.e.\ the Autonomous Province of Trento, considered in its entirety. South Tyrol (the Autonomous Province of Bolzano), which together with Trentino forms the region Trentino-Alto Adige/Südtirol, is excluded. Within this territory the KG covers the official SAT trail network and, around it, the trail starting points, car parks, mountain huts and restaurants, other points of interest, cable cars and lifts, public transport stops and lines, and the weather and snow measuring stations of Meteotrentino.
 
 \subsubsection{Temporal Boundaries}
+\label{sec:temporal}
 All time-dependent information is computed relative to a \textbf{reference date}, which plays the role of ``today''.
 \begin{itemize}
     \item \textbf{Recent conditions}: the daily weather and snow measurements of the seven days preceding the reference date. Seven days are enough to tell whether a trail is likely to be muddy, wet or covered in snow.
     \item \textbf{Forecast}: the weather forecast for the day of the hike, which can be the reference date itself or one of the following days. The official open forecast covers six days ahead, so a hike can be planned up to six days in advance.
-    \item \textbf{Data snapshot}: all datasets (trails, points of interest, lifts, car parks, public transport, weather observations and forecasts) are downloaded together on a fixed date, and the KG is built from that copy. The download script records the source, query and time of every file. This keeps the results stable during the project and allows the report to state exactly which version of the data was used.
+    \item \textbf{Data snapshot}: all datasets are downloaded together on a fixed date, and the KG is built from that copy (Section~\ref{sec:info-gathering}).
 \end{itemize}
 
-\noindent The same build process is executed in two modes (Table~\ref{tab:modes}).
-
-\begin{center}
-\small
-\renewcommand{\arraystretch}{1.3}
-\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{3cm}|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|}
-\hline
-\textbf{Mode} & \textbf{Reference date} & \textbf{Weather used} & \textbf{Purpose} \\ \hline
-Live mode & The date of the data snapshot (25 November 2026) & Measurements of the seven preceding days and the forecast published on that date & Shows that the KG works on current data; it is built first. \\ \hline
-Presentation scenario & A date in the 2026 summer hiking season, chosen once the KG runs in live mode & Historical measurements; the weather observed on the following days is used in place of the forecast, since past forecasts are not published. Archived public transport timetables valid in summer 2026 are available; only an extract of one to two weeks would be kept, in a separate demo folder. Synthetic data is used only where a dataset has gaps, and is labelled as such. & The project runs outside the hiking season, when most lifts and huts are closed; a summer date makes every competency question meaningful. The resulting KG is frozen so that the reported results can be reproduced. \\ \hline
-\end{tabularx}
-\captionof{table}{Run modes of the KG.}
-\label{tab:modes}
-\end{center}
+\noindent The KG is built in \textbf{live mode}, with the date of the data snapshot as the reference date. \demo{A \textbf{presentation scenario} with a reference date in the 2026 summer hiking season, when lifts and huts are open, is planned for the demonstration: it would use historical measurements, the weather observed on the following days in place of the forecast (past forecasts are not published), and archived summer timetables.}
 
 \subsubsection{Domain Boundaries}
 The KG covers hiking on the official, signposted SAT trails, on foot, as a day trip. The following are outside the scope of the project:

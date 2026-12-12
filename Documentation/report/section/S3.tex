@@ -58,12 +58,19 @@ The personas are the typical users acting within the scenarios. Sofia, an inexpe
 \label{sec:cqs}
 Table~\ref{tab:cqs} lists the CQs with the scenarios and personas they come from and the etypes needed to answer them, grouped by focus (Section~\ref{sec:concepts}). The CQs are phrased as the personas would ask them. ``This trail'' in CQ5--CQ11 refers to a trail selected from the answers to CQ1--CQ4, ``today'' stands for the day of the hike, and CQ12 combines the others into the main use case of the KG.
 
-\begin{table}[htbp]
-\centering\footnotesize
+{\footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{0.8cm}|>{\raggedright\arraybackslash}p{0.9cm}|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.3cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{0.8cm}|>{\raggedright\arraybackslash}p{0.9cm}|>{\raggedright\arraybackslash}p{1.1cm}|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{2.3cm}|>{\raggedright\arraybackslash}p{2.6cm}|>{\raggedright\arraybackslash}p{2.3cm}|}
+\caption{Competency questions with their scenarios, personas and the etypes they require.}\label{tab:cqs}\\
 \hline
 \textbf{ID} & \textbf{Scen.} & \textbf{Pers.} & \textbf{Competency question} & \textbf{Common etypes} & \textbf{Core etypes} & \textbf{Contextual etypes} \\ \hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{Scen.} & \textbf{Pers.} & \textbf{Competency question} & \textbf{Common etypes} & \textbf{Core etypes} & \textbf{Contextual etypes} \\ \hline
+\endhead
+\hline \multicolumn{7}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 CQ1 & S1 & P1, P2, P3 & I'm an inexperienced hiker and don't like steep climbs -- which trails suit me? & & Trail, DifficultyLevel, ExperienceLevel, InclineCategory & \\ \hline
 CQ2 & S1 & P4 & I'm an experienced hiker -- which trails match my level, and how do they compare in ascent and duration? & & Trail, DifficultyLevel, ExperienceLevel & \\ \hline
 CQ3 & S6 & P1--P5 & Which suitable trails start near me, or near a place I want to visit? & Municipality, PointOfInterest & Trail, Trailhead & \\ \hline
@@ -76,25 +83,28 @@ CQ9 & S4 & P1--P5 & What equipment do I need for this trail? & & Trail, Difficul
 CQ10 & S4 & P1--P5 & How should I dress for this trail today, given the forecast and the altitude? & Municipality & Trail, Trailhead, Equipment & WeatherForecast, ForecastLocation, HikingCondition \\ \hline
 CQ11 & S5 & P1--P5 & Has there been heavy rain or snow near this trail recently -- should I be careful? & & Trail & WeatherStation, DailyObservation, HikingCondition \\ \hline
 CQ12 & S1--S5 & P1 & I'm inexperienced, have a car and don't like steep trails -- what are my options today, how long do they take, where do I park and how do I get back to my car, do I need lunch, and what should I wear and bring? & CarPark, Lift, TransportStop, TransitLine, PointOfInterest, Municipality & Trail, Trailhead, DifficultyLevel, ExperienceLevel, InclineCategory, Equipment & WeatherStation, DailyObservation, WeatherForecast, ForecastLocation, HikingCondition \\ \hline
-\end{tabular}
-\caption{Competency questions with their scenarios, personas and the etypes they require.}
-\label{tab:cqs}
-\end{table}
+\end{longtable}
+}
 
 \subsubsection{Concepts Identification}
 \label{sec:concepts}
 From the CQs we extracted the concepts identifying the etypes and their properties. Each of them is assigned a \textbf{focus}, which states how crucial it is for the purpose: \emph{core} etypes are specific to the purpose, \emph{common} etypes are general ones also found in many other domains, and \emph{contextual} etypes are very specific to this purpose. The complete Purpose Formalization sheet, with the focus of every single property, is available in the project repository (\texttt{Phase 1 - Purpose Definition/PFsheet.xlsx}).
 
-\noindent Attributes are divided into \emph{identifying} attributes, which give each entity a unique identity and are taken from how the records are structured in the datasets, and \emph{descriptive} attributes, which are the facts the CQs ask about. The identifying attributes were checked against the data during information gathering (Section~\ref{sec:info-gathering}): they all exist in the sources (SAT trail numbers and OpenStreetMap identifiers, GTFS stop and route identifiers, station and snow field codes, ISTAT codes, forecast location identifiers), except trailheadId, which is generated from the start and end points of the trails.
+\noindent Attributes are divided into \emph{identifying} attributes, which give each entity a unique identity and are taken from how the records are structured in the datasets, and \emph{descriptive} attributes, which are the facts the CQs ask about. The identifying attributes were checked against the data during information gathering (Section~\ref{sec:info-gathering}): they all exist in the sources (SAT trail numbers and OpenStreetMap identifiers, GTFS stop and route identifiers, station and snow field codes, ISTAT codes, forecast location identifiers), except trailheadId, which is generated from the start and end points of the trails. Table~\ref{tab:etypes} lists the etypes with their focus and their identifying and descriptive attributes.
 
-\noindent An important design choice is that the KG itself translates the user's words into formal criteria. A beginner does not need to know beforehand what ``T'' or ``E'' means: ExperienceLevel is linked to the difficulty levels that suit it, each DifficultyLevel carries a plain-language description that is shown together with its code, and InclineCategory turns ``I don't like steep climbs'' into a threshold on ascent per kilometre. Likewise, the rules that decide which extra equipment is needed under given conditions (HikingCondition) are stored as data in the KG rather than hidden in query code, so that they can be inspected and changed.
-
-\begin{table}[htbp]
-\centering\footnotesize
+{\footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{4.0cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.5cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{3.9cm}|>{\raggedright\arraybackslash}p{2.9cm}|>{\raggedright\arraybackslash}p{4.0cm}|}
+\caption{Etypes with their focus and their identifying and descriptive attributes.}\label{tab:etypes}\\
 \hline
 \textbf{Etype} & \textbf{Focus} & \textbf{Description} & \textbf{Identifying attributes} & \textbf{Descriptive attributes} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype} & \textbf{Focus} & \textbf{Description} & \textbf{Identifying attributes} & \textbf{Descriptive attributes} \\ \hline
+\endhead
+\hline \multicolumn{5}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 Trail & Core & An official SAT hiking trail. & trailId (SAT number), osmRelationId & name, lengthKm, durationMin, ascentM, descentM, maxAltitudeM, viaFerrataGrade (EEA only), isLoop, outAndBackDurationMin \\ \hline
 Trailhead & Core & A point where a trail starts or ends. & trailheadId & name, latitude, longitude, altitudeM \\ \hline
 DifficultyLevel & Core & A level of the CAI/SAT difficulty scale. & code (T, E, EE, EEA) & name, description \\ \hline
@@ -112,20 +122,24 @@ DailyObservation & Contextual & The measurements of one station on one day. & st
 WeatherForecast & Contextual & The forecast for a forecast location on a given day; for mountain areas, at a given altitude level. & forecast location, forecastDate and altitudeLevelM & issueDate, tempMinC, tempMaxC, precipitationMm, precipProbability, freshSnowCm, snowLevelM, freezingLevelM, windGust, skyCondition \\ \hline
 ForecastLocation & Contextual & A place a forecast is issued for: a municipality or a mountain area. & locationId & name, locationType (municipality, mountain area), latitude, longitude \\ \hline
 HikingCondition & Contextual & A rule defining a condition relevant to hikers (e.g.\ recent heavy rain, snow, cold at altitude). & name & variable, operator, threshold, windowDays \\ \hline
-\end{tabular}
-\caption{Etypes with their focus and their identifying and descriptive attributes.}
-\label{tab:etypes}
-\end{table}
+\end{longtable}
+}
 
 \noindent Table~\ref{tab:relationships} lists the relationships (object properties) between the etypes and the CQs that require them.
 
-\begin{table}[h!]
-\centering
-\small
+{\small
 \renewcommand{\arraystretch}{1.25}
-\begin{tabularx}{\linewidth}{|>{\raggedright\arraybackslash}p{3.8cm}|>{\raggedright\arraybackslash}p{5.6cm}|>{\raggedright\arraybackslash}X|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.8cm}|>{\raggedright\arraybackslash}p{5.6cm}|>{\raggedright\arraybackslash}p{6.2cm}|}
+\caption{Relationships and the CQs that require them.}\label{tab:relationships}\\
 \hline
 \textbf{Relationship} & \textbf{Domain $\rightarrow$ Range} & \textbf{Required by} \\ \hline
+\endfirsthead
+\hline
+\textbf{Relationship} & \textbf{Domain $\rightarrow$ Range} & \textbf{Required by} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 hasDifficulty & Trail $\rightarrow$ DifficultyLevel & CQ1, CQ2, CQ9, CQ12 \\ \hline
 hasInclineCategory & Trail $\rightarrow$ InclineCategory & CQ1, CQ12 \\ \hline
 suitableFor & ExperienceLevel $\rightarrow$ DifficultyLevel & CQ1, CQ2, CQ12 \\ \hline
@@ -145,10 +159,8 @@ refersTo & ForecastLocation $\rightarrow$ Municipality & CQ10, CQ12 \\ \hline
 inMountainArea & Trail $\rightarrow$ ForecastLocation & CQ10, CQ12 \\ \hline
 requiresEquipment & DifficultyLevel $\rightarrow$ Equipment & CQ9, CQ12 \\ \hline
 recommendsEquipment & HikingCondition $\rightarrow$ Equipment & CQ10, CQ12 \\ \hline
-\end{tabularx}
-\caption{Relationships and the CQs that require them.}
-\label{tab:relationships}
-\end{table}
+\end{longtable}
+}
 
 \subsubsection{ER Model}
 \label{sec:er}
@@ -161,21 +173,21 @@ Figure~\ref{fig:er} shows the ER model built from the etypes and relationships a
     \label{fig:er}
 \end{sidewaysfigure}
 
-\noindent The main design choices, with their strong and weak points, are the following.
+\noindent The main design choices, with their strong and weak points, are the following; where a choice was settled in a later phase, the section that settles it is given.
 \begin{itemize}
-    \item \textbf{User language as knowledge.} ExperienceLevel, InclineCategory and HikingCondition encode how a user's words map to formal criteria. \emph{Strong point}: beginners can query the KG without knowing the CAI/SAT scale beforehand and learn it from the explanation shown with each level, and the rules are explicit and reusable. \emph{Weak point}: thresholds such as what counts as ``steep'' or ``heavy rain'' are a team decision based on hiking guidelines and have to be documented as such.
-    \item \textbf{Getting back.} A trail is suggested only if the user can also return. For a driver, the trail ends where it started (a loop), near the same car park, at a lift or a bus line that leads back to the car park, or it is walked back the same way (out and back, with the duration doubled). For a user without a car, the trail starts and ends near stops on lines to and from Trento. \emph{Strong point}: out and back is always possible, so every trail has at least one way back. \emph{Weak points}: Trento is the only origin and destination considered for public transport; lines are assumed to run in both directions until the data has been examined; timetables, such as the last bus back, are not checked yet.
-    \item \textbf{Computed proximity relationships.} passesNear, nearCarPark, nearStop and topStationNear are not expected to exist in any dataset and would be computed from coordinates, with draft distances of 200\,m for points of interest along a trail, 500\,m for car parks and public transport stops from a trailhead, and 300\,m for the top station of a lift. Whether this is feasible, and with which distances, is decided once the data has been examined. \emph{Weak point}: straight-line distance does not account for terrain or access.
-    \item \textbf{Nearest station as a proxy for conditions.} Rain and snow on a trail are estimated from the nearest weather station and the nearest snow measuring site that have measurements in the period considered. No altitude condition is used: what depends on height (freezing level, snow line, temperature) is taken from the forecasts, which have altitude levels. \emph{Weak point}: stations can be several kilometres away from the trail.
-    \item \textbf{One etype for all stations.} Weather stations and snow measuring sites share the same structure, so they are modelled as one etype with a stationType attribute, which keeps the model and the queries simpler.
-    \item \textbf{One etype for all points of interest.} Huts, restaurants and attractions are modelled as PointOfInterest with a poiType attribute, so that the same relationship serves both the food question (CQ6) and the attractions question (CQ3). \emph{Alternative}: subclasses of PointOfInterest (e.g.\ MountainHut, Restaurant), which are better-behaved but less flexible. The choice is made once the data has been examined.
-    \item \textbf{Representation of the forecast.} WeatherForecast is modelled as an etype of its own. The official forecasts are published for municipalities and for mountain areas, the latter at several altitude levels (1,500 to 3,000\,m), and carry no issue date. They are therefore attached to a ForecastLocation, which is either a municipality (linked to Municipality) or a mountain area, and a trail is linked to the mountain area it lies in. Only the latest forecast for each location, day and altitude level is kept, with the download time as its issue date. \emph{Strong point}: the forecast at the trail's altitude, not only in the valley, can be used for clothing advice. \emph{Weak point}: one more etype, and the mountain area of each trail has to be computed from coordinates.
-    \item \textbf{Model size.} With 12 CQs and 17 etypes the model is larger than the example projects of previous years. Each etype is required by at least one CQ (Table~\ref{tab:cqs}), and after information gathering each of them has a data source or is defined by the team, so none was removed; ForecastLocation was added (see above).
+    \item \textbf{User language as knowledge.} ExperienceLevel, InclineCategory and HikingCondition store as data how a user's words map to formal criteria: an experience level is linked to the difficulty levels that suit it, each difficulty level has a plain-language description shown with its code, ``I don't like steep climbs'' becomes a limit on the ascent per kilometre, and the equipment rules can be inspected and changed instead of being hidden in query code. \emph{Strong point}: beginners can query the KG without knowing the CAI/SAT scale and learn it from the explanation of each level. \emph{Weak point}: thresholds such as what counts as ``steep'' or ``heavy rain'' are team decisions based on hiking guidelines (documented in Section~\ref{sec:rules-data}).
+    \item \textbf{Getting back.} A trail is suggested only if the user can also return. For a driver, the trail is a loop, ends near the same car park, at a lift or a bus line that leads back to the car park, or is walked back the same way (out and back, with the duration doubled). For a user without a car, the trail starts and ends near stops on lines to and from Trento. \emph{Strong point}: out and back is always possible, so every trail has a way back. \emph{Weak points}: Trento is the only origin and destination considered for public transport, lines are assumed to run in both directions, and timetables, such as the last bus back, are not checked.
+    \item \textbf{Computed proximity relationships.} passesNear, nearCarPark, nearStop and topStationNear exist in no dataset and are computed from coordinates, with distances of 200\,m for points of interest along a trail, 500\,m for car parks and public transport stops from a trailhead, and 300\,m for the top station of a lift; these distances were kept when the links were computed (Section~\ref{sec:computed-links}). \emph{Weak point}: straight-line distance does not account for terrain or access.
+    \item \textbf{Nearest station as a proxy for conditions.} Rain and snow on a trail are estimated from the nearest weather station and the nearest snow measuring site with measurements in the period considered. No altitude condition is used: what depends on height (freezing level, snow line, temperature) is taken from the forecasts, which have altitude levels. \emph{Weak point}: stations can be several kilometres away from the trail.
+    \item \textbf{One etype for all stations.} Weather stations and snow measuring sites share the same structure, so they are one etype with a stationType attribute, which keeps the model and the queries simpler.
+    \item \textbf{One etype for all points of interest.} Huts, restaurants and attractions are one etype, PointOfInterest, with a poiType attribute, so that the same relationship serves both the food question (CQ6) and the attractions question (CQ3). \emph{Alternative}: subclasses (e.g.\ MountainHut, Restaurant), which are better-behaved but less flexible. The type attribute was kept (Section~\ref{sec:fixing-terms}).
+    \item \textbf{Representation of the forecast.} The official forecasts are published for municipalities and for mountain areas, the latter at several altitude levels (1,500 to 3,000\,m), and carry no issue date. WeatherForecast is therefore an etype of its own, attached to a ForecastLocation, which is either a municipality (linked to Municipality) or a mountain area; a trail is linked to the mountain area it lies in. Only the latest forecast for each location, day and altitude level is kept, with the download time as its issue date. \emph{Strong point}: clothing advice can use the forecast at the trail's altitude, not only in the valley. \emph{Weak point}: one more etype, and the mountain area of each trail has to be computed from coordinates (Section~\ref{sec:computed-links}).
+    \item \textbf{Model size.} With 12 CQs and 17 etypes the model is larger than the example projects of previous years. Each etype is required by at least one CQ (Table~\ref{tab:cqs}) and, after information gathering, has a data source or is defined by the team, so none was removed.
 \end{itemize}
 
 \subsection{Information Gathering}
 \label{sec:info-gathering}
-Following iTelos, information gathering collects the resources needed for all three representation layers of the KG: the \emph{language} layer (the words used to name etypes and properties), the \emph{knowledge} layer (schemas and ontologies to reuse) and the \emph{data} layer (the datasets that populate the KG). Resources come from two kinds of sources: \emph{KG sources}, produced by earlier iTelos executions or provided by the KnowDive group, and \emph{external sources}, such as open data portals, which do not follow iTelos. This section describes the sources, how the resources were collected, and which etypes each of them serves. The language and knowledge resources are only identified here; they are used in the Language Definition and Knowledge Definition phases. A detailed account of every dataset, with all figures and the team's decisions, is kept in the repository (\texttt{Phase 1 - Purpose Definition/information\_gathering/findings.md}).
+Information gathering collects the resources for the three layers of the KG: the \emph{language} layer (the words for etypes and properties), the \emph{knowledge} layer (schemas and ontologies to reuse) and the \emph{data} layer (the datasets that populate the KG). They come from \emph{KG sources}, produced by earlier iTelos projects or by the KnowDive group, and from \emph{external sources}, such as open data portals. The language and knowledge resources are only identified here and used in Sections~\ref{sec:language} and~\ref{sec:knowledge}. Every dataset is described in detail, with all figures and the team's decisions, in the repository (\texttt{Phase 1 - Purpose Definition/information\_gathering/findings.md}).
 
 \subsubsection{KG Sources}
 \begin{itemize}
@@ -202,54 +214,15 @@ Weather stations and daily observations & Meteotrentino archive \cite{meteoarchi
 Snow fields & Meteotrentino \cite{meteosnow}, XML & CC BY 4.0 & WeatherStation, DailyObservation & Contextual \\ \hline
 Weather forecasts & meteo.report \cite{meteoreport}, JSON & CC BY 4.0 & WeatherForecast, ForecastLocation & Contextual \\ \hline
 Clothing, equipment and condition rules & Compiled by the team from CAI/SAT and safety guidance & Own & Equipment, ExperienceLevel, InclineCategory, HikingCondition & Core, contextual \\ \hline
-Trail altitude (planned) & Elevation service on the trail geometry & To verify & Trail, Trailhead & Core \\ \hline
+Trail altitude (planned) & Elevation model on the trail geometry (Copernicus DEM GLO-30, used in Section~\ref{sec:downloaded-data}) & Free, with attribution & Trail, Trailhead & Core \\ \hline
 \end{tabular}
 \caption{Data-layer sources, the etypes they populate and their focus.}
 \label{tab:datasources}
 \end{table}
 
-\noindent The datasets contain the following information (figures from the snapshot described below).
-\begin{itemize}
-    \item \textbf{SAT trails.} 1,128 trails of the official SAT network, 1,127 with their geometry. Difficulty, distance, ascent, descent and duration are filled for 93--95\% of them, but only 39\% have a name and almost none an altitude. The difficulty scale is very unbalanced: 781 trails are E, 183 EE, 71 EEA (via ferrata, with grades F, PD, D, MD) and only 34 T. Most importantly, the SAT trails are \emph{segments} of a network rather than complete hikes: 507 of them run from one junction with another trail to the next, and only 621 have at least one end that can be reached from a road.
-    \item \textbf{Other OpenStreetMap data.} 235 alpine huts and 162 bivouacs, about 2,700 restaurants, bars and cafés, and peaks, viewpoints, lakes and attractions; 10,859 car parks, of which about 7,000 are public; 207 lifts (136 chair lifts, 56 gondolas, 15 cable cars); and all 166 municipalities of the province with their ISTAT code. Opening hours are recorded for few huts (17\%) and almost no lifts (3\%), and no lift records whether it carries hikers.
-    \item \textbf{Public transport.} 2,857 extra-urban and 1,116 urban stops, 165 lines (bus, one railway and the Trento--Sardagna cable car), with timetables valid from 10 September 2026.
-    \item \textbf{Weather observations.} 207 stations (117 active, from 85 to 3,093\,m), with daily precipitation and minimum and maximum temperature from 1920 to the day before the download. The series are gap-free: missing values are reconstructed and flagged with a quality code. About 120 stations report in the last seven days.
-    \item \textbf{Snow.} 55 snow fields with their altitude and the manual surveys of the last seven days (snow depth and fresh snow), currently from 12 fields; surveys are made only in the snow season.
-    \item \textbf{Forecasts.} Six days ahead for 184 municipalities and passes and for 28 mountain areas at 1,500, 2,000, 2,500 and 3,000\,m, with temperature, precipitation and its probability, fresh snow, snow line, freezing level and wind. The files have no issue date.
-\end{itemize}
+\noindent The most important finding for the purpose is that the SAT trails are \emph{segments} of a network rather than complete hikes: of the 1,128 trails in the snapshot, 507 run from one junction with another trail to the next, and only 621 have at least one end that can be reached from a road.
 
-\paragraph{Resources collection.} All datasets are downloaded by the script \texttt{download\_data.py} in the repository, which queries OpenStreetMap through public Overpass servers (trying another server when one is busy, and fetching the heavy trail geometry in batches) and downloads the other sources from their open data services. Every file is logged with its source, query, server and download time in \texttt{download\_log.json}. A second script, \texttt{profile\_data.py}, reports the number of records and how often each field is filled, which is the basis of the figures above. Since the sources change continuously (OpenStreetMap is edited daily, forecasts and snow surveys only cover a few days), the KG is built from one \textbf{snapshot}, downloaded on 25 November 2026; the raw files are not published in the repository, but the log and the profile document the snapshot exactly. Table~\ref{tab:rawfiles} lists the files obtained. The cleaning of these files (renaming, formats, filtering) is part of the Language Definition phase.
-
-\begin{table}[htbp]
-\centering\footnotesize
-\renewcommand{\arraystretch}{1.25}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{4.4cm}|>{\raggedright\arraybackslash}p{6.4cm}|>{\raggedright\arraybackslash}p{3.6cm}|}
-\hline
-\textbf{File} & \textbf{Content} & \textbf{Related etypes} \\ \hline
-osm\_trails\_sat.json, osm\_trails\_sat\_geom.json & SAT trails: number, difficulty, distance, ascent, descent, durations, start and end; geometry & Trail, Trailhead, DifficultyLevel \\ \hline
-osm\_poi.json & Huts, bivouacs, restaurants, bars, cafés, peaks, viewpoints, lakes, attractions & PointOfInterest \\ \hline
-osm\_parking.json & Car parks with access, fee and capacity & CarPark \\ \hline
-osm\_lifts.json, osm\_lift\_stations.json & Lifts with geometry and type; lift stations & Lift \\ \hline
-osm\_municipalities.json & Municipalities with ISTAT code and population & Municipality \\ \hline
-gtfs\_extraurbano.zip, gtfs\_urbano.zip & Stops, lines, trips and timetables & TransportStop, TransitLine \\ \hline
-meteo\_stations.json (and catalogue files) & Stations with code, name, altitude, coordinates & WeatherStation \\ \hline
-meteo\_daily\_10.75.parquet, meteo\_daily\_400.75.parquet, meteo\_daily\_400.76.parquet & Daily precipitation, minimum and maximum temperature per station & DailyObservation \\ \hline
-snow\_fields.xml, snow\_last7days.xml & Snow fields; snow surveys of the last seven days & WeatherStation, DailyObservation \\ \hline
-forecast/venues.json, forecast/*/*.json & Forecast locations; daily and 3-hourly forecasts & ForecastLocation, WeatherForecast \\ \hline
-\end{tabular}
-\caption{Files of the data snapshot of 25 November 2026 and the etypes they serve.}
-\label{tab:rawfiles}
-\end{table}
-
-\paragraph{Coverage of the competency questions.} Every CQ can be answered with the collected resources, with the following limitations, which shaped the decisions reported in Section~\ref{sec:purpose-eval}.
-\begin{itemize}
-    \item The SAT trails are network segments; only trails with at least one end reachable from a road are offered as hikes, walked as a loop or out and back (CQ1--CQ8).
-    \item The trails carry no altitude, which is needed for clothing advice at the highest point (CQ10); it will be taken from an elevation service.
-    \item Lift opening times and whether lifts carry hikers are rarely recorded (CQ4); gondolas and cable cars are assumed to carry hikers in summer, chair lifts are flagged as to be checked.
-    \item Opening hours of huts and restaurants are too incomplete to be used (CQ6); they remain a future improvement.
-    \item Snow surveys exist only in winter; in summer, CQ11 relies on precipitation and on the forecast of fresh snow and snow line.
-    \item The timetables in the snapshot start on 10 September 2026; archived timetables valid in summer 2026 are available for the presentation scenario (Table~\ref{tab:modes}).
-\end{itemize}
+\paragraph{Resources collection.} The script \texttt{download\_data.py} downloads all datasets: OpenStreetMap through public Overpass servers, the other sources from their open data services. Every file is logged with its source, query and download time in \texttt{download\_log.json}, and \texttt{profile\_data.py} reports how often each field is filled. Since the sources change continuously, the KG is built from one fixed \textbf{snapshot}: information gathering used the download of 25 November 2026, and the cleaned data are made from a second download with the same scripts on 6 December 2026 (Section~\ref{sec:downloaded-data}). The raw files are not published; the log documents them. Their cleaning is part of the Language Definition phase.
 
 \subsection{Qualitative Evaluation}
 \label{sec:purpose-eval}
@@ -261,17 +234,46 @@ The purpose was refined in two rounds: while it was being formalized, and after 
     \item \textbf{Personas}: 4 personas were initially considered. A persona without a car (Jonas) was added, giving 5 personas, with Sofia, an inexperienced hiker with a car, as the main persona.
     \item \textbf{CQs}: a first draft of 15 CQs was written in technical terms (e.g.\ ``trails of difficulty T or E''). Since the main users are inexperienced hikers who do not know the meaning of the CAI/SAT scale, the CQs were rewritten in the users' own words and merged into 12, and the translation from user language to formal criteria was moved into the KG (ExperienceLevel, InclineCategory, HikingCondition).
     \item \textbf{Return trip}: during the review of the purpose, the team noticed that suggesting how to reach a trail is not enough, since the user must also get back to their car or to Trento. Return options were added to scenario S2 and to CQ7, CQ8 and CQ12, and the corresponding properties were added to the model.
-    \item \textbf{Time scope}: a presentation scenario with a reference date in the summer hiking season was added, because the project runs in November--December, when most lifts and huts are closed.
+    \item \demo{\textbf{Time scope}: a presentation scenario with a reference date in the summer hiking season was added, because the project runs in November--December, when most lifts and huts are closed.}
 \end{itemize}
 
-\paragraph{After information gathering.}
+\paragraph{After information gathering.} Given the data sources gathered, all 6 scenarios, 5 personas and 12 CQs were kept; Table~\ref{tab:purpose-eval} gives the details and the limitations of the data for each CQ.
+
+{\footnotesize
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{2.2cm}|>{\raggedright\arraybackslash}p{2.4cm}|>{\raggedright\arraybackslash}p{11.4cm}|}
+\caption{Scenarios, personas and CQs before and after information gathering.}\label{tab:purpose-eval}\\
+\hline
+\textbf{Item} & \textbf{Before $\rightarrow$ after} & \textbf{Remarks given the data sources gathered} \\ \hline
+\endfirsthead
+\hline
+\textbf{Item} & \textbf{Before $\rightarrow$ after} & \textbf{Remarks given the data sources gathered} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+Scenarios S1--S6 & 6 $\rightarrow$ 6 & All kept: each has the data it needs (Table~\ref{tab:datasources}). \\ \hline
+Personas P1--P5 & 5 $\rightarrow$ 5 & All kept. \\ \hline
+CQ1, CQ2, CQ3 & kept & Answered on the 621 trails with an end reachable from a road, walked as a loop or out and back. \\ \hline
+CQ4 & kept & Lift opening times and whether a lift carries hikers are rarely recorded: gondolas and cable cars are assumed to carry hikers in summer, chair lifts are flagged as to be checked. \\ \hline
+CQ5 & kept & Duration, length, ascent and descent are filled for 93--95\% of the trails. \\ \hline
+CQ6 & kept & Huts and restaurants near a trail are found; their opening hours (recorded for 17\% of the huts) are too incomplete and remain a future improvement. \\ \hline
+CQ7 & kept & About 7,000 public car parks; the return by lift or bus uses the lifts and the public transport lines. \\ \hline
+CQ8 & kept & Only the existence of a line counts, not its timetable; the timetables in the snapshot start on 10 September 2026\demo{, archived summer timetables are available for the presentation scenario}. \\ \hline
+CQ9 & kept & The equipment per difficulty level is compiled by the team from the CAI classification. \\ \hline
+CQ10 & kept & Needs the trail altitude, taken from an elevation model, and the mountain-area forecasts (ForecastLocation added). \\ \hline
+CQ11 & kept & Snow surveys exist only in winter; in summer the question relies on precipitation and on the forecast of fresh snow and snow line. \\ \hline
+CQ12 & kept & Combines CQ1--CQ11, with the same limitations. \\ \hline
+\end{longtable}
+}
+
+\noindent The data changed the model and the way some CQs are answered:
 \begin{itemize}
     \item \textbf{Forecast locations}: the official forecasts are published for municipalities and for mountain areas at several altitude levels, not only for municipalities as assumed. The etype ForecastLocation and the relationships refersTo and inMountainArea were added, so that clothing advice can use the forecast at the altitude of the trail (CQ10). The model now has 17 etypes and 21 relationships.
     \item \textbf{Attributes aligned with the data}: the attributes of WeatherForecast were replaced by those actually published (precipitation, fresh snow, snow line, freezing level, wind, sky condition, altitude level), the issue date became a descriptive attribute since only the latest forecast is kept, and the via ferrata grade was added to Trail.
-    \item \textbf{What counts as a hike}: the SAT trails turned out to be segments of a network, many of them running between two junctions. Only the 621 trails with at least one end reachable from a road are offered as hikes, walked as a loop or out and back; combining segments into longer hikes is left as a future improvement. The CQs are unchanged, but CQ1--CQ8 are answered on this set of trails.
-    \item \textbf{Trail altitude}: the trails carry no altitude, which CQ10 and the clothing rules need; it will be taken from an elevation service, which was added as a planned data source.
-    \item \textbf{Reference date}: the forecast covers six days, not seven, and the public transport timetables in the snapshot start in September. The KG is therefore built first in live mode, on the snapshot of 25 November 2026, and the date of the presentation scenario is chosen once it runs; archived summer timetables were found for that purpose (Table~\ref{tab:modes}).
-    \item \textbf{Accepted limitations}: lift opening times, whether lifts carry hikers and the opening hours of huts are too rarely recorded to be used; they are handled by explicit assumptions or left as future improvements (Section~\ref{sec:info-gathering}).
+    \item \textbf{What counts as a hike}: only the 621 trails with at least one end reachable from a road are offered as hikes, walked as a loop or out and back; combining segments into longer hikes is left as a future improvement.
+    \item \textbf{Trail altitude}: the trails carry no altitude, which CQ10 and the clothing rules need; it is taken from an elevation model, added as a data source.
+    \item \textbf{Reference date}: the forecast covers six days, not seven, and the public transport timetables in the snapshot start in September. The KG is therefore built in live mode, on the data snapshot\demo{; the date of the presentation scenario is chosen once the KG runs, and archived summer timetables were found for that purpose (Section~\ref{sec:temporal})}.
 \end{itemize}
 
-\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used throughout this phase as an assistant. It helped draft and revise the text of the scenarios, personas, CQs and design choices from the team's ideas, and kept the ER diagram, the Purpose Formalization sheet and the report consistent with each other. In information gathering it searched for and examined the data sources (including the new Meteotrentino archive and the archived public transport timetables), wrote the download and profiling scripts, and summarized the results in the findings document. The team decided the purpose, the scope and every design decision, ran the scripts, and checked the outputs. Several errors of the LLM were found in this way and corrected: a query that downloaded the trails without their geometry, the acceptance of empty answers from overloaded servers, figures from a first exploration that differed from the final snapshot, and validity dates taken from a web page that did not match the data. The team also changed some of its proposals, for example by not publishing the raw data and by running the whole download again rather than patching an earlier run, so that the data can be reproduced. The answers to the phase-specific LLM questionnaire are given in Appendix~A.
+\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) assisted throughout this phase: it drafted and revised the scenarios, personas, CQs and design choices from the team's ideas, kept the ER diagram, the Purpose Formalization sheet and the report consistent, searched for and examined the data sources, wrote the download and profiling scripts, and summarized the results. The team decided the purpose, the scope and every design decision, ran the scripts and checked the outputs, and in this way found and corrected errors of the LLM: a query that downloaded the trails without their geometry, the acceptance of empty answers from overloaded servers, and figures and validity dates that did not match the final data. The answers to the phase-specific LLM questionnaire are given in Appendix~A.
