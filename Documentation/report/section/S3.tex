@@ -203,6 +203,9 @@ Information gathering collects the resources for the three layers of the KG: the
 
 \begin{table}[htbp]
 \centering\footnotesize
+\captionsetup{position=top}
+\caption{Data-layer sources, the etypes they populate and their focus.}
+\label{tab:datasources}
 \renewcommand{\arraystretch}{1.25}
 \begin{tabular}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{1.6cm}|}
 \hline
@@ -216,8 +219,6 @@ Weather forecasts & meteo.report \cite{meteoreport}, JSON & CC BY 4.0 & WeatherF
 Clothing, equipment and condition rules & Compiled by the team from CAI/SAT and safety guidance & Own & Equipment, ExperienceLevel, InclineCategory, HikingCondition & Core, contextual \\ \hline
 Trail altitude (planned) & Elevation model on the trail geometry (Copernicus DEM GLO-30, used in Section~\ref{sec:downloaded-data}) & Free, with attribution & Trail, Trailhead & Core \\ \hline
 \end{tabular}
-\caption{Data-layer sources, the etypes they populate and their focus.}
-\label{tab:datasources}
 \end{table}
 
 \noindent The most important finding for the purpose is that the SAT trails are \emph{segments} of a network rather than complete hikes: of the 1,128 trails in the snapshot, 507 run from one junction with another trail to the next, and only 621 have at least one end that can be reached from a road.
