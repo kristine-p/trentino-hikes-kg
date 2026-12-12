@@ -12,6 +12,8 @@ checks it against the teleology, so anyone can rebuild the KG from the committed
 | `kg/<table>.ttl` | generated | the RDF of one table |
 | `kg/trentino_hikes_kg.ttl` | generated | all tables merged: the KG |
 | `build_kg.py` | script | applies the models, merges and checks |
+| `check_reasoner.py` | script | checks the KG with the teleology with the HermiT reasoner |
+| `reasoner/trentino_hikes_kg_with_teleology.ttl` | generated, not committed | teleology and KG in one file, for HermiT and Protégé |
 
 Scope: all 32 tables (17 etype tables and 4 link files in `data/cleaned/`, 11 link files in
 `data/linked/`); `trail.geojson` is not mapped.
@@ -267,6 +269,33 @@ The check, on the merged KG, against the teleology:
 
 Pilot, `difficulty_level`: 4 rows, 4 entities, 16 triples, 0 errors, 0 warnings. The model
 applied by `build_kg.py` gives exactly the triples of Publish → RDF in Karma.
+
+## Check with a reasoner
+
+`build_kg.py` checks the KG with rules of its own; `check_reasoner.py` lets the HermiT reasoner
+check that the teleology and the KG together are consistent. From the repository root, after
+`build_kg.py` (uses `rdflib`, `owlready2` and Java 8 or later, found like for `build_kg.py`):
+
+```
+python "Phase 4 - Entity Definition/check_reasoner.py"          # consistency
+python "Phase 4 - Entity Definition/check_reasoner.py" --test   # and a test that HermiT finds an error
+```
+
+The script writes the teleology and `kg/trentino_hikes_kg.ttl` into one file,
+`reasoner/trentino_hikes_kg_with_teleology.ttl` (not committed, rebuilt each run), and runs
+HermiT on it with the HermiT jar of the `owlready2` package. It prints whether the ontology is
+consistent; exit status 1 if not. With `--test` it adds, in a temporary copy, a second value of a
+functional data property to one entity and checks that HermiT then finds the ontology
+inconsistent. `--memory` sets the Java heap (MB, default 4000).
+
+- HermiT supports only the datatypes of the OWL 2 datatype map. `xsd:date`, the range of
+  `has_date`, is not one of them: HermiT ignores it (the script lists it), and `build_kg.py`
+  checks these values instead (valid dates, one per entity).
+- Protégé: open `reasoner/trentino_hikes_kg_with_teleology.ttl` and run HermiT (Reasoner →
+  HermiT → Start reasoner). Do not open `kg/trentino_hikes_kg.ttl` alone and import the
+  teleology afterwards: the KG file has no declarations, so Protégé reads its values and links as
+  annotations, and the reasoner does not see them (the metrics then show 83 annotation
+  properties). Protégé's HermiT also ignores `xsd:date`.
 
 ## Load into GraphDB
 

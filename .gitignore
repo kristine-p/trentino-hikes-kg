@@ -22,3 +22,5 @@ Phase 1 - Purpose Definition/information_gathering/raw/*
 # Reference ontologies of the course (not ours to publish): put them here for the optional check
 # of Phase 3 - Knowledge Definition/knowledge/build_knowledge_teleontology.py (see its README).
 Phase 3 - Knowledge Definition/knowledge/reference/
+# Teleology + KG in one file for the reasoner, rebuilt by check_reasoner.py.
+Phase 4 - Entity Definition/reasoner/
