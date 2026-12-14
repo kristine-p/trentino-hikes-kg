@@ -243,39 +243,49 @@ Lift $\rightarrow$ \texttt{car\_park\_at\_bottom} & every car park within 300\,m
 
 \paragraph{Elements initially and finally considered.} All 91 terms of the Language Resource Table were kept; Table~\ref{tab:k-counts} shows how they were aligned, and Tables~\ref{tab:k-etypes}, \ref{tab:k-objprops} and~\ref{tab:k-dataprops} give the details. The etypes align well, because KTLO is a hierarchy of the kinds of places our data describes. The properties hardly align: the KTLO properties describe single OpenStreetMap layers (such as the speed limit of roads), while ours describe hiking, weather and rules.
 
-\begin{table}[htbp]
-\centering
-\small
-\begin{tabular}{|l|c|c|c|c|c|}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|l|c|c|c|c|c|}
+\caption{Etypes and properties initially and finally considered, and their alignment to KTLO, to the Geospatial, GTFS or SOSA ontologies, or free.}\label{tab:k-counts}\\
 \hline
 \textbf{Elements} & \textbf{Initial} & \textbf{Final} & \textbf{Aligned to KTLO} & \textbf{Other reference} & \textbf{Free} \\ \hline
+\endfirsthead
+\hline
+\textbf{Elements} & \textbf{Initial} & \textbf{Final} & \textbf{Aligned to KTLO} & \textbf{Other reference} & \textbf{Free} \\ \hline
+\endhead
+\hline \multicolumn{6}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 Etypes & 17 & 17 & 8 (subclass) & 4 (subclass) & 5 \\ \hline
 Object properties & 19 & 19 & 0 & 1 (sub-property) & 18 \\ \hline
 Data properties & 55 & 55 & 4 (close match) & 6 (sub-property) & 45 \\ \hline
-\end{tabular}
-\caption{Etypes and properties initially and finally considered, and their alignment to KTLO, to the Geospatial, GTFS or SOSA ontologies, or free.}
-\label{tab:k-counts}
-\end{table}
+\end{longtable}
+}
 
 \noindent In Prot\'eg\'e, the knowledge teleontology has 29 classes, 20 object properties, 64 data properties, 12 annotation properties, 248 logical axioms and 1,028 axioms in total; the extra classes and properties are those of the reference ontologies. The teleology has 18 classes, 19 object properties, 55 data properties, 9 annotation properties, 230 logical axioms and 832 axioms. Both class counts include \texttt{owl:Thing}, and the annotation properties include the built-in ones (label, comment, \ldots).
 
 \paragraph{Enrichment of the Knowledge Teleontology.} KTLO was extended as shown in Table~\ref{tab:k-enrichment}; the free elements are the part of the KG that is specific to its purpose.
 
-\begin{table}[htbp]
-\centering
-\small
-\begin{tabular}{|>{\raggedright\arraybackslash}p{4.0cm}|c|>{\raggedright\arraybackslash}p{6.4cm}|>{\raggedright\arraybackslash}p{4.0cm}|}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.0cm}|c|>{\raggedright\arraybackslash}p{6.4cm}|>{\raggedright\arraybackslash}p{4.0cm}|}
+\caption{Enrichment of the course Knowledge Teleontology.}\label{tab:k-enrichment}\\
 \hline
 \textbf{Enrichment} & \textbf{Elements} & \textbf{Elements or examples} & \textbf{Reason} \\ \hline
+\endfirsthead
+\hline
+\textbf{Enrichment} & \textbf{Elements} & \textbf{Elements or examples} & \textbf{Reason} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 Etypes below KTLO classes & 8 & Trail, Lift, TransportStop, CarPark, Trailhead, PointOfInterest, WeatherStation, ForecastLocation & KTLO has the general class only \\ \hline
 Etypes from other ontologies & 4 & Municipality, TransitLine, WeatherForecast, DailyObservation & no KTLO class \\ \hline
 Free etypes & 5 & DifficultyLevel, ExperienceLevel, InclineCategory, Equipment, HikingCondition & classification and rules data \\ \hline
 Free object properties & 18 & start\_point, difficulty\_level, nearby\_car\_park, \ldots & links between our etypes \\ \hline
 Free data properties & 45 & ascent, cai\_code, via\_ferrata\_grade, threshold, \ldots & hiking, weather and rule attributes \\ \hline
-\end{tabular}
-\caption{Enrichment of the course Knowledge Teleontology.}
-\label{tab:k-enrichment}
-\end{table}
+\end{longtable}
+}
 
 \paragraph{Changes to the Purpose Definition and the Language Definition.} Yes, both resulting from the computed links. The nearest station of a trail is no longer one ``at a similar altitude'' but the nearest one with measurements in the period (Section~\ref{sec:er}); the incline category is computed in the steeper direction of the trail, which changed the split of the trails from 102/155/288 to 89/154/302 (Table~\ref{tab:incline}); and the glosses of the two nearest-station properties were updated accordingly. No term was added or removed.
 

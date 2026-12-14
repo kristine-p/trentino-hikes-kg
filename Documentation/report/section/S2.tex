@@ -1,6 +1,4 @@
 \section{Project Design}
-% TEMPORARY: \demo marks every mention of the presentation scenario (demo mode) until the team has decided how to handle it; remove with the decision.
-\providecommand{\demo}[1]{\textcolor{red}{#1}}
 
 \subsection{Domain of Interest}
 \label{sec:domain}
@@ -18,7 +16,7 @@ All time-dependent information is computed relative to a \textbf{reference date}
     \item \textbf{Data snapshot}: all datasets are downloaded together on a fixed date, and the KG is built from that copy (Section~\ref{sec:info-gathering}).
 \end{itemize}
 
-\noindent The KG is built in \textbf{live mode}, with the date of the data snapshot as the reference date. \demo{A \textbf{presentation scenario} with a reference date in the 2026 summer hiking season, when lifts and huts are open, is planned for the demonstration: it would use historical measurements, the weather observed on the following days in place of the forecast (past forecasts are not published), and archived summer timetables.}
+\noindent The \textbf{reference date}, ``today'' in the CQs, is the date of the data snapshot. Since the snapshot lies outside the hiking season, the hiking conditions that cannot hold in December (rain and heat rules, summer clothing) are shown in the evaluation on hand-set values.
 
 \subsubsection{Domain Boundaries}
 The KG covers hiking on the official, signposted SAT trails, on foot, as a day trip. The following are outside the scope of the project:

@@ -62,14 +62,14 @@ HikingCondition & \texttt{name} & \texttt{hiking\_\allowbreak{}condition\_\allow
 
 Each of the 32 tables has one Karma model, an R2RML mapping saved in \texttt{mapping/}. For an etype table, we imported the teleology and the CSV file into Karma, built the IRI column with a Python transformation (PyTransform) from the identifier, set it as the IRI of its class, and assigned every other column to its data property, with the datatype of the property's range in the teleology (\texttt{xsd:integer}, \texttt{xsd:decimal}, \texttt{xsd:boolean}, \texttt{xsd:date}, \texttt{xsd:dateTime}); text values need no datatype. A column that holds the key of another entity, such as the start point of a trail, gets an IRI column of its own, built with the prefix of the target etype, a node of the target class and a link from the entity node with the object property (Figures~\ref{fig:e-karma-etype} and~\ref{fig:e-karma-trail}). A link file has two IRI columns and one object property. All 17 etype models and two link models were made in Karma; the other 13 link files have exactly the same shape, so their models were generated from the first link model by a script that only replaces the names (\texttt{make\_link\_models.py}).
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_karma_experience_level}
 \caption{Mapping of \texttt{experience\_level.csv} in Karma: the IRI column built by a PyTransform is the IRI of the class ExperienceLevel, and the columns \texttt{name} and \texttt{description} are its data properties.}
 \label{fig:e-karma-etype}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_karma_trail}
 \caption{Mapping of \texttt{trail.csv} in Karma: besides its data properties, a trail is linked to a DifficultyLevel node and to two Trailhead nodes, its start and end point.}
@@ -86,28 +86,28 @@ Each of the 32 tables has one Karma model, an R2RML mapping saved in \texttt{map
 
 We loaded the teleology and the KG into GraphDB Free (version 10.8) with the script \texttt{load\_graphdb.py}, as two named graphs of one repository with RDFS-Plus inference (Figures~\ref{fig:e-graphdb-repository} to~\ref{fig:e-graphdb-visual}). The repository has 193,684 statements, of which 171,086 are explicit and 22,598 inferred. The same repository is used for the SPARQL queries of the next section.
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_repository}
 \caption{The repository of the KG in the GraphDB Workbench, with its explicit and inferred statements.}
 \label{fig:e-graphdb-repository}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_class_hierarchy}
 \caption{The class hierarchy in GraphDB: the 17 etypes, each circle sized by its number of entities.}
 \label{fig:e-graphdb-classes}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_trail_resource}
 \caption{The values and links of one trail (SAT 621) in GraphDB.}
 \label{fig:e-graphdb-trail}
 \end{figure}
 
-\begin{figure}[!htbp]
+\begin{figure}[!ht]
 \centering
 \includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_graphdb_trail_visual_graph}
 \caption{The same trail in the visual graph of GraphDB, with its trailheads, points of interest, difficulty level, incline category, stations and mountain area.}
@@ -118,14 +118,21 @@ We loaded the teleology and the KG into GraphDB Free (version 10.8) with the scr
 \subsection{Qualitative Evaluation}
 \label{sec:entity-eval}
 
-\paragraph{Entities initially and finally considered.} All 17 etypes were mapped, and every row of an etype table became one entity: Table~\ref{tab:e-counts} shows the rows, entities and triples of each etype table. The 15 link files add 22,627 links. The KG has 22,358 entities and 170,100 triples.
+\paragraph{Entities initially and finally considered.} All 17 etypes were mapped, and every row of an etype table became one entity: Table~\ref{tab:e-counts} shows the rows, entities and triples of each etype table. The 15 link files add 41,336 triples: the 22,627 links and the types of the entities they connect. Type triples stated in more than one file are merged into one, which removes 20,291 duplicates, so the KG has 22,358 entities and 149,055 + 41,336 $-$ 20,291 = 170,100 triples.
 
-\begin{table}[htbp]
-\centering
-\small
-\begin{tabular}{|l|r|r|r|}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|l|r|r|r|}
+\caption{Rows, entities and triples of the etype tables, the link files and the merged KG. The triples of an etype table include the links within the table and the types of their targets.}\label{tab:e-counts}\\
 \hline
 \textbf{Etype table} & \textbf{Rows} & \textbf{Entities} & \textbf{Triples} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype table} & \textbf{Rows} & \textbf{Entities} & \textbf{Triples} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 CarPark & 7,043 & 7,043 & 39,427 \\ \hline
 PointOfInterest & 6,658 & 6,658 & 46,024 \\ \hline
 TransportStop & 3,973 & 3,973 & 19,865 \\ \hline
@@ -144,28 +151,34 @@ DifficultyLevel & 4 & 4 & 16 \\ \hline
 InclineCategory & 3 & 3 & 10 \\ \hline
 ExperienceLevel & 2 & 2 & 6 \\ \hline
 \textbf{Total} & \textbf{22,358} & \textbf{22,358} & \textbf{149,055} \\ \hline
-\end{tabular}
-\caption{Rows, entities and triples of the etype tables. The triples include the links within a table and the types of their targets.}
-\label{tab:e-counts}
-\end{table}
+Link files (15) & & & 41,336 \\ \hline
+Duplicate type triples removed by the merge & & & $-$20,291 \\ \hline
+\textbf{Merged KG} & & \textbf{22,358} & \textbf{170,100} \\ \hline
+\end{longtable}
+}
 
 \paragraph{Iterations of the Karma mapping.} Table~\ref{tab:e-iterations} shows how the KG was built up; after each iteration the check of \texttt{build\_kg.py} was run on the whole KG.
 
-\begin{table}[htbp]
-\centering
-\small
-\begin{tabular}{|c|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{10.0cm}|}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{|c|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{10.0cm}|}
+\caption{Iterations of the Karma mapping.}\label{tab:e-iterations}\\
 \hline
 \textbf{Iteration} & \textbf{Tables} & \textbf{Result and changes} \\ \hline
+\endfirsthead
+\hline
+\textbf{Iteration} & \textbf{Tables} & \textbf{Result and changes} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 1 & DifficultyLevel (pilot) & Mapping steps, IRI rule and file names fixed; Karma's automatic suggestions of links had to be replaced. \\ \hline
 2 & 4 weather etypes & Identifying sets built with PyTransforms; the check now also rejects values that are not valid for their datatype. \\ \hline
 3 & 15 link files & Two models made in Karma, 13 generated; the check of links was changed to count only entities created by their etype table, because every link file also types both ends. \\ \hline
 4 & 12 other etypes & All counts as expected from the CSV files; two mistakes in Karma corrected before publishing (below). \\ \hline
 5 & whole KG & 0 errors, 0 warnings; consistency check with HermiT; loaded into GraphDB. \\ \hline
-\end{tabular}
-\caption{Iterations of the Karma mapping.}
-\label{tab:e-iterations}
-\end{table}
+\end{longtable}
+}
 
 \paragraph{Difficulties.}
 \begin{itemize}
