@@ -52,7 +52,7 @@ Limitations of the answers:
 
 - CQ3: the distance is on an equirectangular projection (enough within Trentino); "near a place"
   means the place is within 200 m of the trail line.
-- CQ4: only 39 of 111 lifts have a trailhead within 300 m of the top station (40 links), and few
+- CQ4: only 39 of 207 lifts have a trailhead within 300 m of the top station (40 links), and few
   trails from those trailheads go mostly down, so only 3 answers.
 - CQ7, CQ8: no timetables, so the lines tell how to get there and back, not when.
 - CQ10, CQ12: the mountain areas have forecasts at 1500–3000 m; a trail whose top is lower uses the
