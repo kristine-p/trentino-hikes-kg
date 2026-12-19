@@ -270,7 +270,7 @@ def language_sheet(names, ltlo):
         ("Keywords", KEYWORDS),
         ("DatDomain", DOMAIN),
         ("Validator", "none"),
-        ("Reference (Tele)ontology", "UKC (Universal Knowledge Core), Language Teleontology of Lecture 17"),
+        ("Reference (Tele)ontology", "UKC (Universal Knowledge Core), language teleontology of the course"),
         ("Reference UKC Version", "UKC website, terms checked on 30 Nov and 6 Dec 2026"),
         ("Project Page", SITE),
         ("Type", "Namespace"),
