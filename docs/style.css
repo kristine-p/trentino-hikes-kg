@@ -49,7 +49,7 @@ a { color: var(--accent); }
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 12px;
-  margin: -28px 0 8px;
+  margin: 28px 0 8px;
 }
 .stats div {
   background: var(--card);
