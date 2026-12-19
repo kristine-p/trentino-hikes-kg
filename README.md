@@ -145,8 +145,8 @@ the query:
 `Evaluation/queries/README.md` explains how each query works and its limitations.
 
 **4. Explore the graph.** **Explore → Visual graph** shows an entity and its links; double-click a
-node to expand it. To search entities by name (e.g. "SAT 621"), switch on name search once:
-**Setup → Autocomplete** → turn the index on → **Add label** with the label IRI
+node to expand it. To search entities by name (e.g. "SAT 621"), switch on name search once for each GraphDB
+repository (with the repository chosen at the top right): **Setup → Autocomplete** → turn the index on → **Add label** with the label IRI
 `http://knowdive.disi.unitn.it/etype#has_name` (no language) → wait until the index is ready.
 Without it, search by IRI, e.g. `http://knowdive.disi.unitn.it/entity#trail_relation_7643155`,
 or click an IRI in a query result to open the entity.
@@ -167,7 +167,7 @@ the KG, the metrics and the metadata (from the repository root, with the environ
 | rebuild the KG only (load it into GraphDB later with `load_graphdb.py`) | `python run_pipeline.py` |
 | go on after a step that failed | `python run_pipeline.py --from <step>` (e.g. `--from clean`) |
 
-With `--auto` the pipeline can run unattended (about 20–40 minutes): it first checks that GraphDB
+With `--auto` the pipeline can run unattended (a full run took about 40 minutes on a laptop): it first checks that GraphDB
 is running, and when it ends without an error the new KG is loaded and ready; it then prints the
 repository to choose in the Workbench. Set the day of your hike in the queries (below).
 
