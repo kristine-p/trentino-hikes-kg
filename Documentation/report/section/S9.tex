@@ -1,20 +1,49 @@
 \section{Open Issues}
+\label{sec:open-issues}
 
-This section concludes the current document with final conclusions regarding the quality of the process and final outcome, and the description of the issues that (for lack of time or any other cause) remained open.\\
+This section concludes the report: it compares the project with its schedule and with its purpose, and lists the issues that remained open.
 
+\subsection{Schedule}
+\label{sec:schedule}
+
+The course planned one phase per week, each with a practical lecture on Wednesday and a question-and-answer session the following Monday: purpose definition on 11 November, language definition on 18 November, knowledge definition on 25 November, entity definition on 2 December, and evaluation and metadata on 14 December. The purpose definition was completed on time (16 November). We then slowed down: information gathering and the cleaning of the eight datasets took longer than planned, the data was downloaded a second time on 6 December, and the language definition was completed only on 8 December, two weeks after its lecture. With extra effort we caught up during the knowledge definition (9 December) and the entity definition (12 December), and completed the evaluation and metadata within a week of their lecture. The project therefore ended on time, and everything we planned was done; the only part dropped was the presentation scenario in the summer season, for which the hiking conditions of the summer are shown on hand-set values instead (Section~\ref{sec:temporal}).
+
+\subsection{Purpose}
+\label{sec:purpose-satisfied}
+
+The result satisfies the informal purpose (Section~\ref{sec:informal-purpose}) to a large extent. All 12 CQs are answered by the KG, ten of them fully (Section~\ref{sec:queries}): it finds the trails that suit an inexperienced or experienced hiker, near a position or a place (CQ1--CQ3), tells how long the hike takes (CQ5), where to eat (CQ6), where to park and how to get back (CQ7), what to bring and wear (CQ9, CQ10) and whether recent weather calls for caution (CQ11), and combines all of this in one answer (CQ12). The parts of the purpose that are not, or only partly, covered are:
 \begin{itemize}
-    \item Did the project respect the scheduling expected in the beginning ?
-    \item Are the final results able to satisfy the initial Purpose ?
-        \begin{itemize}
-            \item If no, or not entirely, why ? which parts of the Purpose have not been covered ?
-        \end{itemize}
+    \item \textbf{When to travel by public transport} (CQ8): the KG tells which lines and stops lead to the trail and back, but not when they run.
+    \item \textbf{Whether a hut or a lift is open, and whether a lift carries hikers} (CQ4, CQ6): these are rarely recorded in the sources.
+    \item \textbf{Taking a lift up and hiking down} (CQ4): few lifts end near a trailhead, so the question has only three answers.
+    \item \textbf{The summer and rain conditions on real data}: the snapshot is from December, so these conditions are shown on hand-set values only.
 \end{itemize}
 
+\subsection{Open Issues}
+\label{sec:open-issues-list}
 
-\noindent Moreover, this section aims to summarize the most relevant issues/problems remained open along the iTelos process. The description of open issues has to provide a clear explanation about the problems, the approaches adopted while trying to solve them and, eventually, any proposed solution that has not been applied.\\
+Table~\ref{tab:open-issues} lists the issues that remained open, the approach we adopted and the solution we propose but did not apply.
 
-\begin{itemize}
-    \item which are the issues remained open at the end of the project ?
-\end{itemize}
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{5.8cm}|>{\raggedright\arraybackslash}p{5.8cm}|}
+\caption{Open issues, the approach adopted and the proposed solution.}\label{tab:open-issues}\\
+\hline
+\textbf{Issue} & \textbf{Approach adopted} & \textbf{Proposed solution} \\ \hline
+\endfirsthead
+\hline
+\textbf{Issue} & \textbf{Approach adopted} & \textbf{Proposed solution} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+No timetables (CQ8) & The KG keeps the lines and their stops; the calendars and stop times of the GTFS feed are downloaded but not used. & Add the departures of the day of the hike from the GTFS stop times and calendars, for the stops near the start and the end of the trail. \\ \hline
+Opening hours; lifts for hikers (CQ4, CQ6) & OpenStreetMap gives the opening hours of 17\% of the huts and rarely says whether a lift carries hikers; gondolas and cable cars are assumed to carry hikers in summer, chair lifts are flagged as to be checked. & Add the list of huts of SAT and the opening seasons published by the lift operators. \\ \hline
+Summer and rain conditions on real data & The conditions are evaluated on two hand-set days by an example query. & Rebuild the KG from a download in the summer season with \texttt{run\_pipeline.py}. \\ \hline
+Weather near the trail is approximate (CQ10, CQ11) & The nearest station with measurements, regardless of its altitude; the mountain area whose point is closest to the centre of the trail; mountain forecasts from 1500\,m, so a lower trail uses that level. & Choose the stations by distance and altitude, and use the borders of the mountain areas once they are published. \\ \hline
+Few lifts linked to trails (CQ4) & A lift is linked to the trailheads within 300\,m of its top station: 39 of 207 lifts. & Link the top station to the trail lines that pass near it, not only to their ends. \\ \hline
+Rebuilding the KG for another day & \texttt{run\_pipeline.py} runs all scripts in one command; Karma has to be built from source once, the day of the hike is set by hand in the queries, and only the days around the download can be built, since past forecasts are not kept by the sources. & Run the pipeline every day on a schedule, store the reference date in the KG and let the queries read it instead of a hand-set day. \\ \hline
+Low UKC alignment of the properties & 33 of the 91 terms are aligned to the UKC or a reference vocabulary; the others have custom concepts with their glosses (Section~\ref{sec:language}). & Propose the custom concepts for hiking, weather and rules to the UKC. \\ \hline
+\end{longtable}
+}
 
-\noindent \textbf{Answer phase specific LLM questionnaire in the appendix A}
+\noindent The answers to the LLM questionnaire of this phase are given in Appendix~A.
