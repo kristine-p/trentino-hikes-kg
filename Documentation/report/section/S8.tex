@@ -1,18 +1,137 @@
 \section{Metadata}
+\label{sec:metadata}
 
-In this section the report collects the definitions of all the metadata defined for the different resources produced along the whole process. The metadata defined in this phase describes both the final outcome of the project, and the intermediate outcome of each phase.\\
+The metadata describes the resources that the project produced, so that others can find them, judge whether they fit their purpose and reuse them under the right licence. We followed the catalog entries shown in the lecture on metadata: the KG project is described with the fields of the LiveData catalog, and the language and knowledge resources with the fields of the LiveKnowledge catalog; the data resources are described in the same way, one entry each. The metadata is kept in the folder \texttt{Metadata} of the repository as a spreadsheet, \texttt{metadata.xlsx}, with one sheet per kind of resource (project, language, knowledge, data), and as one CSV file per sheet. It is published with the repository and on the project page (GitHub Pages), and it is ready for the course staff to publish the resources in LiveData and LiveKnowledge.
 
-\noindent The definition of the metadata, is crucial to enable the distribution (sharing) of the resource produced. For this reason it is important to describe also where such metadata will be published to distribute the resources it describes. \\
+The spreadsheet is written by the script \texttt{Metadata/build\_metadata.py}. It reads the values that change with the project from the files themselves: the title, description and version of each teleontology from its \texttt{owl:Ontology} header, the number of etypes and properties from its declarations, the size of the KG from the KG file, the records and fields of each table from the CSV files, the dates of the data snapshot from the download log of Phase~1, and the names and university emails of the authors from \texttt{Metadata/authors.csv}. Rerunning the script after a change keeps the metadata in step with the resources. The values that do not change (keywords, domain, publisher, licences, sources and credits) are set in the script.
 
-\noindent In particular the structure of this section is organized as follows, with the objective to describe the metadata relative to all the type of resources produced by the project.\\
+\noindent\textbf{Licences.} The KG and the data (cleaned and linked tables) are published under the Open Database License (ODbL)~1.0, because they are derived from OpenStreetMap data, whose licence requires that derived databases keep it; the CC~BY~4.0 data of Meteotrentino, meteo.report and Trentino Trasporti can be included under it with the credits. The teleontologies are published under CC~BY~4.0 and the code under the Apache License~2.0. Every source keeps its own licence, and the credits it requires are part of the project and data metadata.
+
+\subsection{Language resources metadata}
+\label{sec:metadata-language}
+
+The language resource is the language teleontology of Phase~2 (Section~\ref{sec:language}), described as a namespace in LiveKnowledge. Table~\ref{tab:md-language} shows its metadata.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{4.2cm}|>{\raggedright\arraybackslash}p{11.6cm}|}
+\caption{Language metadata of the language teleontology (sheet \texttt{language}).}\label{tab:md-language}\\
+\hline
+\textbf{Field} & \textbf{Value} \\ \hline
+\endfirsthead
+\hline
+\textbf{Field} & \textbf{Value} \\ \hline
+\endhead
+Title & Trentino Hikes KG -- Language Teleontology \\ \hline
+Resource & \texttt{trentino\_hikes\_kg\_language\_teleontology.owl} (OWL, RDF/XML) \\ \hline
+Content & 17 etypes, 19 object properties, 55 data properties, each with its word, gloss and concept ID \\ \hline
+Version / Generation DateTime & 2026-12-08 \\ \hline
+Prefix / Namespace & \texttt{thkg} / \texttt{http://knowdive.disi.unitn.it/etype\#} \\ \hline
+Publisher & University of Trento, Knowledge Graphs course 2026 (KnowDive group) \\ \hline
+Annotator, Owner & Kristine Paegle, Ayush Kumar Singh \\ \hline
+License & CC BY 4.0 \\ \hline
+Other Namespaces Reused & schema.org, SOSA (terms without a UKC concept) \\ \hline
+Language / Translators & en / none \\ \hline
+Keywords & hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos \\ \hline
+DatDomain & Society\&Territory \\ \hline
+Validator & none \\ \hline
+Reference (Tele)ontology & UKC, language teleontology of the course \\ \hline
+Reference UKC Version & UKC website, terms checked on 30 Nov and 6 Dec 2026 \\ \hline
+Project Page & \url{https://kristine-p.github.io/trentino-hikes-kg/} \\ \hline
+Type & Namespace \\ \hline
+\end{longtable}
+}
+
+\subsection{Knowledge resources metadata}
+\label{sec:metadata-knowledge}
+
+The knowledge resources are the two OWL files of Phase~3 (Section~\ref{sec:knowledge}): the knowledge teleontology, which places our etypes under the course Knowledge Teleontology and other reference ontologies, and the teleology, the flat schema onto which the data is mapped. Both are described as schemas in LiveKnowledge (Table~\ref{tab:md-knowledge}).
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{6.0cm}|>{\raggedright\arraybackslash}p{6.0cm}|}
+\caption{Knowledge metadata of the knowledge teleontology and the teleology (sheet \texttt{knowledge}).}\label{tab:md-knowledge}\\
+\hline
+\textbf{Field} & \textbf{Knowledge teleontology} & \textbf{Teleology} \\ \hline
+\endfirsthead
+\hline
+\textbf{Field} & \textbf{Knowledge teleontology} & \textbf{Teleology} \\ \hline
+\endhead
+Resource & \texttt{trentino\_hikes\_kg\_knowledge\_\allowbreak{}teleontology.owl} & \texttt{trentino\_hikes\_kg\_teleology.owl} \\ \hline
+Content & 17 etypes, 19 object and 55 data properties, placed under 11 reference classes & 17 etypes, 19 object and 55 data properties \\ \hline
+Other namespaces reused & KTLO, geospatial, GTFS, SOSA, schema.org, SKOS & schema.org, SOSA (concept IDs only) \\ \hline
+LKDatType & Teleontology & Teleology \\ \hline
+DatVersion / DatPublicationTimeStamp & 2026-12-09 & 2026-12-09 \\ \hline
+DatCreator, DatOwner & \multicolumn{2}{l|}{Kristine Paegle, Ayush Kumar Singh} \\ \hline
+DatPublisher & \multicolumn{2}{l|}{University of Trento, Knowledge Graphs course 2026 (KnowDive group)} \\ \hline
+DatKeyword & \multicolumn{2}{l|}{as in Table~\ref{tab:md-language}} \\ \hline
+DatDomain / DatLanguage & \multicolumn{2}{l|}{Society\&Territory / en} \\ \hline
+DatLevel & \multicolumn{2}{l|}{Knowledge Level (L3--4)} \\ \hline
+DatLicense & \multicolumn{2}{l|}{CC BY 4.0} \\ \hline
+Type & \multicolumn{2}{l|}{Schema} \\ \hline
+\end{longtable}
+}
+
+\subsection{Data resources metadata}
+\label{sec:metadata-data}
+
+The sheet \texttt{data} has one entry per data resource: the seven source datasets, the cleaned tables of Phase~2, the linked tables of Phase~3 and the KG. Each entry gives the file, a description (for a cleaned table, the gloss of its etype), the source, the credit, the licence, the format, the number of records and the fields. Table~\ref{tab:md-data} summarizes them.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.4cm}|c|>{\raggedright\arraybackslash}p{3.0cm}|>{\raggedright\arraybackslash}p{2.0cm}|r|}
+\caption{Data resources described in the sheet \texttt{data}.}\label{tab:md-data}\\
+\hline
+\textbf{Kind} & \textbf{Resources} & \textbf{Licence} & \textbf{Format} & \textbf{Records} \\ \hline
+\endfirsthead
+\hline
+\textbf{Kind} & \textbf{Resources} & \textbf{Licence} & \textbf{Format} & \textbf{Records} \\ \hline
+\endhead
+Source datasets (downloaded 6--8 Dec 2026, not in the repository) & 7 & ODbL, CC BY 4.0, Copernicus attribution & JSON, XML, Parquet, GTFS (zip), GeoTIFF & -- \\ \hline
+Cleaned tables (Phase~2) & 21 & ODbL & CSV & 30,535 \\ \hline
+Linked tables (Phase~3) & 11 & ODbL & CSV & 14,450 \\ \hline
+KG (Phase~4) & 1 & ODbL & RDF Turtle & 170,100 triples \\ \hline
+\end{longtable}
+}
+
+\noindent The source datasets are not published by us: their entries give the address, the licence and the credit, and the download log of Phase~1 records how the snapshot was taken (Section~\ref{sec:info-gathering}).
+
+\subsection{KG metadata}
+\label{sec:metadata-kg}
+
+The KG project is described with the fields of the LiveData catalog (Table~\ref{tab:md-project}). Its resources are the project page, the repository and the KG file.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{12.2cm}|}
+\caption{KG project metadata (sheet \texttt{project}).}\label{tab:md-project}\\
+\hline
+\textbf{Field} & \textbf{Value} \\ \hline
+\endfirsthead
+\hline
+\textbf{Field} & \textbf{Value} \\ \hline
+\endhead
+Title & Trentino Hikes KG \\ \hline
+Description & A knowledge graph of the SAT hiking trails of Trentino with their trailheads, nearby points of interest, car parks, lifts and public transport, and the weather (station observations, snow fields and forecasts), with clothing, equipment and warning rules; developed for the Knowledge Graphs course 2026 of the University of Trento with the iTelos methodology. \\ \hline
+Resources & \url{https://kristine-p.github.io/trentino-hikes-kg/} (project page), \url{https://github.com/kristine-p/trentino-hikes-kg} (repository), \texttt{kg/trentino\_hikes\_kg.ttl} (KG) \\ \hline
+License & ODbL 1.0 (KG and data), CC BY 4.0 (teleontologies), Apache 2.0 (code) \\ \hline
+Category & Society\&Territory \\ \hline
+Maintainer & Kristine Paegle (kristine.paegle@studenti.unitn.it) \\ \hline
+Author(s) & Kristine Paegle, Ayush Kumar Singh \\ \hline
+Author(s) Email & kristine.paegle@studenti.unitn.it, ayushkumar.singh@studenti.unitn.it \\ \hline
+Tags & hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos \\ \hline
+Size & 170,100 triples, 22,358 entities of 17 etypes \\ \hline
+Data snapshot & 6--8 December 2026 \\ \hline
+Credits & \textcopyright{} OpenStreetMap contributors; Trentino Trasporti S.p.A.; Provincia Autonoma di Trento -- Meteotrentino; meteo.report open data (Euregio weather services); Copernicus DEM GLO-30 (\textcopyright{} DLR e.V., \textcopyright{} Airbus Defence and Space GmbH, provided under COPERNICUS by the European Union and ESA) \\ \hline
+\end{longtable}
+}
+
+\subsection{Qualitative Evaluation}
+\label{sec:metadata-eval}
+
+\paragraph{Highlights.} The metadata is generated from the resources, so the counts, versions and descriptions in it are the ones of the files, and it can be rebuilt after any change. The same CSV files show in the repository how the metadata changed between versions.
+
+\paragraph{Issues.}
 \begin{itemize}
-    \item Language resources metadata description
-    \item Knowledge resources metadata description
-    \item Data resources metadata description
-    \item KG metadata description
+    \item The catalog entries of the lecture are screenshots, not templates, so the names of the fields were copied from them; fields that our resources need and that the entries do not have (content, size, data snapshot, credits) were added at the end of the sheets.
+    \item The UKC has no version number we could record, so the reference UKC version is given as the dates on which the terms were checked on the UKC website.
+    \item No one outside the team has validated the resources, so the validator is \emph{none}.
 \end{itemize}
 
-\noindent \textbf{Qualitative Evaluation:} Any remarks regarding any issues, LLM usage or any highlights of significance encountered by the project members during the executing of this phase.
-
-\noindent \textbf{Answer phase specific LLM questionnaire in the appendix A}
-
+\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used to read the fields from the slides of the lecture, to write \texttt{build\_metadata.py}, and to draft this section. The values were checked against the files of the repository, and the licences, names and emails were decided by the team. The answers to the LLM questionnaire are given in Appendix~A.
