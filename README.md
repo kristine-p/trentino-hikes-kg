@@ -99,6 +99,37 @@ with `(.venv)` and the command is `python` on both systems.
 - Names of entity types, properties and data columns follow the naming conventions in
   `Phase 2 - Language Definition/README.md` (e.g. `has_length`, no units in names).
 
+## Rebuilding everything
+
+`run_pipeline.py` runs all the scripts of all phases in order, from the download of the sources
+to the KG, the metrics and the metadata, so the KG can be rebuilt for the current days with one
+command (from the repository root, with the environment activated):
+
+```
+python run_pipeline.py --list                 # show the steps and commands, run nothing
+python run_pipeline.py                        # download, clean, link, build, metrics, metadata
+python run_pipeline.py --graphdb --reasoner   # also load GraphDB, run the queries, check with HermiT
+python run_pipeline.py --from clean           # start later, e.g. with the downloads already in raw/
+```
+
+| Step | Scripts | Needs |
+|---|---|---|
+| `download` | Phase 1 `download_data.py`, `profile_data.py` | internet, ~10–20 min (`--force-osm` also downloads OpenStreetMap again) |
+| `clean` | the ten Phase 2 cleaning scripts | the downloads in `raw/` |
+| `link` | the three Phase 3 linking scripts | internet once (municipality boundaries) |
+| `build` | Phase 4 `make_link_models.py`, `build_kg.py` | Karma (Phase 4 README, "Install Karma"); `--skip-karma` only merges and checks `kg/` |
+| `reasoner` | Phase 4 `check_reasoner.py` | `--reasoner`; Java |
+| `graphdb`, `queries` | Phase 4 `load_graphdb.py`, `Evaluation/run_queries.py` | `--graphdb`; GraphDB running (below) |
+| `metrics`, `metadata` | `Evaluation/compute_metrics.py`, `Metadata/build_metadata.py` | – |
+
+The pipeline stops at the first script that fails and says how to go on (`--from <step>`).
+Weather observations and forecasts exist only for the days around the download, so a rebuild
+covers the current days, not a chosen past date. The day of the hike in the queries is set in
+their `VALUES` lines: change it to a day the new forecasts cover. A rebuild replaces the committed
+snapshot of 6 Dec 2026 that the report describes, so the script asks before it starts (`--yes`
+skips the question): do not commit the result unless you mean to replace the snapshot
+(`git checkout -- .` restores it).
+
 ## Using the KG
 
 The KG (`Phase 4 - Entity Definition/kg/trentino_hikes_kg.ttl`) is queried in **GraphDB Free
