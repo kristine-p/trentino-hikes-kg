@@ -2,12 +2,14 @@
 # Parameters: the trail and the day of the hike, in all three VALUES (each part of the UNION is
 # evaluated on its own); observations up to 5 Dec 2026. Rain: total
 # precipitation at the nearest weather station over the time window of the condition before the
-# day. Snow: the latest snow depth at the nearest snow station before the day.
+# day. Snow: the latest snow depth at the nearest snow station before the day. The operator and
+# threshold come from the rule; bring_or_wear is the recommended equipment of the conditions that hold.
 PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
 PREFIX e: <http://knowdive.disi.unitn.it/entity#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 SELECT ?name ?condition ?station ?value ?operator ?threshold ?careful ?advice
+       (GROUP_CONCAT(DISTINCT ?equipment_name; separator=", ") AS ?bring_or_wear)
 WHERE {
   VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
   ?trail thkg:has_name ?name .
@@ -36,6 +38,12 @@ WHERE {
   }
   ?c thkg:has_name ?condition ; thkg:has_operator ?operator ; thkg:has_threshold ?threshold ; thkg:has_description ?advice .
   ?station_iri thkg:has_name ?station .
-  BIND ((?operator = ">=" && ?value >= ?threshold) || (?operator = ">" && ?value > ?threshold) AS ?careful)
+  BIND ((?operator = ">=" && ?value >= ?threshold) || (?operator = ">" && ?value > ?threshold)
+        || (?operator = "<=" && ?value <= ?threshold) || (?operator = "<" && ?value < ?threshold)
+        || (?operator = "=" && ?value = ?threshold) AS ?careful)
+  # the recommended equipment, only for the conditions that hold
+  OPTIONAL { ?c thkg:has_recommended_equipment/thkg:has_name ?any_equipment }
+  BIND (IF(?careful, ?any_equipment, ?none) AS ?equipment_name)
 }
+GROUP BY ?name ?condition ?station ?value ?operator ?threshold ?careful ?advice
 ORDER BY ?condition

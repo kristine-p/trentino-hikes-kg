@@ -30,8 +30,8 @@ from 6 to 11 Dec and the observations from 29 Nov to 5 Dec.
 | CQ8 | lines that stop in Trento and near the start (there) or near the end (back), with the stops | 5 |
 | CQ9 | equipment required by the difficulty level of the trail | 7 |
 | CQ10 | mountain forecast at the altitude level closest to the top of the trail, valley forecast of the municipality of the start; the hiking conditions of the season and those whose rule holds, with the recommended equipment | 2 |
-| CQ11 | precipitation over the time window of the condition at the nearest weather station, latest snow depth at the nearest snow station, compared with the thresholds | 2 |
-| CQ12 | CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6), equipment (CQ9), mountain forecast and conditions (CQ10), trails of at least 60 min, the shortest first (first 20) | 20 |
+| CQ11 | precipitation over the time window of the condition at the nearest weather station, latest snow depth at the nearest snow station, compared with the operator and threshold of the rule; the recommended equipment of the conditions that hold | 2 |
+| CQ12 | CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6); every hiking condition evaluated on the mountain and valley forecasts (CQ10) and the observations (CQ11), with the operator and threshold of the rule; equipment of the difficulty level (CQ9) and of the conditions that hold, each item once; trails of at least 60 min, the shortest first (first 20) | 20 |
 | Example (`conditions_example.rq`) | every hiking condition evaluated on two hand-set days (not real data): a summer day with rain and heat, a mild and dry autumn day; whether each condition holds, with its value, threshold and recommended equipment | 22 |
 
 All 12 CQs could be written as SPARQL queries, and all return an answer. The hiking conditions
@@ -56,5 +56,5 @@ Limitations of the answers:
   trails from those trailheads go mostly down, so only 3 answers.
 - CQ7, CQ8: no timetables, so the lines tell how to get there and back, not when.
 - CQ10, CQ12: the mountain areas have forecasts at 1500–3000 m; a trail whose top is lower uses the
-  1500 m level. CQ12 uses only the mountain forecast; the valley forecast is in CQ10.
-- CQ11: the stations are the nearest to the trail line, with no altitude condition.
+  1500 m level.
+- CQ11, CQ12: the stations are the nearest to the trail line, with no altitude condition.
