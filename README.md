@@ -183,5 +183,5 @@ On Overleaf: Menu → Compiler → XeLaTeX.
 
 ## Team
 
-- Team Member 1
-- Team Member 2
+- Kristine Paegle ([@kristine-p](https://github.com/kristine-p))
+- Ayush Kumar Singh ([@thisisayushs](https://github.com/thisisayushs))
