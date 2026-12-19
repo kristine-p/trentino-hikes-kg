@@ -99,42 +99,17 @@ with `(.venv)` and the command is `python` on both systems.
 - Names of entity types, properties and data columns follow the naming conventions in
   `Phase 2 - Language Definition/README.md` (e.g. `has_length`, no units in names).
 
-## Rebuilding everything
-
-`run_pipeline.py` runs all the scripts of all phases in order, from the download of the sources
-to the KG, the metrics and the metadata, so the KG can be rebuilt for the current days with one
-command (from the repository root, with the environment activated):
-
-```
-python run_pipeline.py --list                 # show the steps and commands, run nothing
-python run_pipeline.py                        # download, clean, link, build, metrics, metadata
-python run_pipeline.py --graphdb --reasoner   # also load GraphDB, run the queries, check with HermiT
-python run_pipeline.py --from clean           # start later, e.g. with the downloads already in raw/
-```
-
-| Step | Scripts | Needs |
-|---|---|---|
-| `download` | Phase 1 `download_data.py`, `profile_data.py` | internet, ~10–20 min (`--force-osm` also downloads OpenStreetMap again) |
-| `clean` | the ten Phase 2 cleaning scripts | the downloads in `raw/` |
-| `link` | the three Phase 3 linking scripts | internet once (municipality boundaries) |
-| `build` | Phase 4 `make_link_models.py`, `build_kg.py` | Karma (Phase 4 README, "Install Karma"); `--skip-karma` only merges and checks `kg/` |
-| `reasoner` | Phase 4 `check_reasoner.py` | `--reasoner`; Java |
-| `graphdb`, `queries` | Phase 4 `load_graphdb.py`, `Evaluation/run_queries.py` | `--graphdb`; GraphDB running (below) |
-| `metrics`, `metadata` | `Evaluation/compute_metrics.py`, `Metadata/build_metadata.py` | – |
-
-The pipeline stops at the first script that fails and says how to go on (`--from <step>`).
-Weather observations and forecasts exist only for the days around the download, so a rebuild
-covers the current days, not a chosen past date. The day of the hike in the queries is set in
-their `VALUES` lines: change it to a day the new forecasts cover. A rebuild replaces the committed
-snapshot of 6 Dec 2026 that the report describes, so the script asks before it starts (`--yes`
-skips the question): do not commit the result unless you mean to replace the snapshot
-(`git checkout -- .` restores it).
-
 ## Using the KG
 
 The KG (`Phase 4 - Entity Definition/kg/trentino_hikes_kg.ttl`) is queried in **GraphDB Free
 10.8**, run with **Docker Desktop** (Windows or macOS). We use 10.8 because GraphDB 11 and newer
 need a licence key, even for the Free edition. You also need the Python setup above.
+
+**You do not have to rebuild the KG to use it, but the one in the repository is a snapshot:** its
+weather is that of 6 Dec 2026, with the observations of the 7 days before (29 Nov – 5 Dec) and the
+forecasts for 6 – 11 Dec. It is the KG the report describes, and steps 1–4 below are all it takes
+to query it. **To actually plan a hike, rebuild the KG** for the current days (see "Rebuilding
+everything" below), so that the forecasts and the recent weather are those of your hike.
 
 **1. Start GraphDB** (once; Docker Desktop must be running). In a terminal, from any folder:
 ```
@@ -175,6 +150,60 @@ node to expand it. To search entities by name (e.g. "SAT 621"), switch on name s
 `http://knowdive.disi.unitn.it/etype#has_name` (no language) → wait until the index is ready.
 Without it, search by IRI, e.g. `http://knowdive.disi.unitn.it/entity#trail_relation_7643155`,
 or click an IRI in a query result to open the entity.
+
+## Rebuilding everything
+
+The KG in the repository has the weather of 6 Dec 2026 (see "Using the KG" above). To plan a real
+hike, rebuild it: a rebuild downloads the data of today, so the KG has the observations of the
+last 7 days and the forecasts for today and the next 5 days.
+`run_pipeline.py` runs all the scripts of all phases in order, from the download of the sources to
+the KG, the metrics and the metadata (from the repository root, with the environment activated):
+
+| I want to | Run |
+|---|---|
+| see the steps without running anything | `python run_pipeline.py --list` |
+| **rebuild everything, ready to query, with no questions** (start GraphDB first, see "Using the KG") | `python run_pipeline.py --auto` |
+| the same, keeping the KG of the report in GraphDB next to the new one | `python run_pipeline.py --auto --repository <name>` |
+| rebuild the KG only (load it into GraphDB later with `load_graphdb.py`) | `python run_pipeline.py` |
+| go on after a step that failed | `python run_pipeline.py --from <step>` (e.g. `--from clean`) |
+
+With `--auto` the pipeline can run unattended (about 20–40 minutes): it first checks that GraphDB
+is running, and when it ends without an error the new KG is loaded and ready; it then prints the
+repository to choose in the Workbench. Set the day of your hike in the queries (below).
+
+Options, combinable with the commands above:
+- `--auto`: everything needed to query, with no questions (`--yes` and `--graphdb`).
+- `--repository <name>`: load the new KG into this GraphDB repository instead of
+  `trentino-hikes-kg`, the KG of the report, which the rebuild would otherwise replace.
+- `--yes`: do not ask before starting (the pipeline asks because a rebuild replaces the files of
+  the repository, see below). It adds no steps.
+- `--graphdb`: also load the new KG into GraphDB and run the queries (GraphDB must be running).
+- `--reasoner`: also check the KG for logical contradictions with the HermiT reasoner (Java, a
+  few minutes). A check for developers; not needed to query the KG.
+- `--force-osm`: also download the OpenStreetMap data again (otherwise the files already in
+  `raw/` are reused; the weather, forecasts and public transport are always downloaded again).
+
+| Step | Scripts | Needs |
+|---|---|---|
+| `download` | Phase 1 `download_data.py`, `profile_data.py` | internet, ~10–20 min |
+| `clean` | the ten Phase 2 cleaning scripts | the downloads in `raw/` |
+| `link` | the three Phase 3 linking scripts | internet once (municipality boundaries) |
+| `build` | Phase 4 `make_link_models.py`, `build_kg.py` | Karma (Phase 4 README, "Install Karma"); `--skip-karma` only merges and checks `kg/` |
+| `reasoner` | Phase 4 `check_reasoner.py` | `--reasoner`; Java |
+| `graphdb`, `queries` | Phase 4 `load_graphdb.py`, `Evaluation/run_queries.py` | `--graphdb`; GraphDB running |
+| `metrics`, `metadata` | `Evaluation/compute_metrics.py`, `Metadata/build_metadata.py` | – |
+
+The pipeline stops at the first script that fails and says how to go on (`--from <step>`).
+
+Good to know:
+- **Only the current days.** Weather observations and forecasts exist only for the days around
+  the download: a download today covers the hikes of the next five days, not a chosen past date.
+- **Set the day of the hike in the queries.** It is in the `VALUES` lines of the queries (in
+  `cq12.rq` and `cq11.rq` in more than one place): change it to a day the new forecasts cover.
+- **A rebuild replaces the snapshot of the report.** It overwrites the committed data and KG of
+  6 Dec 2026 that the report describes. Rebuild in a separate clone of the repository, or do not
+  commit the result (`git checkout -- .` restores the committed files). To keep the KG of the
+  report in GraphDB too, use `--repository <name>`.
 
 ## Building the report
 
