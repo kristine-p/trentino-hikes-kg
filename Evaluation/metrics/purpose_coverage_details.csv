@@ -1,0 +1,120 @@
+etype,property,kind,given_by_source,source_fields
+CarPark,capacity,data,yes,OpenStreetMap: car parks: car park.capacity
+CarPark,fee,data,yes,OpenStreetMap: car parks: car park.fee
+CarPark,latitude,data,yes,OpenStreetMap: car parks: car park.lat
+CarPark,longitude,data,yes,OpenStreetMap: car parks: car park.lon
+CarPark,name,data,yes,OpenStreetMap: car parks: car park.name
+CarPark,osm_id,data,yes,OpenStreetMap: car parks: car park.id
+DailyObservation,data_quality,data,yes,Meteotrentino: weather stations and daily values: daily maximum temperature (400.76).quality | Meteotrentino: weather stations and daily values: daily minimum temperature (400.75).quality | Meteotrentino: weather stations and daily values: daily precipitation (10.75).quality
+DailyObservation,date,data,yes,Meteotrentino: snow fields: snow measurement.dataMis | Meteotrentino: weather stations and daily values: daily maximum temperature (400.76).date | Meteotrentino: weather stations and daily values: daily minimum temperature (400.75).date | Meteotrentino: weather stations and daily values: daily precipitation (10.75).date
+DailyObservation,fresh_snow,data,yes,Meteotrentino: snow fields: snow measurement.hn
+DailyObservation,max_temperature,data,yes,Meteotrentino: weather stations and daily values: daily maximum temperature (400.76).max
+DailyObservation,min_temperature,data,yes,Meteotrentino: weather stations and daily values: daily minimum temperature (400.75).min
+DailyObservation,precipitation,data,yes,Meteotrentino: weather stations and daily values: daily precipitation (10.75).sum
+DailyObservation,snow_depth,data,yes,Meteotrentino: snow fields: snow measurement.hs
+DailyObservation,weather_station,object,yes,Meteotrentino: snow fields: snow measurement.codStaz | Meteotrentino: weather stations and daily values: daily maximum temperature (400.76).station | Meteotrentino: weather stations and daily values: daily minimum temperature (400.75).station | Meteotrentino: weather stations and daily values: daily precipitation (10.75).station
+DifficultyLevel,cai_code,data,yes,OpenStreetMap: SAT hiking trails: trail relation.cai_scale
+DifficultyLevel,description,data,no,
+DifficultyLevel,name,data,no,
+DifficultyLevel,required_equipment,object,no,
+Equipment,description,data,no,
+Equipment,name,data,no,
+Equipment,source,data,no,
+Equipment,type,data,no,
+ExperienceLevel,description,data,no,
+ExperienceLevel,name,data,no,
+ExperienceLevel,suitable_difficulty_level,object,no,
+ForecastLocation,latitude,data,yes,meteo.report forecasts: venue.lat
+ForecastLocation,longitude,data,yes,meteo.report forecasts: venue.lon
+ForecastLocation,meteo_report_id,data,yes,meteo.report forecasts: venue.id
+ForecastLocation,municipality,object,no,
+ForecastLocation,name,data,yes,meteo.report forecasts: venue.name_ita
+ForecastLocation,type,data,yes,meteo.report forecasts: venue.id_venue_type
+HikingCondition,description,data,no,
+HikingCondition,name,data,no,
+HikingCondition,operator,data,no,
+HikingCondition,recommended_equipment,object,no,
+HikingCondition,season,data,no,
+HikingCondition,source,data,no,
+HikingCondition,threshold,data,no,
+HikingCondition,time_window,data,no,
+HikingCondition,variable,data,no,
+InclineCategory,max_ascent,data,no,
+InclineCategory,max_gradient,data,no,
+InclineCategory,name,data,no,
+Lift,bottom_altitude,data,yes,Copernicus DEM GLO-30: elevation cell.elevation | OpenStreetMap: lifts: lift station.ele
+Lift,bottom_latitude,data,yes,OpenStreetMap: lifts: lift station.lat
+Lift,bottom_longitude,data,yes,OpenStreetMap: lifts: lift station.lon
+Lift,car_park_at_bottom,object,no,
+Lift,name,data,yes,OpenStreetMap: lifts: lift.name
+Lift,osm_id,data,yes,OpenStreetMap: lifts: lift.id
+Lift,top_altitude,data,yes,Copernicus DEM GLO-30: elevation cell.elevation | OpenStreetMap: lifts: lift station.ele
+Lift,top_latitude,data,yes,OpenStreetMap: lifts: lift station.lat
+Lift,top_longitude,data,yes,OpenStreetMap: lifts: lift station.lon
+Lift,trailhead_at_top,object,no,
+Lift,type,data,yes,OpenStreetMap: lifts: lift.aerialway
+Municipality,istat_code,data,yes,OpenStreetMap: municipalities: municipality.ref:ISTAT
+Municipality,name,data,yes,OpenStreetMap: municipalities: municipality.name
+PointOfInterest,altitude,data,yes,Copernicus DEM GLO-30: elevation cell.elevation | OpenStreetMap: points of interest: point of interest.ele
+PointOfInterest,latitude,data,yes,OpenStreetMap: points of interest: point of interest.lat
+PointOfInterest,longitude,data,yes,OpenStreetMap: points of interest: point of interest.lon
+PointOfInterest,name,data,yes,OpenStreetMap: points of interest: point of interest.name
+PointOfInterest,opening_hours,data,yes,OpenStreetMap: points of interest: point of interest.opening_hours
+PointOfInterest,osm_id,data,yes,OpenStreetMap: points of interest: point of interest.id
+PointOfInterest,type,data,yes,OpenStreetMap: points of interest: point of interest.amenity | OpenStreetMap: points of interest: point of interest.natural | OpenStreetMap: points of interest: point of interest.tourism | OpenStreetMap: points of interest: point of interest.water
+Trail,ascent,data,yes,OpenStreetMap: SAT hiking trails: trail relation.ascent
+Trail,descent,data,yes,OpenStreetMap: SAT hiking trails: trail relation.descent
+Trail,difficulty_level,object,yes,OpenStreetMap: SAT hiking trails: trail relation.cai_scale
+Trail,duration,data,yes,OpenStreetMap: SAT hiking trails: trail relation.duration:forward
+Trail,end_point,object,yes,OpenStreetMap: SAT hiking trails: trail relation.geometry
+Trail,incline_category,object,no,
+Trail,length,data,yes,OpenStreetMap: SAT hiking trails: trail relation.distance
+Trail,max_altitude,data,yes,Copernicus DEM GLO-30: elevation cell.elevation
+Trail,mountain_area,object,no,
+Trail,name,data,yes,OpenStreetMap: SAT hiking trails: trail relation.name
+Trail,nearby_point_of_interest,object,no,
+Trail,nearest_snow_station,object,no,
+Trail,nearest_weather_station,object,no,
+Trail,osm_id,data,yes,OpenStreetMap: SAT hiking trails: trail relation.id
+Trail,return_duration,data,yes,OpenStreetMap: SAT hiking trails: trail relation.duration:backward
+Trail,round_trip,data,yes,OpenStreetMap: SAT hiking trails: trail relation.roundtrip
+Trail,sat_ref,data,yes,OpenStreetMap: SAT hiking trails: trail relation.ref
+Trail,start_point,object,yes,OpenStreetMap: SAT hiking trails: trail relation.geometry
+Trail,via_ferrata_grade,data,yes,OpenStreetMap: SAT hiking trails: trail relation.cai_scale
+Trailhead,altitude,data,yes,Copernicus DEM GLO-30: elevation cell.elevation
+Trailhead,identifier,data,no,
+Trailhead,latitude,data,yes,OpenStreetMap: SAT hiking trails: trail relation.geometry
+Trailhead,longitude,data,yes,OpenStreetMap: SAT hiking trails: trail relation.geometry
+Trailhead,municipality,object,no,
+Trailhead,name,data,yes,OpenStreetMap: SAT hiking trails: trail relation.from | OpenStreetMap: SAT hiking trails: trail relation.to
+Trailhead,nearby_car_park,object,no,
+Trailhead,nearby_transport_stop,object,no,
+TransitLine,gtfs_id,data,yes,Trentino Trasporti GTFS: routes.txt.route_id
+TransitLine,long_name,data,yes,Trentino Trasporti GTFS: routes.txt.route_long_name
+TransitLine,short_name,data,yes,Trentino Trasporti GTFS: routes.txt.route_short_name
+TransitLine,type,data,yes,Trentino Trasporti GTFS: routes.txt.route_type
+TransportStop,gtfs_id,data,yes,Trentino Trasporti GTFS: stops.txt.stop_id
+TransportStop,latitude,data,yes,Trentino Trasporti GTFS: stops.txt.stop_lat
+TransportStop,longitude,data,yes,Trentino Trasporti GTFS: stops.txt.stop_lon
+TransportStop,municipality,object,no,
+TransportStop,name,data,yes,Trentino Trasporti GTFS: stops.txt.stop_name
+TransportStop,transit_line,object,yes,Trentino Trasporti GTFS: stop_times.txt.stop_id | Trentino Trasporti GTFS: stop_times.txt.trip_id | Trentino Trasporti GTFS: trips.txt.route_id | Trentino Trasporti GTFS: trips.txt.trip_id
+WeatherForecast,altitude_level,data,yes,meteo.report forecasts: venue.elevation
+WeatherForecast,date,data,yes,meteo.report forecasts: daily forecast.start
+WeatherForecast,forecast_location,object,yes,meteo.report forecasts: venue.id
+WeatherForecast,freezing_level,data,yes,meteo.report forecasts: daily forecast.freezing_level
+WeatherForecast,fresh_snow,data,yes,meteo.report forecasts: daily forecast.fresh_snow
+WeatherForecast,issue_date,data,no,
+WeatherForecast,max_temperature,data,yes,meteo.report forecasts: daily forecast.temperature_maximum
+WeatherForecast,min_temperature,data,yes,meteo.report forecasts: daily forecast.temperature_minimum
+WeatherForecast,precipitation,data,yes,meteo.report forecasts: daily forecast.rain_fall
+WeatherForecast,precipitation_probability,data,yes,meteo.report forecasts: daily forecast.rain_probability
+WeatherForecast,sky_condition,data,yes,meteo.report forecasts: daily forecast.sky_condition
+WeatherForecast,snow_level,data,yes,meteo.report forecasts: daily forecast.snow_level
+WeatherForecast,wind_gust,data,yes,meteo.report forecasts: daily forecast.wind_gust
+WeatherStation,altitude,data,yes,Meteotrentino: snow fields: snow field.quota | Meteotrentino: weather stations and daily values: weather station.altitude
+WeatherStation,latitude,data,yes,Meteotrentino: snow fields: snow field.utmlon | Meteotrentino: weather stations and daily values: weather station.coordinates
+WeatherStation,longitude,data,yes,Meteotrentino: snow fields: snow field.utmlat | Meteotrentino: weather stations and daily values: weather station.coordinates
+WeatherStation,name,data,yes,Meteotrentino: snow fields: snow field.nome | Meteotrentino: weather stations and daily values: weather station.name
+WeatherStation,station_code,data,yes,Meteotrentino: snow fields: snow field.codice | Meteotrentino: weather stations and daily values: weather station.code
+WeatherStation,type,data,no,

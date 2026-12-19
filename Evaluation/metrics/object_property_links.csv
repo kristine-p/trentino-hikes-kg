@@ -1,0 +1,20 @@
+object_property,domain,links
+car_park_at_bottom,Lift,350
+difficulty_level,Trail,567
+end_point,Trail,625
+forecast_location,WeatherForecast,1164
+incline_category,Trail,545
+mountain_area,Trail,625
+municipality,ForecastLocation | Trailhead | TransportStop,5108
+nearby_car_park,Trailhead,2756
+nearby_point_of_interest,Trail,2968
+nearby_transport_stop,Trailhead,974
+nearest_snow_station,Trail,625
+nearest_weather_station,Trail,625
+recommended_equipment,HikingCondition,38
+required_equipment,DifficultyLevel,30
+start_point,Trail,625
+suitable_difficulty_level,ExperienceLevel,6
+trailhead_at_top,Lift,40
+transit_line,TransportStop,8103
+weather_station,DailyObservation,862

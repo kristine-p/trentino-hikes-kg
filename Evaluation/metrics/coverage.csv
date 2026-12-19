@@ -1,0 +1,11 @@
+layer,metric,level,numerator,denominator,coverage
+purpose,CQs vs dataset,etypes,11,17,0.647
+purpose,dataset vs CQs,etypes (record types used),19,27,0.704
+purpose,CQs vs dataset,properties,82,119,0.689
+purpose,dataset vs CQs,properties (fields used),98,157,0.624
+language,"final terms vs LTLO (UKC, reference vocabularies)",etype terms,10,17,0.588
+language,"final terms vs LTLO (UKC, reference vocabularies)",object property terms,5,19,0.263
+language,"final terms vs LTLO (UKC, reference vocabularies)",data property terms,18,55,0.327
+knowledge,KATOMs vs teleology,etypes,17,17,1.0
+knowledge,KATOMs vs teleology,object properties,21,21,1.0
+knowledge,KATOMs vs teleology,data properties,98,98,1.0
