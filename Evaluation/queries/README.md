@@ -1,11 +1,13 @@
 # SPARQL queries of the competency questions
 
-One query per CQ of Phase 1 (`cqNN.rq`), run on the GraphDB repository loaded by
-`Phase 4 - Entity Definition/load_graphdb.py`. Run them all and save the results in
-`../results/cqNN.csv`:
+One query per CQ of Phase 1 (`cqNN.rq`), and an example of the hiking conditions on hand-set
+values (`conditions_example.rq`), run on the GraphDB repository loaded by
+`Phase 4 - Entity Definition/load_graphdb.py`. Run them all (the CQs first, then the example) and
+save the results in `../results/<name>.csv`:
 
 ```
 python Evaluation/run_queries.py
+python Evaluation/run_queries.py cq05 conditions_example    # only these queries
 ```
 
 They can also be pasted into the SPARQL editor of the Workbench (http://localhost:7200).
