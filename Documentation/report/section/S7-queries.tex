@@ -1,0 +1,91 @@
+\subsection{Query Execution}
+\label{sec:queries}
+
+To test whether the KG serves its purpose, every competency question of Phase~1 (Section~\ref{sec:cqs}) was written as a SPARQL query and run on the KG in GraphDB (repository loaded by \texttt{load\_graphdb.py}, RDFS-Plus inference). The queries are in \texttt{Evaluation/queries}, one file per CQ, and \texttt{Evaluation/run\_queries.py} runs them all and saves their results as CSV files in \texttt{Evaluation/results}. The parameters of each question (the trail, the day of the hike, the user's position or town) are set in a \texttt{VALUES} line at the top of the query: the questions about one trail (CQ5--CQ11) use SAT~621 (Sopramonte -- Viote, on Monte Bondone), a trail suitable for beginners with car parks, bus stops and places to eat nearby, and ``today'' is 6 December 2026, the day of the weather download.
+
+\paragraph{Results.} All 12 CQs could be written as SPARQL queries, and all of them return an answer on the KG (Table~\ref{tab:queries}); each runs in less than 2~seconds, except CQ11 (about 9~s), which compares every daily observation of two stations with the time window of each condition. Ten CQs get the answer we wanted. Two get it only in part, because of the data rather than the KG: CQ4 (few lifts end near a trailhead) and CQ8 (no timetables). The hiking conditions are stored in the KG as rules (variable, operator, threshold, time window and season), and CQ10--CQ12 evaluate them on the forecasts and observations, so the advice and the equipment come from the KG and a new or changed condition needs no change to the queries.
+
+{\small
+\begin{longtable}{|c|>{\raggedright\arraybackslash}p{7.6cm}|r|>{\raggedright\arraybackslash}p{5.2cm}|}
+\caption{The SPARQL queries of the CQs: how the KG answers each question, number of result rows, and whether the answer is the desired one.}\label{tab:queries}\\
+\hline
+\textbf{CQ} & \textbf{How the KG answers it} & \textbf{Rows} & \textbf{Desired answer} \\ \hline
+\endfirsthead
+\hline
+\textbf{CQ} & \textbf{How the KG answers it} & \textbf{Rows} & \textbf{Desired answer} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+1 & Difficulty levels suitable for a beginner (ExperienceLevel), incline category not steep & 214 & yes \\ \hline
+2 & Levels suitable for an experienced hiker but not for a beginner (EE, EEA), with ascent, duration and ascent per hour & 126 & yes \\ \hline
+3 & Trails for beginners starting within 10~km of a position, or passing within 200~m of a named point of interest & 36 & yes; distance on a flat projection, enough within Trentino \\ \hline
+4 & Lifts whose top station is near the start of a trail with more descent than ascent & 3 & in part: only 39 of 111 lifts have a trailhead within 300~m of the top \\ \hline
+5 & Duration, return duration, length, ascent, descent, highest point of the trail & 1 & yes \\ \hline
+6 & Huts, restaurants, bars and cafes within 200~m of the trail, and whether to pack lunch & 1 & yes (9 places to eat) \\ \hline
+7 & Car parks near the start; the way back: round trip, walking back, or a line between end and start & 1 & yes \\ \hline
+8 & Lines that stop in Trento and near the start (there) or near the end (back), with the stops & 5 & in part: which lines and stops, but not when (no timetables) \\ \hline
+9 & Equipment required by the difficulty level of the trail & 7 & yes \\ \hline
+10 & Mountain forecast at the altitude level closest to the top of the trail, valley forecast of the start; conditions of the season and those whose rule holds, with their equipment & 2 & yes (valley frost, winter clothing) \\ \hline
+11 & Precipitation over the time window of each condition at the nearest weather station, latest snow depth at the nearest snow station & 2 & yes (no heavy rain; 19~cm of snow: be careful) \\ \hline
+12 & CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6), equipment (CQ9), forecast and conditions (CQ10); trails of at least 60~min & 20 & yes \\ \hline
+\end{longtable}
+}
+
+\noindent The weather snapshot of the KG is from December, cold and dry: on it, five of the eleven hiking conditions (\texttt{rain\_likely}, \texttt{recent\_heavy\_rain}, \texttt{hot\_day}, \texttt{summer\_clothing}, \texttt{spring\_autumn\_clothing}) can never hold, so CQ10--CQ12 cannot show them. A further query, \texttt{conditions\_example.rq}, therefore evaluates all eleven conditions in the same generic way on two hand-set days (not real data): a summer day with rain and heat, and a mild and dry autumn day. It returns 22 rows (one per day and condition): on the summer day \texttt{hot\_day}, \texttt{rain\_likely}, \texttt{recent\_heavy\_rain} and \texttt{summer\_clothing} hold, on the autumn day only \texttt{spring\_autumn\_clothing}, as intended.
+
+\paragraph{Example queries.} The core of CQ1 shows how the questions use the links of the KG: the difficulty levels suitable for a beginner come from the ExperienceLevel entity, not from a list in the query, and the steepness from the InclineCategory linked to the trail.
+
+{\small
+\begin{verbatim}
+SELECT ?trail ?name ?difficulty ?incline ?duration_min ?length_km ?ascent_m
+WHERE {
+  e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
+  ?trail a thkg:Trail ; thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level ; thkg:has_incline_category ?category .
+  ?level thkg:has_cai_code ?difficulty .
+  ?category thkg:has_name ?incline .
+  FILTER (?category != e:incline_category_steep)
+  OPTIONAL { ?trail thkg:has_duration ?duration_min } ...
+}
+\end{verbatim}
+}
+
+\noindent Figures~\ref{fig:q-cq01}--\ref{fig:q-example} show three CQs and the example on hand-set values in the SPARQL editor of GraphDB. CQ1 (Figure~\ref{fig:q-cq01}) lists the 214 trails for beginners, the shortest first. CQ10 (Figure~\ref{fig:q-cq10}) chooses the mountain forecast at 1500~m, the level closest to the top of SAT~621 (1567~m), and the valley forecast of Trento; with $-5$~\textdegree C in the valley, \texttt{valley\_frost} holds besides \texttt{winter\_clothing}, and the equipment of both is listed. CQ12 (Figure~\ref{fig:q-cq12}) combines CQ1, CQ6, CQ7, CQ9 and CQ10 into one answer for the persona of an inexperienced hiker with a car: suitable trails with a car park at the start, the way back to the car, whether to pack lunch, the forecast and the warnings, and the equipment. The example (Figure~\ref{fig:q-example}) shows the conditions that hold on the hand-set summer day.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{Phase4_sparql_cq01}
+\caption{CQ1 in GraphDB: trails suitable for an inexperienced hiker that are not steep (214 rows).}
+\label{fig:q-cq01}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{Phase4_sparql_cq10}
+\caption{CQ10 in GraphDB: what to wear on SAT~621 on 6 December 2026, from the mountain and valley forecasts and the hiking conditions that hold.}
+\label{fig:q-cq10}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{Phase4_sparql_cq12}
+\caption{CQ12 in GraphDB: options for an inexperienced hiker with a car on 6 December 2026, with parking, the way back, lunch, forecast, warnings and equipment (first 20 trails of at least 60 minutes).}
+\label{fig:q-cq12}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=\linewidth,height=0.3\textheight,keepaspectratio]{Phase5_sparql_conditions_example}
+\caption{The hiking conditions evaluated on two hand-set days (not real data); on the summer day \texttt{hot\_day}, \texttt{rain\_likely}, \texttt{recent\_heavy\_rain} and \texttt{summer\_clothing} hold.}
+\label{fig:q-example}
+\end{figure}
+\FloatBarrier
+
+\paragraph{Limitations of the answers.}
+\begin{itemize}
+    \item CQ4: few trails start near the top of a lift and go mostly down, and only 39 of the 111 lifts have a trailhead within 300~m of their top station, so the question has only 3 answers.
+    \item CQ7, CQ8: the KG has the lines and stops but no timetables, so it tells how to get to the trail and back, not when.
+    \item CQ10, CQ12: the mountain forecasts are given at 1500--3000~m; a trail whose top is lower uses the 1500~m level. CQ12 uses only the mountain forecast, the valley forecast is in CQ10.
+    \item CQ11: the stations are the nearest to the trail line, regardless of their altitude.
+\end{itemize}
