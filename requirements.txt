@@ -14,3 +14,5 @@ rasterio>=1.3
 rdflib>=7.0
 # Phase 4 – reasoner check with HermiT (check_reasoner.py)
 owlready2>=0.45
+# Phase 5 – metadata spreadsheets (Metadata/build_metadata.py)
+openpyxl>=3.1

@@ -1,0 +1,19 @@
+Field,Knowledge teleontology,Teleology
+Title,Trentino Hikes KG - Knowledge Teleontology,Trentino Hikes KG - Teleology
+Description,"Knowledge teleontology of the Trentino Hikes KG (iTelos Phase 3, Knowledge Definition): our etypes placed under the course Knowledge Teleontology (KTLO-KG.owl) or other reference ontologies, with domains, ranges, functional properties and the alignment of the properties. Generated from knowledge/alignment_table.csv, knowledge/reference_entities.csv and the Phase 2 language files.","Teleology of the Trentino Hikes KG (iTelos Phase 3, Knowledge Definition): the flat schema of the KG, onto which the data is mapped in Phase 4. Our etypes only, each property with the etypes that use it as domain. Generated from knowledge/alignment_table.csv and the Phase 2 language files; the alignment to the reference ontologies is in the knowledge teleontology."
+Resource,https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%203%20-%20Knowledge%20Definition/knowledge/trentino_hikes_kg_knowledge_teleontology.owl,https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%203%20-%20Knowledge%20Definition/knowledge/trentino_hikes_kg_teleology.owl
+DatKeyword,"hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos","hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos"
+DatPublisher,"University of Trento, Knowledge Graphs course 2026 (KnowDive group)","University of Trento, Knowledge Graphs course 2026 (KnowDive group)"
+DatDomain,Society&Territory,Society&Territory
+DatCreator,"Kristine Paegle, Ayush Kumar Singh","Kristine Paegle, Ayush Kumar Singh"
+DatPublicationTimeStamp,2026-12-09,2026-12-09
+DatLanguage,en,en
+DatVersion,2026-12-09,2026-12-09
+LKDatType,Teleontology,Teleology
+DatOwner,"Kristine Paegle, Ayush Kumar Singh","Kristine Paegle, Ayush Kumar Singh"
+DatLevel,Knowledge Level (L3-4),Knowledge Level (L3-4)
+DatLicense,Creative Commons Attribution 4.0 (CC BY 4.0),Creative Commons Attribution 4.0 (CC BY 4.0)
+Type,Schema,Schema
+Ontology IRI,http://knowdive.disi.unitn.it/etype/knowledge-teleontology,http://knowdive.disi.unitn.it/etype/teleology
+Content,"17 etypes, 19 object properties, 55 data properties; places them under 11 classes of the course KTLO and other reference ontologies","17 etypes, 19 object properties, 55 data properties; the schema onto which the data is mapped"
+Other Namespaces Reused,"geospatial, gtfs, ktlo, schema, skos, sosa","schema, sosa"
