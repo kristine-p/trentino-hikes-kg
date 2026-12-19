@@ -5,7 +5,7 @@ The metadata describes the resources that the project produced, so that others c
 
 The spreadsheet is written by the script \texttt{Metadata/build\_metadata.py}. It reads the values that change with the project from the files themselves: the title, description and version of each teleontology from its \texttt{owl:Ontology} header, the number of etypes and properties from its declarations, the size of the KG from the KG file, the records and fields of each table from the CSV files, the dates of the data snapshot from the download log of Phase~1, and the names and university emails of the authors from \texttt{Metadata/authors.csv}. Rerunning the script after a change keeps the metadata in step with the resources. The values that do not change (keywords, domain, publisher, licences, sources and credits) are set in the script.
 
-\paragraph{Licences.} The KG and the data (cleaned and linked tables) are published under the Open Database License (ODbL)~1.0, because they are derived from OpenStreetMap data, whose licence requires that derived databases keep it; the CC~BY~4.0 data of Meteotrentino, meteo.report and Trentino Trasporti can be included under it with the credits. The teleontologies are published under CC~BY~4.0 and the code under the Apache License~2.0. Every source keeps its own licence, and the credits it requires are part of the project and data metadata.
+\noindent\textbf{Licences.} The KG and the data (cleaned and linked tables) are published under the Open Database License (ODbL)~1.0, because they are derived from OpenStreetMap data, whose licence requires that derived databases keep it; the CC~BY~4.0 data of Meteotrentino, meteo.report and Trentino Trasporti can be included under it with the credits. The teleontologies are published under CC~BY~4.0 and the code under the Apache License~2.0. Every source keeps its own licence, and the credits it requires are part of the project and data metadata.
 
 \subsection{Language resources metadata}
 \label{sec:metadata-language}
@@ -132,7 +132,6 @@ Credits & \textcopyright{} OpenStreetMap contributors; Trentino Trasporti S.p.A.
     \item The catalog entries of the lecture are screenshots, not templates, so the names of the fields were copied from them; fields that our resources need and that the entries do not have (content, size, data snapshot, credits) were added at the end of the sheets.
     \item The UKC has no version number we could record, so the reference UKC version is given as the dates on which the terms were checked on the UKC website.
     \item No one outside the team has validated the resources, so the validator is \emph{none}.
-    \item The licence of the KG is set by the most restrictive source: data derived from OpenStreetMap must stay under the ODbL.
 \end{itemize}
 
 \paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used to read the fields from the slides of the lecture, to write \texttt{build\_metadata.py}, and to draft this section. The values were checked against the files of the repository, and the licences, names and emails were decided by the team. The answers to the LLM questionnaire are given in Appendix~A.
