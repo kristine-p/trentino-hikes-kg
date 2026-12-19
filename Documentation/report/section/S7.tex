@@ -1,15 +1,249 @@
 \section{Evaluation}
+\label{sec:evaluation}
 
-This section aims at describing the quantitative and query-based evaluation performed at the end of the whole process over the final outcome of the iTelos methodology. More in details, this section as to report:
+We evaluated the final KG in four steps: its statistics, the coverage of the knowledge layer, the connectivity of the data layer, and the execution of the competency questions. All numbers in this section are computed from the files of the repository by \texttt{Evaluation/compute\_metrics.py}, which writes them to \texttt{Evaluation/metrics}; the queries are run by \texttt{Evaluation/run\_queries.py}.
 
+\subsection{Knowledge Graph Statistics}
+\label{sec:eval-stats}
+
+The KG has 17 etypes, 19 object properties and 55 data properties (the teleology of Section~\ref{sec:knowledge}), 22,358 entities and 170,100 triples; the entities of each etype are given in Table~\ref{tab:e-counts}. The entities are connected by 26,636 links (object property values) and described by 121,106 data property values. Table~\ref{tab:eval-links} gives the links of each object property; the links and values of each etype are in Table~\ref{tab:eval-connectivity}.
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{5.0cm}|>{\raggedright\arraybackslash}p{6.6cm}|r|}
+\caption{Links of each object property of the KG.}\label{tab:eval-links}\\
+\hline
+\textbf{Object property} & \textbf{Domain} & \textbf{Links} \\ \hline
+\endfirsthead
+\hline
+\textbf{Object property} & \textbf{Domain} & \textbf{Links} \\ \hline
+\endhead
+\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+\texttt{transit\_line} & TransportStop & 8,103 \\ \hline
+\texttt{municipality} & ForecastLocation, Trailhead, TransportStop & 5,108 \\ \hline
+\texttt{nearby\_point\_of\_interest} & Trail & 2,968 \\ \hline
+\texttt{nearby\_car\_park} & Trailhead & 2,756 \\ \hline
+\texttt{forecast\_location} & WeatherForecast & 1,164 \\ \hline
+\texttt{nearby\_transport\_stop} & Trailhead & 974 \\ \hline
+\texttt{weather\_station} & DailyObservation & 862 \\ \hline
+\texttt{start\_point}, \texttt{end\_point} & Trail & 625 each \\ \hline
+\texttt{mountain\_area} & Trail & 625 \\ \hline
+\texttt{nearest\_weather\_station}, \texttt{nearest\_snow\_station} & Trail & 625 each \\ \hline
+\texttt{difficulty\_level} & Trail & 567 \\ \hline
+\texttt{incline\_category} & Trail & 545 \\ \hline
+\texttt{car\_park\_at\_bottom} & Lift & 350 \\ \hline
+\texttt{trailhead\_at\_top} & Lift & 40 \\ \hline
+\texttt{recommended\_equipment} & HikingCondition & 38 \\ \hline
+\texttt{required\_equipment} & DifficultyLevel & 30 \\ \hline
+\texttt{suitable\_difficulty\_level} & ExperienceLevel & 6 \\ \hline
+\end{longtable}
+}
+
+\subsection{Knowledge Layer Evaluation}
+\label{sec:eval-knowledge}
+
+We computed the coverage metrics of the three phases that built the knowledge layer (Table~\ref{tab:eval-coverage}). Each one is the share of a set of required elements that is found in another set:
+\begin{gather*}
+\mathit{Cov}^{CQ} = \frac{|X_{CQ} \cap X_{DS}|}{|X_{CQ}|},\qquad
+\mathit{Cov}^{DS} = \frac{|X_{CQ} \cap X_{DS}|}{|X_{DS}|},\\
+\mathit{Cov}(\mathit{LTLO}) = \frac{|\mathit{Terms}_{final} \cap \mathit{LTLO}|}{|\mathit{Terms}_{final}|},\qquad
+\mathit{Cov}(\mathit{KATOM}) = \frac{|\mathit{KATOM} \cap T|}{|\mathit{KATOM}|}
+\end{gather*}
+for etypes, object properties and data properties.
 \begin{itemize}
-    \item the final Knowledge Graph information statistics (like, number of etypes and properties, number of entities for each etype, and so on).
-    \item Knowledge layer evaluation: the results of the application of the evaluation metrics applied over the knowledge layer of the final KG.
-    \item Data layer evaluation: the results of the application of the evaluation metrics applied over the data layer of the final KG.
-    \item Query execution: the description of the competency queries executed over the final KG in order to test the suitability of the KG to satisfy the project purpose. How many CQs could be transformed into SPAQRL queries? For how many SPARQL queries the KG returned desired answers?
-    \item Any remarks on LLM usage
+    \item \textbf{Purpose} (CQs vs dataset and dataset vs CQs): $X_{CQ}$ are the etypes and properties the CQs need (the PFsheet of Phase~1); $X_{DS}$ are the record types and fields of the raw source datasets of Section~\ref{sec:info-gathering}. \texttt{Evaluation/source\_fields.csv} lists the 157 fields that we profiled or used, of 27 record types, and what each one became in the KG; a field used only to select records or to compute links counts as used.
+    \item \textbf{Language}: the final terms of the Language Resource Table that are aligned to a UKC concept or to a reference vocabulary (Section~\ref{sec:language}).
+    \item \textbf{Knowledge}: the knowledge atoms (KATOM) are the etypes and properties the CQs need; a property is in the teleology $T$ for an etype if the etype is in its domain.
 \end{itemize}
 
-\noindent \textbf{Qualitative Evaluation:} Any remarks regarding any issues or any highlights of significance encountered by the project members during the executing of this phase.
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.6cm}|>{\raggedright\arraybackslash}p{4.6cm}|r|r|}
+\caption{Coverage metrics of the knowledge layer.}\label{tab:eval-coverage}\\
+\hline
+\textbf{Metric} & \textbf{Level} & \textbf{Found / required} & \textbf{Coverage} \\ \hline
+\endfirsthead
+\hline
+\textbf{Metric} & \textbf{Level} & \textbf{Found / required} & \textbf{Coverage} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+CQs vs dataset & etypes & 11 / 17 & 0.65 \\ \hline
+ & properties & 82 / 119 & 0.69 \\ \hline
+Dataset vs CQs & etypes (record types used) & 19 / 27 & 0.70 \\ \hline
+ & properties (fields used) & 98 / 157 & 0.62 \\ \hline
+Language (LTLO) & etype terms & 10 / 17 & 0.59 \\ \hline
+ & object property terms & 5 / 19 & 0.26 \\ \hline
+ & data property terms & 18 / 55 & 0.33 \\ \hline
+Knowledge (KATOM) & etypes & 17 / 17 & 1.00 \\ \hline
+ & object properties & 21 / 21 & 1.00 \\ \hline
+ & data properties & 98 / 98 & 1.00 \\ \hline
+\end{longtable}
+}
 
-\noindent \textbf{Answer phase specific LLM questionnaire in the appendix A}
+\noindent The sources give about two thirds of what the CQs need. The six etypes they do not give are Trailhead, which we built from the ends of the trails, and the five etypes of the rules compiled by the team (difficulty and experience levels, incline categories, equipment, hiking conditions). Of the 37 properties not given, 12 are the links computed in Phase~3 (Section~\ref{sec:computed-links}), 22 belong to the rules, and three are generated values (the trailhead identifier, the issue date of the forecasts, the type of a station). In the other direction, 8 of the 27 record types are not used: the OpenStreetMap bus stops, replaced by the GTFS stops, and seven files of the GTFS feed, among them the calendars, i.e.\ the timetables (Section~\ref{sec:queries}). The unused fields are mostly details that no CQ asks for, such as websites, wind speed and most fields of the snow measurements. The language coverage is low for the properties, because most of them describe hiking, weather and rules, for which the UKC has no concept (Section~\ref{sec:language}). Every knowledge atom the CQs need is in the teleology.
+
+\subsection{Data Layer Evaluation}
+\label{sec:eval-data}
+
+The connectivity matrix of the KG (\texttt{Evaluation/metrics/connectivity\_matrix.csv}) has one row and one column per etype: cell $(X,Y)$, $X \neq Y$, is the number of links from the entities of $X$ to those of $Y$, and cell $(X,X)$ the number of data property values of $X$. From it we computed the entity connectivity $EC$ and the property connectivity $PC$ of each etype, where $OP(X)$ and $DP(X)$ are the object and data properties with $X$ in their domain:
+\begin{gather*}
+EC(X) = \frac{\sum_{Y \neq X} (X,Y)}{OP(X)},\qquad PC(X) = \frac{(X,X)}{DP(X)},\\
+EC(KG) = \sum_X EC(X),\qquad PC(KG) = \sum_X PC(X).
+\end{gather*}
+These values are counts that grow with the number of entities of an etype, so they cannot be compared between etypes. We therefore also computed them as ratios between 0 and 1: the share of the pairs (entity, property) of $X$ that have at least one value,
+\begin{gather*}
+EC_r(X) = \frac{|\{(e,p) : p \in OP(X),\ e \text{ has a value of } p\}|}{N(X) \cdot |OP(X)|},\\
+PC_r(X) = \frac{|\{(e,p) : p \in DP(X),\ e \text{ has a value of } p\}|}{N(X) \cdot |DP(X)|},
+\end{gather*}
+where $N(X)$ is the number of entities of $X$; for the KG, the numerators and the denominators of all etypes are summed. The sparsity is the share of empty attribute cells, $1 - PC_r$. Table~\ref{tab:eval-connectivity} gives the results.
+
+{\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{|l|r|r|r|r|r|r|r|r|r|r|}
+\caption{Connectivity and sparsity of each etype and of the KG ($N$: entities; --: etype without object properties).}\label{tab:eval-connectivity}\\
+\hline
+\textbf{Etype} & \textbf{$N$} & \textbf{OP} & \textbf{DP} & \textbf{Links} & \textbf{EC} & \textbf{EC$_r$} & \textbf{Values} & \textbf{PC} & \textbf{PC$_r$} & \textbf{Sparsity} \\ \hline
+\endfirsthead
+\hline
+\textbf{Etype} & \textbf{$N$} & \textbf{OP} & \textbf{DP} & \textbf{Links} & \textbf{EC} & \textbf{EC$_r$} & \textbf{Values} & \textbf{PC} & \textbf{PC$_r$} & \textbf{Sparsity} \\ \hline
+\endhead
+\hline \multicolumn{11}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+CarPark & 7,043 & 0 & 6 & 0 & -- & -- & 32,384 & 5,397.3 & 0.77 & 0.23 \\ \hline
+DailyObservation & 862 & 1 & 7 & 862 & 862.0 & 1.00 & 4,099 & 585.6 & 0.68 & 0.32 \\ \hline
+DifficultyLevel & 4 & 1 & 3 & 30 & 30.0 & 1.00 & 12 & 4.0 & 1.00 & 0.00 \\ \hline
+Equipment & 24 & 0 & 4 & 0 & -- & -- & 88 & 22.0 & 0.92 & 0.08 \\ \hline
+ExperienceLevel & 2 & 1 & 2 & 6 & 6.0 & 1.00 & 4 & 2.0 & 1.00 & 0.00 \\ \hline
+ForecastLocation & 173 & 1 & 5 & 166 & 166.0 & 0.96 & 865 & 173.0 & 1.00 & 0.00 \\ \hline
+HikingCondition & 11 & 1 & 8 & 38 & 38.0 & 1.00 & 69 & 8.6 & 0.78 & 0.22 \\ \hline
+InclineCategory & 3 & 0 & 3 & 0 & -- & -- & 7 & 2.3 & 0.78 & 0.22 \\ \hline
+Lift & 207 & 2 & 9 & 390 & 195.0 & 0.32 & 1,858 & 206.4 & 1.00 & 0.00 \\ \hline
+Municipality & 166 & 0 & 2 & 0 & -- & -- & 332 & 166.0 & 1.00 & 0.00 \\ \hline
+PointOfInterest & 6,658 & 0 & 7 & 0 & -- & -- & 39,366 & 5,623.7 & 0.85 & 0.15 \\ \hline
+Trail & 625 & 8 & 11 & 7,205 & 900.6 & 0.95 & 5,989 & 544.5 & 0.87 & 0.13 \\ \hline
+Trailhead & 1,106 & 3 & 5 & 4,801 & 1,600.3 & 0.56 & 5,477 & 1,095.4 & 0.99 & 0.01 \\ \hline
+TransitLine & 165 & 0 & 4 & 0 & -- & -- & 660 & 165.0 & 1.00 & 0.00 \\ \hline
+TransportStop & 3,973 & 2 & 4 & 11,974 & 5,987.0 & 0.99 & 15,892 & 3,973.0 & 1.00 & 0.00 \\ \hline
+WeatherForecast & 1,164 & 1 & 12 & 1,164 & 1,164.0 & 1.00 & 12,972 & 1,081.0 & 0.93 & 0.07 \\ \hline
+WeatherStation & 172 & 0 & 6 & 0 & -- & -- & 1,032 & 172.0 & 1.00 & 0.00 \\ \hline
+\textbf{KG} & \textbf{22,358} & \textbf{19} & \textbf{55} & \textbf{26,636} & \textbf{10,949.0} & \textbf{0.89} & \textbf{121,106} & \textbf{19,221.9} & \textbf{0.85} & \textbf{0.15} \\ \hline
+\end{longtable}
+}
+
+\noindent The KG is well connected: 89\% of the pairs (entity, object property) have a link and 85\% of the attribute cells are filled, a sparsity of 15\%. Seven etypes have no object properties of their own and are only the targets of links. The weak points are where the data is thin, not the model:
+\begin{itemize}
+    \item \textbf{Lift} ($EC_r$ 0.32): only 39 of the 207 lifts have a trailhead within 300\,m of their top station and 94 a car park near the bottom, which also limits CQ4.
+    \item \textbf{Trailhead} ($EC_r$ 0.56): 1,071 of the 1,106 trailheads lie in a municipality, but only 488 have a car park and 308 a public transport stop nearby; half of the 592 with neither are junctions in the mountains where an out-and-back hike turns around.
+    \item \textbf{CarPark} ($PC_r$ 0.77) and \textbf{PointOfInterest} (0.85): names, fees, capacities and opening hours are often missing in OpenStreetMap.
+    \item \textbf{DailyObservation} ($PC_r$ 0.68) and \textbf{HikingCondition} (0.78) are sparse by design: weather stations measure precipitation and temperature and snow fields snow depth and fresh snow, so each observation has only part of the values; the three clothing conditions depend only on the season and have no variable, operator or threshold, and only the condition on recent rain has a time window.
+\end{itemize}
+
+\subsection{Query Execution}
+\label{sec:queries}
+
+To test whether the KG serves its purpose, every competency question of Phase~1 (Section~\ref{sec:cqs}) was written as a SPARQL query and run on the KG in GraphDB (repository loaded by \texttt{load\_graphdb.py}, RDFS-Plus inference). The queries are in \texttt{Evaluation/queries}, one file per CQ, and \texttt{Evaluation/run\_queries.py} runs them all and saves their results as CSV files in \texttt{Evaluation/results}. The parameters of each question (the trail, the day of the hike, the user's position or town) are set in a \texttt{VALUES} line at the top of the query: the questions about one trail (CQ5--CQ11) use SAT~621 (Sopramonte -- Viote, on Monte Bondone), a trail suitable for beginners with car parks, bus stops and places to eat nearby, and ``today'' is 6 December 2026, the day of the weather download.
+
+\paragraph{Results.} All 12 CQs could be written as SPARQL queries, and all of them return an answer on the KG (Table~\ref{tab:queries}); each runs in less than 2~seconds, except CQ11 (about 9~s), which compares every daily observation of two stations with the time window of each condition. Ten CQs get the answer we wanted. Two get it only in part, because of the data rather than the KG: CQ4 (few lifts end near a trailhead) and CQ8 (no timetables). The hiking conditions are stored in the KG as rules (variable, operator, threshold, time window and season), and CQ10--CQ12 evaluate them on the forecasts and observations, so the advice and the equipment come from the KG and a new or changed condition needs no change to the queries.
+
+{\small
+\begin{longtable}{|c|>{\raggedright\arraybackslash}p{7.6cm}|r|>{\raggedright\arraybackslash}p{5.2cm}|}
+\caption{The SPARQL queries of the CQs: how the KG answers each question, number of result rows, and whether the answer is the desired one.}\label{tab:queries}\\
+\hline
+\textbf{CQ} & \textbf{How the KG answers it} & \textbf{Rows} & \textbf{Desired answer} \\ \hline
+\endfirsthead
+\hline
+\textbf{CQ} & \textbf{How the KG answers it} & \textbf{Rows} & \textbf{Desired answer} \\ \hline
+\endhead
+\hline \multicolumn{4}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
+1 & Difficulty levels suitable for a beginner (ExperienceLevel), incline category not steep & 214 & yes \\ \hline
+2 & Levels suitable for an experienced hiker but not for a beginner (EE, EEA), with ascent, duration and ascent per hour & 126 & yes \\ \hline
+3 & Trails for beginners starting within 10~km of a position, or passing within 200~m of a named point of interest & 36 & yes; distance on a flat projection, enough within Trentino \\ \hline
+4 & Lifts whose top station is near the start of a trail with more descent than ascent & 3 & in part: only 39 of 207 lifts have a trailhead within 300~m of the top \\ \hline
+5 & Duration, return duration, length, ascent, descent, highest point of the trail & 1 & yes \\ \hline
+6 & Huts, restaurants, bars and cafes within 200~m of the trail, and whether to pack lunch & 1 & yes (9 places to eat) \\ \hline
+7 & Car parks near the start; the way back: round trip, walking back, or a line between end and start & 1 & yes \\ \hline
+8 & Lines that stop in Trento and near the start (there) or near the end (back), with the stops & 5 & in part: which lines and stops, but not when (no timetables) \\ \hline
+9 & Equipment required by the difficulty level of the trail & 7 & yes \\ \hline
+10 & Mountain forecast at the altitude level closest to the top of the trail, valley forecast of the start; conditions of the season and those whose rule holds, with their equipment & 2 & yes (valley frost, winter clothing) \\ \hline
+11 & Precipitation over the time window of each condition at the nearest weather station, latest snow depth at the nearest snow station & 2 & yes (no heavy rain; 19~cm of snow: be careful) \\ \hline
+12 & CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6), equipment (CQ9), forecast and conditions (CQ10); trails of at least 60~min & 20 & yes \\ \hline
+\end{longtable}
+}
+
+\noindent The weather snapshot of the KG is from December, cold and dry: on it, five of the eleven hiking conditions (\texttt{rain\_likely}, \texttt{recent\_heavy\_rain}, \texttt{hot\_day}, \texttt{summer\_clothing}, \texttt{spring\_autumn\_clothing}) can never hold, so CQ10--CQ12 cannot show them. A further query, \texttt{conditions\_example.rq}, therefore evaluates all eleven conditions in the same generic way on two hand-set days (not real data): a summer day with rain and heat, and a mild and dry autumn day. It returns 22 rows (one per day and condition): on the summer day \texttt{hot\_day}, \texttt{rain\_likely}, \texttt{recent\_heavy\_rain} and \texttt{summer\_clothing} hold, on the autumn day only \texttt{spring\_autumn\_clothing}, as intended.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase5_sparql_conditions_example}
+\caption{The hiking conditions evaluated on two hand-set days (not real data); on the summer day \texttt{hot\_day}, \texttt{rain\_likely}, \texttt{recent\_heavy\_rain} and \texttt{summer\_clothing} hold.}
+\label{fig:q-example}
+\end{figure}
+
+\paragraph{Example queries.} The core of CQ1 shows how the questions use the links of the KG: the difficulty levels suitable for a beginner come from the ExperienceLevel entity, not from a list in the query, and the steepness from the InclineCategory linked to the trail.
+
+{\small
+\begin{verbatim}
+SELECT ?trail ?name ?difficulty ?incline ?duration_min ?length_km ?ascent_m
+WHERE {
+  e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
+  ?trail a thkg:Trail ; thkg:has_name ?name ;
+         thkg:has_difficulty_level ?level ; thkg:has_incline_category ?category .
+  ?level thkg:has_cai_code ?difficulty .
+  ?category thkg:has_name ?incline .
+  FILTER (?category != e:incline_category_steep)
+  OPTIONAL { ?trail thkg:has_duration ?duration_min } ...
+}
+\end{verbatim}
+}
+
+\noindent Figure~\ref{fig:q-example} shows the result of the example, and Figures~\ref{fig:q-cq01}--\ref{fig:q-cq12} three CQs in the SPARQL editor of GraphDB. CQ1 (Figure~\ref{fig:q-cq01}) lists the 214 trails for beginners, the shortest first. CQ10 (Figure~\ref{fig:q-cq10}) chooses the mountain forecast at 1500~m, the level closest to the top of SAT~621 (1567~m), and the valley forecast of Trento; with $-5$~\textdegree C in the valley, \texttt{valley\_frost} holds besides \texttt{winter\_clothing}, and the equipment of both is listed. CQ12 (Figure~\ref{fig:q-cq12}) combines CQ1, CQ6, CQ7, CQ9 and CQ10 into one answer for the persona of an inexperienced hiker with a car: suitable trails with a car park at the start, the way back to the car, whether to pack lunch, the forecast and the warnings, and the equipment.
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_sparql_cq01}
+\caption{CQ1 in GraphDB: trails suitable for an inexperienced hiker that are not steep (214 rows).}
+\label{fig:q-cq01}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_sparql_cq10}
+\caption{CQ10 in GraphDB: what to wear on SAT~621 on 6 December 2026, from the mountain and valley forecasts and the hiking conditions that hold.}
+\label{fig:q-cq10}
+\end{figure}
+
+\begin{figure}[!ht]
+\centering
+\includegraphics[width=0.8\linewidth,height=0.27\textheight,keepaspectratio]{Phase4_sparql_cq12}
+\caption{CQ12 in GraphDB: options for an inexperienced hiker with a car on 6 December 2026, with parking, the way back, lunch, forecast, warnings and equipment (first 20 trails of at least 60 minutes).}
+\label{fig:q-cq12}
+\end{figure}
+
+
+\paragraph{Limitations of the answers.}
+\begin{itemize}
+    \item CQ10, CQ12: the mountain forecasts are given at 1500--3000~m; a trail whose top is lower uses the 1500~m level. CQ12 uses only the mountain forecast, the valley forecast is in CQ10.
+    \item CQ11: the stations are the nearest to the trail line, regardless of their altitude.
+\end{itemize}
+
+\FloatBarrier
+\subsection{Qualitative Evaluation}
+\label{sec:eval-qualitative}
+
+\paragraph{Highlights.} All 12 CQs could be written as SPARQL queries and are answered by the KG, ten of them fully. Every knowledge atom the CQs need is in the teleology, and the KG is well connected. All metrics are computed by scripts from the files of the repository, so they can be recomputed after any change.
+
+\paragraph{Issues.}
+\begin{itemize}
+    \item The connectivity formulas of the course give counts that depend on the number of entities, so we added the ratios between 0 and 1 to compare the etypes and to judge the KG.
+    \item OpenStreetMap has an open set of tags, so ``the fields of the dataset'' had to be defined: we counted the fields profiled in Phase~1 and those used by the cleaning scripts. Counting every tag would lower the dataset-vs-CQs coverage without saying more about the purpose.
+    \item The December snapshot cannot show the summer and rain conditions, so they were evaluated on hand-set values (Section~\ref{sec:queries}).
+\end{itemize}
+
+\paragraph{Changes to the previous phases.} None: the evaluation did not change the purpose, the language, the knowledge or the KG.
+
+\paragraph{Remarks on LLM usage.} An LLM (Claude, Anthropic) was used to propose the example query on hand-set values, to write \texttt{compute\_metrics.py} and a first version of \texttt{source\_fields.csv}, to check the query results independently, and to draft this section. The definition of the metrics, the use of each source field and the judgement of the answers were decided by the team, and the counts were checked against those of Phase~4. The answers to the LLM questionnaire are given in Appendix~A.
