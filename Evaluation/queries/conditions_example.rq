@@ -1,0 +1,45 @@
+# Example  Which hiking conditions hold on two hand-set days (not real data)?
+# The weather snapshot of the KG (6 Dec 2026) is dry and in winter, so some conditions can never
+# hold on it. This query evaluates every hiking condition of the KG on HAND-SET values, one row
+# per day and condition: the season of the day (from its month) and, for the conditions with a
+# rule, the value of the rule's variable compared with its threshold. The values are invented
+# for this example; nothing is read from the forecasts or observations of the KG.
+# Parameters (VALUES, one line per day): label, date, and the variables used by the rules:
+#   precipitation probability (%), valley max and min temperature (°C), wind gust (km/h),
+#   freezing level and snow level (m), highest point of the trail (m),
+#   precipitation total over the time window of the condition (mm), snow depth (cm).
+# A new or changed condition needs no change to this query, unless it uses a new variable.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?day ?date ?season ?condition ?variable ?value ?operator ?threshold ?holds ?advice
+       (GROUP_CONCAT(?equipment_name; separator=", ") AS ?bring_or_wear)
+WHERE {
+  VALUES (?day ?date ?precipitation_probability ?max_temperature ?min_temperature ?wind_gust
+          ?freezing_level ?snow_level ?max_altitude ?precipitation_total ?snow_depth) {
+    ("hand-set summer day: rain and heat" "2026-07-15"^^xsd:date 70 30 16 25 4200 3900 2000 25 0)
+    ("hand-set autumn day: mild and dry"  "2026-10-15"^^xsd:date 10 15  5 20 3000 2700 2000  0 0)
+  }
+  BIND (MONTH(?date) AS ?month)
+  BIND (IF(?month IN (12, 1, 2), "winter", IF(?month IN (6, 7, 8), "summer", "spring_autumn")) AS ?season)
+
+  ?c a thkg:HikingCondition ; thkg:has_name ?condition ; thkg:has_season ?condition_season ;
+     thkg:has_description ?advice .
+  OPTIONAL { ?c thkg:has_variable ?variable ; thkg:has_operator ?operator ; thkg:has_threshold ?threshold }
+  BIND (IF(?variable = "precipitation_probability", ?precipitation_probability,
+        IF(?variable = "max_temperature", ?max_temperature,
+        IF(?variable = "min_temperature", ?min_temperature,
+        IF(?variable = "wind_gust", ?wind_gust,
+        IF(?variable = "freezing_level - max_altitude", ?freezing_level - ?max_altitude,
+        IF(?variable = "snow_level - max_altitude", ?snow_level - ?max_altitude,
+        IF(?variable = "precipitation_total", ?precipitation_total,
+        IF(?variable = "snow_depth", ?snow_depth, ?unknown_variable)))))))) AS ?value)
+  BIND (?condition_season IN ("any", ?season)
+        && (!BOUND(?variable)
+            || (?operator = ">=" && ?value >= ?threshold) || (?operator = ">" && ?value > ?threshold)
+            || (?operator = "<=" && ?value <= ?threshold) || (?operator = "<" && ?value < ?threshold))
+        AS ?holds)
+  OPTIONAL { ?c thkg:has_recommended_equipment/thkg:has_name ?equipment_name }
+}
+GROUP BY ?day ?date ?season ?condition ?variable ?value ?operator ?threshold ?holds ?advice
+ORDER BY ?date DESC(?holds) ?condition

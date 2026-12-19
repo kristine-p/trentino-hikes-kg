@@ -99,6 +99,52 @@ with `(.venv)` and the command is `python` on both systems.
 - Names of entity types, properties and data columns follow the naming conventions in
   `Phase 2 - Language Definition/README.md` (e.g. `has_length`, no units in names).
 
+## Using the KG
+
+The KG (`Phase 4 - Entity Definition/kg/trentino_hikes_kg.ttl`) is queried in **GraphDB Free
+10.8**, run with **Docker Desktop** (Windows or macOS). We use 10.8 because GraphDB 11 and newer
+need a licence key, even for the Free edition. You also need the Python setup above.
+
+**1. Start GraphDB** (once; Docker Desktop must be running). In a terminal, from any folder:
+```
+docker run -d --name graphdb --restart unless-stopped -p 7200:7200 -v graphdb-home:/opt/graphdb/home ontotext/graphdb:10.8.14
+```
+The first time this downloads GraphDB. It then starts by itself whenever Docker Desktop runs
+(`docker stop graphdb` / `docker start graphdb` to stop and start it by hand). After about 30
+seconds the GraphDB Workbench is at http://localhost:7200.
+
+**2. Load the KG** (once, and again after every rebuild of the KG). From the repository root, with
+the environment activated:
+```
+python "Phase 4 - Entity Definition/load_graphdb.py"
+```
+This creates the repository `trentino-hikes-kg` and loads the teleology and the KG (about a minute).
+In the Workbench, choose `trentino-hikes-kg` at the top right.
+
+**3. Ask the competency questions.** Open **SPARQL** in the Workbench, paste a query from
+`Evaluation/queries/` and click **Run**; the answer is shown as a table (the saved answers are in
+`Evaluation/results/`). The parameters of each question are in the `VALUES` line near the top of
+the query:
+
+| Query | Question | What you can change |
+|---|---|---|
+| `cq01.rq`, `cq02.rq` | Which trails suit a beginner (not steep) / an experienced hiker? | – (the list gives each trail's IRI, e.g. `…entity#trail_relation_7193841`, for the other queries) |
+| `cq03.rq` | Which suitable trails start near me or pass near a place? | position, radius in km, name of the place |
+| `cq04.rq` | Can I take a lift up and hike mostly downhill? | – |
+| `cq05.rq`–`cq09.rq` | Duration and ascent, places to eat, car parks and the way back, public transport, equipment | the trail: replace `trail_relation_7643155` (SAT 621) by the number of another trail; in `cq08.rq` also the town |
+| `cq10.rq`, `cq11.rq` | What to wear given the forecast; recent heavy rain or snow | the trail and the day (forecasts 6–11 Dec 2026); in `cq11.rq` in all three `VALUES` lines |
+| `cq12.rq` | All of it together: suitable trails with parking, way back, lunch, equipment, forecast | the day (in both `VALUES` lines), the shortest duration in minutes |
+| `conditions_example.rq` | Which hiking conditions hold on two hand-set days (not real data)? | the weather values of the days |
+
+`Evaluation/queries/README.md` explains how each query works and its limitations.
+
+**4. Explore the graph.** **Explore → Visual graph** shows an entity and its links; double-click a
+node to expand it. To search entities by name (e.g. "SAT 621"), switch on name search once:
+**Setup → Autocomplete** → turn the index on → **Add label** with the label IRI
+`http://knowdive.disi.unitn.it/etype#has_name` (no language) → wait until the index is ready.
+Without it, search by IRI, e.g. `http://knowdive.disi.unitn.it/entity#trail_relation_7643155`,
+or click an IRI in a query result to open the entity.
+
 ## Building the report
 
 The report in `Documentation/report/` must be compiled with **XeLaTeX** (the `latexmkrc` file sets this).

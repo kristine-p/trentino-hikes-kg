@@ -30,11 +30,21 @@ from 6 to 11 Dec and the observations from 29 Nov to 5 Dec.
 | CQ10 | mountain forecast at the altitude level closest to the top of the trail, valley forecast of the municipality of the start; the hiking conditions of the season and those whose rule holds, with the recommended equipment | 2 |
 | CQ11 | precipitation over the time window of the condition at the nearest weather station, latest snow depth at the nearest snow station, compared with the thresholds | 2 |
 | CQ12 | CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6), equipment (CQ9), mountain forecast and conditions (CQ10), trails of at least 60 min, the shortest first (first 20) | 20 |
+| Example (`conditions_example.rq`) | every hiking condition evaluated on two hand-set days (not real data): a summer day with rain and heat, a mild and dry autumn day; whether each condition holds, with its value, threshold and recommended equipment | 22 |
 
 All 12 CQs could be written as SPARQL queries, and all return an answer. The hiking conditions
 are rules in the KG (`has_variable`, `has_operator`, `has_threshold`, `has_time_window`,
 `has_season`): the queries evaluate them on the forecasts and observations, so a new or changed
 condition needs no change to the queries, except for a variable that they do not compute yet.
+
+**Example on hand-set values.** The weather snapshot is dry and in winter, so `rain_likely`,
+`recent_heavy_rain`, `hot_day`, `summer_clothing` and `spring_autumn_clothing` cannot hold on it.
+`conditions_example.rq` evaluates all 11 conditions on two invented days set in its `VALUES`
+block (15 Jul 2026: 70 % rain probability, 30 °C, 25 mm of rain in the last 3 days; 15 Oct 2026:
+10 %, 15 °C, no rain), in the same generic way as CQ10 and CQ11. On the summer day `hot_day`,
+`rain_likely`, `recent_heavy_rain` and `summer_clothing` hold, on the autumn day
+`spring_autumn_clothing`; the other conditions do not hold on either day. Change the values in
+`VALUES` to try other days.
 
 Limitations of the answers:
 
