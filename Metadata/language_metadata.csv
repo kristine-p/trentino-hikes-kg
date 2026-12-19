@@ -1,0 +1,25 @@
+Field,Value
+Title,Trentino Hikes KG - Language Teleontology
+Description,"Language teleontology (LTLO) of the Trentino Hikes KG (iTelos Phase 2, Language Definition): the words used for the entity types, object properties and data properties, each with its gloss and concept ID (UKC, reference vocabulary or custom THKG26-nn). Generated from language/language_resource_table.csv."
+Resource,https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%202%20-%20Language%20Definition/language/trentino_hikes_kg_language_teleontology.owl
+Version,2026-12-08
+Prefix,thkg
+Namespace,http://knowdive.disi.unitn.it/etype#
+Publisher,"University of Trento, Knowledge Graphs course 2026 (KnowDive group)"
+Annotator,"Kristine Paegle, Ayush Kumar Singh"
+Owner,"Kristine Paegle, Ayush Kumar Singh"
+License,Creative Commons Attribution 4.0 (CC BY 4.0)
+Other Namespaces Reused,"schema.org, sosa (alignments of terms without a UKC concept)"
+Generation DateTime,2026-12-08
+Language,en
+Translators,none
+Keywords,"hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos"
+DatDomain,Society&Territory
+Validator,none
+Reference (Tele)ontology,"UKC (Universal Knowledge Core), language teleontology of the course"
+Reference UKC Version,"UKC website, terms checked on 30 Nov and 6 Dec 2026"
+Project Page,https://kristine-p.github.io/trentino-hikes-kg/
+Type,Namespace
+Content,"17 etypes, 19 object properties, 55 data properties"
+Source tables,"https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%202%20-%20Language%20Definition/language/terms.csv
+https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%202%20-%20Language%20Definition/language/language_resource_table.csv"
