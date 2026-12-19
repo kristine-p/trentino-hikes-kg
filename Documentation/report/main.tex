@@ -45,6 +45,12 @@
 
 \author{Kristine Paegle, Ayush Kumar Singh}
 
+% the revision history starts on its own page, so that its heading stays with the table
+\makeatletter
+\def\revisionhistory#1{\gdef\@revisionhistory{\newpage\noindent{\normalfont\Large\bfseries
+      Revision History:}\\[.5cm]\begin{revisionhistoryX} #1 \end{revisionhistoryX}}}
+\makeatother
+
 \revisionhistory{
     \revision{1.0}{05.11.2026}{Kristine Paegle}{Document created from the KG 2026 project report template}
     \revision{1.1}{16.11.2026}{Kristine Paegle \& Ayush Kumar Singh}{Introduction, project design and purpose formalization: scenarios, personas, CQs, concepts identification and ER model}
@@ -53,6 +59,8 @@
     \revision{1.4}{08.12.2026}{Kristine Paegle \& Ayush Kumar Singh}{Language definition phase: naming conventions, term list, Language Resource Table and language teleontology, data layer with the cleaned datasets and rules data, qualitative evaluation; Phase 2 answers in Appendix A}
     \revision{1.5}{09.12.2026}{Kristine Paegle \& Ayush Kumar Singh}{Knowledge definition phase: alignment to the course Knowledge Teleontology and other reference ontologies, knowledge teleontology and teleology, computed links of the data layer, qualitative evaluation; Phase 3 answers in Appendix A}
     \revision{1.6}{12.12.2026}{Kristine Paegle \& Ayush Kumar Singh}{Entity definition phase: entity matching and identification, mapping with Karma, checks of the KG, visualization in GraphDB, qualitative evaluation; Phase 4 answers in Appendix A}
+    \revision{1.7}{14.12.2026}{Kristine Paegle \& Ayush Kumar Singh}{Report review: sections shortened to what the template asks, tables placed in the text with captions on top, presentation scenario in summer dropped}
+    \revision{1.8}{19.12.2026}{Kristine Paegle \& Ayush Kumar Singh}{Evaluation and metadata phase: KG statistics, coverage, connectivity and sparsity, query execution with an example on hand-set values, metadata, open issues, abstract; Phase 5 and Phase 6 answers in Appendix A}
 }
 \newpage
 
@@ -78,6 +86,7 @@
 %\printglossary
 
 \section*{Abstract}
+Planning a hike in Trentino needs information that is scattered across many sources: the trails, the places to eat, the car parks, lifts and public transport, and the recent and forecast weather. This report describes the Trentino Hikes KG, a knowledge graph built with the iTelos methodology that brings these sources together to help hikers, especially inexperienced ones, to choose a trail that suits them, plan how to get there and back, and prepare for the weather. Starting from six scenarios, five personas and twelve competency questions, we defined a language aligned to the UKC and a teleology aligned to the Knowledge Teleontology of the course and to other reference ontologies, and mapped eight datasets (OpenStreetMap, Trentino Trasporti, Meteotrentino, meteo.report, the Copernicus elevation model and rules compiled by the team) with Karma into a KG of 17 etypes, 22,358 entities and 170,100 triples. All twelve competency questions are answered by SPARQL queries in GraphDB, ten of them fully, and the KG is well connected (entity connectivity 0.89, sparsity 0.15). The KG, the teleontologies, the data and their metadata are published in the project repository and on the project page, and can be rebuilt from the sources with one command.
 
 \input{section/S1}
 
