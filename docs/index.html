@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trentino Hikes KG</title>
+<meta name="description" content="A knowledge graph of the SAT hiking trails of Trentino with points of interest, car parks, lifts, public transport and weather, built with the iTelos methodology.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Knowledge Graphs course 2026 · University of Trento</p>
+    <h1>Trentino Hikes KG</h1>
+    <p class="lead">A knowledge graph of the SAT hiking trails of Trentino with their trailheads, nearby
+    points of interest, car parks, lifts and public transport, and the weather: station observations,
+    snow fields and forecasts, with clothing, equipment and warning rules.</p>
+    <p class="links">
+      <a class="button" href="https://github.com/kristine-p/trentino-hikes-kg">Repository</a>
+      <a class="button ghost" href="#downloads">Downloads</a>
+      <a class="button ghost" href="#metadata">Metadata</a>
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Size of the KG">
+    <div><strong>170,100</strong><span>triples</span></div>
+    <div><strong>22,358</strong><span>entities</span></div>
+    <div><strong>17</strong><span>etypes</span></div>
+    <div><strong>625</strong><span>SAT trails</span></div>
+    <div><strong>6,658</strong><span>points of interest</span></div>
+    <div><strong>3,973</strong><span>transport stops</span></div>
+  </section>
+
+  <section id="about">
+    <h2>What it answers</h2>
+    <p>The KG was designed for hikers in Trentino, from beginners to experienced hikers, with or without
+    a car. All 12 competency questions are answered by SPARQL queries on the KG
+    (<a href="https://github.com/kristine-p/trentino-hikes-kg/tree/main/Evaluation/queries">queries</a>,
+    <a href="https://github.com/kristine-p/trentino-hikes-kg/tree/main/Evaluation/results">results</a>).</p>
+    <ol class="cqs">
+      <li>I'm an inexperienced hiker and don't like steep climbs: which trails suit me?</li>
+      <li>I'm an experienced hiker: which trails match my level, and how do they compare in ascent and duration?</li>
+      <li>Which suitable trails start near me, or near a place I want to visit?</li>
+      <li>Can I take a cable car or lift up and then hike mostly downhill?</li>
+      <li>How long does this trail take, how long is it, and what are its ascent and descent?</li>
+      <li>Is there a hut or restaurant on the way, or should I pack lunch?</li>
+      <li>I have a car: where does the trail start, where can I park, and how do I get back to my car at the end?</li>
+      <li>I don't have a car: how do I get to the trail from Trento by public transport, and how do I get back?</li>
+      <li>What equipment do I need for this trail?</li>
+      <li>How should I dress for this trail today, given the forecast and the altitude?</li>
+      <li>Has there been heavy rain or snow near this trail recently: should I be careful?</li>
+      <li>I'm inexperienced, have a car and don't like steep trails: what are my options today, and what should I wear and bring?</li>
+    </ol>
+    <figure>
+      <img src="images/cq12.png" alt="GraphDB SPARQL editor with the query of CQ12 and its results" loading="lazy">
+      <figcaption>CQ12 in GraphDB: trails for an inexperienced hiker with a car, with parking, lunch options and what to wear and bring on 6 December 2026.</figcaption>
+    </figure>
+  </section>
+
+  <section id="method">
+    <h2>How it was built</h2>
+    <p>The project follows the <strong>iTelos</strong> methodology, one folder of the repository per phase:</p>
+    <div class="phases">
+      <div><h3>1 · Purpose</h3><p>Scenarios, personas, competency questions, ER model, data sources.</p></div>
+      <div><h3>2 · Language</h3><p>Terms aligned to the UKC, language teleontology, cleaned datasets and rules.</p></div>
+      <div><h3>3 · Knowledge</h3><p>Knowledge teleontology aligned to the course KTLO, teleology, computed links.</p></div>
+      <div><h3>4 · Entity</h3><p>Entity identification, mapping with Karma, the KG checked with HermiT and loaded into GraphDB.</p></div>
+      <div><h3>5 · Evaluation</h3><p>SPARQL queries of the CQs, metrics of the knowledge and data layers, metadata.</p></div>
+    </div>
+    <figure>
+      <img src="images/trail_graph.png" alt="GraphDB visual graph of trail SAT 621 and its linked entities" loading="lazy">
+      <figcaption>Trail SAT 621 (Sopramonte – Viote) and its neighbours in the GraphDB visual graph.</figcaption>
+    </figure>
+  </section>
+
+  <section id="downloads">
+    <h2>Downloads</h2>
+    <table>
+      <thead><tr><th>Resource</th><th>File</th><th>Licence</th></tr></thead>
+      <tbody>
+        <tr><td>Knowledge graph (170,100 triples)</td>
+            <td><a href="https://raw.githubusercontent.com/kristine-p/trentino-hikes-kg/main/Phase%204%20-%20Entity%20Definition/kg/trentino_hikes_kg.ttl">trentino_hikes_kg.ttl</a> (Turtle)</td>
+            <td>ODbL 1.0</td></tr>
+        <tr><td>Teleology (schema of the KG)</td>
+            <td><a href="https://raw.githubusercontent.com/kristine-p/trentino-hikes-kg/main/Phase%203%20-%20Knowledge%20Definition/knowledge/trentino_hikes_kg_teleology.owl">trentino_hikes_kg_teleology.owl</a></td>
+            <td>CC BY 4.0</td></tr>
+        <tr><td>Knowledge teleontology</td>
+            <td><a href="https://raw.githubusercontent.com/kristine-p/trentino-hikes-kg/main/Phase%203%20-%20Knowledge%20Definition/knowledge/trentino_hikes_kg_knowledge_teleontology.owl">trentino_hikes_kg_knowledge_teleontology.owl</a></td>
+            <td>CC BY 4.0</td></tr>
+        <tr><td>Language teleontology</td>
+            <td><a href="https://raw.githubusercontent.com/kristine-p/trentino-hikes-kg/main/Phase%202%20-%20Language%20Definition/language/trentino_hikes_kg_language_teleontology.owl">trentino_hikes_kg_language_teleontology.owl</a></td>
+            <td>CC BY 4.0</td></tr>
+        <tr><td>Cleaned and linked tables</td>
+            <td><a href="https://github.com/kristine-p/trentino-hikes-kg/tree/main/Phase%202%20-%20Language%20Definition/data/cleaned">data/cleaned</a>,
+                <a href="https://github.com/kristine-p/trentino-hikes-kg/tree/main/Phase%203%20-%20Knowledge%20Definition/data/linked">data/linked</a> (CSV)</td>
+            <td>ODbL 1.0</td></tr>
+        <tr><td>Code</td>
+            <td><a href="https://github.com/kristine-p/trentino-hikes-kg">repository</a></td>
+            <td>Apache 2.0</td></tr>
+      </tbody>
+    </table>
+    <p class="note">The KG can be loaded into GraphDB with <code>load_graphdb.py</code>; see the README of Phase 4.</p>
+  </section>
+
+  <section id="metadata">
+    <h2>Metadata</h2>
+    <p>The metadata of the project, language, knowledge and data resources follows the catalog entries of
+    LiveData and LiveKnowledge. It is generated from the files of the repository by
+    <code>Metadata/build_metadata.py</code>.</p>
+    <p><a class="button" href="https://raw.githubusercontent.com/kristine-p/trentino-hikes-kg/main/Metadata/metadata.xlsx">metadata.xlsx</a>
+       <a class="button ghost" href="https://github.com/kristine-p/trentino-hikes-kg/tree/main/Metadata">CSV files</a></p>
+    <table class="kv">
+      <tbody>
+        <tr><th>Title</th><td>Trentino Hikes KG</td></tr>
+        <tr><th>Authors</th><td>Kristine Paegle, Ayush Kumar Singh</td></tr>
+        <tr><th>Category</th><td>Society&amp;Territory</td></tr>
+        <tr><th>Tags</th><td>hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos</td></tr>
+        <tr><th>Language</th><td>en</td></tr>
+        <tr><th>Data snapshot</th><td>6–8 December 2026</td></tr>
+        <tr><th>Licence</th><td>ODbL 1.0 (KG and data), CC BY 4.0 (teleontologies), Apache 2.0 (code)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="credits">
+    <h2>Data sources and credits</h2>
+    <ul class="credits">
+      <li>Trails, points of interest, car parks, lifts and municipalities: map data © OpenStreetMap contributors, available under the Open Database License (ODbL).</li>
+      <li>Weather stations, daily observations and snow fields: Provincia Autonoma di Trento – Meteotrentino, CC BY 4.0.</li>
+      <li>Weather forecasts: meteo.report open data (Euregio weather services), CC BY 4.0.</li>
+      <li>Public transport: Trentino Trasporti S.p.A., GTFS, CC BY 4.0.</li>
+      <li>Altitudes: Copernicus DEM GLO-30, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</li>
+      <li>Difficulty scale: Club Alpino Italiano; clothing and equipment advice: Visit Trentino and the Trentino Alpine Rescue with SAT.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Kristine Paegle and Ayush Kumar Singh · Knowledge Graphs, master's degree in Computer Science, University of Trento, 2026.
+    Built on the <a href="https://github.com/mayukh-bagchi-research/KG-2026-UniTn-ProjectGitRepoTemplate">KG-2026 project template</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
