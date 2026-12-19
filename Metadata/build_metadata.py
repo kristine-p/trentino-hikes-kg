@@ -52,8 +52,8 @@ DESCRIPTION = (
     "A knowledge graph of the SAT hiking trails of Trentino with their trailheads, nearby points "
     "of interest, car parks, lifts and public transport, and the weather: station observations, "
     "snow fields and forecasts, with clothing, equipment and warning rules. Developed by "
-    "{authors} for the Knowledge Graphs course (2026) of the master's degree in Computer "
-    "Science at the University of Trento, following the iTelos methodology."
+    "{authors} for the Knowledge Graphs course (2026) at the University of Trento, "
+    "following the iTelos methodology."
 )
 KEYWORDS = "hiking, trails, Trentino, weather, snow, public transport, knowledge graph, iTelos"
 DOMAIN = "Society&Territory"

@@ -1,6 +1,6 @@
 Field,Value
 Title,Trentino Hikes KG
-Description,"A knowledge graph of the SAT hiking trails of Trentino with their trailheads, nearby points of interest, car parks, lifts and public transport, and the weather: station observations, snow fields and forecasts, with clothing, equipment and warning rules. Developed by Kristine Paegle and Ayush Kumar Singh for the Knowledge Graphs course (2026) of the master's degree in Computer Science at the University of Trento, following the iTelos methodology."
+Description,"A knowledge graph of the SAT hiking trails of Trentino with their trailheads, nearby points of interest, car parks, lifts and public transport, and the weather: station observations, snow fields and forecasts, with clothing, equipment and warning rules. Developed by Kristine Paegle and Ayush Kumar Singh for the Knowledge Graphs course (2026) at the University of Trento, following the iTelos methodology."
 Resource (project page),https://kristine-p.github.io/trentino-hikes-kg/
 Resource (repository),https://github.com/kristine-p/trentino-hikes-kg
 Resource (KG),https://github.com/kristine-p/trentino-hikes-kg/blob/main/Phase%204%20-%20Entity%20Definition/kg/trentino_hikes_kg.ttl
