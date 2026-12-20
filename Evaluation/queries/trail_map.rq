@@ -22,18 +22,25 @@ WHERE {
   }
   UNION
   {
-    # start and end of the trail, the car parks near the start, the stops near the start and the end
-    VALUES (?order ?what ?end ?near) {
-      (3 "start of the trail" thkg:has_start_point UNDEF)
-      (4 "end of the trail" thkg:has_end_point UNDEF)
-      (5 "car park near the start" thkg:has_start_point thkg:has_nearby_car_park)
-      (6 "stop near the start" thkg:has_start_point thkg:has_nearby_transport_stop)
-      (7 "stop near the end" thkg:has_end_point thkg:has_nearby_transport_stop)
+    {
+      # start and end of the trail
+      VALUES (?order ?what ?end) {
+        (3 "start of the trail" thkg:has_start_point)
+        (4 "end of the trail" thkg:has_end_point)
+      }
+      ?trail ?end ?place .
     }
-    ?trail ?end ?trailhead .
-    OPTIONAL { ?trailhead ?near ?near_place }
-    FILTER (!BOUND(?near) || BOUND(?near_place))
-    BIND (COALESCE(?near_place, ?trailhead) AS ?place)
+    UNION
+    {
+      # the car parks near the start, the stops near the start and near the end
+      VALUES (?order ?what ?end ?near) {
+        (5 "car park near the start" thkg:has_start_point thkg:has_nearby_car_park)
+        (6 "stop near the start" thkg:has_start_point thkg:has_nearby_transport_stop)
+        (7 "stop near the end" thkg:has_end_point thkg:has_nearby_transport_stop)
+      }
+      ?trail ?end ?trailhead .
+      ?trailhead ?near ?place .
+    }
     ?place thkg:has_latitude ?latitude ; thkg:has_longitude ?longitude .
     OPTIONAL { ?place thkg:has_name ?place_name }
     BIND (COALESCE(?place_name, "(no name)") AS ?name)
@@ -41,3 +48,4 @@ WHERE {
   }
 }
 ORDER BY ?order ?name
+
