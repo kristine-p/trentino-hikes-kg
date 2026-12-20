@@ -138,10 +138,15 @@ the query:
 | `cq03.rq` | Which suitable trails start near me or pass near a place? | position, radius in km, name of the place |
 | `cq04.rq` | Can I take a lift up and hike mostly downhill? | – |
 | `cq05.rq`–`cq09.rq` | Duration and ascent, places to eat, car parks and the way back, public transport, equipment | the trail: replace `trail_relation_7643155` (SAT 621) by the number of another trail; in `cq08.rq` also the town |
-| `cq10.rq`, `cq11.rq` | What to wear given the forecast; recent heavy rain or snow | the trail and the day (forecasts 6–11 Dec 2026); in `cq11.rq` in all three `VALUES` lines |
-| `cq12.rq` | All of it together: suitable trails with parking, way back, lunch, equipment, forecast | the day (in both `VALUES` lines), the shortest duration in minutes |
+| `cq10.rq`, `cq11.rq` | What to wear given the forecast; recent heavy rain or snow, and what to bring | the trail and the day (forecasts 6–11 Dec 2026) |
+| `cq12.rq` | All of it together: suitable trails with parking, way back, lunch, forecast, warnings, equipment | the day, the shortest duration in minutes |
+| `trail_map.rq` | Where is this trail? Links to see it on a map and to navigate to its start | the trail |
 | `conditions_example.rq` | Which hiking conditions hold on two hand-set days (not real data)? | the weather values of the days |
 
+The queries that list trails (CQ1–CQ4, CQ12) give for each trail a link to its route on a hiking
+map (`map`) and a Google Maps link to its start (`start_on_map`; for CQ4 the lift, `lift_on_map`):
+pick a trail and open its links to see the route and to navigate to its start. `trail_map.rq` gives
+the links for one trail, with its end, car parks and stops.
 `Evaluation/queries/README.md` explains how each query works and its limitations.
 
 **4. Explore the graph.** **Explore → Visual graph** shows an entity and its links; double-click a
@@ -198,8 +203,8 @@ The pipeline stops at the first script that fails and says how to go on (`--from
 Good to know:
 - **Only the current days.** Weather observations and forecasts exist only for the days around
   the download: a download today covers the hikes of the next five days, not a chosen past date.
-- **Set the day of the hike in the queries.** It is in the `VALUES` lines of the queries (in
-  `cq12.rq` and `cq11.rq` in more than one place): change it to a day the new forecasts cover.
+- **Set the day of the hike in the queries.** It is in the `VALUES` line at the top of `cq10.rq`,
+  `cq11.rq` and `cq12.rq`: change it to a day the new forecasts cover.
 - **A rebuild replaces the snapshot of the report.** It overwrites the committed data and KG of
   6 Dec 2026 that the report describes. Rebuild in a separate clone of the repository, or do not
   commit the result (`git checkout -- .` restores the committed files). To keep the KG of the

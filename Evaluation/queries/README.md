@@ -12,8 +12,9 @@ python Evaluation/run_queries.py cq05 conditions_example    # only these queries
 
 They can also be pasted into the SPARQL editor of the Workbench (http://localhost:7200).
 
-**Parameters.** The parameters of each question are set in a `VALUES` line at the top of the
-query: the trail (CQ5–CQ11 use SAT 621, Sopramonte – Viote on Monte Bondone, a trail
+**Parameters.** The parameters of each question are set once, in the `VALUES` line at the top of
+the query (in CQ11 and CQ12 the subqueries compute their values for every day of the KG, and the
+day is chosen there): the trail (CQ5–CQ11 use SAT 621, Sopramonte – Viote on Monte Bondone, a trail
 suitable for beginners that has car parks, bus stops and places to eat), the day of the hike and the
 user's position or town. "Today" is 6 Dec 2026, the day of the weather download: the forecasts go
 from 6 to 11 Dec and the observations from 29 Nov to 5 Dec.
@@ -32,12 +33,19 @@ from 6 to 11 Dec and the observations from 29 Nov to 5 Dec.
 | CQ10 | mountain forecast at the altitude level closest to the top of the trail, valley forecast of the municipality of the start; the hiking conditions of the season and those whose rule holds, with the recommended equipment | 2 |
 | CQ11 | precipitation over the time window of the condition at the nearest weather station, latest snow depth at the nearest snow station, compared with the operator and threshold of the rule; the recommended equipment of the conditions that hold | 2 |
 | CQ12 | CQ1 with a car park at the start, the way back (CQ7), lunch (CQ6); every hiking condition evaluated on the mountain and valley forecasts (CQ10) and the observations (CQ11), with the operator and threshold of the rule; equipment of the difficulty level (CQ9) and of the conditions that hold, each item once; trails of at least 60 min, the shortest first (first 20) | 20 |
+| Map (`trail_map.rq`) | the route of the trail on Waymarked Trails and OpenStreetMap, from its OpenStreetMap id; its start and end, the car parks near the start and the stops near the start and the end, with coordinates and a Google Maps link | depends on the trail |
 | Example (`conditions_example.rq`) | every hiking condition evaluated on two hand-set days (not real data): a summer day with rain and heat, a mild and dry autumn day; whether each condition holds, with its value, threshold and recommended equipment | 22 |
 
 All 12 CQs could be written as SPARQL queries, and all return an answer. The hiking conditions
 are rules in the KG (`has_variable`, `has_operator`, `has_threshold`, `has_time_window`,
 `has_season`): the queries evaluate them on the forecasts and observations, so a new or changed
 condition needs no change to the queries, except for a variable that they do not compute yet.
+
+**Links to the map.** CQ1–CQ3 and CQ12 give for each trail `map`, its route on Waymarked Trails
+(hiking map, elevation profile, GPX), built from its OpenStreetMap id, and `start_on_map`, a
+Google Maps link to its start; CQ4 gives `map` and `lift_on_map`, the bottom station of the lift.
+`trail_map.rq` gives these links for one trail, with its end, the car parks near the start and the
+stops near the start and the end.
 
 **Example on hand-set values.** The weather snapshot is dry and in winter, so `rain_likely`,
 `recent_heavy_rain`, `hot_day`, `summer_clothing` and `spring_autumn_clothing` cannot hold on it.
