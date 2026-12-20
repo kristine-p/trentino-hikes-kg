@@ -1,7 +1,8 @@
 # CQ12  I'm inexperienced, have a car and don't like steep trails - what are my options today,
 #       how long do they take, where do I park and how do I get back to my car, do I need lunch,
 #       and what should I wear and bring?
-# Parameters: the day of the hike (in all VALUES) and the shortest duration wanted. CQ1 (suitable,
+# Parameters: the day of the hike and the shortest duration wanted, in the VALUES at the top (the
+# subqueries compute their values for every day of the KG, and the day is chosen there). CQ1 (suitable,
 # not steep) with a car park at the start (CQ7), the way back to the car (CQ7), places to eat (CQ6),
 # and what to wear and bring: every hiking condition of the KG is evaluated as in CQ10 and CQ11, on
 # the mountain forecast at the level closest to the top, the valley forecast of the municipality of
@@ -48,12 +49,11 @@ WHERE {
 
   # mountain forecast at the altitude level closest to the top (the lower one on a tie)
   {
-    SELECT ?trail ?fm ?lvl
+    SELECT ?trail ?today ?fm ?lvl
     WHERE {
       {
         SELECT ?trail ?a ?today (MIN(ABS(?lv - ?t_top) * 10000 + ?lv) AS ?key)
         WHERE {
-          VALUES ?today { "2026-12-06"^^xsd:date }
           ?trail thkg:has_max_altitude ?t_top ; thkg:has_mountain_area ?a .
           ?f thkg:has_forecast_location ?a ; thkg:has_date ?today ; thkg:has_altitude_level ?lv .
         }
@@ -78,13 +78,14 @@ WHERE {
   # latest snow depth before the day at the nearest snow station (as in CQ11)
   OPTIONAL {
     {
-      SELECT ?snow_station (MAX(?d) AS ?last)
+      SELECT ?snow_station ?today (MAX(?d) AS ?last)
       WHERE {
-        VALUES ?today { "2026-12-06"^^xsd:date }
+        { SELECT DISTINCT ?today WHERE { { ?day a thkg:WeatherForecast } UNION { ?day a thkg:DailyObservation }
+                                         ?day thkg:has_date ?today } }
         ?o thkg:has_weather_station ?snow_station ; thkg:has_date ?d ; thkg:has_snow_depth ?sd .
         FILTER (?d < ?today)
       }
-      GROUP BY ?snow_station
+      GROUP BY ?snow_station ?today
     }
     ?trail thkg:has_nearest_snow_station ?snow_station .
     ?last_obs thkg:has_weather_station ?snow_station ; thkg:has_date ?last ; thkg:has_snow_depth ?snow_depth .
@@ -100,14 +101,15 @@ WHERE {
   # precipitation over the time window of the condition, at the nearest weather station (as in CQ11)
   OPTIONAL {
     {
-      SELECT ?weather_station ?c (SUM(?p) AS ?rain_total)
+      SELECT ?weather_station ?c ?today (SUM(?p) AS ?rain_total)
       WHERE {
-        VALUES ?today { "2026-12-06"^^xsd:date }
+        { SELECT DISTINCT ?today WHERE { { ?day a thkg:WeatherForecast } UNION { ?day a thkg:DailyObservation }
+                                         ?day thkg:has_date ?today } }
         ?c thkg:has_variable "precipitation_total" ; thkg:has_time_window ?days .
         ?o thkg:has_weather_station ?weather_station ; thkg:has_date ?d ; thkg:has_precipitation ?p .
         FILTER (?d < ?today && ?d >= ?today - STRDT(CONCAT("P", STR(?days), "D"), xsd:dayTimeDuration))
       }
-      GROUP BY ?weather_station ?c
+      GROUP BY ?weather_station ?c ?today
     }
     ?trail thkg:has_nearest_weather_station ?weather_station .
   }

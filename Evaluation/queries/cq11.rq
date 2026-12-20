@@ -1,6 +1,7 @@
 # CQ11  Has there been heavy rain or snow near this trail recently - should I be careful?
-# Parameters: the trail and the day of the hike, in all three VALUES (each part of the UNION is
-# evaluated on its own); observations up to 5 Dec 2026. Rain: total
+# Parameters: the trail and the day of the hike, in the VALUES at the top (the subqueries compute
+# their values for every day of the KG, 29 Nov - 11 Dec 2026, and the day is chosen there);
+# observations up to 5 Dec 2026. Rain: total
 # precipitation at the nearest weather station over the time window of the condition before the
 # day. Snow: the latest snow depth at the nearest snow station before the day. The operator and
 # threshold come from the rule; bring_or_wear is the recommended equipment of the conditions that hold.
@@ -14,27 +15,36 @@ WHERE {
   VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
   ?trail thkg:has_name ?name .
   {
-    SELECT ?trail ?today ?c ?station_iri (SUM(?p) AS ?value)
-    WHERE {
-      VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
-      ?c thkg:has_variable "precipitation_total" ; thkg:has_time_window ?days .
-      ?trail thkg:has_nearest_weather_station ?station_iri .
-      ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_precipitation ?p .
-      FILTER (?d < ?today && ?d >= ?today - STRDT(CONCAT("P", STR(?days), "D"), xsd:dayTimeDuration))
+    # rain: precipitation over the time window of the condition, at the nearest weather station
+    ?trail thkg:has_nearest_weather_station ?station_iri .
+    {
+      SELECT ?station_iri ?today ?c (SUM(?p) AS ?value)
+      WHERE {
+        { SELECT DISTINCT ?today WHERE { { ?day a thkg:WeatherForecast } UNION { ?day a thkg:DailyObservation }
+                                         ?day thkg:has_date ?today } }
+        ?c thkg:has_variable "precipitation_total" ; thkg:has_time_window ?days .
+        ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_precipitation ?p .
+        FILTER (?d < ?today && ?d >= ?today - STRDT(CONCAT("P", STR(?days), "D"), xsd:dayTimeDuration))
+      }
+      GROUP BY ?station_iri ?today ?c
     }
-    GROUP BY ?trail ?today ?c ?station_iri
   }
   UNION
   {
-    VALUES (?trail ?today) { (e:trail_relation_7643155 "2026-12-06"^^xsd:date) }
+    # snow: the latest snow depth before the day, at the nearest snow station
     ?c thkg:has_variable "snow_depth" .
     ?trail thkg:has_nearest_snow_station ?station_iri .
-    ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_snow_depth ?value .
-    FILTER (?d < ?today)
-    FILTER NOT EXISTS {
-      ?o2 thkg:has_weather_station ?station_iri ; thkg:has_date ?d2 ; thkg:has_snow_depth ?v2 .
-      FILTER (?d2 > ?d && ?d2 < ?today)
+    {
+      SELECT ?station_iri ?today (MAX(?d) AS ?last)
+      WHERE {
+        { SELECT DISTINCT ?today WHERE { { ?day a thkg:WeatherForecast } UNION { ?day a thkg:DailyObservation }
+                                         ?day thkg:has_date ?today } }
+        ?o thkg:has_weather_station ?station_iri ; thkg:has_date ?d ; thkg:has_snow_depth ?depth .
+        FILTER (?d < ?today)
+      }
+      GROUP BY ?station_iri ?today
     }
+    ?last_obs thkg:has_weather_station ?station_iri ; thkg:has_date ?last ; thkg:has_snow_depth ?value .
   }
   ?c thkg:has_name ?condition ; thkg:has_operator ?operator ; thkg:has_threshold ?threshold ; thkg:has_description ?advice .
   ?station_iri thkg:has_name ?station .
