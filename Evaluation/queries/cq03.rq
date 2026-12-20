@@ -3,12 +3,13 @@
 # "Suitable": a difficulty level suitable for a beginner. Answer 1: trails that start within the
 # radius (distance on an equirectangular projection, enough at this scale). Answer 2: trails that
 # pass near a point of interest with that name.
+# Columns map and start_on_map: the route of the trail on a hiking map and its start on Google Maps.
 PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
 PREFIX e: <http://knowdive.disi.unitn.it/entity#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 PREFIX ofn: <http://www.ontotext.com/sparql/functions/>
 
-SELECT ?how ?trail ?name ?difficulty ?start ?distance_km ?place
+SELECT ?how ?trail ?name ?difficulty ?start ?distance_km ?place ?map ?start_on_map
 WHERE {
   VALUES (?my_lat ?my_lon ?radius_km ?place_name) { (46.0679 11.1211 10 "Lago di Lamar") }
   e:experience_level_beginner thkg:has_suitable_difficulty_level ?level .
@@ -30,5 +31,10 @@ WHERE {
     FILTER (CONTAINS(LCASE(?place), LCASE(?place_name)))
     BIND ("passes near the place" AS ?how)
   }
+  # where is it: the route on a hiking map (from the OpenStreetMap id) and the start on Google Maps
+  OPTIONAL { ?trail thkg:has_osm_id ?osm_id }
+  BIND (CONCAT("https://hiking.waymarkedtrails.org/#route?id=", STRAFTER(?osm_id, "/")) AS ?map)
+  OPTIONAL { ?trail thkg:has_start_point ?map_start . ?map_start thkg:has_latitude ?map_lat ; thkg:has_longitude ?map_lon }
+  BIND (CONCAT("https://www.google.com/maps/search/?api=1&query=", STR(?map_lat), ",", STR(?map_lon)) AS ?start_on_map)
 }
 ORDER BY ?how ?distance_km ?name

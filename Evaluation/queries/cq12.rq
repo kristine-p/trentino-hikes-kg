@@ -10,13 +10,14 @@
 # condition, latest snow depth), with the operator and threshold read from the rule. Equipment: the
 # equipment of the difficulty level (CQ9) and of every condition that holds, each item once.
 # Trails of at least ?min_duration minutes, the shortest first.
+# Columns map and start_on_map: the route of the trail on a hiking map and its start on Google Maps.
 PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
 PREFIX e: <http://knowdive.disi.unitn.it/entity#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
 SELECT ?name ?difficulty ?incline ?duration_min ?car_parks ?back_to_the_car ?lunch ?forecast
        (GROUP_CONCAT(DISTINCT ?condition; separator=", ") AS ?warnings)
-       (GROUP_CONCAT(DISTINCT ?equipment_name; separator=", ") AS ?equipment)
+       (GROUP_CONCAT(DISTINCT ?equipment_name; separator=", ") AS ?equipment) ?map ?start_on_map
 WHERE {
   VALUES (?today ?min_duration) { ("2026-12-06"^^xsd:date 60) }
   # the trails of CQ1 with a car park at the start
@@ -124,11 +125,16 @@ WHERE {
   FILTER (!BOUND(?var)
           || (?op = ">=" && ?value >= ?thr) || (?op = ">" && ?value > ?thr)
           || (?op = "<=" && ?value <= ?thr) || (?op = "<" && ?value < ?thr) || (?op = "=" && ?value = ?thr))
+  # where is it: the route on a hiking map (from the OpenStreetMap id) and the start on Google Maps
+  OPTIONAL { ?trail thkg:has_osm_id ?osm_id }
+  BIND (CONCAT("https://hiking.waymarkedtrails.org/#route?id=", STRAFTER(?osm_id, "/")) AS ?map)
+  OPTIONAL { ?trail thkg:has_start_point ?map_start . ?map_start thkg:has_latitude ?map_lat ; thkg:has_longitude ?map_lon }
+  BIND (CONCAT("https://www.google.com/maps/search/?api=1&query=", STR(?map_lat), ",", STR(?map_lon)) AS ?start_on_map)
 
   # equipment: of the difficulty level and of the conditions that hold
   { ?level thkg:has_required_equipment ?eq } UNION { ?c thkg:has_recommended_equipment ?eq }
   ?eq thkg:has_name ?equipment_name .
 }
-GROUP BY ?name ?difficulty ?incline ?duration_min ?car_parks ?back_to_the_car ?lunch ?forecast
+GROUP BY ?name ?difficulty ?incline ?duration_min ?car_parks ?back_to_the_car ?lunch ?forecast ?map ?start_on_map
 ORDER BY ?duration_min ?name
 LIMIT 20

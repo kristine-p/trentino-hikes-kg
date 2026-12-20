@@ -1,0 +1,43 @@
+# Where is this trail? Links to see it on a map and to navigate to its start.
+# Parameter: the trail, in the VALUES at the top (its IRI, e.g. from the results of CQ1 or CQ12).
+# One row per place: the route of the trail on Waymarked Trails (hiking map, elevation profile, GPX)
+# and on OpenStreetMap, from its OpenStreetMap id; its start and end, the car parks near the start
+# and the public transport stops near the start and the end, each with its coordinates and a
+# Google Maps link to navigate there.
+PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
+PREFIX e: <http://knowdive.disi.unitn.it/entity#>
+
+SELECT ?what ?name ?latitude ?longitude ?link
+WHERE {
+  VALUES ?trail { e:trail_relation_7643155 }
+  {
+    # the route, from the OpenStreetMap id of the trail ("relation/7643155")
+    ?trail thkg:has_name ?name ; thkg:has_osm_id ?osm_id .
+    BIND (STRAFTER(?osm_id, "/") AS ?id)
+    VALUES (?order ?what ?site) {
+      (1 "route on a hiking map" "https://hiking.waymarkedtrails.org/#route?id=")
+      (2 "route on OpenStreetMap" "https://www.openstreetmap.org/relation/")
+    }
+    BIND (CONCAT(?site, ?id) AS ?link)
+  }
+  UNION
+  {
+    # start and end of the trail, the car parks near the start, the stops near the start and the end
+    VALUES (?order ?what ?end ?near) {
+      (3 "start of the trail" thkg:has_start_point UNDEF)
+      (4 "end of the trail" thkg:has_end_point UNDEF)
+      (5 "car park near the start" thkg:has_start_point thkg:has_nearby_car_park)
+      (6 "stop near the start" thkg:has_start_point thkg:has_nearby_transport_stop)
+      (7 "stop near the end" thkg:has_end_point thkg:has_nearby_transport_stop)
+    }
+    ?trail ?end ?trailhead .
+    OPTIONAL { ?trailhead ?near ?near_place }
+    FILTER (!BOUND(?near) || BOUND(?near_place))
+    BIND (COALESCE(?near_place, ?trailhead) AS ?place)
+    ?place thkg:has_latitude ?latitude ; thkg:has_longitude ?longitude .
+    OPTIONAL { ?place thkg:has_name ?place_name }
+    BIND (COALESCE(?place_name, "(no name)") AS ?name)
+    BIND (CONCAT("https://www.google.com/maps/search/?api=1&query=", STR(?latitude), ",", STR(?longitude)) AS ?link)
+  }
+}
+ORDER BY ?order ?name

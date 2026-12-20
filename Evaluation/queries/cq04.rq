@@ -1,10 +1,11 @@
 # CQ4  Can I take a cable car or lift up and then hike mostly downhill?
 # Lifts whose top station is near the start of a trail that goes down more than it goes up.
+# Columns map and lift_on_map: the route of the trail on a hiking map and the bottom station of the lift on Google Maps.
 PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
 PREFIX e: <http://knowdive.disi.unitn.it/entity#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?lift_name ?lift_type ?bottom_altitude ?top_altitude ?trail ?trail_name ?difficulty ?descent_m ?ascent_m ?duration_min
+SELECT ?lift_name ?lift_type ?bottom_altitude ?top_altitude ?trail ?trail_name ?difficulty ?descent_m ?ascent_m ?duration_min ?map ?lift_on_map
 WHERE {
   ?lift a thkg:Lift ;
         thkg:has_trailhead_at_top ?th ;
@@ -19,5 +20,11 @@ WHERE {
   FILTER (?descent_m > ?ascent_m)
   OPTIONAL { ?trail thkg:has_difficulty_level/thkg:has_cai_code ?difficulty }
   OPTIONAL { ?trail thkg:has_duration ?duration_min }
+  # where is it: the route on a hiking map (from the OpenStreetMap id) and the bottom station of the
+  # lift on Google Maps, where the hike begins
+  OPTIONAL { ?trail thkg:has_osm_id ?osm_id }
+  BIND (CONCAT("https://hiking.waymarkedtrails.org/#route?id=", STRAFTER(?osm_id, "/")) AS ?map)
+  OPTIONAL { ?lift thkg:has_bottom_latitude ?map_lat ; thkg:has_bottom_longitude ?map_lon }
+  BIND (CONCAT("https://www.google.com/maps/search/?api=1&query=", STR(?map_lat), ",", STR(?map_lon)) AS ?lift_on_map)
 }
 ORDER BY DESC(?descent_m - ?ascent_m)

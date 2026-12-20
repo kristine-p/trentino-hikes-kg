@@ -1,11 +1,12 @@
 # CQ2  I'm an experienced hiker - which trails match my level, and how do they compare in ascent and duration?
 # Trails of the levels suitable for an experienced hiker but not for a beginner (EE, EEA),
 # compared by ascent, duration and ascent per hour.
+# Columns map and start_on_map: the route of the trail on a hiking map and its start on Google Maps.
 PREFIX thkg: <http://knowdive.disi.unitn.it/etype#>
 PREFIX e: <http://knowdive.disi.unitn.it/entity#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 
-SELECT ?trail ?name ?difficulty ?via_ferrata_grade ?ascent_m ?duration_min ?ascent_per_hour ?length_km
+SELECT ?trail ?name ?difficulty ?via_ferrata_grade ?ascent_m ?duration_min ?ascent_per_hour ?length_km ?map ?start_on_map
 WHERE {
   e:experience_level_experienced thkg:has_suitable_difficulty_level ?level .
   FILTER NOT EXISTS { e:experience_level_beginner thkg:has_suitable_difficulty_level ?level }
@@ -18,5 +19,10 @@ WHERE {
   OPTIONAL { ?trail thkg:has_duration ?duration_min }
   OPTIONAL { ?trail thkg:has_length ?length_km }
   BIND (ROUND(?ascent_m * 60 / ?duration_min) AS ?ascent_per_hour)
+  # where is it: the route on a hiking map (from the OpenStreetMap id) and the start on Google Maps
+  OPTIONAL { ?trail thkg:has_osm_id ?osm_id }
+  BIND (CONCAT("https://hiking.waymarkedtrails.org/#route?id=", STRAFTER(?osm_id, "/")) AS ?map)
+  OPTIONAL { ?trail thkg:has_start_point ?map_start . ?map_start thkg:has_latitude ?map_lat ; thkg:has_longitude ?map_lon }
+  BIND (CONCAT("https://www.google.com/maps/search/?api=1&query=", STR(?map_lat), ",", STR(?map_lon)) AS ?start_on_map)
 }
 ORDER BY DESC(?ascent_m) ?duration_min
