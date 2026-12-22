@@ -17,6 +17,7 @@ The result satisfies the informal purpose (Section~\ref{sec:informal-purpose}) t
     \item \textbf{Whether a hut or a lift is open, and whether a lift carries hikers} (CQ4, CQ6): these are rarely recorded in the sources.
     \item \textbf{Taking a lift up and hiking down} (CQ4): few lifts end near a trailhead, so the question has only three answers.
     \item \textbf{The summer and rain conditions on real data}: the snapshot is from December, so these conditions are shown on hand-set values only.
+    \item \textbf{Hiking in winter}: the KG serves the hiking season; in winter it does not tell whether a high trail is passable, because it does not know the snow at the altitude of the trail and has no condition that advises against a trail.
 \end{itemize}
 
 \subsection{Open Issues}
@@ -41,6 +42,8 @@ Opening hours; lifts for hikers (CQ4, CQ6) & OpenStreetMap gives the opening hou
 Summer and rain conditions on real data & The conditions are evaluated on two hand-set days by an example query. & Rebuild the KG from a download in the summer season with \texttt{run\_pipeline.py}. \\ \hline
 Weather near the trail is approximate (CQ10, CQ11) & The nearest station with measurements, regardless of its altitude; the mountain area whose point is closest to the centre of the trail; mountain forecasts from 1500\,m, so a lower trail uses that level. & Choose the stations by distance and altitude, and use the borders of the mountain areas once they are published. \\ \hline
 Few lifts linked to trails (CQ4) & A lift is linked to the trailheads within 300\,m of its top station: 39 of 207 lifts. & Link the top station to the trail lines that pass near it, not only to their ends. \\ \hline
+Winter: high trails can be impassable (CQ1, CQ11, CQ12) & The conditions add warnings and equipment; the snow on the ground is that of the nearest snow station, whatever its altitude, and the trails are chosen by difficulty and incline only, so a high trail can be suggested in winter with microspikes where more than a metre of snow lies. & Estimate the snow at the altitude of the trail from stations at a similar altitude; add a condition that advises against a trail above a snow depth (snowshoes or ski touring); add the avalanche bulletin and the opening seasons of huts and lifts. \\ \hline
+Snow on the trail on dry days (CQ10, CQ12) & \texttt{snow\_on\_trail} compares only the snow level with the top of the trail, so it also warns of snowfall on a clear day. & Also require a precipitation probability above a threshold. \\ \hline
 Rebuilding the KG for another day & \texttt{run\_pipeline.py} runs all scripts in one command; Karma has to be built from source once, the day of the hike is set by hand in the queries, and only the days around the download can be built, since past forecasts are not kept by the sources. & Run the pipeline every day on a schedule, store the reference date in the KG and let the queries read it instead of a hand-set day. \\ \hline
 Low UKC alignment of the properties & 33 of the 91 terms are aligned to the UKC or a reference vocabulary; the others have custom concepts with their glosses (Section~\ref{sec:language}). & Propose the custom concepts for hiking, weather and rules to the UKC. \\ \hline
 \end{longtable}

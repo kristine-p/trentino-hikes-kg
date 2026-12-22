@@ -6,39 +6,7 @@ We evaluated the final KG in four steps: its statistics, the coverage of the kno
 \subsection{Knowledge Graph Statistics}
 \label{sec:eval-stats}
 
-The KG has 17 etypes, 19 object properties and 55 data properties (the teleology of Section~\ref{sec:knowledge}), 22,358 entities and 170,100 triples; the entities of each etype are given in Table~\ref{tab:e-counts}. The entities are connected by 26,636 links (object property values) and described by 121,106 data property values. Table~\ref{tab:eval-links} gives the links of each object property; the links and values of each etype are in Table~\ref{tab:eval-connectivity}.
-
-{\small
-\begin{longtable}{|>{\raggedright\arraybackslash}p{5.0cm}|>{\raggedright\arraybackslash}p{6.6cm}|r|}
-\caption{Links of each object property of the KG.}\label{tab:eval-links}\\
-\hline
-\textbf{Object property} & \textbf{Domain} & \textbf{Links} \\ \hline
-\endfirsthead
-\hline
-\textbf{Object property} & \textbf{Domain} & \textbf{Links} \\ \hline
-\endhead
-\hline \multicolumn{3}{r}{\emph{continued on the next page}} \\
-\endfoot
-\endlastfoot
-\texttt{transit\_line} & TransportStop & 8,103 \\ \hline
-\texttt{municipality} & ForecastLocation, Trailhead, TransportStop & 5,108 \\ \hline
-\texttt{nearby\_point\_of\_interest} & Trail & 2,968 \\ \hline
-\texttt{nearby\_car\_park} & Trailhead & 2,756 \\ \hline
-\texttt{forecast\_location} & WeatherForecast & 1,164 \\ \hline
-\texttt{nearby\_transport\_stop} & Trailhead & 974 \\ \hline
-\texttt{weather\_station} & DailyObservation & 862 \\ \hline
-\texttt{start\_point}, \texttt{end\_point} & Trail & 625 each \\ \hline
-\texttt{mountain\_area} & Trail & 625 \\ \hline
-\texttt{nearest\_weather\_station}, \texttt{nearest\_snow\_station} & Trail & 625 each \\ \hline
-\texttt{difficulty\_level} & Trail & 567 \\ \hline
-\texttt{incline\_category} & Trail & 545 \\ \hline
-\texttt{car\_park\_at\_bottom} & Lift & 350 \\ \hline
-\texttt{trailhead\_at\_top} & Lift & 40 \\ \hline
-\texttt{recommended\_equipment} & HikingCondition & 38 \\ \hline
-\texttt{required\_equipment} & DifficultyLevel & 30 \\ \hline
-\texttt{suitable\_difficulty\_level} & ExperienceLevel & 6 \\ \hline
-\end{longtable}
-}
+The KG has 17 etypes, 19 object properties and 55 data properties (the teleology of Section~\ref{sec:knowledge}), 22,358 entities and 170,100 triples; the entities of each etype are given in Table~\ref{tab:e-counts}. The entities are connected by 26,636 links (object property values) and described by 121,106 data property values. The links and values of each etype are given in Table~\ref{tab:eval-connectivity}, and the links of each object property in \texttt{Evaluation/metrics/object\_property\_links.csv}.
 
 \subsection{Knowledge Layer Evaluation}
 \label{sec:eval-knowledge}
