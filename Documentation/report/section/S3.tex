@@ -196,15 +196,21 @@ Information gathering collects the resources for the three layers of the KG: the
 
 \paragraph{Data layer.} Table~\ref{tab:datasources} lists the datasets, the etypes they populate and the focus of those etypes. All of them are openly licensed; the published data and KG credit the sources as their licences require.
 
-\begin{table}[htbp]
-\centering\footnotesize
-\captionsetup{position=top}
-\caption{Data-layer sources, the etypes they populate and their focus.}
-\label{tab:datasources}
+\noindent The most important finding for the purpose is that the SAT trails are \emph{segments} of a network rather than complete hikes: of the 1,128 trails in the snapshot, 507 run from one junction with another trail to the next, and only 621 have at least one end that can be reached from a road.
+
+{\footnotesize
 \renewcommand{\arraystretch}{1.25}
-\begin{tabular}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{1.6cm}|}
+\begin{longtable}{|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{3.3cm}|>{\raggedright\arraybackslash}p{1.6cm}|>{\raggedright\arraybackslash}p{4.0cm}|>{\raggedright\arraybackslash}p{1.6cm}|}
+\caption{Data-layer sources, the etypes they populate and their focus.}\label{tab:datasources}\\
 \hline
 \textbf{Dataset} & \textbf{Source and format} & \textbf{Licence} & \textbf{Etypes} & \textbf{Focus} \\ \hline
+\endfirsthead
+\hline
+\textbf{Dataset} & \textbf{Source and format} & \textbf{Licence} & \textbf{Etypes} & \textbf{Focus} \\ \hline
+\endhead
+\hline \multicolumn{5}{r}{\emph{continued on the next page}} \\
+\endfoot
+\endlastfoot
 SAT hiking trails & OpenStreetMap \cite{osm}, Overpass API, JSON & ODbL & Trail, Trailhead, DifficultyLevel & Core \\ \hline
 Points of interest, car parks, lifts, municipalities & OpenStreetMap \cite{osm}, Overpass API, JSON & ODbL & PointOfInterest, CarPark, Lift, Municipality & Common \\ \hline
 Public transport & Trentino Trasporti \cite{gtfstt}, GTFS (CSV in zip) & CC BY 4.0 & TransportStop, TransitLine & Common \\ \hline
@@ -213,13 +219,12 @@ Snow fields & Meteotrentino \cite{meteosnow}, XML & CC BY 4.0 & WeatherStation, 
 Weather forecasts & meteo.report \cite{meteoreport}, JSON & CC BY 4.0 & WeatherForecast, ForecastLocation & Contextual \\ \hline
 Clothing, equipment and condition rules & Compiled by the team from CAI/SAT and safety guidance & Own & Equipment, ExperienceLevel, InclineCategory, HikingCondition & Core, contextual \\ \hline
 Trail altitude (planned) & Elevation model on the trail geometry (Copernicus DEM GLO-30, used in Section~\ref{sec:downloaded-data}) & Free, with attribution & Trail, Trailhead & Core \\ \hline
-\end{tabular}
-\end{table}
-
-\noindent The most important finding for the purpose is that the SAT trails are \emph{segments} of a network rather than complete hikes: of the 1,128 trails in the snapshot, 507 run from one junction with another trail to the next, and only 621 have at least one end that can be reached from a road.
+\end{longtable}
+}
 
 \paragraph{Resources collection.} The script \texttt{download\_data.py} downloads all datasets: OpenStreetMap through public Overpass servers, the other sources from their open data services. Every file is logged with its source, query and download time in \texttt{download\_log.json}, and \texttt{profile\_data.py} reports how often each field is filled. Since the sources change continuously, the KG is built from one fixed \textbf{snapshot}: information gathering used the download of 25 November 2026, and the cleaned data are made from a second download with the same scripts on 6 December 2026 (Section~\ref{sec:downloaded-data}). The raw files are not published; the log documents them. Their cleaning is part of the Language Definition phase.
 
+\FloatBarrier
 \subsection{Qualitative Evaluation}
 \label{sec:purpose-eval}
 The purpose was refined in two rounds: while it was being formalized, and after the data had been examined. The informal purpose, the six scenarios, the five personas and the twelve CQs were not changed by information gathering; the model and the way the CQs are answered were.
